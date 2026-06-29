@@ -1,0 +1,105 @@
+/* ============================================================
+   ABOUT.CSS — The Living Planet of Om
+   ============================================================ */
+
+.about-section {
+    padding: var(--section-padding);
+    background: var(--bg-secondary);
+    border-top: 1px solid rgba(201, 168, 76, 0.06);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.06);
+}
+
+.about-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.about-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--text-primary);
+}
+.about-om {
+    color: var(--gold);
+    font-size: 1.2em;
+    margin-right: 8px;
+    text-shadow: 0 0 30px var(--gold-glow);
+}
+.about-desc {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+.about-desc strong {
+    color: var(--gold);
+}
+.about-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 10px 28px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    color: var(--gold);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all var(--transition-smooth);
+    width: fit-content;
+}
+.about-cta:hover {
+    background: var(--gold);
+    color: var(--bg-body);
+    box-shadow: 0 0 30px var(--gold-glow);
+}
+
+.about-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.about-symbol {
+    width: min(320px, 70vw);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid rgba(201, 168, 76, 0.18);
+    background:
+        radial-gradient(circle at 50% 45%, rgba(201, 168, 76, 0.18), transparent 42%),
+        conic-gradient(from 210deg, rgba(143, 214, 255, 0.12), rgba(201, 168, 76, 0.24), rgba(79, 214, 111, 0.12), rgba(143, 214, 255, 0.12));
+    color: var(--gold);
+    font-family: var(--font-serif);
+    font-size: clamp(6rem, 18vw, 12rem);
+    line-height: 1;
+    text-shadow: 0 0 60px rgba(201, 168, 76, 0.32);
+    box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.35), 0 0 70px rgba(201, 168, 76, 0.08);
+    transition: transform var(--transition-smooth);
+}
+.about-symbol:hover {
+    transform: scale(1.02);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    .about-cta {
+        align-self: center;
+    }
+    .about-symbol {
+        width: min(220px, 72vw);
+    }
+}

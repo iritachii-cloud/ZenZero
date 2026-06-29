@@ -1,0 +1,111 @@
+/* ============================================================
+   COUNTRY.CSS — Country Swiper with Image Right / Text Left
+   ============================================================ */
+
+.country-section {
+    padding: var(--section-padding);
+    background: var(--bg-secondary);
+}
+
+.country-swiper {
+    padding: 20px 10px 50px;
+    overflow: hidden;
+}
+
+.country-slide {
+    display: flex;
+    align-items: stretch;
+    height: auto;
+}
+
+.country-card {
+    display: flex;
+    flex-direction: row-reverse;
+    background: var(--bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(201, 168, 76, 0.08);
+    transition: all var(--transition-smooth);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    min-height: 260px;
+}
+.country-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(201, 168, 76, 0.25);
+    box-shadow: 0 16px 50px rgba(0, 0, 0, 0.5);
+}
+
+.country-image {
+    flex: 0 0 40%;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(150deg, rgba(10, 10, 18, 0.18), rgba(10, 10, 18, 0.82)),
+        radial-gradient(circle at 68% 28%, var(--accent-color, #c9a84c), transparent 30%),
+        linear-gradient(45deg, rgba(143, 214, 255, 0.16), rgba(201, 168, 76, 0.14), rgba(79, 214, 111, 0.08));
+    min-height: 200px;
+}
+.country-image::after {
+    content: '';
+    position: absolute;
+    inset: 20% 18%;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transform: skewY(-12deg);
+    box-shadow: 0 0 42px rgba(201, 168, 76, 0.12);
+}
+
+.country-info {
+    flex: 1;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+.country-info h4 {
+    color: var(--text-primary);
+    font-size: 1.35rem;
+}
+.country-continent {
+    color: var(--gold);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+}
+.country-desc {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* ---- Swiper Navigation Overrides ---- */
+.country-next,
+.country-prev {
+    color: var(--gold) !important;
+}
+.country-pagination .swiper-pagination-bullet {
+    background: var(--text-muted);
+    opacity: 0.6;
+}
+.country-pagination .swiper-pagination-bullet-active {
+    background: var(--gold);
+    box-shadow: 0 0 16px var(--gold-glow);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+    .country-card {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .country-image {
+        flex: 0 0 160px;
+        min-height: 160px;
+    }
+    .country-info {
+        padding: 18px 16px;
+    }
+}

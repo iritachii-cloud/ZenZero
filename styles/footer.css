@@ -1,0 +1,82 @@
+/* ============================================================
+   FOOTER.CSS — Site Footer with OM Branding
+   ============================================================ */
+
+.site-footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid rgba(201, 168, 76, 0.08);
+    padding: 48px 0 24px;
+}
+
+.footer-inner {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+.footer-om {
+    font-size: 2rem;
+    color: var(--gold);
+    text-shadow: 0 0 40px var(--gold-glow);
+    font-family: var(--font-serif);
+}
+.footer-name {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--text-primary);
+    text-transform: uppercase;
+}
+.footer-tagline {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+}
+.footer-nav a {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    transition: color var(--transition-smooth);
+    padding: 4px 0;
+    border-bottom: 1px solid transparent;
+}
+.footer-nav a:hover {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    padding-top: 24px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.footer-bottom p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+.footer-credit {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.15);
+    letter-spacing: 0.04em;
+}
