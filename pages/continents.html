@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="app-root" content="../">
+    <meta name="description" content="Explore the six living continents of Zen Zero.">
+    <title>Continents — Zen Zero Codex</title>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="../assets/css/tokens.css">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/themes.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+
+    <!-- Continents Page Specific -->
+    <link rel="stylesheet" href="../assets/css/continents.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="site-header" data-site-header>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="brand-mark" href="../index.html" aria-label="Zen Zero Codex home">
+          <span class="brand-mark__sigil" aria-hidden="true">O</span>
+          <span>
+            <span class="brand-mark__name">Zen Zero Codex</span>
+            <span class="brand-mark__sub">Codex of Om</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-menu-toggle>
+          <span class="visually-hidden">Open navigation</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <div class="nav-panel" id="primary-menu" data-nav-panel>
+          <ul class="nav-list" data-nav-list></ul>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+            <span class="theme-toggle__icon" aria-hidden="true"></span>
+            <span data-theme-label>Night</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content" class="continents-page">
+
+      <!-- Hero -->
+      <section class="continents-hero" aria-labelledby="continents-title">
+        <div class="continents-hero__shade"></div>
+        <div class="container continents-hero__content reveal">
+          <p class="eyebrow">The Sixfold World Codex</p>
+          <h1 id="continents-title">Explore the <span class="text-gradient">living continents</span></h1>
+          <p class="continents-hero__lede">
+            Each continent is a spiritual argument made into geography.<br>
+            Click any card to open its full codex entry.
+          </p>
+        </div>
+      </section>
+
+      <!-- Continent Grid -->
+      <section class="section" aria-labelledby="grid-title">
+        <div class="container">
+          <div class="continents-grid" data-continent-grid>
+            <div class="state-card">Loading continent archive...</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== MODAL ===== -->
+    <div class="continent-modal" data-continent-modal role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="continent-modal__overlay" data-modal-close></div>
+
+      <div class="continent-modal__content">
+        <button class="continent-modal__close" data-modal-close aria-label="Close modal">
+          <span aria-hidden="true">✕</span>
+        </button>
+
+        <div class="continent-modal__header" data-modal-header>
+          <div class="continent-modal__sigil" data-modal-sigil>O</div>
+          <div class="continent-modal__title-group">
+            <p class="eyebrow" data-modal-subtitle>Continent</p>
+            <h2 id="modal-title" data-modal-name>Loading...</h2>
+            <p class="continent-modal__principle" data-modal-principle></p>
+          </div>
+          <span class="continent-modal__counter" data-modal-counter>1 / 7</span>
+        </div>
+
+        <!-- Swiper Carousel -->
+        <div class="swiper-container" data-modal-swiper>
+          <div class="swiper-wrapper" data-modal-slides>
+            <!-- Slides inserted by JavaScript -->
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="continent-modal__footer">
+          <span class="danger-badge" data-modal-danger>Erosion Watch</span>
+          <span data-modal-tags></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" id="footer">
+      <div class="container site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Zen Zero Codex</p>
+          <p>Phase 2: Continents Atlas with 3D Modal Explorer.</p>
+        </div>
+        <p class="site-footer__note">Return to <a href="../index.html">home</a></p>
+      </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Core Modules -->
+    <script type="module" src="../assets/js/continents.js"></script>
+  </body>
+</html>

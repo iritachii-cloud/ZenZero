@@ -1,0 +1,37 @@
+{
+  "collection": "continents",
+  "title": "The Six Continents of Zen Zero",
+  "description": "The first dynamic atlas for the Sixfold World Codex.",
+  "items": [
+    {
+      "id": "peklos",
+      "file": "peklos.json",
+      "order": 1
+    },
+    {
+      "id": "myampaks",
+      "file": "myampaks.json",
+      "order": 2
+    },
+    {
+      "id": "fyamji",
+      "file": "fyamji.json",
+      "order": 3
+    },
+    {
+      "id": "lah-mika",
+      "file": "lah-mika.json",
+      "order": 4
+    },
+    {
+      "id": "jaduuh",
+      "file": "jaduuh.json",
+      "order": 5
+    },
+    {
+      "id": "seika",
+      "file": "seika.json",
+      "order": 6
+    }
+  ]
+}

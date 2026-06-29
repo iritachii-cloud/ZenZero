@@ -1,0 +1,625 @@
+{
+    "id": "",
+    "name": "",
+    "title": "",
+    "subtitle": "",
+    "pronunciation": "",
+    "principle": "",
+    "accentColor": "",
+    "visualDescription": "",
+    "overview": "",
+    "geography": "",
+    "history": "",
+    "regions": {
+        "id": "",
+        "name": "",
+        "description": "",
+        "countries": [
+            {
+                "id": "",
+                "name": "",
+                "description": "",
+                "ruler": {
+                    "name": "",
+                    "title": "",
+                    "rank": "",
+                    "level": "",
+                    "race": "",
+                    "age": "",
+                    "gender": "",
+                    "appearance": {
+                        "height": "",
+                        "build": "",
+                        "skin": "",
+                        "hair": "",
+                        "eyes": "",
+                        "face": "",
+                        "attire": "",
+                        "footwear": "",
+                        "accessories": ""
+                    },
+                    "personality": "",
+                    "background": "",
+                    "abilities": {
+                        "passive": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "basicMoves": [
+                            {
+                                "name": "",
+                                "description": ""
+                            }
+                        ],
+                        "rareAbility": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "specialMove": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "ultimate": {
+                            "name": "",
+                            "description": ""
+                        }
+                    },
+                    "standoutFeature": ""
+                },
+                "capital": {
+                    "name": "",
+                    "description": "",
+                    "keyLocations": [
+                        {
+                            "name": "",
+                            "type": "",
+                            "description": ""
+                        }
+                    ]
+                },
+                "army": {
+                    "name": "",
+                    "description": "",
+                    "strength": "",
+                    "leader": {
+                        "name": "",
+                        "rank": "",
+                        "level": "",
+                        "race": "",
+                        "appearance": {
+                            "height": "",
+                            "build": "",
+                            "skin": "",
+                            "hair": "",
+                            "eyes": "",
+                            "face": "",
+                            "attire": "",
+                            "footwear": ""
+                        },
+                        "personality": "",
+                        "background": "",
+                        "abilities": {
+                            "passive": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "basicMoves": [
+                                {
+                                    "name": "",
+                                    "description": ""
+                                }
+                            ],
+                            "rareAbility": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "specialMove": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "ultimate": {
+                                "name": "",
+                                "description": ""
+                            }
+                        },
+                        "standoutFeature": ""
+                    }
+                },
+                "settlements": [
+                    {
+                        "name": "",
+                        "type": "",
+                        "description": ""
+                    }
+                ],
+                "heroes": [
+                    {
+                        "name": "",
+                        "role": "",
+                        "rank": "",
+                        "level": "",
+                        "race": "",
+                        "appearance": {
+                            "height": "",
+                            "build": "",
+                            "skin": "",
+                            "hair": "",
+                            "eyes": "",
+                            "face": "",
+                            "attire": "",
+                            "footwear": ""
+                        },
+                        "personality": "",
+                        "background": "",
+                        "abilities": {
+                            "passive": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "basicMoves": [
+                                {
+                                    "name": "",
+                                    "description": ""
+                                }
+                            ],
+                            "rareAbility": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "specialMove": {
+                                "name": "",
+                                "description": ""
+                            },
+                            "ultimate": {
+                                "name": "",
+                                "description": ""
+                            }
+                        },
+                        "standoutFeature": ""
+                    }
+                ],
+                "flora": [
+                    {
+                        "name": "",
+                        "type": "",
+                        "description": ""
+                    }
+                ],
+                "fauna": [
+                    {
+                        "name": "",
+                        "type": "",
+                        "rank": "",
+                        "description": ""
+                    }
+                ]
+            }
+        ],
+        "flora": {
+            "name": "",
+            "type": "",
+            "description": ""
+        },
+        "fauna": {
+            "name": "",
+            "type": "",
+            "rank": "",
+            "description": ""
+        },
+        "legendaryMonsters": {
+            "name": "",
+            "rank": "",
+            "description": ""
+        },
+        "balancer": {
+            "name": "",
+            "title": "",
+            "rank": "",
+            "description": ""
+        },
+        "erosionSigns": [],
+        "erosionThreat": {
+            "level": "",
+            "summary": "",
+            "antiDivineDriver": ""
+        },
+        "tags": [],
+        "divineForces": {
+            "overseeing": {
+                "name": "",
+                "title": "",
+                "alsoKnownAs": "",
+                "rank": "",
+                "level": 999,
+                "gender": "",
+                "apparentAge": "",
+                "domain": "",
+                "faction": "",
+                "role": "",
+                "appearance": {
+                    "height": "",
+                    "build": "",
+                    "skin": "",
+                    "hair": "",
+                    "eyes": "",
+                    "face": "",
+                    "attire": "",
+                    "footwear": "",
+                    "accessories": "",
+                    "weapon": ""
+                },
+                "personality": "",
+                "background": "",
+                "worship": "",
+                "symbols": "",
+                "sacredSites": [],
+                "abilities": {
+                    "passive": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "basicManifestations": [
+                        {
+                            "name": "",
+                            "description": ""
+                        }
+                    ],
+                    "rareManifestation": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "specialManifestation": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "ultimate": {
+                        "name": "",
+                        "description": ""
+                    }
+                },
+                "relationships": {
+                    "allies": [],
+                    "enemies": [],
+                    "respects": [],
+                    "family": [
+                        {
+                            "father": "",
+                            "mother": "",
+                            "spouse": "",
+                            "children": []
+                        }
+                    ]
+                }
+            },
+            "helpers": [
+                {
+                    "name": "",
+                    "title": "",
+                    "rank": "",
+                    "level": 700,
+                    "gender": "",
+                    "apparentAge": "",
+                    "domain": "",
+                    "faction": "",
+                    "role": "",
+                    "appearance": {
+                        "height": "",
+                        "build": "",
+                        "skin": "",
+                        "hair": "",
+                        "eyes": "",
+                        "face": "",
+                        "attire": "",
+                        "footwear": "",
+                        "accessories": "",
+                        "weapon": ""
+                    },
+                    "personality": "",
+                    "background": "",
+                    "worship": "",
+                    "symbols": "",
+                    "sacredSites": [],
+                    "abilities": {
+                        "passive": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "basicManifestations": [
+                            {
+                                "name": "",
+                                "description": ""
+                            }
+                        ],
+                        "rareManifestation": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "specialManifestation": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "ultimate": {
+                            "name": "",
+                            "description": ""
+                        }
+                    },
+                    "relationships": {
+                        "allies": [],
+                        "enemies": [],
+                        "respects": [],
+                        "family": [
+                            {
+                                "father": "",
+                                "mother": "",
+                                "spouse": "",
+                                "children": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "antiDivineForces": {
+            "overseeing": {
+                "name": "",
+                "title": "",
+                "alsoKnownAs": "",
+                "rank": "",
+                "level": 999,
+                "gender": "",
+                "apparentAge": "",
+                "domain": "",
+                "faction": "",
+                "role": "",
+                "appearance": {
+                    "height": "",
+                    "build": "",
+                    "skin": "",
+                    "hair": "",
+                    "eyes": "",
+                    "face": "",
+                    "attire": "",
+                    "footwear": "",
+                    "accessories": "",
+                    "weapon": ""
+                },
+                "personality": "",
+                "background": "",
+                "worship": "",
+                "symbols": "",
+                "sacredSites": [],
+                "abilities": {
+                    "passive": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "basicManifestations": [
+                        {
+                            "name": "",
+                            "description": ""
+                        }
+                    ],
+                    "rareManifestation": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "specialManifestation": {
+                        "name": "",
+                        "description": ""
+                    },
+                    "ultimate": {
+                        "name": "",
+                        "description": ""
+                    }
+                },
+                "relationships": {
+                    "allies": [],
+                    "enemies": [],
+                    "respects": [],
+                    "family": [
+                        {
+                            "father": "",
+                            "mother": "",
+                            "spouse": "",
+                            "children": []
+                        }
+                    ]
+                }
+            },
+            "demonHelpers": [
+                {
+                    "name": "",
+                    "title": "",
+                    "rank": "",
+                    "level": 700,
+                    "gender": "",
+                    "apparentAge": "",
+                    "domain": "",
+                    "faction": "",
+                    "role": "",
+                    "appearance": {
+                        "height": "",
+                        "build": "",
+                        "skin": "",
+                        "hair": "",
+                        "eyes": "",
+                        "face": "",
+                        "attire": "",
+                        "footwear": "",
+                        "accessories": "",
+                        "weapon": ""
+                    },
+                    "personality": "",
+                    "background": "",
+                    "worship": "",
+                    "symbols": "",
+                    "sacredSites": [],
+                    "abilities": {
+                        "passive": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "basicManifestations": [
+                            {
+                                "name": "",
+                                "description": ""
+                            }
+                        ],
+                        "rareManifestation": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "specialManifestation": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "ultimate": {
+                            "name": "",
+                            "description": ""
+                        }
+                    },
+                    "relationships": {
+                        "allies": [],
+                        "enemies": [],
+                        "respects": [],
+                        "family": [
+                            {
+                                "father": "",
+                                "mother": "",
+                                "spouse": "",
+                                "children": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "bestiary": {
+            "description": "",
+            "creatures": [
+                {
+                    "rank": "",
+                    "level": 3,
+                    "name": "",
+                    "alternativeNames": [],
+                    "species": "",
+                    "classification": "",
+                    "elementalAffinity": "",
+                    "temperament": "",
+                    "diet": "",
+                    "habitat": "",
+                    "taming": {
+                        "difficulty": "",
+                        "method": "",
+                        "class": "",
+                        "bondingTime": "",
+                        "lifespan": ""
+                    },
+                    "physicalDescription": {
+                        "overview": "",
+                        "head": {
+                            "shape": "",
+                            "size": "",
+                            "eyes": "",
+                            "ears": "",
+                            "nose": "",
+                            "mouth": "",
+                            "facialFeatures": ""
+                        },
+                        "body": {
+                            "height": "",
+                            "weight": "",
+                            "build": "",
+                            "fur": "",
+                            "legs": "",
+                            "arms": "",
+                            "tail": "",
+                            "skin": "",
+                            "distinctiveFeatures": ""
+                        },
+                        "movement": ""
+                    },
+                    "abilities": {
+                        "passive": {
+                            "name": "",
+                            "description": ""
+                        },
+                        "basicMoves": [
+                            {
+                                "name": "",
+                                "description": "",
+                                "cooldown": ""
+                            },
+                            {
+                                "name": "",
+                                "description": "",
+                                "cooldown": ""
+                            }
+                        ],
+                        "rareAbility": {
+                            "name": "",
+                            "description": "",
+                            "cooldown": ""
+                        },
+                        "specialMove": {
+                            "name": "",
+                            "description": "",
+                            "cooldown": ""
+                        },
+                        "ultimate": {
+                            "name": "",
+                            "description": "",
+                            "cooldown": ""
+                        }
+                    },
+                    "stats": {
+                        "HP": 10,
+                        "MP": 15,
+                        "STR": 1,
+                        "INT": 2,
+                        "AGI": 3,
+                        "END": 2,
+                        "ZEN": 8,
+                        "ELE": 4
+                    },
+                    "drops": [
+                        {
+                            "name": "",
+                            "rarity": "",
+                            "use": ""
+                        },
+                        {
+                            "name": "",
+                            "rarity": "",
+                            "use": ""
+                        }
+                    ],
+                    "evolution": {
+                        "chain1": {
+                            "name": "",
+                            "condition": "",
+                            "newRank": "-",
+                            "newName": ""
+                        },
+                        "chain2": {
+                            "name": "",
+                            "condition": "",
+                            "newRank": "",
+                            "newName": ""
+                        }
+                    },
+                    "location": "",
+                    "backstory": ""
+                }
+            ]
+        },
+        "corruptionSigns": [],
+        "cult": {
+            "name": "",
+            "description": "",
+            "symbols": "",
+            "recruitment": "",
+            "rituals": ""
+        }
+    }
+}

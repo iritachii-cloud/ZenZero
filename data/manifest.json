@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "phase": "Phase 1 - Foundation + Home Page",
+  "collections": {
+    "continents": {
+      "label": "Continents",
+      "index": "data/continents/index.json",
+      "itemsPath": "data/continents/"
+    }
+  }
+}

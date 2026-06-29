@@ -1,0 +1,141 @@
+@media (max-width: 1100px) {
+  h1 {
+    font-size: 3.45rem;
+  }
+
+  .hero-stats,
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .continent-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-panel {
+    position: fixed;
+    inset: var(--nav-height) 0 auto 0;
+    display: grid;
+    gap: var(--space-4);
+    border-bottom: var(--line);
+    background: var(--bg-panel);
+    padding: var(--space-4);
+    transform: translateY(-130%);
+    transition: transform 220ms var(--ease);
+    box-shadow: var(--shadow-soft);
+  }
+
+  body.nav-open .nav-panel {
+    transform: translateY(0);
+  }
+
+  .nav-list {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .nav-list a,
+  .theme-toggle {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .search-panel,
+  .saga-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .search-panel__status {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  h1 {
+    font-size: 2.72rem;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  .container {
+    width: min(var(--container), calc(100% - 1rem));
+  }
+
+  .section {
+    padding-block: var(--space-7);
+  }
+
+  .hero {
+    min-height: 84vh;
+    background-position: center;
+  }
+
+  .hero__content {
+    padding-block: var(--space-7) var(--space-5);
+  }
+
+  .hero__lede {
+    font-size: 1rem;
+  }
+
+  .hero__actions,
+  .continent-card__footer,
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-stats,
+  .feature-grid,
+  .continent-grid,
+  .saga-panel__lists {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .continent-card {
+    min-height: auto;
+  }
+
+  .continent-card__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__note {
+    max-width: none;
+    text-align: left;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-mark__sub {
+    display: none;
+  }
+
+  .brand-mark__sigil {
+    width: 38px;
+    height: 38px;
+  }
+
+  h1 {
+    font-size: 2.35rem;
+  }
+
+  .search-panel,
+  .saga-panel,
+  .continent-card__inner,
+  .feature-card {
+    padding: var(--space-4);
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "primary": [
+    {
+      "label": "Home",
+      "href": "../index.html",
+      "current": false
+    },
+    {
+      "label": "Continents",
+      "href": "/pages/continents.html",
+      "current": true
+    },
+    {
+      "label": "Codex",
+      "href": "#codex-sections",
+      "current": false
+    },
+    {
+      "label": "Story",
+      "href": "#story",
+      "current": false
+    },
+    {
+      "label": "About",
+      "href": "#footer",
+      "current": false
+    }
+  ]
+}

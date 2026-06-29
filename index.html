@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-root" content="./">
+  <meta name="description"
+    content="Zen Zero Codex is a dynamic fantasy lore archive for Om, the Six Continents, the Erosion, and the living world of Zen Zero.">
+  <title>Zen Zero Codex</title>
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem("zen-zero-theme");
+      var systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.dataset.theme = savedTheme || systemTheme;
+    })();
+  </script>
+  <link rel="preload" as="image" href="assets/images/backgrounds/zen-zero-hero.png">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
+  <link rel="stylesheet" href="assets/css/cards.css">
+  <link rel="stylesheet" href="assets/css/themes.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-site-header>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="Zen Zero Codex home">
+        <span class="brand-mark__sigil" aria-hidden="true">O</span>
+        <span>
+          <span class="brand-mark__name">Zen Zero Codex</span>
+          <span class="brand-mark__sub">Codex of Om</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-menu-toggle>
+        <span class="visually-hidden">Open navigation</span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-panel" id="primary-menu" data-nav-panel>
+        <ul class="nav-list" data-nav-list></ul>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+          <span data-theme-label>Night</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__shade"></div>
+      <div class="container hero__content reveal">
+        <p class="eyebrow" data-site-kicker>The Living Archive of Zen Zero</p>
+        <h1 id="hero-title" data-site-title>Zen Zero Codex</h1>
+        <p class="hero__lede" data-site-tagline>
+          A living archive of Om, the Six Continents, the Erosion, and the stories of a world learning not to become its
+          own cage.
+        </p>
+        <div class="hero__actions" aria-label="Primary actions">
+          <a class="button button--primary" href="pages/continents.html">Explore Continents</a>
+          <a class="button button--ghost" href="#story">Open Story Bible</a>
+        </div>
+      </div>
+
+      <div class="container hero-stats" data-hero-stats aria-label="World highlights"></div>
+    </section>
+
+    <section class="section section--search" aria-labelledby="search-title">
+      <div class="container">
+        <div class="search-panel reveal">
+          <div>
+            <p class="eyebrow">Archive Query</p>
+            <h2 id="search-title">Search the first atlas</h2>
+          </div>
+          <form class="search-form" data-home-search>
+            <label class="visually-hidden" for="home-search">Search continents</label>
+            <input id="home-search" name="q" type="search"
+              placeholder="Search by continent, principle, god, region, or threat" autocomplete="off">
+            <button class="button button--primary" type="submit">Search</button>
+            <button class="button button--quiet" type="button" data-clear-search>Clear</button>
+          </form>
+          <p class="search-panel__status" aria-live="polite" data-search-status></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="continents" aria-labelledby="continents-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">The Sixfold World Codex</p>
+          <h2 id="continents-title">Six living continents</h2>
+          <p>
+            Each continent is a spiritual argument made into geography: storm, life, fire, blood-ice, arcane thunder,
+            and duality.
+          </p>
+        </div>
+        <div class="continent-grid" data-continent-grid>
+          <div class="state-card">Loading continent archive...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="codex-sections" aria-labelledby="codex-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Codex Architecture</p>
+          <h2 id="codex-title">Featured archive paths</h2>
+          <p>
+            The site foundation is prepared for characters, factions, gods, artifacts, beasts, timelines, and
+            campaign-ready story material.
+          </p>
+        </div>
+        <div class="feature-grid" data-feature-grid></div>
+      </div>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="saga-panel reveal" data-saga-panel>
+          <div>
+            <p class="eyebrow">Main Saga Preview</p>
+            <h2 id="story-title">A world learning not to become its own cage</h2>
+            <p data-saga-summary>
+              The Erosion threatens to invert every sacred lesson into its prison. The Codex begins where the Six
+              Continents are still alive enough to argue.
+            </p>
+          </div>
+          <div class="saga-panel__lists" data-saga-lists></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">Zen Zero Codex</p>
+        <!-- <p>Phase 1 foundation: vanilla HTML, CSS, JavaScript modules, and JSON.</p> -->
+      </div>
+      <!-- <p class="site-footer__note">Run through a local server so JSON modules load correctly.</p> -->
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,209 @@
+.eyebrow {
+  color: var(--accent-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 0.72rem 1rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    transform var(--duration) var(--ease),
+    background var(--duration) var(--ease),
+    border-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button--primary {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-gold));
+  color: var(--text-inverse);
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--accent-primary), transparent 78%);
+}
+
+.button--ghost {
+  border-color: var(--border-strong);
+  background: color-mix(in srgb, var(--bg-card-solid), transparent 18%);
+  color: var(--text-main);
+}
+
+.button--quiet {
+  border-color: var(--border-soft);
+  background: transparent;
+  color: var(--text-soft);
+}
+
+.hero-stat {
+  min-height: 110px;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--bg-card-solid), transparent 20%);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(14px);
+}
+
+.hero-stat strong {
+  display: block;
+  color: var(--text-main);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.1;
+}
+
+.hero-stat span {
+  display: block;
+  margin-top: var(--space-2);
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+
+.search-panel {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.72fr) minmax(320px, 1.3fr);
+  gap: var(--space-5);
+  align-items: center;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(18px);
+}
+
+.search-panel h2 {
+  margin-top: var(--space-1);
+  font-size: 1.75rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: var(--space-3);
+}
+
+.search-form input {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--bg-main), transparent 20%);
+  color: var(--text-main);
+  padding: 0.72rem 0.9rem;
+}
+
+.search-form input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-panel__status {
+  grid-column: 2;
+  min-height: 1.4rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.feature-card {
+  display: grid;
+  min-height: 230px;
+  gap: var(--space-4);
+  align-content: space-between;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+}
+
+.feature-card__meta {
+  color: var(--accent-gold);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+}
+
+.feature-card a {
+  color: var(--accent-primary);
+  font-weight: 800;
+}
+
+.saga-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  gap: var(--space-6);
+  align-items: start;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(135deg, rgba(143, 214, 255, 0.1), transparent 38%),
+    linear-gradient(315deg, rgba(217, 183, 111, 0.1), transparent 42%),
+    var(--bg-card);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-card);
+}
+
+.saga-panel h2 {
+  margin-top: var(--space-2);
+}
+
+.saga-panel__lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.saga-list {
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--bg-card-solid), transparent 26%);
+  padding: var(--space-4);
+}
+
+.saga-list h3 {
+  margin-bottom: var(--space-3);
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.saga-list li {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.saga-list li + li {
+  margin-top: var(--space-2);
+}
+
+.state-card {
+  grid-column: 1 / -1;
+  border: var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  padding: var(--space-5);
+  color: var(--text-soft);
+}

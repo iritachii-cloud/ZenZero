@@ -1,0 +1,101 @@
+{
+  "id": "jaduuh",
+  "slug": "jaduuh",
+  "order": 5,
+  "type": "continent",
+  "name": "Jaduuh",
+  "title": "The Storm-Arcane Reach",
+  "subtitle": "The Thunder of Spells",
+  "principle": "Magic, language, law, name, silence, and wonder",
+  "elements": [
+    "Magic",
+    "Arcane Thunder",
+    "Runes",
+    "Living Spells"
+  ],
+  "location": "Far southwest within the Maelstrom of Unwritten Spells",
+  "summary": "A shattered archipelago of floating islands where magic roars, writes, miscasts, and sometimes becomes alive.",
+  "description": "Jaduuh reads reality as a text. Its islands are tethered by purple arcane force, its storms move in geometric syntax, and its sages write themselves into the world.",
+  "philosophy": "The Spell-Sage path teaches that enlightenment comes from understanding the universe as language and becoming a true sentence within it.",
+  "visualAccent": {
+    "primary": "#b17cff",
+    "secondary": "#8fd6ff",
+    "metal": "#c7c4ff",
+    "motifs": [
+      "runes",
+      "books",
+      "spell circles",
+      "syntax lines",
+      "glyphs"
+    ],
+    "style": "animated glyph borders, magical grids, rune chips, structured panels"
+  },
+  "divineForce": {
+    "name": "Logos-Om",
+    "title": "The First Word",
+    "faction": "The Celestial Library",
+    "domain": "All magic, runes, incantation, and written or spoken will"
+  },
+  "antiDivineForce": {
+    "name": "Nullaxis",
+    "title": "The Silence Between Syllables",
+    "faction": "The Void Syllable",
+    "domain": "Anti-magic, nullification, erasure, and the end of all spells"
+  },
+  "balancer": {
+    "name": "Arcaneion-Om",
+    "title": "The Living Lexicon",
+    "role": "The sentient grimoire of Jaduuh's ley lines, balancing law against chaotic noise."
+  },
+  "erosionThreat": {
+    "level": "Final Erasure",
+    "summary": "The Erosion of Jaduuh would erase spells, names, memories, and the grand narrative itself."
+  },
+  "regions": [
+    {
+      "name": "The Arcane Eye",
+      "summary": "The central island of Rune-Citadel and the Council of Grammarians."
+    },
+    {
+      "name": "The Thunderbolt Archipelago",
+      "summary": "Islands where thunder becomes floating electrified stone."
+    },
+    {
+      "name": "The Chanting Spires",
+      "summary": "Needle towers that teach ancient spells from the inside out."
+    },
+    {
+      "name": "The Silent Zone",
+      "summary": "A perfect sphere of anti-magic where Null-Monks train."
+    },
+    {
+      "name": "The Liquid Magic Sea",
+      "summary": "Raw magic as musical rain, sailed by boats of solid sound."
+    },
+    {
+      "name": "The Comet-Wreck Fields",
+      "summary": "Warped remnants of the Arcane Comet and Astralis arrival."
+    },
+    {
+      "name": "The Labyrinth of Echoes",
+      "summary": "A canyon where spoken words become physical sound-walls."
+    }
+  ],
+  "races": [
+    "Astralis",
+    "Rune-Etched Golems",
+    "Spell-Warped Humans",
+    "Thunder-Dragons"
+  ],
+  "featuredLandmarks": [
+    "The Rune-Citadel",
+    "The Maelstrom of Unwritten Spells",
+    "The Arcane Comet Wreckage"
+  ],
+  "tags": [
+    "Magic",
+    "Runes",
+    "Thunder",
+    "Language"
+  ]
+}
