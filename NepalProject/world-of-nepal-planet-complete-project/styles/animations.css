@@ -1,0 +1,39 @@
+.reveal { opacity: 0; will-change: transform, opacity, clip-path, filter; transition: opacity .9s cubic-bezier(.19,1,.22,1), transform .9s cubic-bezier(.19,1,.22,1), filter .9s ease, clip-path .9s cubic-bezier(.19,1,.22,1); transition-delay: calc(var(--i, 0) * 42ms); }
+.reveal-fade { transform: translateY(0); filter: blur(8px); }
+.reveal-rise { transform: translateY(34px); }
+.reveal-drop { transform: translateY(-34px) scale(.98); }
+.reveal-zoom { transform: scale(.94); filter: blur(8px); }
+.reveal-veil { clip-path: inset(0 100% 0 0 round 22px); transform: translateX(-18px); }
+.reveal.in { opacity: 1; transform: none; filter: none; clip-path: inset(0 0 0 0 round 0); }
+.reveal-modal { animation: modalIn .48s cubic-bezier(.19,1,.22,1) both; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modalIn { from { opacity: 0; transform: translateY(28px) scale(.96); filter: blur(12px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes dropdownIn { from { opacity: 0; transform: translateY(-8px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes titleDrop { from { opacity: 0; transform: translateY(-42px) scale(.96); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes slowSpin { to { transform: rotate(360deg); } }
+@keyframes auroraDrift { to { transform: rotate(360deg) scale(1.04); } }
+@keyframes navPulse { 0%,100% { opacity: .22; transform: scaleX(.66); } 50% { opacity: .9; transform: scaleX(1); } }
+@keyframes breathe { 0%,100% { transform: scale(.96); opacity: .68; } 50% { transform: scale(1.04); opacity: .96; } }
+@keyframes mandalaPulse { 0%,100% { transform: scale(.96); filter: drop-shadow(0 0 14px rgba(255,209,102,.35)); } 50% { transform: scale(1.05); filter: drop-shadow(0 0 28px rgba(255,209,102,.7)); } }
+@keyframes sweep { 0% { transform: translateX(-120%) rotate(8deg); } 100% { transform: translateX(120%) rotate(8deg); } }
+@keyframes sigilFloat { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(9deg); } }
+@keyframes riseIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes galleryPop { from { opacity: 0; transform: translateY(16px) scale(.92); } to { opacity: 1; transform: none; } }
+@keyframes barGlow { from { filter: brightness(.92); } to { filter: brightness(1.35); } }
+@keyframes barFlow { to { background-position: 180% 0; } }
+@keyframes ringOrbit { to { transform: rotate(360deg); } }
+@keyframes summonCard { 0% { opacity: 0; transform: translateY(40px) scale(.72) rotateX(22deg); filter: blur(14px); } 60% { opacity: 1; transform: translateY(-8px) scale(1.04); filter: blur(0); } 100% { opacity: 1; transform: none; filter: none; } }
+@keyframes windSweep { to { transform: translateX(22%) translateY(-8%); } }
+@keyframes mandalaShift { to { transform: rotate(360deg); } }
+@keyframes emberRise { 0%,100% { transform: translateY(12%); opacity: .2; } 50% { transform: translateY(-8%); opacity: .42; } }
+@keyframes forestPulse { 0%,100% { transform: scale(.98); opacity: .18; } 50% { transform: scale(1.08); opacity: .42; } }
+@keyframes heatWave { 0%,100% { transform: skewX(-3deg) translateX(-3%); } 50% { transform: skewX(3deg) translateX(3%); } }
+@keyframes haloExpand { 0%,100% { transform: scale(.92); opacity: .22; } 50% { transform: scale(1.24); opacity: .48; } }
+@keyframes riverNight { to { transform: translateX(16%) translateY(-8%); } }
+@keyframes activeMandala { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-4px) scale(1.012); } }
+@keyframes gateFloat { 0%,100% { transform: translateY(0) scale(1) rotateY(0); } 50% { transform: translateY(-10px) scale(1.01) rotateY(2deg); } }
+@keyframes bannerWave { 0%,100% { transform: skewY(0deg); } 50% { transform: skewY(.45deg); } }
+@keyframes crownSpark { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 22px color-mix(in srgb, var(--accent), transparent 70%); } 50% { transform: translateY(-5px) scale(1.08); box-shadow: 0 0 38px color-mix(in srgb, var(--accent), transparent 45%); } }
+@keyframes roarZoom { 0%,100% { transform: scale(1.04); } 50% { transform: scale(1.12); } }
+@keyframes ascendFloat { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-12px) scale(1.015); } }

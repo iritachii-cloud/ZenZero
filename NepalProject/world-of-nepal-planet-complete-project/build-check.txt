@@ -1,0 +1,9 @@
+Nepalaya mythical animation update check
+
+- HTML files include main.css, swipers.css, animations.css.
+- HTML files include swipers.js before app.js.
+- app.js syntax: passed with node --check.
+- swipers.js syntax: passed with node --check.
+- JSON counts verified: 7 continents, 28 regions, 140 countries, 224 gods, 224 demons, 420 heroes, 140 rulers, 140 beasts, 280 races, 56 classes, 56 evolutions, 1120 landmarks.
+- Static referenced CSS/JS files exist.
+- Home sliders now use custom mythic swiper with centered active slide and max three desktop slides.

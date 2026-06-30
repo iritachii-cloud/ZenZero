@@ -1,0 +1,2 @@
+regions=7 countries=21 gods=20 demons=18 heroes=18 rulers=15 beasts=20 races=14 classes=24 landmarks=22
+project created successfully

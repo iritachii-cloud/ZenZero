@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="55%" stop-color="#111827"/><stop offset="100%" stop-color="#07070c"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g opacity=".18" stroke="#f8e7b0" fill="none"><circle cx="600.0" cy="600.0" r="336.00000000000006"/><circle cx="600.0" cy="600.0" r="456.0"/><path d="M120.0,600.0 C360.0,264.0 840.0,936.0 1080.0,600.0"/></g>
+  <text x="50%" y="45%" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="800" fill="#f8e7b0" filter="url(#glow)">NEPALAYA</text>
+  <text x="50%" y="56%" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" fill="#ffffff" opacity=".86">Square Icon Coming Soon</text>
+  <text x="50%" y="70%" text-anchor="middle" font-family="Georgia,serif" font-size="66" fill="#ffffff" opacity=".16">नेपाल</text>
+</svg>

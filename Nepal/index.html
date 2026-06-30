@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Nepalaya — The World of Nepal</title><meta name="description" content="A Nepal-inspired fantasy world of regions, gods, demons, heroes, rulers, beasts, races, classes, landmarks, and gacha."><meta name="theme-color" content="#08070c"><link rel="stylesheet" href="styles/main.css"><link rel="stylesheet" href="styles/pages/home.css"></head><body data-root="./" data-page="home">
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div id="loader" class="loader"><div class="loader-inner"><div class="loader-mandala">☸</div><h2>Opening Nepalaya</h2><p id="loaderQuote">The mountains are breathing...</p><div class="loader-bar"><span id="loaderBar"></span></div><strong id="loaderPercent">0%</strong><small>Runs once per session, resets after one hour.</small></div></div>
+<header class="site-nav" id="siteNav">
+  <a class="brand" href="index.html"><span class="brand-mark">☸</span><span>Nepalaya</span></a>
+  <button class="hamburger" id="hamburger" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="pages/regions.html">Regions</a>
+    <a href="pages/countries.html">Countries</a>
+    <a href="pages/gods.html">Gods</a>
+    <a href="pages/demons.html">Demons</a>
+    <a href="pages/heroes.html">Heroes</a>
+    <a href="pages/rulers.html">Rulers</a>
+    <a href="pages/beasts.html">Beasts</a>
+    <div class="nav-menu"><button type="button" id="sectionDropBtn">Sections ▾</button><div class="nav-dropdown" id="sectionDropdown"></div></div>
+    <a class="premium-link" href="pages/gacha.html">Gacha</a>
+  </nav>
+</header>
+<main id="app">
+<section class="home-hero" id="home"><div class="hero-orb"></div><div class="home-copy"><p class="eyebrow">World of Nepal • Mythic Fantasy Database</p><h1>Nepalaya</h1><h2>The Living World of Temples, Mountains, Masks, and River Gods</h2><p>A deep Nepal-inspired fantasy project built from Himalayan geography, Kathmandu Valley temple culture, Newar festivals, Kirat highland songs, Terai serpent plains, hill-fort history, and sacred folklore.</p><div class="hero-actions"><a class="btn primary" href="pages/regions.html">Explore Regions</a><a class="btn" href="pages/gacha.html">Try Gacha</a></div></div><div class="hero-card" id="heroCard"></div></section>
+<section class="about-section" id="about"><div class="section-head"><p class="eyebrow">Respectful Inspiration</p><h2>Fantasy inspired by Nepal, not replacing real history or living faith</h2><p>Historical figures, deities, ethnic communities, festivals, and sacred sites are used as creative references. The project treats them with respect and turns them into original fantasy systems for storytelling, RPGs, cards, galleries, modals, and lore pages.</p></div><div class="stats-grid" id="statsGrid"></div></section>
+<section class="home-section" id="regions"><div class="section-head"><p class="eyebrow">Seven Realms</p><h2>Regions</h2></div><div class="carousel" data-carousel="regions"></div></section>
+<section class="home-section" id="deities"><div class="section-head"><p class="eyebrow">Sacred Forces</p><h2>Gods and Guardians</h2></div><div class="carousel" data-carousel="gods"></div></section>
+<section class="home-section" id="characters"><div class="section-head"><p class="eyebrow">Legends</p><h2>Heroes and Rulers</h2></div><div class="carousel" data-carousel="heroes"></div><div class="carousel mini" data-carousel="rulers"></div></section>
+<section class="home-section" id="spirits"><div class="section-head"><p class="eyebrow">Folklore Shadows</p><h2>Demons, Spirits, and Beasts</h2></div><div class="carousel" data-carousel="demons"></div><div class="carousel mini" data-carousel="beasts"></div></section>
+<section class="home-section" id="systems"><div class="section-head"><p class="eyebrow">Playable Systems</p><h2>Races, Classes, Countries, and Landmarks</h2></div><div class="link-grid"><a href="pages/races.html">Fantasy Races</a><a href="pages/classes.html">Class System</a><a href="pages/countries.html">Countries</a><a href="pages/landmarks.html">Landmarks</a><a href="pages/all.html">All Archive</a></div></section>
+</main><div id="modalRoot"></div><div id="imageViewer"></div><script src="scripts/app.js"></script></body></html>

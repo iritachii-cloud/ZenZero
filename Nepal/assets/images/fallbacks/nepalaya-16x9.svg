@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%"><stop offset="0%" stop-color="#c1121f"/><stop offset="55%" stop-color="#230b14"/><stop offset="100%" stop-color="#07070c"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g opacity=".18" stroke="#f8e7b0" fill="none"><circle cx="800.0" cy="450.0" r="252.00000000000003"/><circle cx="800.0" cy="450.0" r="342.0"/><path d="M160.0,450.0 C480.0,198.0 1120.0,702.0 1440.0,450.0"/></g>
+  <text x="50%" y="45%" text-anchor="middle" font-family="Georgia,serif" font-size="133" font-weight="800" fill="#f8e7b0" filter="url(#glow)">NEPALAYA</text>
+  <text x="50%" y="56%" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" fill="#ffffff" opacity=".86">World of Nepal • Coming Soon</text>
+  <text x="50%" y="70%" text-anchor="middle" font-family="Georgia,serif" font-size="88" fill="#ffffff" opacity=".16">नेपाल</text>
+</svg>

@@ -1,0 +1,142 @@
+.mythic-swiper {
+  --swiper-gap: 24px;
+  position: relative;
+  overflow: hidden;
+  padding: 12px 0 34px;
+  border-radius: 36px;
+  isolation: isolate;
+}
+.mythic-swiper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(circle at 50% 44%, rgba(255, 209, 102, .08), transparent 58%);
+  opacity: .75;
+}
+.swiper-aura {
+  position: absolute;
+  inset: 6% 8%;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 999px;
+  background: conic-gradient(from 0deg, transparent, rgba(255,209,102,.13), transparent, rgba(215,59,82,.09), transparent);
+  filter: blur(24px);
+  opacity: .8;
+  animation: slowSpin 28s linear infinite;
+}
+.swiper-viewport {
+  overflow: hidden;
+  padding: 14px 0 24px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
+}
+.swiper-track {
+  display: flex;
+  gap: var(--swiper-gap);
+  align-items: stretch;
+  will-change: transform;
+  transition: transform 820ms cubic-bezier(.19, 1, .22, 1);
+}
+.swiper-slide {
+  flex: 0 0 calc((100% - (var(--swiper-gap) * 2)) / 3);
+  min-width: 0;
+  transform: translateY(18px) scale(.86) rotateY(calc(var(--distance, 0) * -13deg));
+  opacity: .42;
+  filter: blur(1.3px) saturate(.82);
+  transform-origin: center center;
+  transition: transform 820ms cubic-bezier(.19, 1, .22, 1), opacity 650ms ease, filter 650ms ease;
+  perspective: 1000px;
+}
+.swiper-slide.is-prev,
+.swiper-slide.is-next {
+  opacity: .74;
+  filter: blur(.15px) saturate(.96);
+  transform: translateY(8px) scale(.92) rotateY(calc(var(--distance, 0) * -9deg));
+}
+.swiper-slide.is-active {
+  opacity: 1;
+  z-index: 5;
+  filter: none;
+  transform: translateY(0) scale(1) rotateY(0);
+}
+.swiper-slide.is-active .card {
+  box-shadow: 0 32px 110px rgba(0,0,0,.42), 0 0 72px color-mix(in srgb, var(--accent, #ffd166), transparent 58%);
+  border-color: color-mix(in srgb, var(--accent, #ffd166), white 25%);
+}
+.swiper-slide.is-active .card::before { opacity: .32; animation-duration: 8s; }
+.swiper-slide.is-far { opacity: .16; filter: blur(2px) saturate(.7); }
+.swiper-controls {
+  display: grid;
+  grid-template-columns: 52px 1fr 52px;
+  align-items: center;
+  gap: 14px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.swiper-arrow {
+  position: relative;
+  overflow: hidden;
+  width: 52px;
+  height: 52px;
+  border: 1px solid rgba(255, 209, 102, .28);
+  border-radius: 50%;
+  background: rgba(255,255,255,.055);
+  color: var(--gold);
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 14px 45px rgba(0,0,0,.2);
+  transition: transform .3s cubic-bezier(.19,1,.22,1), background .3s ease, box-shadow .3s ease;
+}
+.swiper-arrow:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: rgba(255,209,102,.13);
+  box-shadow: 0 18px 55px rgba(0,0,0,.28), 0 0 30px rgba(255,209,102,.12);
+}
+.swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.swiper-bullet {
+  width: 10px;
+  height: 10px;
+  border: 1px solid rgba(255,209,102,.34);
+  border-radius: 999px;
+  background: rgba(255,255,255,.08);
+  cursor: pointer;
+  transition: width .35s cubic-bezier(.19,1,.22,1), transform .35s ease, background .35s ease, box-shadow .35s ease;
+}
+.swiper-bullet.is-active {
+  width: 36px;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+  border-color: transparent;
+  box-shadow: 0 0 22px rgba(255,209,102,.45);
+}
+
+.effect-mandala .swiper-slide.is-active .card { animation: activeMandala 3.6s ease-in-out infinite; }
+.effect-dropgate .swiper-slide.is-active { animation: gateFloat 4s ease-in-out infinite; }
+.effect-halo .swiper-slide.is-active .card::after { background: radial-gradient(circle at 50% 12%, rgba(255,255,255,.26), transparent 28%), radial-gradient(circle at var(--card-x,50%) var(--card-y,50%), rgba(255,255,255,.12), transparent 34%); }
+.effect-mask .swiper-slide.is-active .card { clip-path: polygon(12% 0,88% 0,100% 12%,100% 88%,88% 100%,12% 100%,0 88%,0 12%); }
+.effect-banner .swiper-slide.is-active .card { animation: bannerWave 5s ease-in-out infinite; }
+.effect-crown .swiper-slide.is-active .card-sigil { animation: crownSpark 1.6s ease-in-out infinite; }
+.effect-dash .swiper-slide.is-next { transform: translateY(5px) scale(.94) rotateZ(1.5deg); }
+.effect-dash .swiper-slide.is-prev { transform: translateY(5px) scale(.94) rotateZ(-1.5deg); }
+.effect-roar .swiper-slide.is-active .card-media img { animation: roarZoom 4.4s ease-in-out infinite; }
+.effect-rune .swiper-slide.is-active .card::before { background: repeating-conic-gradient(from 0deg, transparent 0 10deg, var(--accent) 11deg 13deg, transparent 14deg 24deg); }
+.effect-scroll .swiper-slide.is-active .card { clip-path: polygon(0 0, 94% 0, 100% 7%, 100% 100%, 6% 100%, 0 93%); }
+.effect-ascend .swiper-slide.is-active { animation: ascendFloat 4.2s ease-in-out infinite; }
+.effect-temple .swiper-slide.is-active .card { clip-path: polygon(50% 0,100% 11%,100% 100%,0 100%,0 11%); }
+
+@media (max-width: 900px) {
+  .swiper-slide { flex-basis: calc((100% - var(--swiper-gap)) / 2); }
+}
+@media (max-width: 640px) {
+  .mythic-swiper { --swiper-gap: 14px; }
+  .swiper-viewport { mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%); }
+  .swiper-slide { flex-basis: min(84vw, 360px); }
+  .swiper-controls { grid-template-columns: 46px 1fr 46px; gap: 8px; }
+  .swiper-arrow { width: 46px; height: 46px; }
+}

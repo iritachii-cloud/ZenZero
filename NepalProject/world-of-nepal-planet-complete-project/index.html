@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nepalaya — Seven Continent World of Nepal</title>
+  <meta name="description" content="Nepalaya seven-continent Nepal-inspired fantasy world database.">
+  <meta name="theme-color" content="#08070c">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/swipers.css">
+  <link rel="stylesheet" href="./styles/animations.css">
+</head>
+
+<body data-root="./" data-page="home">
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <header class="site-nav" id="siteNav">
+    <a class="brand" href="./index.html"><span class="brand-mark">☸</span><span>Nepalaya</span></a>
+    <button class="hamburger" id="hamburger"
+      aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="./index.html">Home</a><a href="./pages/continents.html">Continents</a><a
+        href="./pages/regions.html">Regions</a><a href="./pages/countries.html">Countries</a>
+      <a href="./pages/gods.html">Gods</a><a href="./pages/demons.html">Demons</a><a
+        href="./pages/heroes.html">Heroes</a><a href="./pages/rulers.html">Rulers</a><a
+        href="./pages/beasts.html">Beasts</a>
+      <div class="nav-menu"><button type="button" id="sectionDropBtn">Sections ▾</button>
+        <div class="nav-dropdown" id="sectionDropdown"></div>
+      </div>
+      <a class="premium-link" href="./pages/gacha.html">Gacha</a>
+    </nav>
+  </header>
+  <main id="app">
+    <div id="loader" class="loader">
+      <div class="loader-inner">
+        <div class="loader-mandala">☸</div>
+        <h2>Opening the Seven Continents of Nepalaya</h2>
+        <p id="loaderQuote">The mountains are breathing...</p>
+        <div class="loader-bar"><span id="loaderBar"></span></div><strong id="loaderPercent">0%</strong><small>Runs once
+          per session, resets after one hour.</small>
+      </div>
+    </div>
+    <section class="home-hero" id="home">
+      <div class="hero-orb"></div>
+      <div class="home-copy">
+        <p class="eyebrow">World of Nepal • Seven Continent Fantasy Database</p>
+        <h1>Nepalaya</h1>
+        <h2>A planet of seven Nepal-inspired continents, 28 regions, divine courts, demon masks, heroes, rulers, beasts,
+          races, classes, evolution paths, and sacred landmarks.</h2>
+        <p>This is a world, not a single continent: every continent has four contrasting regions, each region has
+          countries, gods, demons, landmarks, rulers, heroes, races, beasts, evolution systems, ratings, stats, and full
+          modal/detail support.</p>
+        <div class="hero-actions"><a class="btn primary" href="pages/continents.html">Explore Continents</a><a
+            class="btn" href="pages/gacha.html">Try Gacha</a></div>
+      </div>
+      <div class="hero-card" id="heroCard"></div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="section-head">
+        <p class="eyebrow">Respectful Inspiration</p>
+        <h2>Nepal as a mythic world</h2>
+        <p>Historical figures, communities, deities, festivals, landmarks, and folklore are respectfully reimagined into
+          original fantasy systems. Community names are used as inspiration, not as real-world ranking, biology, or
+          social judgment.</p>
+      </div>
+      <div class="stats-grid" id="statsGrid"></div>
+    </section>
+    <section class="home-section" id="continents">
+      <div class="section-head">
+        <p class="eyebrow">Seven Planetary Continents</p>
+        <h2>Continents</h2>
+      </div>
+      <div class="carousel" data-carousel="continents"></div>
+    </section>
+    <section class="home-section" id="regions">
+      <div class="section-head">
+        <p class="eyebrow">28 Contrasting Realms</p>
+        <h2>Regions</h2>
+      </div>
+      <div class="carousel" data-carousel="regions"></div>
+    </section>
+    <section class="home-section" id="deities">
+      <div class="section-head">
+        <p class="eyebrow">Good Divine Courts</p>
+        <h2>Gods and Helping Gods</h2>
+      </div>
+      <div class="carousel" data-carousel="gods"></div>
+    </section>
+    <section class="home-section" id="shadows">
+      <div class="section-head">
+        <p class="eyebrow">Wrathful Courts</p>
+        <h2>Demon Gods and Helping Demons</h2>
+      </div>
+      <div class="carousel" data-carousel="demons"></div>
+    </section>
+    <section class="home-section" id="characters">
+      <div class="section-head">
+        <p class="eyebrow">Countries, Rulers, Heroes</p>
+        <h2>Living Legends</h2>
+      </div>
+      <div class="carousel" data-carousel="countries"></div>
+      <div class="carousel mini" data-carousel="rulers"></div>
+      <div class="carousel mini" data-carousel="heroes"></div>
+    </section>
+    <section class="home-section" id="systems">
+      <div class="section-head">
+        <p class="eyebrow">Playable World Systems</p>
+        <h2>Races, Classes, Evolution, Beasts, Landmarks</h2>
+      </div>
+      <div class="link-grid"><a href="pages/races.html">280 Fantasy Races</a><a href="pages/classes.html">Class
+          System</a><a href="pages/evolutions.html">Evolution Paths</a><a href="pages/beasts.html">Beasts</a><a
+          href="pages/landmarks.html">Landmarks</a><a href="pages/all.html">All Archive</a></div>
+    </section>
+  </main>
+  <div id="modalRoot"></div>
+  <div id="imageViewer"></div>
+  <script src="./scripts/swipers.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+
+</html>
