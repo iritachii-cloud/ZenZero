@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06070d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/pages.css" />
+  <link rel="stylesheet" href="styles/hidden.css" />
+  <title>Hidden Countries — Hidden Zen Zero</title>
+  <meta name="description" content="Countries, regencies, kingdoms, capitals, and political systems from the hidden continents." />
+</head>
+<body data-hidden-page="catalog" data-catalog-type="countries" data-page="hidden">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+  <header class="navbar" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a class="logo" href="../index.html" data-nav="home" aria-label="Zen Zero home"><span class="logo-mark">ॐ</span><span>ZEN ZERO<small>Hidden Worlds</small></span></a>
+      <nav class="nav-links" aria-label="Desktop navigation">
+        <a class="nav-link" data-nav="home" href="../index.html">Home</a>
+        <a class="nav-link" data-nav="continents" href="../pages/continents.html">Public Continents</a>
+        <a class="nav-link" data-nav="heroes" href="../pages/heroes.html">Public Heroes</a>
+        <a class="nav-link hidden-premium-nav" data-nav="hidden" href="index.html">Hidden Premium</a>
+        <div class="section-dropdown hidden-pages-menu" data-section-dropdown>
+          <button class="section-dropdown-btn" type="button" aria-expanded="false">Hidden Pages <span>▾</span></button>
+          <div class="section-dropdown-menu"><a data-realm-link href="all.html?realm=hidden5">All</a><a data-realm-link href="continents.html?realm=hidden5">Continents</a><a data-realm-link href="regions.html?realm=hidden5">Regions</a><a data-realm-link href="countries.html?realm=hidden5">Countries</a><a data-realm-link href="heroes.html?realm=hidden5">Heroes</a><a data-realm-link href="rulers.html?realm=hidden5">Rulers</a><a data-realm-link href="gods.html?realm=hidden5">Gods</a><a data-realm-link href="demons.html?realm=hidden5">Demons</a><a data-realm-link href="beasts.html?realm=hidden5">Beasts</a><a data-realm-link href="landmarks.html?realm=hidden5">Landmarks</a><a data-realm-link href="gacha.html?realm=hidden5">Gacha</a></div>
+        </div>
+        <div class="section-dropdown" data-section-dropdown>
+          <button class="section-dropdown-btn" type="button" aria-expanded="false">Sections <span>▾</span></button>
+          <div class="section-dropdown-menu" data-page-section-menu><a href="#main">Top</a></div>
+        </div>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobilePanel"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-panel" id="mobilePanel" aria-hidden="true" aria-label="Mobile navigation">
+    <ul class="mobile-links">
+      <li><a data-nav="home" href="../index.html">Home</a></li>
+      <li><a data-nav="continents" href="../pages/continents.html">Public Continents</a></li>
+      <li><a data-nav="heroes" href="../pages/heroes.html">Public Heroes</a></li>
+      <li><a class="hidden-premium-nav" data-nav="hidden" href="index.html">Hidden Premium</a></li>
+      <li class="mobile-section-drop" data-mobile-sections>
+        <button class="mobile-section-toggle" type="button" aria-expanded="false">Hidden Pages <span>▾</span></button>
+        <div class="mobile-section-menu"><a data-realm-link href="all.html?realm=hidden5">All</a><a data-realm-link href="continents.html?realm=hidden5">Continents</a><a data-realm-link href="regions.html?realm=hidden5">Regions</a><a data-realm-link href="countries.html?realm=hidden5">Countries</a><a data-realm-link href="heroes.html?realm=hidden5">Heroes</a><a data-realm-link href="rulers.html?realm=hidden5">Rulers</a><a data-realm-link href="gods.html?realm=hidden5">Gods</a><a data-realm-link href="demons.html?realm=hidden5">Demons</a><a data-realm-link href="beasts.html?realm=hidden5">Beasts</a><a data-realm-link href="landmarks.html?realm=hidden5">Landmarks</a><a data-realm-link href="gacha.html?realm=hidden5">Gacha</a></div>
+      </li>
+      <li class="mobile-section-drop" data-mobile-sections>
+        <button class="mobile-section-toggle" type="button" aria-expanded="false">Page Sections <span>▾</span></button>
+        <div class="mobile-section-menu" data-mobile-page-section-menu><a href="#main">Top</a></div>
+      </li>
+    </ul>
+  </nav>
+  <main id="main">
+    <section class="hidden-hero full-bleed" id="overview">
+      <div class="hidden-hero-grid">
+        <div>
+          <p class="hidden-eyebrow">Premium Hidden Catalog</p>
+          <h1 class="hidden-title" id="hiddenTitle">Hidden Countries</h1>
+          <p class="hidden-subtitle" id="hiddenSubtitle">Search, filter, modal, full page, gallery, stat bars, and ratings.</p>
+          <p class="hidden-copy" id="hiddenCopy">Countries, regencies, kingdoms, capitals, and political systems from the hidden continents.</p>
+          <div data-realm-switch></div>
+        </div>
+        <div class="hidden-orb-card"><strong>✺</strong></div>
+      </div>
+    </section>
+    <section class="premium-gate" data-premium-gate id="premium-gate"></section>
+    <section class="hidden-archive hidden-shell" data-hidden-app hidden id="archive">
+      <div class="hidden-counts" data-hidden-counts></div>
+      <div data-hidden-controls></div>
+      <div class="hidden-grid" data-hidden-grid></div>
+    </section>
+  </main>
+  <div class="hidden-modal-backdrop" id="hiddenModal" aria-hidden="true"></div>
+  <script src="scripts/hidden-auth.js" defer></script>
+  <script src="scripts/hidden-data.js" defer></script>
+  <script src="scripts/hidden-ui.js" defer></script>
+  <script src="scripts/hidden-effects.js" defer></script>
+</body>
+</html>

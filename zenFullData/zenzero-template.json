@@ -1,0 +1,2980 @@
+{
+  "id": "",
+  "name": "",
+  "title": "",
+  "subtitle": "",
+  "canonStatus": "",
+  "compiledFileVersion": "",
+  "compiledAt": "",
+  "compilationPrinciple": "",
+  "sourceFiles": [
+    {
+      "fileName": "",
+      "type": "",
+      "sha256": "",
+      "includedAs": ""
+    }
+  ],
+  "sourceDocumentArchive": [
+    {
+      "fileName": "",
+      "fileType": "",
+      "sha256": "",
+      "characterCount": 0,
+      "purposeInCompilation": "",
+      "summaryExtract": "",
+      "fullText": ""
+    }
+  ],
+  "cosmology": {
+    "origin": "",
+    "livingPlanet": "",
+    "omphalicHeart": "",
+    "aetherealMantle": "",
+    "zenMeridians": "",
+    "whisperingSplinters": "",
+    "continentsAsSleepingMasters": ""
+  },
+  "worldMapDisposition": {
+    "coreArrangement": "",
+    "continentPositions": [
+      {
+        "continentId": "",
+        "position": "",
+        "role": ""
+      }
+    ]
+  },
+  "globalPowerSystem": {
+    "rankOrder": [
+      ""
+    ],
+    "rankMeaning": "",
+    "professionLogic": "",
+    "monsterEvolutionLogic": ""
+  },
+  "continents": [
+    {
+      "id": "",
+      "name": "",
+      "title": "",
+      "subtitle": "",
+      "pronunciation": "",
+      "principle": "",
+      "accentColor": "",
+      "visualDescription": "",
+      "overview": "",
+      "geography": "",
+      "history": "",
+      "regions": {
+        "id": "",
+        "name": "",
+        "description": "",
+        "countries": [
+          {
+            "id": "",
+            "name": "",
+            "description": "",
+            "ruler": {
+              "name": "",
+              "title": "",
+              "rank": "",
+              "level": 0,
+              "race": "",
+              "age": "",
+              "gender": "",
+              "appearance": {
+                "height": "",
+                "build": "",
+                "skin": "",
+                "hair": "",
+                "eyes": "",
+                "face": "",
+                "attire": "",
+                "footwear": "",
+                "accessories": ""
+              },
+              "personality": "",
+              "background": "",
+              "abilities": {
+                "passive": {
+                  "name": "",
+                  "description": ""
+                },
+                "basicMoves": [
+                  {
+                    "name": "",
+                    "description": ""
+                  }
+                ],
+                "rareAbility": {
+                  "name": "",
+                  "description": ""
+                },
+                "specialMove": {
+                  "name": "",
+                  "description": ""
+                },
+                "ultimate": {
+                  "name": "",
+                  "description": ""
+                }
+              },
+              "standoutFeature": "",
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "real": "",
+                "anime": "",
+                "nineties": "",
+                "pixel": "",
+                "icon": "",
+                "portrait": "",
+                "transparent": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": "",
+                "fullBody": "",
+                "abilitySheet": ""
+              }
+            },
+            "capital": {
+              "name": "",
+              "description": "",
+              "keyLocations": [
+                {
+                  "name": "",
+                  "type": "",
+                  "description": "",
+                  "images": {
+                    "assetRoot": "",
+                    "default": "",
+                    "icon": "",
+                    "cover": "",
+                    "banner": "",
+                    "emblem": "",
+                    "thumbnail": "",
+                    "gallery": [
+                      ""
+                    ],
+                    "altText": "",
+                    "interior": "",
+                    "exterior": ""
+                  },
+                  "npcImageRoot": "",
+                  "npcArchetypeImageSets": {
+                    "primaryResident": {
+                      "assetRoot": "",
+                      "default": "",
+                      "real": "",
+                      "anime": "",
+                      "nineties": "",
+                      "pixel": "",
+                      "icon": "",
+                      "portrait": "",
+                      "transparent": "",
+                      "gallery": [
+                        ""
+                      ],
+                      "altText": ""
+                    },
+                    "guardOrCustodian": {
+                      "assetRoot": "",
+                      "default": "",
+                      "real": "",
+                      "anime": "",
+                      "nineties": "",
+                      "pixel": "",
+                      "icon": "",
+                      "portrait": "",
+                      "transparent": "",
+                      "gallery": [
+                        ""
+                      ],
+                      "altText": ""
+                    },
+                    "merchantOrServant": {
+                      "assetRoot": "",
+                      "default": "",
+                      "real": "",
+                      "anime": "",
+                      "nineties": "",
+                      "pixel": "",
+                      "icon": "",
+                      "portrait": "",
+                      "transparent": "",
+                      "gallery": [
+                        ""
+                      ],
+                      "altText": ""
+                    }
+                  }
+                }
+              ],
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "icon": "",
+                "cover": "",
+                "banner": "",
+                "emblem": "",
+                "thumbnail": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": "",
+                "map": "",
+                "cityPlan": ""
+              }
+            },
+            "army": {
+              "name": "",
+              "description": "",
+              "strength": "",
+              "leader": {
+                "name": "",
+                "rank": "",
+                "level": 0,
+                "race": "",
+                "appearance": {
+                  "height": "",
+                  "build": "",
+                  "skin": "",
+                  "hair": "",
+                  "eyes": "",
+                  "face": "",
+                  "attire": "",
+                  "footwear": ""
+                },
+                "personality": "",
+                "background": "",
+                "abilities": {
+                  "passive": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "",
+                      "description": ""
+                    }
+                  ],
+                  "rareAbility": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "specialMove": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "ultimate": {
+                    "name": "",
+                    "description": ""
+                  }
+                },
+                "standoutFeature": "",
+                "images": {
+                  "assetRoot": "",
+                  "default": "",
+                  "real": "",
+                  "anime": "",
+                  "nineties": "",
+                  "pixel": "",
+                  "icon": "",
+                  "portrait": "",
+                  "transparent": "",
+                  "gallery": [
+                    ""
+                  ],
+                  "altText": "",
+                  "fullBody": "",
+                  "abilitySheet": ""
+                }
+              },
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "real": "",
+                "anime": "",
+                "nineties": "",
+                "pixel": "",
+                "icon": "",
+                "banner": "",
+                "emblem": "",
+                "formation": "",
+                "unitSheet": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": ""
+              }
+            },
+            "settlements": [
+              {
+                "name": "",
+                "type": "",
+                "description": "",
+                "images": {
+                  "assetRoot": "",
+                  "default": "",
+                  "icon": "",
+                  "cover": "",
+                  "banner": "",
+                  "emblem": "",
+                  "thumbnail": "",
+                  "gallery": [
+                    ""
+                  ],
+                  "altText": "",
+                  "map": "",
+                  "streetView": ""
+                },
+                "npcImageRoot": "",
+                "npcArchetypeImageSets": {
+                  "commonCitizen": {
+                    "assetRoot": "",
+                    "default": "",
+                    "real": "",
+                    "anime": "",
+                    "nineties": "",
+                    "pixel": "",
+                    "icon": "",
+                    "portrait": "",
+                    "transparent": "",
+                    "gallery": [
+                      ""
+                    ],
+                    "altText": ""
+                  },
+                  "localGuard": {
+                    "assetRoot": "",
+                    "default": "",
+                    "real": "",
+                    "anime": "",
+                    "nineties": "",
+                    "pixel": "",
+                    "icon": "",
+                    "portrait": "",
+                    "transparent": "",
+                    "gallery": [
+                      ""
+                    ],
+                    "altText": ""
+                  },
+                  "artisanOrMerchant": {
+                    "assetRoot": "",
+                    "default": "",
+                    "real": "",
+                    "anime": "",
+                    "nineties": "",
+                    "pixel": "",
+                    "icon": "",
+                    "portrait": "",
+                    "transparent": "",
+                    "gallery": [
+                      ""
+                    ],
+                    "altText": ""
+                  },
+                  "pilgrimOrTraveler": {
+                    "assetRoot": "",
+                    "default": "",
+                    "real": "",
+                    "anime": "",
+                    "nineties": "",
+                    "pixel": "",
+                    "icon": "",
+                    "portrait": "",
+                    "transparent": "",
+                    "gallery": [
+                      ""
+                    ],
+                    "altText": ""
+                  }
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "name": "",
+                "role": "",
+                "rank": "",
+                "level": 0,
+                "race": "",
+                "appearance": {
+                  "height": "",
+                  "build": "",
+                  "skin": "",
+                  "hair": "",
+                  "eyes": "",
+                  "face": "",
+                  "attire": "",
+                  "footwear": ""
+                },
+                "personality": "",
+                "background": "",
+                "abilities": {
+                  "passive": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "",
+                      "description": ""
+                    }
+                  ],
+                  "rareAbility": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "specialMove": {
+                    "name": "",
+                    "description": ""
+                  },
+                  "ultimate": {
+                    "name": "",
+                    "description": ""
+                  }
+                },
+                "standoutFeature": "",
+                "images": {
+                  "assetRoot": "",
+                  "default": "",
+                  "real": "",
+                  "anime": "",
+                  "nineties": "",
+                  "pixel": "",
+                  "icon": "",
+                  "portrait": "",
+                  "transparent": "",
+                  "gallery": [
+                    ""
+                  ],
+                  "altText": "",
+                  "fullBody": "",
+                  "abilitySheet": ""
+                }
+              }
+            ],
+            "flora": [
+              {
+                "name": "",
+                "type": "",
+                "description": "",
+                "images": {
+                  "assetRoot": "",
+                  "default": "",
+                  "icon": "",
+                  "specimen": "",
+                  "botanicalPlate": "",
+                  "environment": "",
+                  "pixel": "",
+                  "gallery": [
+                    ""
+                  ],
+                  "altText": ""
+                }
+              }
+            ],
+            "fauna": [
+              {
+                "name": "",
+                "type": "",
+                "rank": "",
+                "description": "",
+                "images": {
+                  "assetRoot": "",
+                  "default": "",
+                  "real": "",
+                  "anime": "",
+                  "nineties": "",
+                  "pixel": "",
+                  "icon": "",
+                  "portrait": "",
+                  "transparent": "",
+                  "gallery": [
+                    ""
+                  ],
+                  "altText": ""
+                }
+              }
+            ],
+            "images": {
+              "assetRoot": "",
+              "default": "",
+              "icon": "",
+              "cover": "",
+              "banner": "",
+              "emblem": "",
+              "thumbnail": "",
+              "gallery": [
+                ""
+              ],
+              "altText": "",
+              "map": "",
+              "flag": "",
+              "seal": ""
+            }
+          }
+        ],
+        "flora": {
+          "name": "",
+          "type": "",
+          "description": "",
+          "images": {
+            "assetRoot": "",
+            "default": "",
+            "icon": "",
+            "specimen": "",
+            "botanicalPlate": "",
+            "environment": "",
+            "pixel": "",
+            "gallery": [
+              ""
+            ],
+            "altText": ""
+          }
+        },
+        "fauna": {
+          "name": "",
+          "type": "",
+          "rank": "",
+          "description": "",
+          "images": {
+            "assetRoot": "",
+            "default": "",
+            "real": "",
+            "anime": "",
+            "nineties": "",
+            "pixel": "",
+            "icon": "",
+            "portrait": "",
+            "transparent": "",
+            "gallery": [
+              ""
+            ],
+            "altText": ""
+          }
+        },
+        "legendaryMonsters": {
+          "name": "",
+          "rank": "",
+          "description": "",
+          "images": {
+            "assetRoot": "",
+            "default": "",
+            "real": "",
+            "anime": "",
+            "nineties": "",
+            "pixel": "",
+            "icon": "",
+            "portrait": "",
+            "transparent": "",
+            "gallery": [
+              ""
+            ],
+            "altText": ""
+          }
+        },
+        "balancer": {
+          "name": "",
+          "title": "",
+          "rank": "",
+          "description": "",
+          "images": {
+            "assetRoot": "",
+            "default": "",
+            "real": "",
+            "anime": "",
+            "nineties": "",
+            "pixel": "",
+            "icon": "",
+            "portrait": "",
+            "transparent": "",
+            "gallery": [
+              ""
+            ],
+            "altText": "",
+            "symbol": "",
+            "manifestation": "",
+            "sigil": ""
+          }
+        },
+        "erosionSigns": [
+          ""
+        ],
+        "erosionThreat": {
+          "level": "",
+          "summary": "",
+          "antiDivineDriver": ""
+        },
+        "tags": [
+          ""
+        ],
+        "divineForces": {
+          "overseeing": {
+            "name": "",
+            "title": "",
+            "alsoKnownAs": "",
+            "rank": "",
+            "level": 0,
+            "gender": "",
+            "apparentAge": "",
+            "domain": "",
+            "faction": "",
+            "role": "",
+            "appearance": {
+              "height": "",
+              "build": "",
+              "skin": "",
+              "hair": "",
+              "eyes": "",
+              "face": "",
+              "attire": "",
+              "footwear": "",
+              "accessories": "",
+              "weapon": ""
+            },
+            "personality": "",
+            "background": "",
+            "worship": "",
+            "symbols": "",
+            "sacredSites": [
+              ""
+            ],
+            "abilities": {
+              "passive": {
+                "name": "",
+                "description": ""
+              },
+              "basicManifestations": [
+                {
+                  "name": "",
+                  "description": ""
+                }
+              ],
+              "rareManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "specialManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "ultimate": {
+                "name": "",
+                "description": ""
+              }
+            },
+            "relationships": {
+              "allies": [
+                ""
+              ],
+              "enemies": [
+                ""
+              ],
+              "respects": [
+                ""
+              ],
+              "family": [
+                {
+                  "father": "",
+                  "mother": "",
+                  "spouse": "",
+                  "children": [
+                    ""
+                  ]
+                }
+              ]
+            },
+            "images": {
+              "assetRoot": "",
+              "default": "",
+              "real": "",
+              "anime": "",
+              "nineties": "",
+              "pixel": "",
+              "icon": "",
+              "portrait": "",
+              "transparent": "",
+              "gallery": [
+                ""
+              ],
+              "altText": "",
+              "symbol": "",
+              "manifestation": "",
+              "sigil": ""
+            }
+          },
+          "helpers": [
+            {
+              "name": "",
+              "title": "",
+              "rank": "",
+              "level": 0,
+              "gender": "",
+              "apparentAge": "",
+              "domain": "",
+              "faction": "",
+              "role": "",
+              "appearance": {
+                "height": "",
+                "build": "",
+                "skin": "",
+                "hair": "",
+                "eyes": "",
+                "face": "",
+                "attire": "",
+                "footwear": "",
+                "accessories": "",
+                "weapon": ""
+              },
+              "personality": "",
+              "background": "",
+              "worship": "",
+              "symbols": "",
+              "sacredSites": [
+                ""
+              ],
+              "abilities": {
+                "passive": {
+                  "name": "",
+                  "description": ""
+                },
+                "basicManifestations": [
+                  {
+                    "name": "",
+                    "description": ""
+                  }
+                ],
+                "rareManifestation": {
+                  "name": "",
+                  "description": ""
+                },
+                "specialManifestation": {
+                  "name": "",
+                  "description": ""
+                },
+                "ultimate": {
+                  "name": "",
+                  "description": ""
+                }
+              },
+              "relationships": {
+                "allies": [
+                  ""
+                ],
+                "enemies": [
+                  ""
+                ],
+                "respects": [
+                  ""
+                ],
+                "family": [
+                  {
+                    "father": "",
+                    "mother": "",
+                    "spouse": "",
+                    "children": [
+                      ""
+                    ]
+                  }
+                ]
+              },
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "real": "",
+                "anime": "",
+                "nineties": "",
+                "pixel": "",
+                "icon": "",
+                "portrait": "",
+                "transparent": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": "",
+                "symbol": "",
+                "manifestation": "",
+                "sigil": ""
+              }
+            }
+          ]
+        },
+        "antiDivineForces": {
+          "overseeing": {
+            "name": "",
+            "title": "",
+            "alsoKnownAs": "",
+            "rank": "",
+            "level": 0,
+            "gender": "",
+            "apparentAge": "",
+            "domain": "",
+            "faction": "",
+            "role": "",
+            "appearance": {
+              "height": "",
+              "build": "",
+              "skin": "",
+              "hair": "",
+              "eyes": "",
+              "face": "",
+              "attire": "",
+              "footwear": "",
+              "accessories": "",
+              "weapon": ""
+            },
+            "personality": "",
+            "background": "",
+            "worship": "",
+            "symbols": "",
+            "sacredSites": [
+              ""
+            ],
+            "abilities": {
+              "passive": {
+                "name": "",
+                "description": ""
+              },
+              "basicManifestations": [
+                {
+                  "name": "",
+                  "description": ""
+                }
+              ],
+              "rareManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "specialManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "ultimate": {
+                "name": "",
+                "description": ""
+              }
+            },
+            "relationships": {
+              "allies": [
+                ""
+              ],
+              "enemies": [
+                ""
+              ],
+              "respects": [
+                ""
+              ],
+              "family": [
+                {
+                  "father": "",
+                  "mother": "",
+                  "spouse": "",
+                  "children": [
+                    ""
+                  ]
+                }
+              ]
+            },
+            "images": {
+              "assetRoot": "",
+              "default": "",
+              "real": "",
+              "anime": "",
+              "nineties": "",
+              "pixel": "",
+              "icon": "",
+              "portrait": "",
+              "transparent": "",
+              "gallery": [
+                ""
+              ],
+              "altText": "",
+              "symbol": "",
+              "manifestation": "",
+              "sigil": ""
+            }
+          },
+          "demonHelpers": [
+            {
+              "name": "",
+              "title": "",
+              "rank": "",
+              "level": 0,
+              "gender": "",
+              "apparentAge": "",
+              "domain": "",
+              "faction": "",
+              "role": "",
+              "appearance": {
+                "height": "",
+                "build": "",
+                "skin": "",
+                "hair": "",
+                "eyes": "",
+                "face": "",
+                "attire": "",
+                "footwear": "",
+                "accessories": "",
+                "weapon": ""
+              },
+              "personality": "",
+              "background": "",
+              "worship": "",
+              "symbols": "",
+              "sacredSites": [
+                ""
+              ],
+              "abilities": {
+                "passive": {
+                  "name": "",
+                  "description": ""
+                },
+                "basicManifestations": [
+                  {
+                    "name": "",
+                    "description": ""
+                  }
+                ],
+                "rareManifestation": {
+                  "name": "",
+                  "description": ""
+                },
+                "specialManifestation": {
+                  "name": "",
+                  "description": ""
+                },
+                "ultimate": {
+                  "name": "",
+                  "description": ""
+                }
+              },
+              "relationships": {
+                "allies": [
+                  ""
+                ],
+                "enemies": [
+                  ""
+                ],
+                "respects": [
+                  ""
+                ],
+                "family": [
+                  {
+                    "father": "",
+                    "mother": "",
+                    "spouse": "",
+                    "children": [
+                      ""
+                    ]
+                  }
+                ]
+              },
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "real": "",
+                "anime": "",
+                "nineties": "",
+                "pixel": "",
+                "icon": "",
+                "portrait": "",
+                "transparent": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": "",
+                "symbol": "",
+                "manifestation": "",
+                "sigil": ""
+              }
+            }
+          ]
+        },
+        "bestiary": {
+          "description": "",
+          "creatures": [
+            {
+              "rank": "",
+              "level": 0,
+              "name": "",
+              "alternativeNames": [
+                ""
+              ],
+              "species": "",
+              "classification": "",
+              "elementalAffinity": "",
+              "temperament": "",
+              "diet": "",
+              "habitat": "",
+              "taming": {
+                "difficulty": "",
+                "method": "",
+                "class": "",
+                "bondingTime": "",
+                "lifespan": ""
+              },
+              "physicalDescription": {
+                "overview": "",
+                "head": {
+                  "shape": "",
+                  "size": "",
+                  "eyes": "",
+                  "ears": "",
+                  "nose": "",
+                  "mouth": "",
+                  "facialFeatures": ""
+                },
+                "body": {
+                  "height": "",
+                  "weight": "",
+                  "build": "",
+                  "fur": "",
+                  "legs": "",
+                  "arms": "",
+                  "tail": "",
+                  "skin": "",
+                  "distinctiveFeatures": ""
+                },
+                "movement": ""
+              },
+              "abilities": {
+                "passive": {
+                  "name": "",
+                  "description": ""
+                },
+                "basicMoves": [
+                  {
+                    "name": "",
+                    "description": "",
+                    "cooldown": ""
+                  }
+                ],
+                "rareAbility": {
+                  "name": "",
+                  "description": "",
+                  "cooldown": ""
+                },
+                "specialMove": {
+                  "name": "",
+                  "description": "",
+                  "cooldown": ""
+                },
+                "ultimate": {
+                  "name": "",
+                  "description": "",
+                  "cooldown": ""
+                }
+              },
+              "stats": {
+                "HP": 0,
+                "MP": 0,
+                "STR": 0,
+                "INT": 0,
+                "AGI": 0,
+                "END": 0,
+                "ZEN": 0,
+                "ELE": 0
+              },
+              "drops": [
+                {
+                  "name": "",
+                  "rarity": "",
+                  "use": ""
+                }
+              ],
+              "evolution": {
+                "chain1": {
+                  "name": "",
+                  "condition": "",
+                  "newRank": "",
+                  "newName": ""
+                },
+                "chain2": {
+                  "name": "",
+                  "condition": "",
+                  "newRank": "",
+                  "newName": ""
+                }
+              },
+              "location": "",
+              "backstory": "",
+              "images": {
+                "assetRoot": "",
+                "default": "",
+                "real": "",
+                "anime": "",
+                "nineties": "",
+                "pixel": "",
+                "icon": "",
+                "portrait": "",
+                "transparent": "",
+                "gallery": [
+                  ""
+                ],
+                "altText": "",
+                "battlePose": "",
+                "tamingPose": "",
+                "evolutionSheet": ""
+              }
+            }
+          ]
+        },
+        "corruptionSigns": [
+          ""
+        ],
+        "cult": {
+          "name": "",
+          "description": "",
+          "symbols": "",
+          "recruitment": "",
+          "rituals": "",
+          "images": {
+            "assetRoot": "",
+            "default": "",
+            "real": "",
+            "anime": "",
+            "nineties": "",
+            "pixel": "",
+            "icon": "",
+            "portrait": "",
+            "transparent": "",
+            "gallery": [
+              ""
+            ],
+            "altText": "",
+            "symbol": "",
+            "manifestation": "",
+            "sigil": "",
+            "publicMask": "",
+            "ritualScene": "",
+            "cultistReal": "",
+            "cultistAnime": "",
+            "cultist90s": "",
+            "cultistPixel": ""
+          }
+        },
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "icon": "",
+          "cover": "",
+          "banner": "",
+          "emblem": "",
+          "thumbnail": "",
+          "gallery": [
+            ""
+          ],
+          "altText": "",
+          "map": "",
+          "regionalAtlas": ""
+        }
+      },
+      "images": {
+        "assetRoot": "",
+        "default": "",
+        "icon": "",
+        "cover": "",
+        "banner": "",
+        "emblem": "",
+        "thumbnail": "",
+        "gallery": [
+          ""
+        ],
+        "altText": "",
+        "map": "",
+        "symbol": "",
+        "continentMap": ""
+      }
+    }
+  ],
+  "continentIndex": [
+    {
+      "id": "",
+      "name": "",
+      "title": "",
+      "subtitle": "",
+      "principle": "",
+      "accentColor": "",
+      "countryCount": 0,
+      "settlementCount": 0,
+      "capitalKeyLocationCount": 0,
+      "heroCount": 0,
+      "bestiaryCreatureCount": 0,
+      "nativeRacePool": [
+        ""
+      ],
+      "divineOverseer": "",
+      "antiDivineOverseer": "",
+      "balancer": "",
+      "erosionThreat": {
+        "level": "",
+        "summary": "",
+        "antiDivineDriver": ""
+      }
+    }
+  ],
+  "politicalAtlas": {
+    "totalCountriesAndPolities": 0,
+    "continents": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "countryCount": 0,
+        "countries": [
+          {
+            "id": "",
+            "name": "",
+            "rulerName": "",
+            "rulerRace": "",
+            "rulerRank": "",
+            "capitalName": "",
+            "armyName": "",
+            "settlementCount": 0,
+            "capitalKeyLocationCount": 0,
+            "heroCount": 0,
+            "images": {
+              "assetRoot": "",
+              "default": "",
+              "icon": "",
+              "cover": "",
+              "banner": "",
+              "emblem": "",
+              "thumbnail": "",
+              "gallery": [
+                ""
+              ],
+              "altText": "",
+              "map": ""
+            }
+          }
+        ],
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "icon": "",
+          "cover": "",
+          "banner": "",
+          "emblem": "",
+          "thumbnail": "",
+          "gallery": [
+            ""
+          ],
+          "altText": "",
+          "map": ""
+        }
+      }
+    ]
+  },
+  "settlementSystem": {
+    "globalSettlementSummary": {
+      "cataloguedNamedSettlements": 0,
+      "cataloguedCapitalKeyLocations": 0,
+      "totalLocationProfilesWithRaceDistributions": 0,
+      "uniqueSettlementTypes": 0,
+      "highestFrequencySettlementTypes": [
+        {
+          "type": "",
+          "count": 0
+        }
+      ],
+      "interpretation": ""
+    },
+    "settlementTypeCountsByContinent": {
+      "peklos": {
+        "Fortress Town": 0,
+        "Village": 0,
+        "Watchtower Settlement": 0,
+        "Monastery Town": 0,
+        "Mobile Village": 0,
+        "Sacred Tower": 0,
+        "Town": 0,
+        "Valley Settlement": 0,
+        "Military Outpost": 0,
+        "Mining Town": 0,
+        "Sacred Site": 0,
+        "Farming Village": 0,
+        "Temple": 0,
+        "Floating Town": 0,
+        "Sacred Circle": 0,
+        "Coastal Village": 0,
+        "Burial Ground": 0,
+        "Nursery Village": 0,
+        "Retreat": 0,
+        "Monastery": 0,
+        "Mobile Shrine": 0,
+        "Natural Wonder": 0,
+        "Sacred Chamber": 0,
+        "Training Center": 0,
+        "Smithy": 0,
+        "Well": 0,
+        "Caverns": 0,
+        "Farm": 0,
+        "Ancient Site": 0,
+        "Hamlet": 0,
+        "Shrine Village": 0,
+        "Beast-Herder Camp": 0,
+        "Pilgrim Town": 0,
+        "Frontier Town": 0,
+        "Mining Operation": 0,
+        "Residential Town": 0,
+        "Trade Gate": 0,
+        "Ghost Town": 0,
+        "Floating Platform City": 0,
+        "Settlement": 0,
+        "Temporary Camp": 0,
+        "Tavern-Town": 0,
+        "Training Ground": 0,
+        "Warehouse-Fortress": 0,
+        "Meeting Ground": 0,
+        "Lookout Point": 0,
+        "Fixed City": 0,
+        "Processing Center": 0,
+        "Training Village": 0,
+        "Trading Post": 0,
+        "Camp": 0,
+        "Breeding Facility": 0,
+        "Guild Complex": 0,
+        "Retirement Community": 0,
+        "Race Track": 0,
+        "Watchtower": 0,
+        "Meditation Chamber": 0,
+        "Entrance": 0,
+        "Hostel": 0,
+        "Dangerous Site": 0,
+        "Memorial": 0,
+        "Lookout Post": 0,
+        "Artisan Village": 0,
+        "Cliffside Village": 0,
+        "Defensive Position": 0,
+        "Frontier Outpost": 0,
+        "Storage Site": 0,
+        "Mobile Market": 0,
+        "Library": 0,
+        "Prison": 0,
+        "Tavern": 0,
+        "Sanctuary": 0,
+        "Graveyard": 0,
+        "Trails": 0,
+        "Mystical Site": 0,
+        "Frontier": 0,
+        "Resort Town": 0,
+        "Botanical Garden": 0,
+        "Fortress-Monastery": 0,
+        "Underground Settlement": 0,
+        "Garden": 0,
+        "Park": 0,
+        "Research Center": 0,
+        "Observatory": 0,
+        "Public Pool": 0,
+        "Shrine": 0
+      },
+      "myampaks": {
+        "Farming Village": 0,
+        "Pilgrim Town": 0,
+        "Watchtower Settlement": 0,
+        "Sacred Site": 0,
+        "Smithing Enclave": 0,
+        "Market City": 0
+      },
+      "fyamji": {
+        "Forge District": 0,
+        "Border Fort": 0,
+        "Sacred Site": 0,
+        "Market City": 0,
+        "Watchtower Settlement": 0,
+        "Pilgrim Town": 0,
+        "Mining Town": 0
+      },
+      "lah-mika": {
+        "Capital District": 0,
+        "Sacred Site": 0,
+        "Watchtower Settlement": 0,
+        "Market City": 0,
+        "Hidden Refuge": 0,
+        "Smithing Enclave": 0,
+        "Pilgrim Town": 0
+      },
+      "jaduuh": {
+        "Fortress Town": 0,
+        "Market City": 0,
+        "Monastery Town": 0,
+        "Watchtower Settlement": 0,
+        "Hidden Refuge": 0,
+        "Smithing Enclave": 0,
+        "Sacred Site": 0
+      },
+      "seika": {
+        "Fortress Town": 0,
+        "Pilgrim Town": 0,
+        "Market City": 0,
+        "Shrine Village": 0,
+        "Watchtower Settlement": 0,
+        "Hidden Refuge": 0
+      }
+    },
+    "settlementTypeTaxonomy": [
+      {
+        "type": "",
+        "category": "",
+        "cataloguedNamedCount": 0,
+        "estimatedTrueWorldCountRange": {
+          "low": 0,
+          "high": 0,
+          "logic": ""
+        },
+        "populationBand": {
+          "residentRange": "",
+          "dependentHamlets": "",
+          "note": ""
+        },
+        "worldbuildingUse": "",
+        "typicalRacePattern": ""
+      }
+    ],
+    "raceDistributionRules": {
+      "orderedListsMean": "",
+      "derivedFrom": "",
+      "notACensus": "",
+      "howToUseInWebsiteOrGame": ""
+    },
+    "allSettlementRaceProfiles": [
+      {
+        "id": "",
+        "continentId": "",
+        "continentName": "",
+        "countryId": "",
+        "countryName": "",
+        "settlementName": "",
+        "settlementType": "",
+        "settlementCategory": "",
+        "settlementPopulationBand": {
+          "residentRange": "",
+          "dependentHamlets": "",
+          "note": ""
+        },
+        "settlementDescription": "",
+        "racesFromMostCommonToRarest": [
+          {
+            "rankedPresence": 0,
+            "race": "",
+            "estimatedSharePercent": 0,
+            "roleInLocation": "",
+            "raceImageRoot": "",
+            "npcImageSet": {
+              "real": "",
+              "anime": "",
+              "nineties": "",
+              "pixel": "",
+              "icon": ""
+            }
+          }
+        ],
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "icon": "",
+          "cover": "",
+          "banner": "",
+          "emblem": "",
+          "thumbnail": "",
+          "gallery": [
+            ""
+          ],
+          "altText": "",
+          "map": ""
+        }
+      }
+    ],
+    "allCapitalKeyLocationRaceProfiles": [
+      {
+        "id": "",
+        "continentId": "",
+        "continentName": "",
+        "countryId": "",
+        "countryName": "",
+        "capitalName": "",
+        "keyLocationName": "",
+        "keyLocationType": "",
+        "keyLocationCategory": "",
+        "keyLocationPopulationBand": {
+          "residentRange": "",
+          "visitorRange": ""
+        },
+        "keyLocationDescription": "",
+        "racesFromMostCommonToRarest": [
+          {
+            "rankedPresence": 0,
+            "race": "",
+            "estimatedSharePercent": 0,
+            "roleInLocation": "",
+            "raceImageRoot": "",
+            "npcImageSet": {
+              "real": "",
+              "anime": "",
+              "nineties": "",
+              "pixel": "",
+              "icon": ""
+            }
+          }
+        ],
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "icon": "",
+          "cover": "",
+          "banner": "",
+          "emblem": "",
+          "thumbnail": "",
+          "gallery": [
+            ""
+          ],
+          "altText": ""
+        }
+      }
+    ]
+  },
+  "globalRaceIndex": {
+    "summary": "",
+    "totalIndexedRaceLabels": 0,
+    "races": [
+      {
+        "race": "",
+        "primaryContinents": "",
+        "indexedLocationAppearances": 0,
+        "exampleLocations": [
+          {
+            "continentId": "",
+            "countryId": "",
+            "locationName": "",
+            "locationType": "",
+            "rankedPresence": 0
+          }
+        ],
+        "populationLogic": "",
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "real": "",
+          "anime": "",
+          "nineties": "",
+          "pixel": "",
+          "icon": "",
+          "portrait": "",
+          "transparent": "",
+          "gallery": [
+            ""
+          ],
+          "altText": "",
+          "maleReference": "",
+          "femaleReference": "",
+          "npcSheet": ""
+        }
+      }
+    ]
+  },
+  "divineCosmologyIndex": {
+    "summary": "",
+    "continents": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "overseeing": {
+          "name": "",
+          "title": "",
+          "alsoKnownAs": "",
+          "rank": "",
+          "level": 0,
+          "gender": "",
+          "apparentAge": "",
+          "domain": "",
+          "faction": "",
+          "role": "",
+          "appearance": {
+            "height": "",
+            "build": "",
+            "skin": "",
+            "hair": "",
+            "eyes": "",
+            "face": "",
+            "attire": "",
+            "footwear": "",
+            "accessories": "",
+            "weapon": ""
+          },
+          "personality": "",
+          "background": "",
+          "worship": "",
+          "symbols": "",
+          "sacredSites": [
+            ""
+          ],
+          "abilities": {
+            "passive": {
+              "name": "",
+              "description": ""
+            },
+            "basicManifestations": [
+              {
+                "name": "",
+                "description": ""
+              }
+            ],
+            "rareManifestation": {
+              "name": "",
+              "description": ""
+            },
+            "specialManifestation": {
+              "name": "",
+              "description": ""
+            },
+            "ultimate": {
+              "name": "",
+              "description": ""
+            }
+          },
+          "relationships": {
+            "allies": [
+              ""
+            ],
+            "enemies": [
+              ""
+            ],
+            "respects": [
+              ""
+            ],
+            "family": [
+              {
+                "father": "",
+                "mother": "",
+                "spouse": "",
+                "children": [
+                  ""
+                ]
+              }
+            ]
+          }
+        },
+        "helpers": [
+          {
+            "name": "",
+            "title": "",
+            "rank": "",
+            "level": 0,
+            "gender": "",
+            "apparentAge": "",
+            "domain": "",
+            "faction": "",
+            "role": "",
+            "appearance": {
+              "height": "",
+              "build": "",
+              "skin": "",
+              "hair": "",
+              "eyes": "",
+              "face": "",
+              "attire": "",
+              "footwear": "",
+              "accessories": "",
+              "weapon": ""
+            },
+            "personality": "",
+            "background": "",
+            "worship": "",
+            "symbols": "",
+            "sacredSites": [
+              ""
+            ],
+            "abilities": {
+              "passive": {
+                "name": "",
+                "description": ""
+              },
+              "basicManifestations": [
+                {
+                  "name": "",
+                  "description": ""
+                }
+              ],
+              "rareManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "specialManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "ultimate": {
+                "name": "",
+                "description": ""
+              }
+            },
+            "relationships": {
+              "allies": [
+                ""
+              ],
+              "enemies": [
+                ""
+              ],
+              "respects": [
+                ""
+              ],
+              "family": [
+                {
+                  "father": "",
+                  "mother": "",
+                  "spouse": "",
+                  "children": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "balancer": {
+          "name": "",
+          "title": "",
+          "rank": "",
+          "description": ""
+        }
+      }
+    ]
+  },
+  "antiDivineIndex": {
+    "summary": "",
+    "continents": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "overseeing": {
+          "name": "",
+          "title": "",
+          "alsoKnownAs": "",
+          "rank": "",
+          "level": 0,
+          "gender": "",
+          "apparentAge": "",
+          "domain": "",
+          "faction": "",
+          "role": "",
+          "appearance": {
+            "height": "",
+            "build": "",
+            "skin": "",
+            "hair": "",
+            "eyes": "",
+            "face": "",
+            "attire": "",
+            "footwear": "",
+            "accessories": "",
+            "weapon": ""
+          },
+          "personality": "",
+          "background": "",
+          "worship": "",
+          "symbols": "",
+          "sacredSites": [
+            ""
+          ],
+          "abilities": {
+            "passive": {
+              "name": "",
+              "description": ""
+            },
+            "basicManifestations": [
+              {
+                "name": "",
+                "description": ""
+              }
+            ],
+            "rareManifestation": {
+              "name": "",
+              "description": ""
+            },
+            "specialManifestation": {
+              "name": "",
+              "description": ""
+            },
+            "ultimate": {
+              "name": "",
+              "description": ""
+            }
+          },
+          "relationships": {
+            "allies": [
+              ""
+            ],
+            "enemies": [
+              ""
+            ],
+            "respects": [
+              ""
+            ],
+            "family": [
+              {
+                "father": "",
+                "mother": "",
+                "spouse": "",
+                "children": [
+                  ""
+                ]
+              }
+            ]
+          }
+        },
+        "demonHelpers": [
+          {
+            "name": "",
+            "title": "",
+            "rank": "",
+            "level": 0,
+            "gender": "",
+            "apparentAge": "",
+            "domain": "",
+            "faction": "",
+            "role": "",
+            "appearance": {
+              "height": "",
+              "build": "",
+              "skin": "",
+              "hair": "",
+              "eyes": "",
+              "face": "",
+              "attire": "",
+              "footwear": "",
+              "accessories": "",
+              "weapon": ""
+            },
+            "personality": "",
+            "background": "",
+            "worship": "",
+            "symbols": "",
+            "sacredSites": [
+              ""
+            ],
+            "abilities": {
+              "passive": {
+                "name": "",
+                "description": ""
+              },
+              "basicManifestations": [
+                {
+                  "name": "",
+                  "description": ""
+                }
+              ],
+              "rareManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "specialManifestation": {
+                "name": "",
+                "description": ""
+              },
+              "ultimate": {
+                "name": "",
+                "description": ""
+              }
+            },
+            "relationships": {
+              "allies": [
+                ""
+              ],
+              "enemies": [
+                ""
+              ],
+              "respects": [
+                ""
+              ],
+              "family": [
+                {
+                  "father": "",
+                  "mother": "",
+                  "spouse": "",
+                  "children": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "erosionThreat": {
+          "level": "",
+          "summary": "",
+          "antiDivineDriver": ""
+        },
+        "corruptionSigns": [
+          ""
+        ]
+      }
+    ],
+    "cults": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "name": "",
+        "description": "",
+        "symbols": "",
+        "recruitment": "",
+        "rituals": ""
+      }
+    ]
+  },
+  "bestiaryIndex": {
+    "summary": "",
+    "totalCreatures": 0,
+    "rankOrder": [
+      ""
+    ],
+    "globalRankCounts": {
+      "F-": 0,
+      "F": 0,
+      "F+": 0,
+      "E-": 0,
+      "E": 0,
+      "E+": 0,
+      "D-": 0,
+      "D": 0,
+      "D+": 0,
+      "C-": 0,
+      "C": 0,
+      "C+": 0,
+      "B-": 0,
+      "B": 0,
+      "B+": 0,
+      "A-": 0,
+      "A": 0,
+      "A+": 0,
+      "S-": 0,
+      "S": 0,
+      "S+": 0,
+      "SS-": 0,
+      "SS": 0,
+      "SS+": 0,
+      "SSS-": 0,
+      "SSS": 0,
+      "SSS+": 0,
+      "X-": 0,
+      "X": 0,
+      "X+": 0
+    },
+    "byContinent": {
+      "peklos": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "myampaks": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "fyamji": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "lah-mika": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "jaduuh": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "seika": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      }
+    },
+    "allCreatures": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "rank": "",
+        "level": 0,
+        "name": "",
+        "alternativeNames": [
+          ""
+        ],
+        "species": "",
+        "classification": "",
+        "elementalAffinity": "",
+        "temperament": "",
+        "diet": "",
+        "habitat": "",
+        "taming": {
+          "difficulty": "",
+          "method": "",
+          "class": "",
+          "bondingTime": "",
+          "lifespan": ""
+        },
+        "physicalDescription": {
+          "overview": "",
+          "head": {
+            "shape": "",
+            "size": "",
+            "eyes": "",
+            "ears": "",
+            "nose": "",
+            "mouth": "",
+            "facialFeatures": ""
+          },
+          "body": {
+            "height": "",
+            "weight": "",
+            "build": "",
+            "fur": "",
+            "legs": "",
+            "arms": "",
+            "tail": "",
+            "skin": "",
+            "distinctiveFeatures": ""
+          },
+          "movement": ""
+        },
+        "abilities": {
+          "passive": {
+            "name": "",
+            "description": ""
+          },
+          "basicMoves": [
+            {
+              "name": "",
+              "description": "",
+              "cooldown": ""
+            }
+          ],
+          "rareAbility": {
+            "name": "",
+            "description": "",
+            "cooldown": ""
+          },
+          "specialMove": {
+            "name": "",
+            "description": "",
+            "cooldown": ""
+          },
+          "ultimate": {
+            "name": "",
+            "description": "",
+            "cooldown": ""
+          }
+        },
+        "stats": {
+          "HP": 0,
+          "MP": 0,
+          "STR": 0,
+          "INT": 0,
+          "AGI": 0,
+          "END": 0,
+          "ZEN": 0,
+          "ELE": 0
+        },
+        "drops": [
+          {
+            "name": "",
+            "rarity": "",
+            "use": ""
+          }
+        ],
+        "evolution": {
+          "chain1": {
+            "name": "",
+            "condition": "",
+            "newRank": "",
+            "newName": ""
+          },
+          "chain2": {
+            "name": "",
+            "condition": "",
+            "newRank": "",
+            "newName": ""
+          }
+        },
+        "location": "",
+        "backstory": "",
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "real": "",
+          "anime": "",
+          "nineties": "",
+          "pixel": "",
+          "icon": "",
+          "portrait": "",
+          "transparent": "",
+          "gallery": [
+            ""
+          ],
+          "altText": "",
+          "battlePose": "",
+          "tamingPose": "",
+          "evolutionSheet": ""
+        }
+      }
+    ]
+  },
+  "floraFaunaAtlas": {
+    "summary": "",
+    "topLevelFloraCount": 0,
+    "topLevelFaunaCount": 0,
+    "legendaryMonsterCount": 0,
+    "topLevelFlora": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "name": "",
+        "type": "",
+        "description": ""
+      }
+    ],
+    "topLevelFauna": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "name": "",
+        "type": "",
+        "rank": "",
+        "description": ""
+      }
+    ],
+    "legendaryMonsters": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "name": "",
+        "rank": "",
+        "description": ""
+      }
+    ]
+  },
+  "erosionAndCorruptionAtlas": {
+    "summary": "",
+    "erosionSignCount": 0,
+    "corruptionSignCount": 0,
+    "erosionSigns": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "order": 0,
+        "sign": ""
+      }
+    ],
+    "corruptionSigns": [
+      {
+        "continentId": "",
+        "continentName": "",
+        "order": 0,
+        "sign": ""
+      }
+    ]
+  },
+  "charactersAtlas": {
+    "summary": "",
+    "rulerCount": 0,
+    "armyLeaderCount": 0,
+    "heroCount": 0,
+    "rulers": [
+      {
+        "continentId": "",
+        "countryId": "",
+        "countryName": "",
+        "name": "",
+        "title": "",
+        "rank": "",
+        "level": 0,
+        "race": "",
+        "age": "",
+        "gender": "",
+        "appearance": {
+          "height": "",
+          "build": "",
+          "skin": "",
+          "hair": "",
+          "eyes": "",
+          "face": "",
+          "attire": "",
+          "footwear": "",
+          "accessories": ""
+        },
+        "personality": "",
+        "background": "",
+        "abilities": {
+          "passive": {
+            "name": "",
+            "description": ""
+          },
+          "basicMoves": [
+            {
+              "name": "",
+              "description": ""
+            }
+          ],
+          "rareAbility": {
+            "name": "",
+            "description": ""
+          },
+          "specialMove": {
+            "name": "",
+            "description": ""
+          },
+          "ultimate": {
+            "name": "",
+            "description": ""
+          }
+        },
+        "standoutFeature": "",
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "real": "",
+          "anime": "",
+          "nineties": "",
+          "pixel": "",
+          "icon": "",
+          "portrait": "",
+          "transparent": "",
+          "gallery": [
+            ""
+          ],
+          "altText": ""
+        }
+      }
+    ],
+    "armyLeaders": [
+      {
+        "continentId": "",
+        "countryId": "",
+        "countryName": "",
+        "armyName": "",
+        "name": "",
+        "rank": "",
+        "level": 0,
+        "race": "",
+        "appearance": {
+          "height": "",
+          "build": "",
+          "skin": "",
+          "hair": "",
+          "eyes": "",
+          "face": "",
+          "attire": "",
+          "footwear": ""
+        },
+        "personality": "",
+        "background": "",
+        "abilities": {
+          "passive": {
+            "name": "",
+            "description": ""
+          },
+          "basicMoves": [
+            {
+              "name": "",
+              "description": ""
+            }
+          ],
+          "rareAbility": {
+            "name": "",
+            "description": ""
+          },
+          "specialMove": {
+            "name": "",
+            "description": ""
+          },
+          "ultimate": {
+            "name": "",
+            "description": ""
+          }
+        },
+        "standoutFeature": "",
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "real": "",
+          "anime": "",
+          "nineties": "",
+          "pixel": "",
+          "icon": "",
+          "portrait": "",
+          "transparent": "",
+          "gallery": [
+            ""
+          ],
+          "altText": ""
+        }
+      }
+    ],
+    "heroes": [
+      {
+        "continentId": "",
+        "countryId": "",
+        "countryName": "",
+        "name": "",
+        "role": "",
+        "rank": "",
+        "level": 0,
+        "race": "",
+        "appearance": {
+          "height": "",
+          "build": "",
+          "skin": "",
+          "hair": "",
+          "eyes": "",
+          "face": "",
+          "attire": "",
+          "footwear": ""
+        },
+        "personality": "",
+        "background": "",
+        "abilities": {
+          "passive": {
+            "name": "",
+            "description": ""
+          },
+          "basicMoves": [
+            {
+              "name": "",
+              "description": ""
+            }
+          ],
+          "rareAbility": {
+            "name": "",
+            "description": ""
+          },
+          "specialMove": {
+            "name": "",
+            "description": ""
+          },
+          "ultimate": {
+            "name": "",
+            "description": ""
+          }
+        },
+        "standoutFeature": "",
+        "images": {
+          "assetRoot": "",
+          "default": "",
+          "real": "",
+          "anime": "",
+          "nineties": "",
+          "pixel": "",
+          "icon": "",
+          "portrait": "",
+          "transparent": "",
+          "gallery": [
+            ""
+          ],
+          "altText": ""
+        }
+      }
+    ],
+    "characterWritingLaw": ""
+  },
+  "websiteAndDatabaseUse": {
+    "recommendedPages": [
+      ""
+    ],
+    "dynamicFilteringKeys": [
+      ""
+    ],
+    "npcGenerationHint": "",
+    "imageAssetPipeline": {
+      "recommendedFrontendUsage": "",
+      "fallbackOrder": [
+        ""
+      ],
+      "pathConvention": "",
+      "folderCreationNote": ""
+    }
+  },
+  "validationReport": {
+    "validJsonParsed": false,
+    "continentFilesIncluded": 0,
+    "allContinentObjectsPreserved": false,
+    "countriesTotal": 0,
+    "settlementsTotal": 0,
+    "capitalKeyLocationsTotal": 0,
+    "bestiaryCreaturesTotal": 0,
+    "expectedBestiaryCreaturesMinimumIfSixContinentsHave69Each": 0,
+    "bestaryMeetsExpected414Total": false,
+    "bestiaryRankCountsByContinent": {
+      "peklos": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "myampaks": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "fyamji": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "lah-mika": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "jaduuh": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      },
+      "seika": {
+        "count": 0,
+        "byRank": {
+          "F-": 0,
+          "F": 0,
+          "F+": 0,
+          "E-": 0,
+          "E": 0,
+          "E+": 0,
+          "D-": 0,
+          "D": 0,
+          "D+": 0,
+          "C-": 0,
+          "C": 0,
+          "C+": 0,
+          "B-": 0,
+          "B": 0,
+          "B+": 0,
+          "A-": 0,
+          "A": 0,
+          "A+": 0,
+          "S-": 0,
+          "S": 0,
+          "S+": 0,
+          "SS-": 0,
+          "SS": 0,
+          "SS+": 0,
+          "SSS-": 0,
+          "SSS": 0,
+          "SSS+": 0,
+          "X-": 0,
+          "X": 0,
+          "X+": 0
+        }
+      }
+    },
+    "sourceDocumentsArchived": 0,
+    "sourceArchiveCharacterTotal": 0,
+    "sha256IntegrityProvided": false,
+    "imageAssetIntegration": {
+      "status": "",
+      "basePath": "",
+      "worldImagesAdded": false,
+      "totalManifestEntries": 0,
+      "countsByEntityType": {
+        "anti-divine-overseeing": 0,
+        "army": 0,
+        "army-leader": 0,
+        "balancer": 0,
+        "bestiary-creature": 0,
+        "capital": 0,
+        "continent": 0,
+        "continental-fauna": 0,
+        "continental-flora": 0,
+        "country": 0,
+        "cult": 0,
+        "demon-helper": 0,
+        "divine-helper": 0,
+        "divine-overseeing": 0,
+        "hero": 0,
+        "key-location": 0,
+        "legendary-monster-catalogue": 0,
+        "local-fauna": 0,
+        "local-flora": 0,
+        "race": 0,
+        "region": 0,
+        "ruler": 0,
+        "settlement": 0,
+        "world": 0
+      },
+      "notes": [
+        ""
+      ],
+      "entityCountsWithImageCoverage": {
+        "continents": 0,
+        "countries": 0,
+        "settlements": 0,
+        "capitalKeyLocations": 0,
+        "rulers": 0,
+        "armyLeaders": 0,
+        "heroes": 0,
+        "armies": 0,
+        "bestiaryCreatures": 0,
+        "divineForces": 0,
+        "antiDivineForces": 0,
+        "raceProfiles": 0,
+        "settlementRaceProfiles": 0,
+        "keyLocationRaceProfiles": 0
+      }
+    }
+  },
+  "images": {
+    "assetRoot": "",
+    "default": "",
+    "logo": "",
+    "icon": "",
+    "cover": "",
+    "banner": "",
+    "worldMap": "",
+    "cosmologyMap": "",
+    "continentWheel": "",
+    "loadingScreen": "",
+    "gallery": [
+      ""
+    ],
+    "altText": ""
+  },
+  "imageAssets": {
+    "version": "",
+    "generatedAt": "",
+    "purpose": "",
+    "basePath": "",
+    "galleryRule": "",
+    "styleVariantRule": "",
+    "placeVariantRule": "",
+    "folderStructure": {
+      "world": "",
+      "continent": "",
+      "region": "",
+      "country": "",
+      "capital": "",
+      "capitalKeyLocation": "",
+      "settlement": "",
+      "countryRuler": "",
+      "countryHeroes": "",
+      "countryArmy": "",
+      "countryArmyLeader": "",
+      "settlementNPC": "",
+      "keyLocationNPC": "",
+      "continentGod": "",
+      "continentGodHelper": "",
+      "continentDemon": "",
+      "continentDemonHelper": "",
+      "continentBeast": "",
+      "continentFlora": "",
+      "countryFlora": "",
+      "countryFauna": "",
+      "globalRace": ""
+    },
+    "schemas": {
+      "placeImages": [
+        ""
+      ],
+      "characterBeastImages": [
+        ""
+      ],
+      "armyImages": [
+        ""
+      ],
+      "floraImages": [
+        ""
+      ],
+      "divineDemonImages": [
+        ""
+      ]
+    },
+    "manifestSummary": {
+      "totalManifestEntries": 0,
+      "countsByEntityType": {
+        "anti-divine-overseeing": 0,
+        "army": 0,
+        "army-leader": 0,
+        "balancer": 0,
+        "bestiary-creature": 0,
+        "capital": 0,
+        "continent": 0,
+        "continental-fauna": 0,
+        "continental-flora": 0,
+        "country": 0,
+        "cult": 0,
+        "demon-helper": 0,
+        "divine-helper": 0,
+        "divine-overseeing": 0,
+        "hero": 0,
+        "key-location": 0,
+        "legendary-monster-catalogue": 0,
+        "local-fauna": 0,
+        "local-flora": 0,
+        "race": 0,
+        "region": 0,
+        "ruler": 0,
+        "settlement": 0,
+        "world": 0
+      }
+    },
+    "manifest": [
+      {
+        "entityType": "",
+        "entityId": "",
+        "name": "",
+        "context": {
+          "scope": ""
+        },
+        "assetRoot": "",
+        "images": {
+          "default": "",
+          "logo": "",
+          "icon": "",
+          "cover": "",
+          "banner": "",
+          "worldMap": "",
+          "cosmologyMap": "",
+          "continentWheel": "",
+          "loadingScreen": "",
+          "gallery": [
+            ""
+          ]
+        },
+        "altText": ""
+      }
+    ]
+  }
+}

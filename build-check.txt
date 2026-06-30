@@ -1,0 +1,18 @@
+Zen Zero Complete Project — Build Check
+
+Completed in this build:
+- Hidden premium category pages added: all, continents, regions, countries, gods, demons, heroes, rulers, leaders, beasts, landmarks, cults.
+- Hidden gacha page added with type/continent/country/region/rank/kind filters and 1x/10x draw modes.
+- Hidden data normalization now includes regions and all catalogs.
+- Hidden archive counts verified:
+  - Swnargah: 1 continent, 1 region, 16 countries, 7 gods, 6 demons, 16 heroes, 16 rulers, 16 leaders, 103 beasts, 192 landmarks, 1 cult, 375 all entries.
+  - Five hidden continents: 5 continents, 40 regions, 80 countries, 35 gods, 30 demons, 80 heroes, 80 rulers, 80 leaders, 640 beasts, 960 landmarks, 5 cults, 2035 all entries.
+- Main index loader now uses sessionStorage and runs once per session, resetting after about one hour.
+- Advanced hidden effects added in hidden/scripts/hidden-effects.js.
+- Responsive hidden CSS added for >1440, 1280, 1080, 720, 480, and 375 px.
+- JS syntax checked with node --check for public and hidden scripts.
+- Hidden JSON files parse and normalize.
+- HTTP static file checks passed via local server/curl for hidden key pages and data files.
+- ZIP integrity checked with unzip -t.
+
+Note: Browser-side premium gates are suitable for a static prototype. True paid access should protect hidden HTML/data files server-side.

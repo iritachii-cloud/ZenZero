@@ -1,0 +1,163 @@
+/* ============================================================
+   Zen Zero Swipers — isolated CSS
+   Edit this file when changing only slider spacing/transitions.
+   ============================================================ */
+.preview-swiper {
+  position: relative;
+  width: 100%;
+  overflow: hidden !important;
+  padding: 3.8rem .25rem 3.4rem !important;
+  isolation: isolate;
+  perspective: 1400px;
+  contain: paint;
+}
+.preview-swiper::before,
+.preview-swiper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 3rem;
+  width: clamp(22px, 7vw, 90px);
+  z-index: 4;
+  pointer-events: none;
+}
+.preview-swiper::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--bg), transparent);
+}
+.preview-swiper::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--bg), transparent);
+}
+.preview-swiper.zz-swiper-ready .swiper-wrapper {
+  align-items: stretch;
+  gap: 0 !important;
+  overflow: visible !important;
+  transform-style: preserve-3d !important;
+  will-change: transform;
+}
+.preview-swiper.zz-swiper-ready .swiper-slide {
+  height: auto;
+  opacity: .52;
+  transform: translate3d(0, 14px, -22px) scale(.92);
+  transform-origin: center center;
+  filter: saturate(.64) brightness(.72) blur(.1px);
+  transition: opacity .44s ease, transform .44s ease, filter .44s ease;
+  backface-visibility: hidden;
+  pointer-events: auto;
+}
+.preview-swiper.zz-swiper-ready .swiper-slide .card { height: 100%; }
+.preview-swiper.zz-swiper-ready .swiper-slide-prev,
+.preview-swiper.zz-swiper-ready .swiper-slide-next {
+  opacity: .82;
+  transform: translate3d(0, 6px, -8px) scale(.96);
+  filter: saturate(.84) brightness(.84);
+}
+.preview-swiper.zz-swiper-ready .swiper-slide-active,
+.preview-swiper.zz-swiper-ready .zz-slide-selected {
+  opacity: 1;
+  transform: translate3d(0, 0, 38px) scale(1);
+  filter: saturate(1.14) brightness(1.05);
+  z-index: 3;
+}
+.preview-swiper.zz-swiper-ready .swiper-slide-active .card,
+.preview-swiper.zz-swiper-ready .zz-slide-selected .card {
+  transform: translateY(-8px);
+  border-color: color-mix(in srgb, var(--accent) 68%, white 12%);
+  box-shadow: 0 32px 100px rgba(0,0,0,.66), 0 0 72px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.preview-swiper.zz-swiper-ready .swiper-slide-shadow-left,
+.preview-swiper.zz-swiper-ready .swiper-slide-shadow-right,
+.preview-swiper.zz-swiper-ready .swiper-slide-shadow-top,
+.preview-swiper.zz-swiper-ready .swiper-slide-shadow-bottom { display: none !important; }
+
+.preview-swiper.motion-orbit .swiper-slide-prev { transform: perspective(1100px) rotateY(18deg) translate3d(8px, 9px, -56px) scale(.94); }
+.preview-swiper.motion-orbit .swiper-slide-next { transform: perspective(1100px) rotateY(-18deg) translate3d(-8px, 9px, -56px) scale(.94); }
+.preview-swiper.motion-orbit .swiper-slide-active,
+.preview-swiper.motion-orbit .zz-slide-selected { transform: perspective(1100px) rotateY(0) translate3d(0, 0, 58px) scale(1); }
+
+.preview-swiper.motion-ascend .swiper-slide-prev { transform: perspective(1000px) rotateX(-7deg) translate3d(0, 24px, -44px) scale(.94); }
+.preview-swiper.motion-ascend .swiper-slide-next { transform: perspective(1000px) rotateX(7deg) translate3d(0, -2px, -36px) scale(.95); }
+.preview-swiper.motion-ascend .swiper-slide-active,
+.preview-swiper.motion-ascend .zz-slide-selected { transform: perspective(1000px) translate3d(0, -7px, 64px) scale(1); }
+
+.preview-swiper.motion-eclipse .swiper-slide-prev { transform: perspective(1200px) rotateZ(-2.4deg) rotateY(12deg) translate3d(8px, 8px, -48px) scale(.94); }
+.preview-swiper.motion-eclipse .swiper-slide-next { transform: perspective(1200px) rotateZ(2.4deg) rotateY(-12deg) translate3d(-8px, 8px, -48px) scale(.94); }
+.preview-swiper.motion-eclipse .swiper-slide-active,
+.preview-swiper.motion-eclipse .zz-slide-selected { transform: perspective(1200px) rotateZ(0) translate3d(0, 0, 60px) scale(1); }
+
+.preview-swiper.motion-strike .swiper-slide-prev { transform: perspective(950px) skewX(-3deg) rotateY(10deg) translate3d(12px, 5px, -42px) scale(.95); }
+.preview-swiper.motion-strike .swiper-slide-next { transform: perspective(950px) skewX(3deg) rotateY(-10deg) translate3d(-12px, 5px, -42px) scale(.95); }
+.preview-swiper.motion-strike .swiper-slide-active,
+.preview-swiper.motion-strike .zz-slide-selected { transform: perspective(950px) skewX(0) translate3d(0, -2px, 54px) scale(1); }
+
+.preview-swiper.motion-crown .swiper-slide-prev { transform: perspective(1000px) rotateX(7deg) rotateZ(-1.4deg) translate3d(5px, 10px, -46px) scale(.94); }
+.preview-swiper.motion-crown .swiper-slide-next { transform: perspective(1000px) rotateX(7deg) rotateZ(1.4deg) translate3d(-5px, 10px, -46px) scale(.94); }
+.preview-swiper.motion-crown .swiper-slide-active,
+.preview-swiper.motion-crown .zz-slide-selected { transform: perspective(1000px) rotateX(0) translate3d(0, -4px, 62px) scale(1); }
+
+.preview-swiper.motion-hunt .swiper-slide-prev { transform: perspective(1000px) rotateY(-8deg) translate3d(-8px, 10px, -38px) scale(.93); }
+.preview-swiper.motion-hunt .swiper-slide-next { transform: perspective(1000px) rotateY(8deg) translate3d(8px, 2px, -40px) scale(.96); }
+.preview-swiper.motion-hunt .swiper-slide-active,
+.preview-swiper.motion-hunt .zz-slide-selected { transform: perspective(1000px) translate3d(0, -3px, 56px) scale(1.01); }
+
+.preview-swiper.motion-map .swiper-slide-prev { transform: perspective(1050px) rotateZ(-1.6deg) rotateX(5deg) translate3d(5px, 9px, -42px) scale(.94); }
+.preview-swiper.motion-map .swiper-slide-next { transform: perspective(1050px) rotateZ(1.6deg) rotateX(-3deg) translate3d(-5px, 9px, -42px) scale(.94); }
+.preview-swiper.motion-map .swiper-slide-active,
+.preview-swiper.motion-map .zz-slide-selected { transform: perspective(1050px) rotateZ(0) translate3d(0, -2px, 54px) scale(1); }
+.preview-swiper .swiper-button-next,
+.preview-swiper .swiper-button-prev {
+  z-index: 6;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: var(--text);
+  background: rgba(6,7,13,.82);
+  border: 1px solid color-mix(in srgb, var(--gold) 34%, transparent);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 34px rgba(0,0,0,.45), 0 0 22px rgba(216,183,96,.16);
+}
+.preview-swiper .swiper-button-next::after,
+.preview-swiper .swiper-button-prev::after { font-size: .95rem; font-weight: 900; }
+.preview-swiper .swiper-pagination { bottom: .5rem !important; }
+.preview-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(255,255,255,.38);
+  opacity: 1;
+  transition: width .25s ease, background .25s ease, box-shadow .25s ease;
+}
+.preview-swiper .swiper-pagination-bullet-active {
+  width: 30px;
+  border-radius: 999px;
+  background: var(--gold);
+  box-shadow: 0 0 20px rgba(216,183,96,.45);
+}
+
+/* Different section motion flavors without sloppy overlap/ghost slides */
+.preview-swiper.motion-orbit .swiper-slide-active .card { animation: sliderOrbit .72s ease both; }
+.preview-swiper.motion-ascend .swiper-slide-active .card { animation: sliderAscend .78s ease both; }
+.preview-swiper.motion-eclipse .swiper-slide-active .card { animation: sliderEclipse .78s ease both; }
+.preview-swiper.motion-strike .swiper-slide-active .card { animation: sliderStrike .62s ease both; }
+.preview-swiper.motion-crown .swiper-slide-active .card { animation: sliderCrown .72s ease both; }
+.preview-swiper.motion-hunt .swiper-slide-active .card { animation: sliderHunt .74s ease both; }
+.preview-swiper.motion-map .swiper-slide-active .card { animation: sliderMap .82s ease both; }
+@keyframes sliderOrbit { from { transform: translateY(12px) rotateY(-8deg) scale(.97); } to { transform: translateY(-8px) rotateY(0) scale(1); } }
+@keyframes sliderAscend { from { transform: translateY(20px) scale(.96); filter: brightness(.72); } to { transform: translateY(-8px) scale(1); filter: brightness(1); } }
+@keyframes sliderEclipse { from { transform: translateY(-8px) rotateZ(-1.8deg) scale(.96); } to { transform: translateY(-8px) rotateZ(0) scale(1); } }
+@keyframes sliderStrike { from { transform: translate3d(20px, -4px, 0) skewX(-1deg) scale(.97); } to { transform: translateY(-8px) skewX(0) scale(1); } }
+@keyframes sliderCrown { from { transform: translateY(10px) rotateX(4deg) scale(.97); } to { transform: translateY(-8px) rotateX(0) scale(1); } }
+@keyframes sliderHunt { from { transform: translateX(-14px) scale(.97); } to { transform: translateY(-8px) translateX(0) scale(1); } }
+@keyframes sliderMap { from { transform: translateY(10px) rotateZ(.8deg) scale(.97); } to { transform: translateY(-8px) rotateZ(0) scale(1); } }
+
+@media (max-width: 760px) {
+  .preview-swiper { padding-inline: 0 !important; }
+  .preview-swiper::before,
+  .preview-swiper::after { width: 18px; }
+  .preview-swiper .swiper-button-next,
+  .preview-swiper .swiper-button-prev { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .preview-swiper.zz-swiper-ready .swiper-slide,
+  .preview-swiper.zz-swiper-ready .swiper-slide-active .card { animation: none !important; transition-duration: .001ms !important; }
+}

@@ -1,0 +1,540 @@
+/* ============================================================
+   Zen Zero Page/Theme Overrides — isolated page styling
+   Edit this file when changing pages, nav dropdowns, visual ratios,
+   continent themes, card clip-paths, or image lightbox.
+   ============================================================ */
+
+/* Section dropdown in top nav */
+.section-dropdown { position: relative; }
+.section-dropdown-btn,
+.mobile-section-toggle {
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255,255,255,.045);
+  color: var(--muted);
+  padding: .65rem .85rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+}
+.section-dropdown-btn:hover,
+.section-dropdown.is-open .section-dropdown-btn,
+.mobile-section-toggle:hover,
+.mobile-section-drop.is-open .mobile-section-toggle {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--gold) 48%, transparent);
+  background: rgba(216,183,96,.1);
+}
+.section-dropdown-menu {
+  position: absolute;
+  top: calc(100% + .7rem);
+  right: 0;
+  width: 240px;
+  max-height: min(70vh, 520px);
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  background: rgba(7,8,15,.96);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px) scale(.98);
+  transition: opacity .22s ease, transform .22s ease;
+}
+.section-dropdown.is-open .section-dropdown-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+.section-dropdown-menu a,
+.mobile-section-menu a {
+  display: block;
+  padding: .72rem .78rem;
+  border-radius: 12px;
+  color: var(--muted);
+  font-weight: 850;
+}
+.section-dropdown-menu a:hover,
+.mobile-section-menu a:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
+}
+.mobile-section-drop { display: grid; gap: .5rem; }
+.mobile-section-toggle {
+  width: 100%;
+  justify-content: space-between;
+  border-radius: 16px;
+  min-height: 54px;
+  padding: 1rem 1.1rem;
+}
+.mobile-section-menu {
+  display: none;
+  padding: .3rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255,255,255,.035);
+}
+.mobile-section-drop.is-open .mobile-section-menu { display: grid; }
+
+/* Visuals: show previews in consistent 9:16, click image for full natural ratio */
+.visual-stage,
+.visual-tabs-modal .visual-stage,
+.detail-hero-art .visual-stage,
+[data-page="continent-detail"] .detail-hero-art .visual-stage,
+[data-page="countries"] .visual-stage,
+[data-page="continents"] .visual-stage {
+  aspect-ratio: 9 / 16 !important;
+  min-height: min(68vh, 560px);
+  max-height: 680px;
+}
+.visual-stage img,
+.gallery-card img { cursor: zoom-in; }
+.visual-path,
+.path-list,
+.gallery-card code { display: none !important; }
+.gallery-card figcaption { bottom: .72rem; }
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  display: grid;
+  place-items: center;
+  padding: clamp(.8rem, 3vw, 2.2rem);
+  background: rgba(0,0,0,.88);
+  backdrop-filter: blur(16px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .22s ease, visibility .22s ease;
+}
+.image-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.image-lightbox img {
+  max-width: min(96vw, 1500px);
+  max-height: 94vh;
+  object-fit: contain;
+  border-radius: 18px;
+  box-shadow: 0 30px 120px rgba(0,0,0,.86), 0 0 80px rgba(216,183,96,.15);
+  border: 1px solid rgba(255,255,255,.14);
+}
+.image-lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(8,9,16,.78);
+  color: var(--text);
+  font-size: 1.2rem;
+}
+body.image-open { overflow: hidden; }
+body.loading-open,
+body.nav-open { overflow: hidden; }
+
+/* Mobile navigation must scroll when the section dropdown grows tall */
+.mobile-panel {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.mobile-links {
+  min-height: 100%;
+  padding-bottom: max(2rem, env(safe-area-inset-bottom));
+}
+.mobile-section-menu {
+  max-height: min(52svh, 440px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.mobile-section-menu a { min-height: 48px; }
+
+/* Home loader: fullscreen, scroll-lock friendly, and more ceremonial */
+body[data-page="home"] .loading-screen {
+  place-items: stretch;
+  padding: clamp(1rem, 3vw, 2.4rem);
+  background:
+    radial-gradient(circle at 50% 42%, rgba(216,183,96,.20), transparent 28rem),
+    radial-gradient(circle at 18% 20%, rgba(143,214,255,.16), transparent 22rem),
+    radial-gradient(circle at 82% 74%, rgba(131,247,197,.12), transparent 24rem),
+    linear-gradient(135deg, #02030a 0%, #090b16 48%, #03040a 100%);
+}
+body[data-page="home"] .loading-container {
+  width: min(1180px, 100%);
+  min-height: min(760px, calc(100svh - clamp(2rem, 6vw, 4.8rem)));
+  align-self: center;
+  justify-self: center;
+  align-content: center;
+  gap: clamp(1rem, 2vh, 1.6rem);
+  border-radius: clamp(24px, 4vw, 48px);
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.095), rgba(255,255,255,.026)),
+    radial-gradient(circle at 50% 16%, rgba(216,183,96,.14), transparent 44%);
+}
+body[data-page="home"] .loading-screen::before {
+  opacity: .28;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.44) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(216,183,96,.42) 0 1px, transparent 1.6px),
+    linear-gradient(120deg, transparent 0 42%, rgba(143,214,255,.12) 48%, transparent 54% 100%);
+  background-size: 70px 70px, 128px 128px, 220px 100%;
+  animation: loaderStarDrift 15s linear infinite, loaderAuroraSweep 7s ease-in-out infinite alternate;
+}
+body[data-page="home"] .loading-screen::after {
+  opacity: .88;
+  background:
+    conic-gradient(from 0deg at 50% 50%, transparent 0 13%, rgba(216,183,96,.13), transparent 30% 48%, rgba(143,214,255,.11), transparent 62% 100%),
+    repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,.035) 0 1deg, transparent 2deg 12deg);
+  filter: blur(14px);
+}
+body[data-page="home"] .om-loader {
+  width: clamp(120px, 17vw, 190px);
+  height: clamp(120px, 17vw, 190px);
+}
+body[data-page="home"] .loading-text {
+  color: var(--gold-2);
+  font-size: clamp(.78rem, 1.2vw, 1.02rem);
+}
+body[data-page="home"] .loading-quote {
+  max-width: 760px;
+  min-height: 120px;
+}
+body[data-page="home"] .loading-quote p { max-width: 58ch; }
+@keyframes loaderAuroraSweep {
+  from { background-position: 0 0, 0 0, -220px 0; }
+  to { background-position: 80px 110px, -120px 70px, 220px 0; }
+}
+
+/* Card clip paths by system */
+.card {
+  border-radius: var(--radius-xl);
+  clip-path: none;
+  overflow: visible;
+  border-color: transparent;
+  background: transparent;
+}
+.card.clip-continents { --card-clip: polygon(7% 0, 93% 0, 100% 10%, 96% 100%, 4% 100%, 0 10%); }
+.card.clip-countries { --card-clip: polygon(0 0, 92% 0, 100% 12%, 100% 100%, 8% 100%, 0 88%); }
+.card.clip-gods { --card-clip: polygon(50% 0, 100% 8%, 100% 100%, 0 100%, 0 8%); }
+.card.clip-demons { --card-clip: polygon(0 8%, 9% 0, 88% 0, 100% 14%, 94% 100%, 12% 100%, 0 86%); }
+.card.clip-heroes { --card-clip: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%); }
+.card.clip-rulers { --card-clip: polygon(0 12%, 10% 12%, 10% 0, 24% 0, 24% 12%, 38% 12%, 38% 0, 62% 0, 62% 12%, 76% 12%, 76% 0, 90% 0, 90% 12%, 100% 12%, 100% 100%, 0 100%); }
+.card.clip-beasts { --card-clip: polygon(0 0, 100% 0, 96% 28%, 100% 52%, 95% 100%, 0 100%, 6% 70%, 0 48%, 5% 22%); }
+.card.clip-landmarks { --card-clip: polygon(0 0, 86% 0, 100% 14%, 100% 100%, 14% 100%, 0 86%); }
+.card.clip-leaders { --card-clip: polygon(50% 0, 100% 13%, 100% 82%, 50% 100%, 0 82%, 0 13%); }
+.card > * { clip-path: none; }
+
+/* Animated continent themes */
+.card::before,
+.detail-hero::before,
+.visual-stage::after {
+  pointer-events: none;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 0;
+  clip-path: var(--card-clip);
+  opacity: .62;
+  pointer-events: none;
+}
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .24;
+  mix-blend-mode: screen;
+  clip-path: var(--card-clip);
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--accent) 14%, transparent), rgba(255,255,255,.038)),
+    radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 48%);
+  box-shadow: 0 12px 36px rgba(0,0,0,.32);
+}
+.card-body, .card-media { z-index: 2; }
+.card-media {
+  margin: 1px 1px 0;
+  border-radius: 18px 18px 10px 10px;
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+}
+.card-body {
+  overflow: visible;
+  padding: .72rem;
+}
+.card-info {
+  position: relative;
+  z-index: 4;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: .95rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.11);
+  background:
+    linear-gradient(180deg, rgba(8,10,18,.72), rgba(6,7,13,.92)),
+    radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 42%);
+  box-shadow: inset 0 0 28px rgba(255,255,255,.026), 0 12px 34px rgba(0,0,0,.28);
+  backdrop-filter: blur(8px);
+}
+.card.theme-peklos::after {
+  background: repeating-conic-gradient(from 0deg, transparent 0 8deg, rgba(190,225,255,.22) 10deg 12deg, transparent 16deg 28deg);
+  animation: themeWind 9s linear infinite;
+}
+.card.theme-peklos::before { box-shadow: inset 0 0 28px rgba(178,218,255,.18), 0 0 22px rgba(178,218,255,.12); }
+.card.theme-fyamji::after {
+  background: radial-gradient(circle at 20% 80%, rgba(255,80,20,.45), transparent 28%), radial-gradient(circle at 80% 30%, rgba(255,180,58,.25), transparent 28%);
+  animation: themeFire 2.7s ease-in-out infinite alternate;
+}
+.card.theme-fyamji::before { box-shadow: inset 0 0 32px rgba(255,74,25,.24), 0 0 26px rgba(255,74,25,.16); }
+.card.theme-myampaks::after {
+  background: radial-gradient(circle, rgba(151,255,169,.18) 0 2px, transparent 3px), linear-gradient(120deg, transparent, rgba(92,255,177,.18), transparent);
+  background-size: 34px 34px, 100% 100%;
+  animation: themeLeaf 8s linear infinite;
+}
+.card.theme-myampaks::before { box-shadow: inset 0 0 32px rgba(131,247,197,.18), 0 0 26px rgba(131,247,197,.12); }
+.card.theme-lah-mika::after,
+.card.theme-lahmika::after {
+  background: linear-gradient(135deg, rgba(230,245,255,.12), transparent 42%, rgba(150,0,28,.28)), repeating-linear-gradient(90deg, transparent 0 22px, rgba(255,255,255,.12) 24px 25px, transparent 27px 52px);
+  animation: themeFrost 7s ease-in-out infinite alternate;
+}
+.card.theme-lah-mika::before,
+.card.theme-lahmika::before { box-shadow: inset 0 0 34px rgba(238,248,255,.2), 0 0 25px rgba(150,0,28,.14); }
+.card.theme-jaduuh::after {
+  background: radial-gradient(circle at 50% 50%, rgba(190,116,255,.35), transparent 28%), repeating-conic-gradient(from 0deg, transparent 0 20deg, rgba(190,116,255,.15) 21deg 22deg, transparent 24deg 48deg);
+  animation: themeArcane 6s linear infinite;
+}
+.card.theme-jaduuh::before { box-shadow: inset 0 0 34px rgba(190,116,255,.24), 0 0 28px rgba(190,116,255,.14); }
+.card.theme-seika::after {
+  background: linear-gradient(90deg, rgba(255,255,255,.24), transparent 45%, rgba(102,73,166,.24)), radial-gradient(circle at 70% 30%, rgba(214,197,255,.22), transparent 30%);
+  animation: themeMirror 5.6s ease-in-out infinite alternate;
+}
+.card.theme-seika::before { box-shadow: inset 0 0 36px rgba(220,205,255,.21), 0 0 28px rgba(165,137,255,.13); }
+.card.theme-zenzero::after,
+.card.theme-world::after {
+  background: conic-gradient(from 0deg, transparent, rgba(216,183,96,.18), transparent, rgba(131,247,197,.13), transparent);
+  animation: themeArcane 10s linear infinite;
+}
+@keyframes themeWind { to { transform: rotate(360deg) scale(1.06); } }
+@keyframes themeFire { from { transform: translateY(4%) scale(1); filter: hue-rotate(-8deg); } to { transform: translateY(-4%) scale(1.08); filter: hue-rotate(8deg); } }
+@keyframes themeLeaf { to { background-position: 90px 120px, 0 0; transform: rotate(3deg); } }
+@keyframes themeFrost { from { transform: translateX(-4%) skewX(-2deg); } to { transform: translateX(4%) skewX(2deg); } }
+@keyframes themeArcane { to { transform: rotate(360deg); } }
+@keyframes themeMirror { from { transform: translateX(-6%) scale(1.03); } to { transform: translateX(6%) scale(1.03); } }
+
+@media (max-width: 1180px) {
+  .section-dropdown { display: none; }
+}
+@media (max-width: 760px) {
+  .visual-stage,
+  .visual-tabs-modal .visual-stage,
+  .detail-hero-art .visual-stage { min-height: 420px; }
+}
+@media (max-width: 440px) {
+  .visual-stage,
+  .visual-tabs-modal .visual-stage,
+  .detail-hero-art .visual-stage { min-height: 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card::after { animation: none !important; }
+}
+
+/* Theme aura also wraps modal/detail visual posters */
+.visual-stage.theme-peklos { box-shadow: inset 0 0 70px rgba(178,218,255,.10), 0 0 42px rgba(178,218,255,.12); }
+.visual-stage.theme-fyamji { box-shadow: inset 0 0 80px rgba(255,74,25,.13), 0 0 46px rgba(255,74,25,.16); }
+.visual-stage.theme-myampaks { box-shadow: inset 0 0 80px rgba(131,247,197,.10), 0 0 44px rgba(131,247,197,.13); }
+.visual-stage.theme-lah-mika,
+.visual-stage.theme-lahmika { box-shadow: inset 0 0 80px rgba(238,248,255,.12), 0 0 44px rgba(150,0,28,.14); }
+.visual-stage.theme-jaduuh { box-shadow: inset 0 0 80px rgba(190,116,255,.13), 0 0 46px rgba(190,116,255,.15); }
+.visual-stage.theme-seika { box-shadow: inset 0 0 80px rgba(220,205,255,.13), 0 0 46px rgba(165,137,255,.14); }
+.visual-stage.theme-peklos::after { animation: themeWind 11s linear infinite; }
+.visual-stage.theme-fyamji::after { animation: themeFire 3s ease-in-out infinite alternate; }
+.visual-stage.theme-myampaks::after { animation: themeLeaf 9s linear infinite; }
+.visual-stage.theme-lah-mika::after,
+.visual-stage.theme-lahmika::after { animation: themeFrost 8s ease-in-out infinite alternate; }
+.visual-stage.theme-jaduuh::after { animation: themeArcane 7s linear infinite; }
+.visual-stage.theme-seika::after { animation: themeMirror 6.2s ease-in-out infinite alternate; }
+
+/* Stat bars: keep the light inside the filled progress, not behind the track */
+.stat-track {
+  height: 12px;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.025)) !important;
+  border: 1px solid rgba(255,255,255,.1);
+  box-shadow: inset 0 0 14px rgba(0,0,0,.55);
+}
+.stat-fill {
+  display: block;
+  height: 100%;
+  min-width: 8px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--accent, var(--page-accent, #d8b760)) 82%, white 4%), var(--gold-2) 72%, #fff3bd) !important;
+  box-shadow:
+    inset 0 0 9px rgba(255,255,255,.34),
+    0 0 18px color-mix(in srgb, var(--accent, var(--page-accent, #d8b760)) 70%, transparent);
+}
+.stat-fill::after {
+  inset: 0;
+  background: linear-gradient(100deg, transparent 0 20%, rgba(255,255,255,.82) 45%, transparent 70% 100%);
+  opacity: .68;
+  mix-blend-mode: screen;
+}
+
+/* Stronger continent-specific poster/card atmosphere */
+.card[class*="theme-"]::after { opacity: .32; z-index: 0; }
+.visual-stage[class*="theme-"]::after { opacity: .5; z-index: 2; }
+.card.theme-peklos::after,
+.visual-stage.theme-peklos::after {
+  background:
+    linear-gradient(115deg, transparent 0 42%, rgba(162,225,255,.58) 43% 44%, transparent 45% 100%),
+    repeating-linear-gradient(18deg, transparent 0 18px, rgba(185,228,255,.18) 20px 22px, transparent 24px 48px),
+    radial-gradient(circle at 22% 18%, rgba(255,255,255,.42), transparent 18%);
+  background-size: 180px 100%, 180px 140px, 100% 100%;
+  animation: themePeklosStorm 5.4s linear infinite;
+}
+.card.theme-fyamji::after,
+.visual-stage.theme-fyamji::after {
+  background:
+    radial-gradient(circle at 28% 84%, rgba(255,62,18,.65), transparent 30%),
+    radial-gradient(circle at 78% 28%, rgba(255,191,62,.42), transparent 28%),
+    repeating-linear-gradient(0deg, rgba(255,94,26,.16) 0 3px, transparent 4px 18px);
+  animation: themeFyamjiForge 2.6s ease-in-out infinite alternate;
+}
+.card.theme-myampaks::after,
+.visual-stage.theme-myampaks::after {
+  background:
+    radial-gradient(circle, rgba(143,255,168,.28) 0 2px, transparent 3px),
+    linear-gradient(125deg, transparent 0 28%, rgba(99,255,173,.24) 38%, transparent 50%),
+    radial-gradient(circle at 50% 72%, rgba(61,129,70,.28), transparent 35%);
+  background-size: 30px 30px, 100% 100%, 100% 100%;
+  animation: themeMyampaksLife 8s linear infinite;
+}
+.card.theme-lah-mika::after,
+.visual-stage.theme-lah-mika::after,
+.card.theme-lahmika::after,
+.visual-stage.theme-lahmika::after {
+  background:
+    linear-gradient(135deg, rgba(235,250,255,.28), transparent 34%, rgba(160,8,42,.34) 72%, transparent),
+    repeating-linear-gradient(92deg, transparent 0 22px, rgba(255,255,255,.18) 24px 25px, transparent 27px 54px),
+    radial-gradient(circle at 78% 18%, rgba(255,255,255,.28), transparent 24%);
+  animation: themeLahMikaFrost 6.8s ease-in-out infinite alternate;
+}
+.card.theme-jaduuh::after,
+.visual-stage.theme-jaduuh::after {
+  background:
+    repeating-conic-gradient(from 0deg, transparent 0 18deg, rgba(198,135,255,.22) 19deg 20deg, transparent 22deg 42deg),
+    linear-gradient(90deg, transparent, rgba(122,210,255,.22), transparent),
+    radial-gradient(circle at 50% 50%, rgba(181,103,255,.36), transparent 32%);
+  animation: themeJaduuhRunes 7.5s linear infinite;
+}
+.card.theme-seika::after,
+.visual-stage.theme-seika::after {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.30), transparent 38%, rgba(37,28,69,.42) 62%, rgba(186,163,255,.22)),
+    linear-gradient(115deg, transparent 0 40%, rgba(255,255,255,.36) 48%, transparent 56%),
+    radial-gradient(circle at 68% 28%, rgba(220,205,255,.25), transparent 30%);
+  animation: themeSeikaMirror 5.8s ease-in-out infinite alternate;
+}
+.card.theme-world::after,
+.card.theme-zenzero::after,
+.visual-stage.theme-world::after,
+.visual-stage.theme-zenzero::after {
+  background: conic-gradient(from 0deg, rgba(143,214,255,.16), rgba(216,183,96,.22), rgba(131,247,197,.16), rgba(185,167,255,.18), rgba(143,214,255,.16));
+  animation: themeWorldLotus 12s linear infinite;
+}
+@keyframes themePeklosStorm {
+  from { background-position: -80px 0, 0 0, 0 0; transform: translateX(-3%) skewX(-2deg); }
+  to { background-position: 120px 0, 180px 90px, 0 0; transform: translateX(3%) skewX(2deg); }
+}
+@keyframes themeFyamjiForge {
+  from { transform: translateY(5%) scale(1); filter: hue-rotate(-8deg) brightness(.95); }
+  to { transform: translateY(-5%) scale(1.08); filter: hue-rotate(8deg) brightness(1.2); }
+}
+@keyframes themeMyampaksLife { to { background-position: 120px 90px, 0 0, 0 0; transform: rotate(2deg) scale(1.04); } }
+@keyframes themeLahMikaFrost { from { transform: translateX(-4%) skewX(-2deg); } to { transform: translateX(4%) skewX(2deg); } }
+@keyframes themeJaduuhRunes { to { transform: rotate(360deg) scale(1.04); } }
+@keyframes themeSeikaMirror { from { transform: translateX(-6%) scale(1.03); filter: contrast(1); } to { transform: translateX(6%) scale(1.03); filter: contrast(1.2); } }
+@keyframes themeWorldLotus { to { transform: rotate(360deg); } }
+
+/* Extra epic pass for Peklos storm and Seika mirror-shadow themes */
+.card.theme-peklos::after,
+.visual-stage.theme-peklos::after {
+  background:
+    linear-gradient(112deg, transparent 0 36%, rgba(231,248,255,.95) 38%, rgba(120,215,255,.35) 39%, transparent 42% 100%),
+    linear-gradient(68deg, transparent 0 54%, rgba(255,255,255,.55) 56%, transparent 58% 100%),
+    radial-gradient(ellipse at 18% 26%, rgba(206,236,255,.36), transparent 30%),
+    repeating-linear-gradient(16deg, transparent 0 22px, rgba(176,224,255,.18) 24px 26px, transparent 29px 58px),
+    linear-gradient(90deg, rgba(8,18,28,.52), rgba(128,210,255,.18), rgba(8,18,28,.58));
+  background-size: 260px 100%, 420px 100%, 100% 100%, 210px 150px, 100% 100%;
+  filter: saturate(1.45) brightness(1.12);
+  animation: themePeklosLightning 4.2s steps(1, end) infinite, themePeklosSmoke 9s linear infinite;
+}
+.card.theme-peklos::before,
+.visual-stage.theme-peklos {
+  box-shadow:
+    inset 0 0 38px rgba(178,218,255,.24),
+    0 0 38px rgba(119,205,255,.22),
+    0 0 78px rgba(119,205,255,.10);
+}
+.card.theme-seika::after,
+.visual-stage.theme-seika::after {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.34), transparent 34%, rgba(21,17,38,.62) 64%, rgba(196,176,255,.25)),
+    linear-gradient(123deg, transparent 0 31%, rgba(255,255,255,.78) 34%, transparent 38% 100%),
+    linear-gradient(58deg, transparent 0 54%, rgba(166,133,255,.48) 56%, transparent 61% 100%),
+    repeating-conic-gradient(from 45deg, rgba(255,255,255,.11) 0 2deg, transparent 3deg 16deg),
+    radial-gradient(circle at 72% 24%, rgba(227,213,255,.42), transparent 28%);
+  background-size: 100% 100%, 360px 100%, 460px 100%, 100% 100%, 100% 100%;
+  filter: saturate(1.22) contrast(1.22);
+  animation: themeSeikaPrism 6s ease-in-out infinite alternate, themeSeikaShardSweep 4.8s linear infinite;
+}
+.card.theme-seika::before,
+.visual-stage.theme-seika {
+  box-shadow:
+    inset 0 0 44px rgba(220,205,255,.28),
+    0 0 42px rgba(165,137,255,.22),
+    0 0 88px rgba(0,0,0,.22);
+}
+@keyframes themePeklosLightning {
+  0%, 6%, 11%, 100% { opacity: .44; }
+  7%, 9% { opacity: .95; filter: saturate(1.7) brightness(1.55); }
+  38%, 40% { opacity: .85; filter: saturate(1.5) brightness(1.35); }
+  72%, 73% { opacity: 1; filter: saturate(1.8) brightness(1.75); }
+}
+@keyframes themePeklosSmoke {
+  from { background-position: -260px 0, 180px 0, 0 0, 0 0, 0 0; transform: translateX(-4%) skewX(-2deg) scale(1.02); }
+  to { background-position: 260px 0, -240px 0, 0 0, 260px 140px, 0 0; transform: translateX(4%) skewX(2deg) scale(1.06); }
+}
+@keyframes themeSeikaPrism {
+  from { opacity: .42; transform: translateX(-5%) scale(1.02); }
+  to { opacity: .86; transform: translateX(5%) scale(1.06); }
+}
+@keyframes themeSeikaShardSweep {
+  from { background-position: 0 0, -360px 0, 220px 0, 0 0, 0 0; }
+  to { background-position: 0 0, 360px 0, -460px 0, 0 0, 0 0; }
+}
+
+/* Premium hidden nav entry, shared by public pages */
+.hidden-premium-nav {
+  color: #f2b84b !important;
+  border-color: rgba(242, 184, 75, .35) !important;
+  background: linear-gradient(135deg, rgba(242,184,75,.12), rgba(168,117,255,.075)) !important;
+  box-shadow: inset 0 0 18px rgba(242,184,75,.06), 0 0 24px rgba(242,184,75,.06);
+}
+.hidden-premium-nav::before { content: '✧ '; }

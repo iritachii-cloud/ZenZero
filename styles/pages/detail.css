@@ -1,0 +1,5 @@
+/* Full detail pages only: continent.html and entity.html. */
+body[data-page="continent-detail"] .detail-section,
+body[data-page="entity-detail"] .detail-section { scroll-margin-top: calc(var(--nav-h) + 24px); }
+body[data-page="continent-detail"] .related-section,
+body[data-page="entity-detail"] .related-section { scroll-margin-top: calc(var(--nav-h) + 24px); }

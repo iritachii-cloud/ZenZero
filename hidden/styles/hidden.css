@@ -1,0 +1,722 @@
+/* ============================================================
+   HIDDEN.CSS — Premium hidden continents only
+   Edit this file for Swnargah / Gekos / Hinde / Sawisteria / Chicofuka / Neplos styling.
+   ============================================================ */
+:root {
+  --hidden-gold: #f2b84b;
+  --hidden-red: #ff4b4b;
+  --hidden-violet: #a875ff;
+  --hidden-blue: #7edcff;
+  --hidden-green: #9dffb3;
+  --hidden-ink: #05050a;
+  --hidden-panel: rgba(14, 13, 24, .78);
+  --hidden-line: rgba(255,255,255,.15);
+}
+body[data-hidden-page] .site-bg::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 12%, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 24%, transparent), transparent 32%),
+    radial-gradient(circle at 82% 32%, rgba(168,117,255,.16), transparent 36%),
+    repeating-conic-gradient(from 0deg at 50% 50%, rgba(242,184,75,.045) 0 8deg, transparent 9deg 26deg);
+  mix-blend-mode: screen;
+  animation: hiddenSky 26s linear infinite;
+}
+.hidden-premium-nav {
+  color: var(--hidden-gold) !important;
+  border-color: color-mix(in srgb, var(--hidden-gold) 45%, transparent) !important;
+  background: linear-gradient(135deg, rgba(242,184,75,.12), rgba(168,117,255,.07)) !important;
+  box-shadow: inset 0 0 18px rgba(242,184,75,.08);
+}
+.hidden-premium-nav::before { content: '✧ '; }
+.hidden-shell,
+.hidden-archive,
+.hidden-detail-shell {
+  width: min(1440px, calc(100% - 32px));
+  margin-inline: auto;
+}
+.hidden-hero {
+  min-height: min(860px, 92vh);
+  display: grid;
+  place-items: center;
+  padding: clamp(7rem, 13vh, 11rem) 0 clamp(4rem, 7vh, 7rem);
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+}
+.hidden-hero::before,
+.hidden-hero::after {
+  content: '';
+  position: absolute;
+  inset: -18%;
+  z-index: -1;
+  pointer-events: none;
+}
+.hidden-hero::before {
+  background:
+    radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 28%, transparent), transparent 30%),
+    linear-gradient(115deg, rgba(0,0,0,.88), rgba(15,10,20,.38), rgba(0,0,0,.9));
+}
+.hidden-hero::after {
+  background: repeating-conic-gradient(from 15deg, transparent 0 18deg, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 10%, transparent) 20deg 22deg, transparent 24deg 48deg);
+  animation: hiddenMandala 36s linear infinite;
+  opacity: .55;
+}
+.hidden-hero-grid {
+  width: min(1440px, calc(100% - 32px));
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.hidden-eyebrow {
+  color: var(--page-accent, var(--hidden-gold));
+  font-family: var(--font-serif);
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  font-size: .78rem;
+  font-weight: 900;
+  margin-bottom: .9rem;
+}
+.hidden-title {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 9vw, 8.5rem);
+  line-height: .85;
+  color: var(--text);
+  text-shadow: 0 0 38px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 45%, transparent);
+}
+.hidden-subtitle {
+  font-size: clamp(1.1rem, 2.2vw, 2.2rem);
+  color: var(--muted);
+  margin: 1.4rem 0;
+  max-width: 780px;
+}
+.hidden-copy {
+  color: var(--muted);
+  max-width: 840px;
+  font-size: 1.04rem;
+}
+.hidden-actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.6rem; }
+.hidden-orb-card {
+  min-height: 520px;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 42%, transparent);
+  border-radius: 34px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.025)),
+    radial-gradient(circle at 50% 25%, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 20%, transparent), transparent 45%);
+  box-shadow: 0 28px 120px rgba(0,0,0,.58), inset 0 0 60px rgba(255,255,255,.035);
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+.hidden-orb-card::before {
+  content: '';
+  width: min(80%, 360px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 55%, transparent);
+  background: conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 30%, transparent), transparent, rgba(255,255,255,.1), transparent);
+  animation: hiddenMandala 16s linear infinite reverse;
+  box-shadow: 0 0 80px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 26%, transparent), inset 0 0 45px rgba(255,255,255,.05);
+}
+.hidden-orb-card strong {
+  position: absolute;
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 10vw, 8rem);
+  color: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 75%, white);
+  text-shadow: 0 0 50px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 50%, transparent);
+}
+.premium-gate {
+  width: min(860px, calc(100% - 32px));
+  margin: -4rem auto 3rem;
+  position: relative;
+  z-index: 5;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 44%, transparent);
+  border-radius: 28px;
+  background: rgba(8,8,15,.88);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 28px 100px rgba(0,0,0,.72), 0 0 60px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 14%, transparent);
+  padding: clamp(1.2rem, 4vw, 2.4rem);
+  overflow: hidden;
+}
+.premium-gate::before {
+  content: '';
+  position: absolute;
+  inset: -30%;
+  background: conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 15%, transparent), transparent 22%);
+  animation: hiddenMandala 18s linear infinite;
+  z-index: -1;
+}
+.gate-form { display: grid; gap: 1rem; }
+.gate-input-row { display: flex; gap: .75rem; flex-wrap: wrap; }
+.gate-input-row .input { flex: 1 1 260px; min-height: 54px; }
+.gate-message { color: var(--muted); min-height: 1.5rem; }
+.gate-message.error { color: #ff9e9e; }
+.gate-message.success { color: #a9ffd0; }
+.hidden-realm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin: 2rem auto 4rem;
+}
+.hidden-realm-card,
+.hidden-card {
+  --accent: var(--page-accent, var(--hidden-gold));
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  background: linear-gradient(180deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+  box-shadow: 0 18px 80px rgba(0,0,0,.5), inset 0 0 36px rgba(255,255,255,.025);
+  isolation: isolate;
+}
+.hidden-realm-card {
+  min-height: 370px;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border-radius: 28px;
+  clip-path: polygon(0 0, 95% 0, 100% 10%, 100% 100%, 8% 100%, 0 88%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.hidden-realm-card::before,
+.hidden-card::before {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  z-index: -1;
+  opacity: .45;
+  background: radial-gradient(circle at 20% 20%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 30%), repeating-conic-gradient(from 0deg, transparent 0 14deg, color-mix(in srgb, var(--accent) 12%, transparent) 15deg 16deg, transparent 18deg 42deg);
+  animation: hiddenMandala 22s linear infinite;
+}
+.hidden-realm-card h2,
+.hidden-card h3 { color: var(--text); font-family: var(--font-serif); }
+.hidden-realm-card p,
+.hidden-card p { color: var(--muted); }
+.hidden-status-pill {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  border-radius: 999px;
+  padding: .42rem .7rem;
+  font-size: .76rem;
+  color: var(--accent);
+  background: rgba(0,0,0,.42);
+  font-weight: 900;
+}
+.hidden-counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .9rem;
+  margin: 2rem 0;
+}
+.hidden-count {
+  border: 1px solid var(--hidden-line);
+  background: rgba(255,255,255,.045);
+  border-radius: 18px;
+  padding: 1rem;
+}
+.hidden-count strong { display: block; color: var(--text); font-size: 1.55rem; }
+.hidden-count span { color: var(--muted); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+.hidden-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) minmax(160px, .6fr) minmax(160px, .6fr);
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--hidden-line);
+  background: rgba(255,255,255,.04);
+  border-radius: 22px;
+  margin: 1rem 0;
+}
+.hidden-tabs { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2rem 0 1rem; }
+.hidden-tab {
+  border: 1px solid var(--hidden-line);
+  background: rgba(255,255,255,.045);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: .72rem 1rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+.hidden-tab.is-active,
+.hidden-tab:hover {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 55%, transparent);
+  background: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 12%, transparent);
+}
+.hidden-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+.hidden-card {
+  --accent: var(--page-accent, var(--hidden-gold));
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 90% 100%, 0 100%, 0 8%);
+  min-height: 440px;
+  cursor: pointer;
+  display: grid;
+  grid-template-rows: 220px 1fr;
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.hidden-card:hover { transform: translateY(-8px); box-shadow: 0 28px 110px rgba(0,0,0,.58), 0 0 42px color-mix(in srgb, var(--accent) 20%, transparent); }
+.hidden-card-media { position: relative; overflow: hidden; background: rgba(255,255,255,.04); }
+.hidden-card-media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(1.08) contrast(1.06); transition: transform .4s ease; }
+.hidden-card:hover .hidden-card-media img { transform: scale(1.06); }
+.hidden-card-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,.72)), radial-gradient(circle at 50% 20%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 42%);
+}
+.hidden-card-type {
+  position: absolute;
+  left: .8rem;
+  bottom: .8rem;
+  color: var(--accent);
+  z-index: 2;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  background: rgba(0,0,0,.48);
+  border-radius: 999px;
+  padding: .35rem .6rem;
+  font-size: .72rem;
+  font-weight: 900;
+}
+.hidden-card-body { padding: 1rem; display: flex; flex-direction: column; gap: .55rem; }
+.hidden-card h3 { font-size: 1.15rem; }
+.hidden-card .rating-row { margin-top: auto; }
+.hidden-card-actions { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .7rem; }
+.hidden-realm-swnargah { --page-accent: #f2b84b; }
+.hidden-realm-gekos { --page-accent: #d6a13b; }
+.hidden-realm-hinde { --page-accent: #ffb35c; }
+.hidden-realm-sawisteria { --page-accent: #ff9ed6; }
+.hidden-realm-chicofuka { --page-accent: #88e1ff; }
+.hidden-realm-neplos { --page-accent: #bdf7ff; }
+.hidden-card.hidden-realm-swnargah::before { background: radial-gradient(circle at 50% 15%, rgba(255,226,142,.32), transparent 30%), radial-gradient(circle at 50% 88%, rgba(255,35,35,.20), transparent 34%), repeating-conic-gradient(from 0deg, transparent 0 16deg, rgba(242,184,75,.15) 17deg 18deg, transparent 20deg 45deg); }
+.hidden-card.hidden-realm-gekos::before { background: radial-gradient(circle at 20% 20%, rgba(214,161,59,.32), transparent 30%), repeating-linear-gradient(90deg, transparent 0 24px, rgba(214,161,59,.10) 26px 27px, transparent 29px 54px); }
+.hidden-card.hidden-realm-hinde::before { background: radial-gradient(circle at 50% 50%, rgba(255,160,70,.32), transparent 34%), repeating-conic-gradient(from 45deg, transparent 0 20deg, rgba(255,196,92,.13) 21deg 23deg, transparent 24deg 50deg); }
+.hidden-card.hidden-realm-sawisteria::before { background: radial-gradient(circle at 60% 20%, rgba(255,158,214,.32), transparent 34%), repeating-radial-gradient(circle, rgba(255,190,232,.11) 0 2px, transparent 4px 18px); }
+.hidden-card.hidden-realm-chicofuka::before { background: radial-gradient(circle at 35% 30%, rgba(136,225,255,.30), transparent 34%), repeating-conic-gradient(from 90deg, transparent 0 18deg, rgba(120,220,255,.12) 20deg 22deg, transparent 24deg 50deg); }
+.hidden-card.hidden-realm-neplos::before { background: radial-gradient(circle at 50% 12%, rgba(189,247,255,.30), transparent 32%), linear-gradient(135deg, rgba(200,240,255,.10), transparent 45%, rgba(255,255,255,.12)); }
+.hidden-visual,
+.hidden-modal-visual,
+.hidden-detail-visual {
+  aspect-ratio: 9 / 16;
+  min-height: 460px;
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 42%, transparent);
+  background: rgba(0,0,0,.35);
+  overflow: hidden;
+  position: relative;
+}
+.hidden-visual img,
+.hidden-modal-visual img,
+.hidden-detail-visual img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+.hidden-visual::after,
+.hidden-modal-visual::after,
+.hidden-detail-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,.48)), repeating-linear-gradient(135deg, transparent 0 18px, rgba(255,255,255,.035) 20px 21px);
+}
+.hidden-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
+.hidden-gallery figure { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--hidden-line); aspect-ratio: 4/4; background: rgba(255,255,255,.04); }
+.hidden-gallery img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+.hidden-gallery figcaption { position: absolute; left: .6rem; bottom: .6rem; color: var(--text); font-size: .76rem; background: rgba(0,0,0,.48); border-radius: 999px; padding: .28rem .5rem; }
+.hidden-detail-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 1rem; align-items: start; }
+.hidden-panel {
+  border: 1px solid var(--hidden-line);
+  border-radius: 24px;
+  background: rgba(255,255,255,.045);
+  padding: clamp(1rem, 2vw, 1.4rem);
+  margin-bottom: 1rem;
+}
+.hidden-panel h2, .hidden-panel h3 { color: var(--text); margin-bottom: .75rem; }
+.hidden-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0,0,0,.82);
+  backdrop-filter: blur(18px);
+  display: none;
+  padding: clamp(.6rem, 3vw, 2rem);
+  overflow: auto;
+}
+.hidden-modal-backdrop.is-open { display: block; }
+.hidden-modal {
+  width: min(1240px, 100%);
+  margin: 2rem auto;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 45%, transparent);
+  border-radius: 28px;
+  background: rgba(8,8,15,.96);
+  box-shadow: 0 40px 160px rgba(0,0,0,.86);
+  overflow: hidden;
+}
+.hidden-modal-head { display: flex; justify-content: space-between; gap: 1rem; align-items: start; padding: 1.2rem 1.4rem; border-bottom: 1px solid var(--hidden-line); }
+.hidden-modal-title { font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 3.4rem); }
+.hidden-modal-close { border-radius: 50%; min-width: 46px; min-height: 46px; }
+.hidden-modal-body { padding: 1.2rem; }
+.hidden-modal-layout { display: grid; grid-template-columns: minmax(280px, 400px) 1fr; gap: 1rem; }
+.hidden-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  background: rgba(0,0,0,.9);
+  display: none;
+  place-items: center;
+  padding: 1rem;
+}
+.hidden-lightbox.is-open { display: grid; }
+.hidden-lightbox img { max-width: 96vw; max-height: 94vh; object-fit: contain; border-radius: 18px; border: 1px solid rgba(255,255,255,.18); }
+.hidden-lightbox button { position: fixed; top: 1rem; right: 1rem; }
+.hidden-page-tabs { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1rem 0; }
+.hidden-page-tabs a { border: 1px solid var(--hidden-line); border-radius: 999px; padding: .7rem 1rem; color: var(--muted); background: rgba(255,255,255,.04); font-weight: 900; }
+.hidden-page-tabs a:hover { color: var(--text); border-color: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 50%, transparent); }
+@keyframes hiddenMandala { to { transform: rotate(360deg); } }
+@keyframes hiddenSky { to { transform: rotate(360deg) scale(1.08); } }
+@media (max-width: 1100px) {
+  .hidden-hero-grid,
+  .hidden-detail-grid,
+  .hidden-modal-layout { grid-template-columns: 1fr; }
+  .hidden-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hidden-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hidden-realm-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .hidden-toolbar { grid-template-columns: 1fr; }
+  .hidden-grid { grid-template-columns: 1fr; }
+  .hidden-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hidden-visual, .hidden-modal-visual, .hidden-detail-visual { min-height: 400px; }
+  .hidden-hero { min-height: 780px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hidden-hero::after, .hidden-orb-card::before, .hidden-card::before, .hidden-realm-card::before { animation: none !important; }
+}
+
+/* ============================================================
+   PREMIUM HIDDEN UPDATE — category pages, gacha, advanced effects
+   ============================================================ */
+:root {
+  --hidden-shell-wide: min(1760px, calc(100vw - 64px));
+  --hidden-shell: min(1440px, calc(100vw - 40px));
+}
+.hidden-shell,
+.hidden-hero-grid { width: var(--hidden-shell); }
+@media (min-width: 1441px) {
+  .hidden-shell,
+  .hidden-hero-grid { width: var(--hidden-shell-wide); }
+  .hidden-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hidden-title { font-size: clamp(4rem, 6vw, 7.8rem); }
+}
+@media (max-width: 1280px) {
+  .hidden-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hidden-toolbar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1080px) {
+  .hidden-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hidden-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hidden-modal { margin: .5rem auto; }
+}
+@media (max-width: 720px) {
+  .hidden-shell,
+  .hidden-hero-grid { width: min(100% - 24px, 720px); }
+  .hidden-grid, .hidden-toolbar, .gacha-toolbar { grid-template-columns: 1fr; }
+  .hidden-card-media { min-height: 260px; }
+  .hidden-title { font-size: clamp(2.4rem, 12vw, 4rem); }
+  .hidden-modal-body, .hidden-modal-head { padding: .85rem; }
+}
+@media (max-width: 480px) {
+  .hidden-shell,
+  .hidden-hero-grid { width: min(100% - 16px, 480px); }
+  .hidden-panel { border-radius: 18px; padding: .9rem; }
+  .hidden-card { border-radius: 22px; }
+  .hidden-card-media { min-height: 220px; }
+  .hidden-gallery { grid-template-columns: 1fr; }
+  .hidden-actions { flex-direction: column; align-items: stretch; }
+  .hidden-actions .btn { width: 100%; justify-content: center; }
+}
+@media (max-width: 375px) {
+  .hidden-title { font-size: 2.2rem; }
+  .hidden-card-media { min-height: 200px; }
+  .hidden-card-body { padding: .85rem; }
+  .stars { letter-spacing: -0.08em; font-size: .9rem; }
+}
+
+.hidden-link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: .75rem;
+  margin-top: 1rem;
+}
+.hidden-link-grid a,
+.realm-switch a {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  border: 1px solid var(--hidden-line);
+  border-radius: 999px;
+  padding: .8rem 1rem;
+  color: var(--text);
+  background: rgba(255,255,255,.045);
+  font-weight: 900;
+  position: relative;
+  overflow: hidden;
+}
+.hidden-link-grid a::before,
+.realm-switch a::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 24%, transparent), transparent 44%);
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.hidden-link-grid a:hover::before,
+.realm-switch a:hover::before,
+.realm-switch a.is-active::before { opacity: 1; }
+.hidden-link-grid span { color: var(--page-accent, var(--hidden-gold)); }
+.realm-switch { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin: 1rem 0 0; }
+.realm-switch span { color: var(--muted); font-weight: 900; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+.realm-switch a.is-active { border-color: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 68%, transparent); box-shadow: 0 0 24px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 18%, transparent); }
+
+.hidden-card,
+.hidden-realm-card {
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateX(var(--tilt-x, 0)) rotateY(var(--tilt-y, 0)) translateY(0);
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease, filter .35s ease;
+}
+.hidden-card::after,
+.hidden-realm-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 20%), rgba(255,255,255,.20), transparent 36%);
+  opacity: 0;
+  transition: opacity .28s ease;
+  mix-blend-mode: screen;
+}
+.hidden-card:hover::after,
+.hidden-realm-card:hover::after { opacity: 1; }
+.hidden-card:hover,
+.hidden-realm-card:hover { transform: perspective(1000px) rotateX(var(--tilt-x, 0)) rotateY(var(--tilt-y, 0)) translateY(-8px); filter: saturate(1.12); }
+.hidden-card.hidden-visible,
+.hidden-panel.hidden-visible,
+.hidden-count.hidden-visible,
+.hidden-realm-card.hidden-visible,
+.gacha-machine.hidden-visible { animation: hiddenReveal .8s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes hiddenReveal { from { opacity: 0; transform: translateY(34px) scale(.975); filter: blur(8px); } to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); } }
+
+.hidden-realm-swnargah { --realm-aura: rgba(242,184,75,.22); }
+.hidden-realm-gekos { --realm-aura: rgba(214,161,59,.22); }
+.hidden-realm-hinde { --realm-aura: rgba(255,155,64,.22); }
+.hidden-realm-sawisteria { --realm-aura: rgba(255,145,205,.22); }
+.hidden-realm-chicofuka { --realm-aura: rgba(112,208,255,.22); }
+.hidden-realm-neplos { --realm-aura: rgba(130,255,190,.22); }
+.hidden-card .hidden-card-media::after,
+.hidden-detail-visual::before,
+.hidden-modal-visual::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 30% 10%, var(--realm-aura, rgba(242,184,75,.18)), transparent 38%),
+    conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--page-accent, var(--accent, #f2b84b)) 28%, transparent), transparent, color-mix(in srgb, var(--page-accent, var(--accent, #f2b84b)) 20%, transparent), transparent);
+  opacity: .72;
+  mix-blend-mode: screen;
+  animation: hiddenAuraSpin 10s linear infinite;
+}
+.hidden-card .hidden-card-media { position: relative; }
+@keyframes hiddenAuraSpin { to { transform: rotate(360deg); } }
+
+.hidden-glyph-field {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  opacity: .38;
+}
+.hidden-glyph-field span {
+  position: absolute;
+  left: var(--x);
+  bottom: -10vh;
+  font-size: var(--size);
+  color: color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 70%, white 10%);
+  filter: blur(.2px) drop-shadow(0 0 10px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 55%, transparent));
+  animation: glyphRise var(--dur) linear infinite;
+  animation-delay: var(--delay);
+}
+@keyframes glyphRise { from { transform: translate3d(0, 8vh, 0) rotate(0deg); opacity: 0; } 12% { opacity: .7; } 80% { opacity: .35; } to { transform: translate3d(0, -118vh, 0) rotate(320deg); opacity: 0; } }
+
+.gacha-machine {
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 42%, transparent);
+  border-radius: 34px;
+  padding: clamp(1rem, 3vw, 2rem);
+  background:
+    radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 18%, transparent), transparent 45%),
+    linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+  overflow: hidden;
+  box-shadow: 0 30px 130px rgba(0,0,0,.45);
+  min-height: 620px;
+}
+.gacha-machine::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: repeating-conic-gradient(from 0deg, transparent 0deg 8deg, color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 10%, transparent) 9deg 10deg, transparent 11deg 18deg);
+  animation: hiddenMandala 44s linear infinite;
+  opacity: .36;
+  pointer-events: none;
+}
+.gacha-orbit {
+  position: relative;
+  z-index: 1;
+  width: min(360px, 78vw);
+  aspect-ratio: 1;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 35%, transparent);
+  box-shadow: inset 0 0 50px rgba(255,255,255,.045), 0 0 80px color-mix(in srgb, var(--page-accent, var(--hidden-gold)) 18%, transparent);
+}
+.gacha-orbit span { font-family: var(--font-serif); font-size: clamp(3rem, 10vw, 7rem); color: var(--page-accent, var(--hidden-gold)); text-shadow: 0 0 36px currentColor; animation: gachaPulse 2.6s ease-in-out infinite; }
+.gacha-orbit i { position: absolute; width: 14px; aspect-ratio: 1; border-radius: 50%; background: currentColor; color: var(--page-accent, var(--hidden-gold)); top: 50%; left: 50%; transform-origin: -110px 0; filter: drop-shadow(0 0 16px currentColor); animation: gachaOrbit 6s linear infinite; }
+.gacha-orbit i:nth-child(2) { animation-duration: 7s; transform-origin: 95px 0; }
+.gacha-orbit i:nth-child(3) { animation-duration: 9s; transform-origin: 0 115px; }
+.gacha-orbit i:nth-child(4) { animation-duration: 11s; transform-origin: -70px 80px; }
+.gacha-orbit i:nth-child(5) { animation-duration: 13s; transform-origin: 110px -55px; }
+@keyframes gachaOrbit { to { rotate: 360deg; } }
+@keyframes gachaPulse { 50% { transform: scale(1.08); filter: brightness(1.4); } }
+.gacha-controls, .gacha-stage, .hidden-actions, .gacha-history { position: relative; z-index: 1; }
+.gacha-stage {
+  min-height: 340px;
+  border: 1px solid var(--hidden-line);
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  margin: 1rem 0;
+  background: rgba(0,0,0,.22);
+}
+.gacha-empty { text-align: center; color: var(--muted); }
+.gacha-empty strong { display: block; font-size: 4rem; color: var(--page-accent, var(--hidden-gold)); }
+.gacha-rift { text-align: center; position: relative; }
+.gacha-rift span { display: block; font-family: var(--font-serif); font-size: clamp(4rem, 14vw, 9rem); color: var(--page-accent, var(--hidden-gold)); animation: riftSpin 1.05s cubic-bezier(.2,.8,.2,1) infinite; }
+.gacha-rift b { position: absolute; inset: 50% auto auto 50%; width: 220px; height: 2px; background: linear-gradient(90deg, transparent, var(--page-accent, var(--hidden-gold)), transparent); transform-origin: left center; animation: riftRay .9s ease-in-out infinite; }
+.gacha-rift b:nth-of-type(2) { rotate: 60deg; animation-delay: -.2s; }
+.gacha-rift b:nth-of-type(3) { rotate: 120deg; animation-delay: -.4s; }
+@keyframes riftSpin { to { transform: rotate(360deg) scale(1.08); } }
+@keyframes riftRay { 50% { width: 340px; opacity: .35; } }
+.gacha-result { width: min(420px, 100%); }
+.gacha-ten { width: 100%; }
+.gacha-card-pulled { animation: summonPop .9s cubic-bezier(.18,1.6,.32,1) both; }
+@keyframes summonPop { from { opacity: 0; transform: perspective(1000px) rotateX(30deg) scale(.62); filter: blur(16px) brightness(2); } to { opacity: 1; transform: perspective(1000px) rotateX(0) scale(1); filter: blur(0) brightness(1); } }
+.gacha-history { margin-top: 1rem; }
+.gacha-history h3 { font-family: var(--font-serif); margin-bottom: .7rem; }
+.gacha-history div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.gacha-history button {
+  color: var(--text);
+  border: 1px solid var(--hidden-line);
+  border-radius: 999px;
+  padding: .55rem .75rem;
+  background: rgba(255,255,255,.05);
+  cursor: pointer;
+  font-weight: 800;
+}
+.gacha-history small { color: var(--muted); margin-left: .35rem; }
+.hidden-load-more { display: flex; margin: 1.25rem auto 2rem; }
+
+/* Hidden card border language mirrors the public archive categories */
+.hidden-card.type-continents { clip-path: polygon(7% 0, 93% 0, 100% 10%, 96% 100%, 4% 100%, 0 10%); }
+.hidden-card.type-regions { clip-path: polygon(0 0, 92% 0, 100% 14%, 92% 100%, 0 100%, 7% 50%); }
+.hidden-card.type-countries { clip-path: polygon(0 0, 92% 0, 100% 12%, 100% 100%, 8% 100%, 0 88%); }
+.hidden-card.type-gods { clip-path: polygon(50% 0, 100% 8%, 100% 100%, 0 100%, 0 8%); }
+.hidden-card.type-demons { clip-path: polygon(0 8%, 9% 0, 88% 0, 100% 14%, 94% 100%, 12% 100%, 0 86%); }
+.hidden-card.type-heroes { clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%); }
+.hidden-card.type-rulers { clip-path: polygon(0 12%, 10% 12%, 10% 0, 24% 0, 24% 12%, 38% 12%, 38% 0, 62% 0, 62% 12%, 76% 12%, 76% 0, 90% 0, 90% 12%, 100% 12%, 100% 100%, 0 100%); }
+.hidden-card.type-leaders { clip-path: polygon(50% 0, 100% 13%, 100% 82%, 50% 100%, 0 82%, 0 13%); }
+.hidden-card.type-beasts { clip-path: polygon(0 0, 100% 0, 96% 28%, 100% 52%, 95% 100%, 0 100%, 6% 70%, 0 48%, 5% 22%); }
+.hidden-card.type-landmarks { clip-path: polygon(0 0, 86% 0, 100% 14%, 100% 100%, 14% 100%, 0 86%); }
+
+/* Realm-matched hidden atmospheres */
+.hidden-card.hidden-realm-swnargah::before,
+.hidden-card.hidden-realm-swnargah .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-swnargah::before,
+.hidden-modal-visual.hidden-realm-swnargah::before {
+  background:
+    linear-gradient(180deg, rgba(255,237,159,.36), transparent 36%, rgba(255,55,55,.34) 78%, rgba(25,0,0,.38)),
+    repeating-linear-gradient(90deg, transparent 0 28px, rgba(255,213,97,.14) 30px 31px, transparent 34px 58px);
+  animation: hiddenJudgmentRise 4.2s ease-in-out infinite alternate;
+}
+.hidden-card.hidden-realm-gekos::before,
+.hidden-card.hidden-realm-gekos .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-gekos::before,
+.hidden-modal-visual.hidden-realm-gekos::before {
+  background:
+    linear-gradient(120deg, rgba(255,255,255,.18), transparent 24%, rgba(214,161,59,.24) 45%, transparent 68%),
+    repeating-linear-gradient(12deg, rgba(255,255,255,.08) 0 2px, transparent 3px 30px),
+    radial-gradient(circle at 80% 12%, rgba(160,220,255,.34), transparent 22%);
+  animation: hiddenMarbleStorm 7s linear infinite;
+}
+.hidden-card.hidden-realm-hinde::before,
+.hidden-card.hidden-realm-hinde .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-hinde::before,
+.hidden-modal-visual.hidden-realm-hinde::before {
+  background:
+    repeating-conic-gradient(from 0deg, rgba(255,178,62,.24) 0 9deg, transparent 10deg 22deg),
+    radial-gradient(circle at 50% 50%, rgba(255,80,26,.32), transparent 34%),
+    linear-gradient(0deg, transparent, rgba(255,224,130,.16), transparent);
+  animation: hiddenMandalaFlow 10s linear infinite;
+}
+.hidden-card.hidden-realm-sawisteria::before,
+.hidden-card.hidden-realm-sawisteria .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-sawisteria::before,
+.hidden-modal-visual.hidden-realm-sawisteria::before {
+  background:
+    radial-gradient(circle at 72% 18%, rgba(255,255,255,.26), transparent 22%),
+    radial-gradient(circle, rgba(255,182,225,.28) 0 2px, transparent 3px),
+    linear-gradient(135deg, transparent, rgba(217,139,232,.22), transparent 64%);
+  background-size: 100% 100%, 34px 34px, 100% 100%;
+  animation: hiddenPetalDrift 9s linear infinite;
+}
+.hidden-card.hidden-realm-chicofuka::before,
+.hidden-card.hidden-realm-chicofuka .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-chicofuka::before,
+.hidden-modal-visual.hidden-realm-chicofuka::before {
+  background:
+    radial-gradient(circle at 50% 70%, rgba(100,217,168,.32), transparent 32%),
+    repeating-linear-gradient(145deg, transparent 0 22px, rgba(165,255,223,.13) 24px 26px, transparent 28px 56px),
+    linear-gradient(90deg, transparent, rgba(190,255,238,.18), transparent);
+  animation: hiddenCloudSutra 8s ease-in-out infinite alternate;
+}
+.hidden-card.hidden-realm-neplos::before,
+.hidden-card.hidden-realm-neplos .hidden-card-media::after,
+.hidden-detail-visual.hidden-realm-neplos::before,
+.hidden-modal-visual.hidden-realm-neplos::before {
+  background:
+    linear-gradient(110deg, rgba(255,255,255,.32), transparent 30%, rgba(224,59,98,.25), transparent 72%),
+    repeating-linear-gradient(8deg, transparent 0 20px, rgba(189,247,255,.18) 22px 24px, transparent 26px 52px),
+    radial-gradient(circle at 72% 14%, rgba(126,220,255,.26), transparent 24%);
+  animation: hiddenSnowWind 6.6s ease-in-out infinite alternate;
+}
+@keyframes hiddenJudgmentRise { from { transform: translateY(5%) scale(1); filter: brightness(.95); } to { transform: translateY(-5%) scale(1.06); filter: brightness(1.18); } }
+@keyframes hiddenMarbleStorm { to { background-position: 140px 0, 120px 80px, 0 0; transform: skewX(2deg); } }
+@keyframes hiddenMandalaFlow { to { transform: rotate(360deg) scale(1.04); } }
+@keyframes hiddenPetalDrift { to { background-position: 0 0, 120px 180px, 0 0; transform: translateX(4%); } }
+@keyframes hiddenCloudSutra { from { transform: translateX(-4%) scale(1.02); } to { transform: translateX(4%) scale(1.05); } }
+@keyframes hiddenSnowWind { from { transform: translateX(-5%) skewX(-2deg); } to { transform: translateX(5%) skewX(2deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .hidden-glyph-field, .gacha-orbit i, .gacha-rift span, .gacha-rift b, .gacha-machine::before { animation: none !important; }
+  .hidden-card, .hidden-realm-card { transform: none !important; }
+}

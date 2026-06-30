@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Continent Detail — Zen Zero</title>
+  <meta name="description" content="Zen Zero Continent Detail page with responsive search, filters, JSON cards, modals, and full detail pages." />
+  <meta name="theme-color" content="#06070d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/swipers.css" />
+  <link rel="stylesheet" href="../styles/pages.css" />
+  <link rel="stylesheet" href="../styles/pages/detail.css" />
+</head>
+<body data-page="continent-detail" data-root="../" data-page-dir="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+  <header class="navbar" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a class="logo" href="../index.html" data-nav="home" aria-label="Zen Zero home"><span class="logo-mark">ॐ</span><span>ZEN ZERO<small>Complete World</small></span></a>
+      <nav class="nav-links" aria-label="Desktop navigation"><a class="nav-link" data-nav="home" href="../index.html">Home</a>
+        <a class="nav-link" data-nav="continents" href="continents.html">Continents</a>
+        <a class="nav-link" data-nav="countries" href="countries.html">Countries</a>
+        <a class="nav-link" data-nav="gods" href="gods.html">Gods</a>
+        <a class="nav-link" data-nav="demons" href="demons.html">Demons</a>
+        <a class="nav-link" data-nav="heroes" href="heroes.html">Heroes</a>
+        <a class="nav-link" data-nav="rulers" href="rulers.html">Rulers</a>
+        <a class="nav-link" data-nav="beasts" href="beasts.html">Beasts</a>
+        <a class="nav-link hidden-premium-nav" data-nav="hidden" href="../hidden/index.html">Hidden Premium</a></nav>
+      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobilePanel"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-panel" id="mobilePanel" aria-hidden="true" aria-label="Mobile navigation"><ul class="mobile-links"><li><a data-nav="home" href="../index.html">Home</a></li>
+      <li><a data-nav="continents" href="continents.html">Continents</a></li>
+      <li><a data-nav="countries" href="countries.html">Countries</a></li>
+      <li><a data-nav="gods" href="gods.html">Gods</a></li>
+      <li><a data-nav="demons" href="demons.html">Demons</a></li>
+      <li><a data-nav="heroes" href="heroes.html">Heroes</a></li>
+      <li><a data-nav="rulers" href="rulers.html">Rulers</a></li>
+      <li><a data-nav="beasts" href="beasts.html">Beasts</a></li>
+      <li><a class="hidden-premium-nav" data-nav="hidden" href="../hidden/index.html">Hidden Premium</a></li></ul></nav>
+  <main id="main">
+    <section class="detail-section"><div class="detail-shell" data-detail-shell></div></section>
+</main>
+  <div class="modal-backdrop" id="entityModal" aria-hidden="true"></div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="../scripts/swipers.js" defer></script>
+  <script src="../scripts/app.js" defer></script>
+</body>
+</html>

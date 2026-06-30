@@ -1,456 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zen Zero — The Living Planet of Om</title>
-
-    <!-- SEO & Meta -->
-    <meta name="description" content="Zen Zero is a world woven from the breath of enlightenment — a planet where meditation shapes mountains, elements are paths to awakening, and every soul walks an eternal pilgrimage." />
-    <meta name="theme-color" content="#0a0a12" />
-    <link rel="canonical" href="https://zen-zero.world/" />
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Zen Zero — The Living Planet of Om" />
-    <meta property="og:description" content="A world of six continents, gods and anti-gods, heroes and monsters, all woven from the primordial vibration of Om." />
-    <meta property="og:image" content="/assets/images/og/zen-zero-og.jpg" />
-    <meta property="og:url" content="https://zen-zero.world/" />
-    <meta name="twitter:card" content="summary_large_image" />
-
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a12'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' fill='%23c9a84c'%3E%E0%A5%90%3C/text%3E%3C/svg%3E" type="image/svg+xml" />
-
-    <!-- Preconnect for performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <!-- Google Fonts (Cinzel + Inter) -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-
-    <!-- Swiper CSS (CDN) -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-
-    <!-- ============================================================
-    STYLESHEETS – loaded in order
-    ============================================================ -->
-    <!-- 1. Global reset & design tokens -->
-    <link rel="stylesheet" href="./styles/main.css" />
-    <!-- 2. Loading screen -->
-    <link rel="stylesheet" href="./styles/loading.css" />
-    <!-- 3. Navbar -->
-    <link rel="stylesheet" href="./styles/navbar.css" />
-    <!-- 4. Hero sections -->
-    <link rel="stylesheet" href="./styles/hero.css" />
-    <!-- 5. About section -->
-    <link rel="stylesheet" href="./styles/about.css" />
-    <!-- 6. Character stat cards -->
-    <link rel="stylesheet" href="./styles/character-stats.css" />
-    <!-- 7. Continent & Country swipers -->
-    <link rel="stylesheet" href="./styles/continent.css" />
-    <link rel="stylesheet" href="./styles/country.css" />
-    <!-- 8. 3D card swiper (Gods / Demons / Heroes / Rulers) -->
-    <link rel="stylesheet" href="./styles/card-swiper.css" />
-    <!-- 9. Footer -->
-    <link rel="stylesheet" href="./styles/footer.css" />
-    <!-- 10. Responsive overrides -->
-    <link rel="stylesheet" href="./styles/responsive.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zen Zero — Complete World Project</title>
+  <meta name="description" content="Zen Zero complete responsive JSON-driven world website with continents, gods, demons, heroes, rulers, beasts, search, filters, swipers, and modals." />
+  <meta name="theme-color" content="#06070d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/swipers.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+  <link rel="stylesheet" href="styles/pages/home.css" />
 </head>
-<body>
-
-    <!-- ============================================================
-    LOADING SCREEN
-    ============================================================ -->
-    <div id="loading-screen" role="status" aria-label="Loading Zen Zero">
-        <div class="loading-container">
-            <!-- OM symbol (SVG) -->
-            <div class="om-loader">
-                <svg viewBox="0 0 120 120" width="80" height="80">
-                    <circle cx="60" cy="60" r="50" stroke="#c9a84c" stroke-width="1.5" fill="none" class="om-ring" />
-                    <text x="60" y="72" text-anchor="middle" font-family="'Cinzel', serif" font-size="48" fill="#c9a84c" letter-spacing="4" class="om-text">ॐ</text>
-                </svg>
-            </div>
-
-            <!-- Loading bar -->
-            <div class="loading-bar-track">
-                <div class="loading-bar-fill" id="loadingBarFill"></div>
-            </div>
-
-            <!-- Quote rotator -->
-            <div class="loading-quote" id="loadingQuote">
-                <p>“Before the stars learned to burn, there was only Om.”</p>
-                <span class="quote-source">— World Overview of Zen Zero</span>
-            </div>
-
-            <!-- Progress percentage -->
-            <div class="loading-percent" id="loadingPercent">0%</div>
+<body data-page="home" data-root="./" data-page-dir="pages/">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+  <div class="loading-screen" id="loadingScreen" role="status" aria-label="Loading Zen Zero">
+    <div class="loading-container">
+      <div class="om-loader" aria-hidden="true">
+        <svg viewBox="0 0 120 120" width="92" height="92">
+          <circle cx="60" cy="60" r="50" class="om-ring-loader" />
+          <circle cx="60" cy="60" r="38" class="om-ring-loader thin" />
+          <text x="60" y="73" text-anchor="middle" class="om-text-loader">ॐ</text>
+        </svg>
+      </div>
+      <div class="loading-copy">
+        <div class="loading-text">Opening the Living Planet of Om</div>
+        <div class="loading-bar-track" aria-hidden="true"><div class="loading-bar-fill" id="loadingBarFill"></div></div>
+        <div class="loading-quote" id="loadingQuote">
+          <p>“Before the stars learned to burn, there was only Om.”</p>
+          <span class="quote-source">— Zen Zero World Overview</span>
         </div>
+        <div class="loading-percent" id="loadingPercent">0%</div>
+      </div>
     </div>
-    <!-- /loading-screen -->
+  </div>
 
+  <header class="navbar" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a class="logo" href="index.html" data-nav="home" aria-label="Zen Zero home"><span class="logo-mark">ॐ</span><span>ZEN ZERO<small>Complete World</small></span></a>
+      <nav class="nav-links" aria-label="Desktop navigation">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="continents" href="pages/continents.html">Continents</a>
+        <a class="nav-link" data-nav="countries" href="pages/countries.html">Countries</a>
+        <a class="nav-link" data-nav="gods" href="pages/gods.html">Gods</a>
+        <a class="nav-link" data-nav="demons" href="pages/demons.html">Demons</a>
+        <a class="nav-link" data-nav="heroes" href="pages/heroes.html">Heroes</a>
+        <a class="nav-link" data-nav="rulers" href="pages/rulers.html">Rulers</a>
+        <a class="nav-link" data-nav="beasts" href="pages/beasts.html">Beasts</a>
+        <a class="nav-link hidden-premium-nav" data-nav="hidden" href="hidden/index.html">Hidden Premium</a>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobilePanel"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-panel" id="mobilePanel" aria-hidden="true" aria-label="Mobile navigation">
+    <ul class="mobile-links">
+      <li><a data-nav="home" href="index.html">Home</a></li>
+      <li><a data-nav="continents" href="pages/continents.html">Continents</a></li>
+      <li><a data-nav="countries" href="pages/countries.html">Countries</a></li>
+      <li><a data-nav="gods" href="pages/gods.html">Gods</a></li>
+      <li><a data-nav="demons" href="pages/demons.html">Demons</a></li>
+      <li><a data-nav="heroes" href="pages/heroes.html">Heroes</a></li>
+      <li><a data-nav="rulers" href="pages/rulers.html">Rulers</a></li>
+      <li><a data-nav="beasts" href="pages/beasts.html">Beasts</a></li>
+      <li><a class="hidden-premium-nav" data-nav="hidden" href="hidden/index.html">Hidden Premium</a></li>
+    </ul>
+  </nav>
 
-    <!-- ============================================================
-    NAVBAR
-    ============================================================ -->
-    <header id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
-        <div class="navbar-inner">
-            <!-- Logo -->
-            <a href="/" class="navbar-logo" aria-label="Zen Zero home">
-                <span class="logo-om">ॐ</span>
-                <span class="logo-text">ZEN ZERO</span>
-            </a>
-
-            <!-- Desktop nav links -->
-            <nav class="navbar-links" id="navLinks">
-                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
-                <a href="#about" class="nav-link" data-section="about">About</a>
-                <a href="#continents" class="nav-link" data-section="continents">Continents</a>
-                <a href="#countries" class="nav-link" data-section="countries">Countries</a>
-                <a href="#gods" class="nav-link" data-section="gods">Gods</a>
-                <a href="#demons" class="nav-link" data-section="demons">Demons</a>
-                <a href="#heroes" class="nav-link" data-section="heroes">Heroes</a>
-                <a href="#rulers" class="nav-link" data-section="rulers">Rulers</a>
-                <a href="#beasts" class="nav-link" data-section="beasts">Beasts</a>
-                <!-- Dropdown for section links -->
-                <div class="nav-dropdown">
-                    <button class="nav-dropdown-btn" aria-expanded="false">
-                        Sections <span class="dropdown-arrow">▾</span>
-                    </button>
-                    <ul class="nav-dropdown-menu" id="sectionDropdown">
-                        <li><a href="#hero" data-section="hero">Hero</a></li>
-                        <li><a href="#about" data-section="about">About</a></li>
-                        <li><a href="#continents" data-section="continents">Continents</a></li>
-                        <li><a href="#countries" data-section="countries">Countries</a></li>
-                        <li><a href="#gods" data-section="gods">Gods</a></li>
-                        <li><a href="#demons" data-section="demons">Demons</a></li>
-                        <li><a href="#heroes" data-section="heroes">Heroes</a></li>
-                        <li><a href="#rulers" data-section="rulers">Rulers</a></li>
-                        <li><a href="#beasts" data-section="beasts">Beasts</a></li>
-                    </ul>
-                </div>
-            </nav>
-
-            <!-- Hamburger (mobile) -->
-            <button class="navbar-hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-
-            <!-- Mobile overlay menu (full screen) -->
-            <div class="navbar-mobile" id="mobileMenu" aria-hidden="true">
-                <div class="mobile-inner">
-                    <button class="mobile-close" id="mobileCloseBtn" aria-label="Close navigation">✕</button>
-                    <ul class="mobile-links">
-                        <li><a href="#hero" data-section="hero">Home</a></li>
-                        <li><a href="#about" data-section="about">About</a></li>
-                        <li><a href="#continents" data-section="continents">Continents</a></li>
-                        <li><a href="#countries" data-section="countries">Countries</a></li>
-                        <li><a href="#gods" data-section="gods">Gods</a></li>
-                        <li><a href="#demons" data-section="demons">Demons</a></li>
-                        <li><a href="#heroes" data-section="heroes">Heroes</a></li>
-                        <li><a href="#rulers" data-section="rulers">Rulers</a></li>
-                        <li><a href="#beasts" data-section="beasts">Beasts</a></li>
-                    </ul>
-                </div>
-            </div>
+  <main id="main">
+    <section class="hero-section full-bleed" id="hero" aria-label="Zen Zero hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow" id="heroEyebrow">The Living Planet of Om</p>
+          <h1 class="hero-title" id="heroTitle">Zen Zero</h1>
+          <p class="hero-subtitle" id="heroSubtitle">Complete world database</p>
+          <p class="hero-copy" id="heroCopy">Loading the full Zen Zero world file…</p>
+          <div class="hero-actions">
+            <a class="btn" href="pages/continents.html">Explore Continents →</a>
+            <a class="btn secondary" href="pages/heroes.html">Open Heroes</a>
+            <a class="btn ghost" href="#about">About the World</a>
+          </div>
         </div>
-    </header>
-
-
-    <!-- ============================================================
-    MAIN CONTENT
-    ============================================================ -->
-    <main>
-
-        <!-- ============================================================
-        HERO SECTION – dynamic character showcase
-        ============================================================ -->
-        <section id="hero" class="hero-section" aria-label="Featured character">
-            <div class="hero-backdrop" id="heroBackdrop">
-                <!-- Background image set by JS -->
-            </div>
-
-            <div class="hero-content">
-                <div class="hero-left">
-                    <h1 class="hero-title" id="heroTitle">Vajra-Om</h1>
-                    <p class="hero-subtitle" id="heroSubtitle">The Primordial Breath</p>
-                    <p class="hero-desc" id="heroDesc">
-                        Keeper of the First Exhalation. The calm at the heart of all storms.
-                    </p>
-                    <a href="#" class="hero-cta" id="heroCta">Explore Character →</a>
-                </div>
-
-                <div class="hero-right">
-                    <div class="hero-stats" id="heroStats">
-                        <!-- Stats bars injected by JS -->
-                        <div class="stat-item">
-                            <span class="stat-label">STR</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:92%"></div></div>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">AGI</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:78%"></div></div>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">END</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:95%"></div></div>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">INT</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:88%"></div></div>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">ZEN</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:99%"></div></div>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-label">ELE</span>
-                            <div class="stat-track"><div class="stat-fill" style="width:97%"></div></div>
-                        </div>
-                    </div>
-                    <div class="hero-rank" id="heroRank">Rank: X-</div>
-                </div>
-            </div>
-
-            <!-- Hero navigation dots (for swiping through characters) -->
-            <div class="hero-nav" id="heroNav">
-                <button class="hero-dot active" data-index="0" aria-label="Show character 1"></button>
-                <button class="hero-dot" data-index="1" aria-label="Show character 2"></button>
-                <button class="hero-dot" data-index="2" aria-label="Show character 3"></button>
-                <button class="hero-dot" data-index="3" aria-label="Show character 4"></button>
-                <button class="hero-dot" data-index="4" aria-label="Show character 5"></button>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        ABOUT ZEN SECTION
-        ============================================================ -->
-        <section id="about" class="about-section" aria-label="About Zen Zero">
-            <div class="about-container">
-                <div class="about-text">
-                    <h2 class="about-title">
-                        <span class="about-om">ॐ</span>
-                        The Living Planet of Om
-                    </h2>
-                    <p class="about-desc">
-                        Zen Zero is a world woven from the breath of enlightenment itself.
-                        Its mountains are meditations, its forests are memories, its oceans
-                        are emotions, and its storms are divine conversations.
-                    </p>
-                    <p class="about-desc">
-                        Six continents — each a sleeping cosmic master — hold the lessons
-                        of breath, life, fire, grief, word, and reflection. Here, gods walk
-                        the earth, monsters evolve toward wisdom, and every soul carries
-                        an Inner God waiting to awaken.
-                    </p>
-                    <p class="about-desc">
-                        <strong>Om</strong> is the first vibration. <strong>Kha-Vash</strong>
-                        is the vessel that holds all without clinging. And the
-                        <strong>Erosion</strong> approaches every ten thousand years to
-                        test whether the world has learned to hold its own power without
-                        becoming trapped by it.
-                    </p>
-                    <a href="#" class="about-cta">Explore the World →</a>
-                </div>
-                <div class="about-image" aria-hidden="true">
-                    <div class="about-symbol">&#2384;</div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CONTINENT SWIPER
-        ============================================================ -->
-        <section id="continents" class="continent-section" aria-label="Continents of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">The Six Continents</h2>
-                <p class="section-sub">Each a meditation made land</p>
-            </div>
-
-            <div class="swiper continent-swiper" id="continentSwiper">
-                <div class="swiper-wrapper" id="continentWrapper">
-                    <!-- Slides injected by JS -->
-                </div>
-                <!-- Navigation -->
-                <div class="swiper-button-next continent-next"></div>
-                <div class="swiper-button-prev continent-prev"></div>
-                <div class="swiper-pagination continent-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        COUNTRY SWIPER
-        ============================================================ -->
-        <section id="countries" class="country-section" aria-label="Countries of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">Nations & Polities</h2>
-                <p class="section-sub">Seventy-three documented states</p>
-            </div>
-
-            <div class="swiper country-swiper" id="countrySwiper">
-                <div class="swiper-wrapper" id="countryWrapper">
-                    <!-- Slides injected by JS -->
-                </div>
-                <div class="swiper-button-next country-next"></div>
-                <div class="swiper-button-prev country-prev"></div>
-                <div class="swiper-pagination country-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CARD SWIPER – GODS (3D style)
-        ============================================================ -->
-        <section id="gods" class="card-swiper-section" aria-label="Gods of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">The Divine</h2>
-                <p class="section-sub">Gods & Helper Gods</p>
-            </div>
-            <div class="swiper card-swiper" id="godsSwiper">
-                <div class="swiper-wrapper" id="godsWrapper">
-                    <!-- Cards injected by JS -->
-                </div>
-                <div class="swiper-pagination gods-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CARD SWIPER – DEMONS
-        ============================================================ -->
-        <section id="demons" class="card-swiper-section" aria-label="Demons of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">The Abyssal</h2>
-                <p class="section-sub">Anti-Gods & Demon Helpers</p>
-            </div>
-            <div class="swiper card-swiper" id="demonsSwiper">
-                <div class="swiper-wrapper" id="demonsWrapper">
-                    <!-- Cards injected by JS -->
-                </div>
-                <div class="swiper-pagination demons-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CARD SWIPER – HEROES
-        ============================================================ -->
-        <section id="heroes" class="card-swiper-section" aria-label="Heroes of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">Legendary Heroes</h2>
-                <p class="section-sub">Champions of the six continents</p>
-            </div>
-            <div class="swiper card-swiper" id="heroesSwiper">
-                <div class="swiper-wrapper" id="heroesWrapper">
-                    <!-- Cards injected by JS -->
-                </div>
-                <div class="swiper-pagination heroes-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CARD SWIPER – RULERS
-        ============================================================ -->
-        <section id="rulers" class="card-swiper-section" aria-label="Rulers of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">Sovereigns</h2>
-                <p class="section-sub">Rulers of the great nations</p>
-            </div>
-            <div class="swiper card-swiper" id="rulersSwiper">
-                <div class="swiper-wrapper" id="rulersWrapper">
-                    <!-- Cards injected by JS -->
-                </div>
-                <div class="swiper-pagination rulers-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CARD SWIPER – BEASTS
-        ============================================================ -->
-        <section id="beasts" class="card-swiper-section" aria-label="Beasts of Zen Zero">
-            <div class="section-header">
-                <h2 class="section-title">Mythic Beasts</h2>
-                <p class="section-sub">Monsters, leviathans & sacred creatures</p>
-            </div>
-            <div class="swiper card-swiper" id="beastsSwiper">
-                <div class="swiper-wrapper" id="beastsWrapper">
-                    <!-- Cards injected by JS -->
-                </div>
-                <div class="swiper-pagination beasts-pagination"></div>
-            </div>
-        </section>
-
-
-        <!-- ============================================================
-        CLOSING ABOUT / CTA
-        ============================================================ -->
-        <section class="closing-about" aria-label="The heart of Zen Zero">
-            <div class="closing-container">
-                <div class="closing-om">ॐ</div>
-                <h2>The Erosion approaches.</h2>
-                <p>
-                    Every ten thousand years, the world's sacred principles threaten to invert.
-                    Breath becomes suffocation. Life becomes blight. Fire becomes cruelty.
-                    Grief becomes numbness. Language becomes erasure. Identity becomes schism.
-                </p>
-                <p>
-                    But the vessel — <strong>Kha-Vash</strong> — can hold it all without breaking.
-                    Will the current cycle learn what the previous one could not?
-                </p>
-                <a href="#" class="closing-cta">Begin the Pilgrimage →</a>
-            </div>
-        </section>
-
-    </main>
-
-
-    <!-- ============================================================
-    FOOTER
-    ============================================================ -->
-    <footer class="site-footer" role="contentinfo">
-        <div class="footer-inner">
-            <div class="footer-brand">
-                <span class="footer-om">ॐ</span>
-                <span class="footer-name">ZEN ZERO</span>
-                <p class="footer-tagline">The Living Planet of Om</p>
-            </div>
-
-            <nav class="footer-nav" aria-label="Footer navigation">
-                <a href="#hero">Home</a>
-                <a href="#about">About</a>
-                <a href="#continents">Continents</a>
-                <a href="#countries">Countries</a>
-                <a href="#gods">Gods</a>
-                <a href="#demons">Demons</a>
-                <a href="#heroes">Heroes</a>
-                <a href="#rulers">Rulers</a>
-                <a href="#beasts">Beasts</a>
-            </nav>
-
-            <div class="footer-bottom">
-                <p>&copy; 2026 Zen Zero Worldbuilding. All rights reserved.</p>
-                <p class="footer-credit">Built with Om — June 29, 2026</p>
-            </div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="om-ring"><div class="om-symbol">ॐ</div></div>
+          <div class="hero-floating-card" id="heroFeature"></div>
         </div>
-    </footer>
+      </div>
+    </section>
 
+    <section class="about-section full-bleed" id="about">
+      <div class="about-inner">
+        <div>
+          <p class="about-kicker">Full width about system</p>
+          <h2 class="about-title" id="aboutTitle">A living myth database.</h2>
+        </div>
+        <div class="about-panel">
+          <p class="about-text" id="aboutCopy">The project is loading from the real minified JSON database.</p>
+          <div class="about-pill-list" id="aboutStats"></div>
+        </div>
+      </div>
+    </section>
 
-    <!-- ============================================================
-    SCRIPTS
-    ============================================================ -->
-    <!-- Swiper JS (CDN) -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <section class="content-section"><div class="section-inner" data-preview="continents"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="gods"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="demons"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="heroes"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="rulers"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="beasts"></div></section>
+    <section class="content-section"><div class="section-inner" data-preview="landmarks"></div></section>
+  </main>
 
-    <!-- Data: extracted from zenzero-completeworld.json -->
-    <!-- <script src="/data/world-data.js"></script> -->
-
-    <!-- Core app logic -->
-    <script type="module" src="./scripts/loading.js"></script>
-    <script type="module" src="./scripts/main.js"></script>
+  <div class="modal-backdrop" id="entityModal" aria-hidden="true"></div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="scripts/swipers.js" defer></script>
+  <script src="scripts/app.js" defer></script>
 </body>
 </html>

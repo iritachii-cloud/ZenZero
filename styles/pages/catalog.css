@@ -1,0 +1,3 @@
+/* Catalog/archive pages only: continents, countries, gods, demons, heroes, rulers, beasts. */
+body:not([data-page="home"]):not([data-page="continent-detail"]):not([data-page="entity-detail"]) .catalog-section { scroll-margin-top: calc(var(--nav-h) + 24px); }
+body:not([data-page="home"]):not([data-page="continent-detail"]):not([data-page="entity-detail"]) .cards-grid { align-items: stretch; }
