@@ -1,0 +1,1326 @@
+{
+  "splitPackage": "World of Solo Leveling Grand Hunter Monarch — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_solo_leveling_grand_hunter_monarch_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_top_level_overview",
+  "topLevelData": {
+    "id": "world-of-solo-leveling-grand-hunter-monarch-atlas",
+    "name": "World of Solo Leveling",
+    "subtitle": "Grand Hunter-Monarch Atlas",
+    "canonStatus": "Unofficial fan-made world database inspired by Solo Leveling characters, hunters, guilds, gates, dungeons, shadow armies, Rulers, and Monarchs; not official canon.",
+    "referenceGrounding": {
+      "officialComicSummary": "Official Tappytoon describes awakened Hunters battling deadly monsters and Sung Jinwoo gaining a rare chance to level up after the System chooses him.",
+      "officialGameCharacterGrounding": "Solo Leveling:ARISE official materials list character anchors such as Sung Jinwoo, Cha Hae-In, Baek Yoonho, and other hunters."
+    },
+    "corePillars": [
+      "Hunters and guild politics",
+      "Sung Jinwoo and the Shadow Army",
+      "Gates and dungeon raids",
+      "Korean and global S-rank hunters",
+      "National Level Hunters",
+      "Rulers and vessels",
+      "Monarchs and monster armies",
+      "Demon Castle, Red Gates, Jeju Island, Double Dungeon, and Ragnarok borderlands"
+    ],
+    "characterAnchors": [
+      {
+        "id": "sung-jinwoo",
+        "name": "Sung Jinwoo",
+        "group": "Shadow Monarch / Korean Hunters",
+        "role": "Player, hunter, and Shadow Monarch",
+        "gender": "male",
+        "rank": "X+"
+      },
+      {
+        "id": "cha-hae-in",
+        "name": "Cha Hae-In",
+        "group": "Hunters Guild",
+        "role": "S-rank swordswoman hunter",
+        "gender": "female",
+        "rank": "SS-"
+      },
+      {
+        "id": "yoo-jinho",
+        "name": "Yoo Jinho",
+        "group": "Ahjin Guild",
+        "role": "shield-using hunter and loyal partner",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "sung-il-hwan",
+        "name": "Sung Il-Hwan",
+        "group": "Rulers' Vessel",
+        "role": "S-rank hunter and Rulers vessel",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "go-gunhee",
+        "name": "Go Gunhee",
+        "group": "Korean Hunter Association",
+        "role": "chairman and elder S-rank hunter",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "woo-jinchul",
+        "name": "Woo Jinchul",
+        "group": "Korean Hunter Association",
+        "role": "elite hunter association officer",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "baek-yoonho",
+        "name": "Baek Yoonho",
+        "group": "White Tiger Guild",
+        "role": "S-rank transformation hunter",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "choi-jong-in",
+        "name": "Choi Jong-In",
+        "group": "Hunters Guild",
+        "role": "S-rank fire mage hunter",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ma-dongwook",
+        "name": "Ma Dongwook",
+        "group": "Fame Guild",
+        "role": "S-rank tank hunter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "min-byunggu",
+        "name": "Min Byung-Gyu",
+        "group": "Healer Hunters",
+        "role": "S-rank healer hunter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "lim-taegyu",
+        "name": "Lim Tae-Gyu",
+        "group": "Fiend Guild",
+        "role": "S-rank archer hunter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "hwang-dongsoo",
+        "name": "Hwang Dongsoo",
+        "group": "Scavenger Guild",
+        "role": "S-rank bruiser hunter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "thomas-andre",
+        "name": "Thomas Andre",
+        "group": "Scavenger Guild / National Level",
+        "role": "National Level hunter and guild master",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "liu-zhigang",
+        "name": "Liu Zhigang",
+        "group": "Chinese Hunter Association / National Level",
+        "role": "National Level hunter and sword master",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "christopher-reed",
+        "name": "Christopher Reed",
+        "group": "National Level Hunters",
+        "role": "National Level hunter",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "goto-ryuji",
+        "name": "Goto Ryuji",
+        "group": "Draw Sword Guild",
+        "role": "Japanese S-rank commander",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "lennart-niermann",
+        "name": "Lennart Niermann",
+        "group": "German Hunters / National Level",
+        "role": "National Level hunter",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "siddharth-bachchan",
+        "name": "Siddharth Bachchan",
+        "group": "Indian Hunters / National Level",
+        "role": "National Level hunter",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "lee-joohee",
+        "name": "Lee Joohee",
+        "group": "Korean Hunters",
+        "role": "B-rank healer and early ally",
+        "gender": "female",
+        "rank": "B+"
+      },
+      {
+        "id": "song-chiyul",
+        "name": "Song Chi-Yul",
+        "group": "Korean Hunters",
+        "role": "veteran sword instructor and hunter",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "kang-taeshik",
+        "name": "Kang Taeshik",
+        "group": "Hunter Association",
+        "role": "assassin-type hunter",
+        "gender": "male",
+        "rank": "A-"
+      },
+      {
+        "id": "kim-chul",
+        "name": "Kim Chul",
+        "group": "White Tiger Guild / Shadow Army",
+        "role": "tank hunter and later shadow soldier Iron",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "igris",
+        "name": "Blood-Red Commander Igris",
+        "group": "Shadow Army",
+        "role": "elite knight shadow commander",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "beru",
+        "name": "Beru",
+        "group": "Shadow Army",
+        "role": "ant king shadow marshal",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "bellion",
+        "name": "Bellion",
+        "group": "Shadow Army",
+        "role": "grand marshal of the Shadow Army",
+        "gender": "male",
+        "rank": "SSS+"
+      },
+      {
+        "id": "tusk",
+        "name": "Tusk",
+        "group": "Shadow Army",
+        "role": "orc shaman shadow mage",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "iron",
+        "name": "Iron",
+        "group": "Shadow Army",
+        "role": "heavy shield shadow soldier",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "tank",
+        "name": "Tank",
+        "group": "Shadow Army",
+        "role": "ice bear shadow beast",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "kaisel",
+        "name": "Kaisel",
+        "group": "Shadow Army",
+        "role": "wyvern shadow mount",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "ashborn",
+        "name": "Ashborn",
+        "group": "Monarchs / Rulers",
+        "role": "original Shadow Monarch",
+        "gender": "male",
+        "rank": "X"
+      },
+      {
+        "id": "antares",
+        "name": "Antares",
+        "group": "Monarchs",
+        "role": "Monarch of Destruction and dragon king",
+        "gender": "male",
+        "rank": "X+"
+      },
+      {
+        "id": "baran",
+        "name": "Baran",
+        "group": "Monarchs",
+        "role": "Monarch of White Flames",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "rakan",
+        "name": "Rakan",
+        "group": "Monarchs",
+        "role": "Monarch of Fangs",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "sillad",
+        "name": "Sillad",
+        "group": "Monarchs",
+        "role": "Monarch of Frost",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "tarnak",
+        "name": "Tarnak",
+        "group": "Monarchs",
+        "role": "Monarch of the Iron Body",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "legia",
+        "name": "Legia",
+        "group": "Monarchs",
+        "role": "Monarch of the Beginning",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "querehsha",
+        "name": "Querehsha",
+        "group": "Monarchs",
+        "role": "Monarch of Plagues",
+        "gender": "female",
+        "rank": "SSS"
+      },
+      {
+        "id": "yogumunt",
+        "name": "Yogumunt",
+        "group": "Monarchs",
+        "role": "Monarch of Transfiguration",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "architect",
+        "name": "The Architect",
+        "group": "System / Double Dungeon",
+        "role": "creator of the System trial",
+        "gender": "male",
+        "rank": "SSS-"
+      },
+      {
+        "id": "ant-king",
+        "name": "Ant King",
+        "group": "Jeju Island Monsters",
+        "role": "king of the Jeju ants",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "baruka",
+        "name": "Baruka",
+        "group": "Red Gate Dungeon",
+        "role": "ice elf warlord",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "cerberus",
+        "name": "Cerberus",
+        "group": "Demon Castle",
+        "role": "gatekeeper hellhound",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "vulcan",
+        "name": "Vulcan",
+        "group": "Demon Castle",
+        "role": "giant demon boss",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "esil-radiru",
+        "name": "Esil Radiru",
+        "group": "Demon Noble Clan",
+        "role": "demon noble ally",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "kamish",
+        "name": "Kamish",
+        "group": "Dragon Calamity",
+        "role": "legendary dragon disaster",
+        "gender": "male",
+        "rank": "SSS+"
+      },
+      {
+        "id": "sung-suho",
+        "name": "Sung Suho",
+        "group": "Ragnarok / Shadow Lineage",
+        "role": "heir of shadow power",
+        "gender": "male",
+        "rank": "SS-"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/human/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/human/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/human/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/human/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/human/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/human/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "awakened-hunter",
+        "name": "Awakened Hunter",
+        "description": "Awakened Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/awakened-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/awakened-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/awakened-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/awakened-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/awakened-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/awakened-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "e-rank-hunter",
+        "name": "E-Rank Hunter",
+        "description": "E-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/e-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/e-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/e-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/e-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/e-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/e-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "d-rank-hunter",
+        "name": "D-Rank Hunter",
+        "description": "D-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/d-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/d-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/d-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/d-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/d-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/d-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "c-rank-hunter",
+        "name": "C-Rank Hunter",
+        "description": "C-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/c-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/c-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/c-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/c-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/c-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/c-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "b-rank-hunter",
+        "name": "B-Rank Hunter",
+        "description": "B-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/b-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/b-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/b-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/b-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/b-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/b-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "a-rank-hunter",
+        "name": "A-Rank Hunter",
+        "description": "A-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/a-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/a-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/a-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/a-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/a-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/a-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "s-rank-hunter",
+        "name": "S-Rank Hunter",
+        "description": "S-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/s-rank-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/s-rank-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/s-rank-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/s-rank-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/s-rank-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/s-rank-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "national-level-hunter",
+        "name": "National Level Hunter",
+        "description": "National Level Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/national-level-hunter/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/national-level-hunter/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/national-level-hunter/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/national-level-hunter/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/national-level-hunter/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/national-level-hunter/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "player",
+        "name": "Player",
+        "description": "Player appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/player/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/player/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/player/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/player/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/player/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/player/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "ruler-vessel",
+        "name": "Ruler Vessel",
+        "description": "Ruler Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/ruler-vessel/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/ruler-vessel/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/ruler-vessel/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/ruler-vessel/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/ruler-vessel/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/ruler-vessel/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "monarch-vessel",
+        "name": "Monarch Vessel",
+        "description": "Monarch Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/monarch-vessel/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/monarch-vessel/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/monarch-vessel/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/monarch-vessel/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/monarch-vessel/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/monarch-vessel/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-soldier",
+        "name": "Shadow Soldier",
+        "description": "Shadow Soldier appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/shadow-soldier/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/shadow-soldier/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/shadow-soldier/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/shadow-soldier/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/shadow-soldier/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/shadow-soldier/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-commander",
+        "name": "Shadow Commander",
+        "description": "Shadow Commander appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/shadow-commander/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/shadow-commander/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/shadow-commander/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/shadow-commander/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/shadow-commander/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/shadow-commander/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-beast",
+        "name": "Shadow Beast",
+        "description": "Shadow Beast appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/shadow-beast/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/shadow-beast/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/shadow-beast/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/shadow-beast/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/shadow-beast/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/shadow-beast/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-noble",
+        "name": "Demon Noble",
+        "description": "Demon Noble appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/demon-noble/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/demon-noble/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/demon-noble/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/demon-noble/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/demon-noble/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/demon-noble/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "demon",
+        "name": "Demon",
+        "description": "Demon appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/demon/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/demon/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/demon/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/demon/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/demon/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/demon/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "high-orc",
+        "name": "High Orc",
+        "description": "High Orc appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/high-orc/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/high-orc/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/high-orc/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/high-orc/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/high-orc/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/high-orc/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "orc",
+        "name": "Orc",
+        "description": "Orc appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/orc/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/orc/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/orc/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/orc/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/orc/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/orc/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "ice-elf",
+        "name": "Ice Elf",
+        "description": "Ice Elf appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/ice-elf/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/ice-elf/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/ice-elf/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/ice-elf/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/ice-elf/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/ice-elf/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "magic-beast",
+        "name": "Magic Beast",
+        "description": "Magic Beast appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/magic-beast/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/magic-beast/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/magic-beast/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/magic-beast/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/magic-beast/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/magic-beast/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "ant-monster",
+        "name": "Ant Monster",
+        "description": "Ant Monster appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/ant-monster/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/ant-monster/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/ant-monster/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/ant-monster/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/ant-monster/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/ant-monster/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "dragon",
+        "name": "Dragon",
+        "description": "Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/dragon/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/dragon/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/dragon/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/dragon/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/dragon/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/dragon/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "wyvern",
+        "name": "Wyvern",
+        "description": "Wyvern appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/wyvern/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/wyvern/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/wyvern/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/wyvern/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/wyvern/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/wyvern/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "giant",
+        "name": "Giant",
+        "description": "Giant appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/giant/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/giant/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/giant/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/giant/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/giant/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/giant/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "knight-construct",
+        "name": "Knight Construct",
+        "description": "Knight Construct appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/knight-construct/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/knight-construct/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/knight-construct/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/knight-construct/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/knight-construct/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/knight-construct/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "stone-statue",
+        "name": "Stone Statue",
+        "description": "Stone Statue appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/stone-statue/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/stone-statue/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/stone-statue/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/stone-statue/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/stone-statue/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/stone-statue/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "dungeon-boss",
+        "name": "Dungeon Boss",
+        "description": "Dungeon Boss appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/dungeon-boss/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/dungeon-boss/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/dungeon-boss/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/dungeon-boss/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/dungeon-boss/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/dungeon-boss/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "gate-aberration",
+        "name": "Gate Aberration",
+        "description": "Gate Aberration appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/gate-aberration/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/gate-aberration/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/gate-aberration/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/gate-aberration/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/gate-aberration/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/gate-aberration/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "Ruler",
+        "description": "Ruler appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/ruler/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/ruler/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/ruler/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/ruler/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/ruler/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/ruler/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "monarch",
+        "name": "Monarch",
+        "description": "Monarch appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/monarch/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/monarch/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/monarch/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/monarch/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/monarch/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/monarch/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "architect-construct",
+        "name": "Architect Construct",
+        "description": "Architect Construct appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/architect-construct/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/architect-construct/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/architect-construct/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/architect-construct/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/architect-construct/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/architect-construct/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "system-entity",
+        "name": "System Entity",
+        "description": "System Entity appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/system-entity/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/system-entity/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/system-entity/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/system-entity/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/system-entity/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/system-entity/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "plague-creature",
+        "name": "Plague Creature",
+        "description": "Plague Creature appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/plague-creature/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/plague-creature/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/plague-creature/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/plague-creature/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/plague-creature/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/plague-creature/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "frost-creature",
+        "name": "Frost Creature",
+        "description": "Frost Creature appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/frost-creature/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/frost-creature/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/frost-creature/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/frost-creature/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/frost-creature/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/frost-creature/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "flame-creature",
+        "name": "Flame Creature",
+        "description": "Flame Creature appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/flame-creature/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/flame-creature/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/flame-creature/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/flame-creature/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/flame-creature/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/flame-creature/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "iron-body-creature",
+        "name": "Iron Body Creature",
+        "description": "Iron Body Creature appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/iron-body-creature/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/iron-body-creature/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/iron-body-creature/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/iron-body-creature/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/iron-body-creature/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/iron-body-creature/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "beast-monarch-kin",
+        "name": "Beast Monarch Kin",
+        "description": "Beast Monarch Kin appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/beast-monarch-kin/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/beast-monarch-kin/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/beast-monarch-kin/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/beast-monarch-kin/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/beast-monarch-kin/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/beast-monarch-kin/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "transfiguration-creature",
+        "name": "Transfiguration Creature",
+        "description": "Transfiguration Creature appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/transfiguration-creature/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/transfiguration-creature/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/transfiguration-creature/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/transfiguration-creature/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/transfiguration-creature/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/transfiguration-creature/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "itarim-touched",
+        "name": "Itarim-Touched",
+        "description": "Itarim-Touched appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/itarim-touched/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/itarim-touched/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/itarim-touched/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/itarim-touched/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/itarim-touched/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/itarim-touched/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "mana-beast",
+        "name": "Mana Beast",
+        "description": "Mana Beast appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/mana-beast/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/mana-beast/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/mana-beast/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/mana-beast/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/mana-beast/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/mana-beast/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "raid-healer",
+        "name": "Raid Healer",
+        "description": "Raid Healer appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/raid-healer/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/raid-healer/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/raid-healer/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/raid-healer/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/raid-healer/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/raid-healer/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "raid-tank",
+        "name": "Raid Tank",
+        "description": "Raid Tank appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/raid-tank/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/raid-tank/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/raid-tank/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/raid-tank/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/raid-tank/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/raid-tank/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "raid-assassin",
+        "name": "Raid Assassin",
+        "description": "Raid Assassin appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/raid-assassin/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/raid-assassin/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/raid-assassin/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/raid-assassin/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/raid-assassin/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/raid-assassin/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "raid-mage",
+        "name": "Raid Mage",
+        "description": "Raid Mage appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/raid-mage/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/raid-mage/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/raid-mage/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/raid-mage/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/raid-mage/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/raid-mage/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "raid-archer",
+        "name": "Raid Archer",
+        "description": "Raid Archer appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/raid-archer/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/raid-archer/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/raid-archer/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/raid-archer/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/raid-archer/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/raid-archer/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "dimensional-refugee",
+        "name": "Dimensional Refugee",
+        "description": "Dimensional Refugee appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/dimensional-refugee/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/dimensional-refugee/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/dimensional-refugee/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/dimensional-refugee/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/dimensional-refugee/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/dimensional-refugee/gallery/02.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-dragon",
+        "name": "Shadow Dragon",
+        "description": "Shadow Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling.",
+        "images": {
+          "portrait": "assets/images/soloLevelingWorld/races/shadow-dragon/portrait.png",
+          "fullBody": "assets/images/soloLevelingWorld/races/shadow-dragon/full_body.png",
+          "actionPose": "assets/images/soloLevelingWorld/races/shadow-dragon/action_pose.png",
+          "icon": "assets/images/soloLevelingWorld/races/shadow-dragon/icon.png",
+          "gallery": [
+            "assets/images/soloLevelingWorld/races/shadow-dragon/gallery/01.png",
+            "assets/images/soloLevelingWorld/races/shadow-dragon/gallery/02.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "hunter",
+        "name": "Hunter",
+        "description": "Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "shadow-monarch",
+        "name": "Shadow Monarch",
+        "description": "Shadow Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "guild-master",
+        "name": "Guild Master",
+        "description": "Guild Master is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "raid-leader",
+        "name": "Raid Leader",
+        "description": "Raid Leader is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "tank-hunter",
+        "name": "Tank Hunter",
+        "description": "Tank Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "mage-hunter",
+        "name": "Mage Hunter",
+        "description": "Mage Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "healer-hunter",
+        "name": "Healer Hunter",
+        "description": "Healer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "assassin-hunter",
+        "name": "Assassin Hunter",
+        "description": "Assassin Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "fighter-hunter",
+        "name": "Fighter Hunter",
+        "description": "Fighter Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "archer-hunter",
+        "name": "Archer Hunter",
+        "description": "Archer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "summoner-hunter",
+        "name": "Summoner Hunter",
+        "description": "Summoner Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "necromancer-hunter",
+        "name": "Necromancer Hunter",
+        "description": "Necromancer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "association-chairman",
+        "name": "Association Chairman",
+        "description": "Association Chairman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "surveillance-agent",
+        "name": "Surveillance Agent",
+        "description": "Surveillance Agent is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "dungeon-analyst",
+        "name": "Dungeon Analyst",
+        "description": "Dungeon Analyst is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "gate-surveyor",
+        "name": "Gate Surveyor",
+        "description": "Gate Surveyor is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "mana-engineer",
+        "name": "Mana Engineer",
+        "description": "Mana Engineer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "raid-porter",
+        "name": "Raid Porter",
+        "description": "Raid Porter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "relic-appraiser",
+        "name": "Relic Appraiser",
+        "description": "Relic Appraiser is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "guild-strategist",
+        "name": "Guild Strategist",
+        "description": "Guild Strategist is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "national-level-hunter",
+        "name": "National Level Hunter",
+        "description": "National Level Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "ruler-vessel",
+        "name": "Ruler Vessel",
+        "description": "Ruler Vessel is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "monarch",
+        "name": "Monarch",
+        "description": "Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "shadow-marshal",
+        "name": "Shadow Marshal",
+        "description": "Shadow Marshal is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "shadow-knight",
+        "name": "Shadow Knight",
+        "description": "Shadow Knight is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "shadow-mage",
+        "name": "Shadow Mage",
+        "description": "Shadow Mage is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "shadow-beast-rider",
+        "name": "Shadow Beast Rider",
+        "description": "Shadow Beast Rider is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "demon-noble",
+        "name": "Demon Noble",
+        "description": "Demon Noble is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "dungeon-boss",
+        "name": "Dungeon Boss",
+        "description": "Dungeon Boss is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "monster-commander",
+        "name": "Monster Commander",
+        "description": "Monster Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "ant-commander",
+        "name": "Ant Commander",
+        "description": "Ant Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "dragon-lord",
+        "name": "Dragon Lord",
+        "description": "Dragon Lord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "frost-warlord",
+        "name": "Frost Warlord",
+        "description": "Frost Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "flame-warlord",
+        "name": "Flame Warlord",
+        "description": "Flame Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "plague-sorcerer",
+        "name": "Plague Sorcerer",
+        "description": "Plague Sorcerer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "orc-shaman",
+        "name": "Orc Shaman",
+        "description": "Orc Shaman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "ice-elf-commander",
+        "name": "Ice Elf Commander",
+        "description": "Ice Elf Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "system-administrator",
+        "name": "System Administrator",
+        "description": "System Administrator is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "double-dungeon-priest",
+        "name": "Double Dungeon Priest",
+        "description": "Double Dungeon Priest is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      },
+      {
+        "id": "gate-broker",
+        "name": "Gate Broker",
+        "description": "Gate Broker is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "hiddenTranscendentBeast": 12,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

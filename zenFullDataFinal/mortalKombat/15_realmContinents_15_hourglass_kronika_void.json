@@ -1,0 +1,2697 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 15,
+  "partName": "realmContinents_15_Hourglass Kronika Void",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 15,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "hourglass_kronika_void",
+    "name": "Hourglass Kronika Void",
+    "realm": "Hourglass / Time Void",
+    "order": 15,
+    "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+    "summary": "Hourglass Kronika Void is a realm-continent built around sand oceans, celestial clockwork, floating timelines, titan observatories. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "liu_kang_fire_god",
+        "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+        "baseName": "Liu Kang",
+        "version": "New Era / Fire God",
+        "realm": "Earthrealm / Hourglass",
+        "role": "Keeper of Time"
+      },
+      {
+        "id": "kronika",
+        "name": "Kronika — Titan of Time (Original Timeline)",
+        "baseName": "Kronika",
+        "version": "Original timeline",
+        "realm": "Hourglass",
+        "role": "Titan of Time"
+      },
+      {
+        "id": "geras",
+        "name": "Geras — Hourglass Guardian (New Era)",
+        "baseName": "Geras",
+        "version": "New Era",
+        "realm": "Hourglass",
+        "role": "Construct guardian"
+      },
+      {
+        "id": "shang_titan",
+        "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+        "baseName": "Shang Tsung",
+        "version": "Titan / Aftermath variant",
+        "realm": "Hourglass / Outworld",
+        "role": "Timeline sorcerer"
+      },
+      {
+        "id": "cetrion",
+        "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+        "baseName": "Cetrion",
+        "version": "Original timeline",
+        "realm": "Heavens",
+        "role": "Elder goddess"
+      }
+    ],
+    "regions": [
+      {
+        "id": "hourglass_kronika_void_region_1",
+        "name": "Hourglass Kronika Void — Tournament Gate",
+        "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+        "countries": [
+          {
+            "id": "hourglass_kronika_void_country_1_1",
+            "name": "Hourglass Kronika Void Citadel",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Citadel",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_1_1",
+                "name": "Hourglass Kronika Void Citadel Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Citadel Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Citadel Arena",
+              "Hourglass Kronika Void Citadel Portal Gate",
+              "Hourglass Kronika Void Citadel Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_1_2",
+            "name": "Hourglass Kronika Void Province",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Province",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Province",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_1_2",
+                "name": "Hourglass Kronika Void Province Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Hourglass Kronika Void Province Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Province Arena",
+              "Hourglass Kronika Void Province Portal Gate",
+              "Hourglass Kronika Void Province Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_1_3",
+            "name": "Hourglass Kronika Void Arena-State",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Arena-State",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Hourglass Kronika Void Arena-State",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_1_3",
+                "name": "Hourglass Kronika Void Arena-State Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Arena-State Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Arena-State Arena",
+              "Hourglass Kronika Void Arena-State Portal Gate",
+              "Hourglass Kronika Void Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "hourglass_kronika_void_monster_1_1",
+            "name": "Hourglass Kronika Void Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_1_2",
+            "name": "Hourglass Kronika Void Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_1_3",
+            "name": "Hourglass Kronika Void Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "hourglass_kronika_void_region_2",
+        "name": "Hourglass Kronika Void — Royal Arena",
+        "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+        "countries": [
+          {
+            "id": "hourglass_kronika_void_country_2_1",
+            "name": "Hourglass Kronika Void Citadel",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Citadel",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Citadel",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_2_1",
+                "name": "Hourglass Kronika Void Citadel Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Hourglass Kronika Void Citadel Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Citadel Arena",
+              "Hourglass Kronika Void Citadel Portal Gate",
+              "Hourglass Kronika Void Citadel Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_2_2",
+            "name": "Hourglass Kronika Void Province",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Province",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Hourglass Kronika Void Province",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_2_2",
+                "name": "Hourglass Kronika Void Province Kombat Guard",
+                "leader": {
+                  "id": "cetrion",
+                  "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "baseName": "Cetrion",
+                  "version": "Original timeline",
+                  "realm": "Heavens",
+                  "role": "Army Leader of Hourglass Kronika Void Province Kombat Guard",
+                  "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                  "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cetrion Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cetrion",
+                    "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Heavens"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Province Arena",
+              "Hourglass Kronika Void Province Portal Gate",
+              "Hourglass Kronika Void Province Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_2_3",
+            "name": "Hourglass Kronika Void Arena-State",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Hourglass Kronika Void Arena-State",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Champion of Hourglass Kronika Void Arena-State",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_2_3",
+                "name": "Hourglass Kronika Void Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kronika",
+                  "name": "Kronika — Titan of Time (Original Timeline)",
+                  "baseName": "Kronika",
+                  "version": "Original timeline",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Arena-State Kombat Guard",
+                  "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                  "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kronika Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kronika",
+                    "displayName": "Kronika — Titan of Time (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Arena-State Arena",
+              "Hourglass Kronika Void Arena-State Portal Gate",
+              "Hourglass Kronika Void Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "hourglass_kronika_void_monster_2_1",
+            "name": "Hourglass Kronika Void Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_2_2",
+            "name": "Hourglass Kronika Void Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_2_3",
+            "name": "Hourglass Kronika Void Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "hourglass_kronika_void_region_3",
+        "name": "Hourglass Kronika Void — Forbidden Shrine",
+        "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+        "countries": [
+          {
+            "id": "hourglass_kronika_void_country_3_1",
+            "name": "Hourglass Kronika Void Citadel",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Citadel",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Hourglass Kronika Void Citadel",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_3_1",
+                "name": "Hourglass Kronika Void Citadel Kombat Guard",
+                "leader": {
+                  "id": "cetrion",
+                  "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "baseName": "Cetrion",
+                  "version": "Original timeline",
+                  "realm": "Heavens",
+                  "role": "Army Leader of Hourglass Kronika Void Citadel Kombat Guard",
+                  "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                  "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cetrion Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cetrion",
+                    "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Heavens"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Citadel Arena",
+              "Hourglass Kronika Void Citadel Portal Gate",
+              "Hourglass Kronika Void Citadel Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_3_2",
+            "name": "Hourglass Kronika Void Province",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Hourglass Kronika Void Province",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Champion of Hourglass Kronika Void Province",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_3_2",
+                "name": "Hourglass Kronika Void Province Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Province Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Province Arena",
+              "Hourglass Kronika Void Province Portal Gate",
+              "Hourglass Kronika Void Province Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_3_3",
+            "name": "Hourglass Kronika Void Arena-State",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Ruler of Hourglass Kronika Void Arena-State",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Hourglass Kronika Void Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_3_3",
+                "name": "Hourglass Kronika Void Arena-State Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Arena-State Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Arena-State Arena",
+              "Hourglass Kronika Void Arena-State Portal Gate",
+              "Hourglass Kronika Void Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "hourglass_kronika_void_monster_3_1",
+            "name": "Hourglass Kronika Void Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_3_2",
+            "name": "Hourglass Kronika Void Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_3_3",
+            "name": "Hourglass Kronika Void Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "hourglass_kronika_void_region_4",
+        "name": "Hourglass Kronika Void — War Camp",
+        "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+        "countries": [
+          {
+            "id": "hourglass_kronika_void_country_4_1",
+            "name": "Hourglass Kronika Void Citadel",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Hourglass Kronika Void Citadel",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Champion of Hourglass Kronika Void Citadel",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_4_1",
+                "name": "Hourglass Kronika Void Citadel Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Citadel Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Citadel Arena",
+              "Hourglass Kronika Void Citadel Portal Gate",
+              "Hourglass Kronika Void Citadel Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_4_2",
+            "name": "Hourglass Kronika Void Province",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Ruler of Hourglass Kronika Void Province",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Hourglass Kronika Void Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_4_2",
+                "name": "Hourglass Kronika Void Province Kombat Guard",
+                "leader": {
+                  "id": "kronika",
+                  "name": "Kronika — Titan of Time (Original Timeline)",
+                  "baseName": "Kronika",
+                  "version": "Original timeline",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Province Kombat Guard",
+                  "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                  "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kronika Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kronika",
+                    "displayName": "Kronika — Titan of Time (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Province Arena",
+              "Hourglass Kronika Void Province Portal Gate",
+              "Hourglass Kronika Void Province Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_4_3",
+            "name": "Hourglass Kronika Void Arena-State",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Arena-State",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_4_3",
+                "name": "Hourglass Kronika Void Arena-State Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Hourglass Kronika Void Arena-State Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Arena-State Arena",
+              "Hourglass Kronika Void Arena-State Portal Gate",
+              "Hourglass Kronika Void Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "hourglass_kronika_void_monster_4_1",
+            "name": "Hourglass Kronika Void Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_4_2",
+            "name": "Hourglass Kronika Void Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_4_3",
+            "name": "Hourglass Kronika Void Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "hourglass_kronika_void_region_5",
+        "name": "Hourglass Kronika Void — Portal Market",
+        "theme": "sand oceans, celestial clockwork, floating timelines, titan observatories",
+        "countries": [
+          {
+            "id": "hourglass_kronika_void_country_5_1",
+            "name": "Hourglass Kronika Void Citadel",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cetrion",
+                "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                "baseName": "Cetrion",
+                "version": "Original timeline",
+                "realm": "Heavens",
+                "role": "Ruler of Hourglass Kronika Void Citadel",
+                "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cetrion Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cetrion",
+                  "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Heavens"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Hourglass Kronika Void Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_5_1",
+                "name": "Hourglass Kronika Void Citadel Kombat Guard",
+                "leader": {
+                  "id": "kronika",
+                  "name": "Kronika — Titan of Time (Original Timeline)",
+                  "baseName": "Kronika",
+                  "version": "Original timeline",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Citadel Kombat Guard",
+                  "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                  "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kronika Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kronika",
+                    "displayName": "Kronika — Titan of Time (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Citadel Arena",
+              "Hourglass Kronika Void Citadel Portal Gate",
+              "Hourglass Kronika Void Citadel Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_5_2",
+            "name": "Hourglass Kronika Void Province",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Province",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_5_2",
+                "name": "Hourglass Kronika Void Province Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Hourglass Kronika Void Province Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Province Arena",
+              "Hourglass Kronika Void Province Portal Gate",
+              "Hourglass Kronika Void Province Armory"
+            ]
+          },
+          {
+            "id": "hourglass_kronika_void_country_5_3",
+            "name": "Hourglass Kronika Void Arena-State",
+            "government": "Hourglass / Time Void kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kronika",
+                "name": "Kronika — Titan of Time (Original Timeline)",
+                "baseName": "Kronika",
+                "version": "Original timeline",
+                "realm": "Hourglass",
+                "role": "Ruler of Hourglass Kronika Void Arena-State",
+                "personality": "Kronika — Titan of Time (Original Timeline) is treated as a unique identity, not a duplicate of another Kronika version.",
+                "background": "Version-specific record for Kronika inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kronika — Titan of Time (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kronika Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kronika",
+                  "displayName": "Kronika — Titan of Time (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Hourglass Kronika Void Arena-State",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "hourglass_kronika_void_army_5_3",
+                "name": "Hourglass Kronika Void Arena-State Kombat Guard",
+                "leader": {
+                  "id": "cetrion",
+                  "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                  "baseName": "Cetrion",
+                  "version": "Original timeline",
+                  "realm": "Heavens",
+                  "role": "Army Leader of Hourglass Kronika Void Arena-State Kombat Guard",
+                  "personality": "Cetrion — Elder Goddess of Virtue (Original Timeline) is treated as a unique identity, not a duplicate of another Cetrion version.",
+                  "background": "Version-specific record for Cetrion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cetrion — Elder Goddess of Virtue (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from sand oceans, celestial clockwork, floating timelines, titan observatories, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cetrion Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cetrion",
+                    "displayName": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Heavens"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Hourglass Kronika Void Arena-State Arena",
+              "Hourglass Kronika Void Arena-State Portal Gate",
+              "Hourglass Kronika Void Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "hourglass_kronika_void_monster_5_1",
+            "name": "Hourglass Kronika Void Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_5_2",
+            "name": "Hourglass Kronika Void Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "hourglass_kronika_void_monster_5_3",
+            "name": "Hourglass Kronika Void Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by sand oceans, celestial clockwork, floating timelines, titan observatories.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Hourglass Kronika Void Grand Arena",
+      "Hourglass Kronika Void Portal Bridge",
+      "Hourglass Kronika Void Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

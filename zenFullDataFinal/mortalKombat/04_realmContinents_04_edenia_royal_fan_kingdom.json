@@ -1,0 +1,2713 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 4,
+  "partName": "realmContinents_04_Edenia Royal Fan Kingdom",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 4,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "edenia_royal_fan_kingdom",
+    "name": "Edenia Royal Fan Kingdom",
+    "realm": "Edenia",
+    "order": 4,
+    "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+    "summary": "Edenia Royal Fan Kingdom is a realm-continent built around floating gardens, fan-blade palaces, violet rivers, royal plazas. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "kitana",
+        "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+        "baseName": "Kitana",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Royal fan warrior"
+      },
+      {
+        "id": "jade",
+        "name": "Jade — Edenian Royal Guard (Original Timeline)",
+        "baseName": "Jade",
+        "version": "Original timeline",
+        "realm": "Edenia / Outworld",
+        "role": "Royal guard"
+      },
+      {
+        "id": "sindel",
+        "name": "Sindel — Outworld Queen Mother (New Era)",
+        "baseName": "Sindel",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Banshee queen"
+      },
+      {
+        "id": "tanya",
+        "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+        "baseName": "Tanya",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Priestess guard"
+      },
+      {
+        "id": "taven",
+        "name": "Taven — Son of Argus (Armageddon Timeline)",
+        "baseName": "Taven",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Demigod champion"
+      },
+      {
+        "id": "daegon",
+        "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+        "baseName": "Daegon",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Demigod conspirator"
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze — Armageddon Fire Elemental",
+        "baseName": "Blaze",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Fire elemental"
+      }
+    ],
+    "regions": [
+      {
+        "id": "edenia_royal_fan_kingdom_region_1",
+        "name": "Edenia Royal Fan Kingdom — Tournament Gate",
+        "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+        "countries": [
+          {
+            "id": "edenia_royal_fan_kingdom_country_1_1",
+            "name": "Edenia Royal Fan Kingdom Citadel",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kitana",
+                "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                "baseName": "Kitana",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kitana New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kitana",
+                  "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "jade",
+                "name": "Jade — Edenian Royal Guard (Original Timeline)",
+                "baseName": "Jade",
+                "version": "Original timeline",
+                "realm": "Edenia / Outworld",
+                "role": "Champion of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Jade — Edenian Royal Guard (Original Timeline) is treated as a unique identity, not a duplicate of another Jade version.",
+                "background": "Version-specific record for Jade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jade — Edenian Royal Guard (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jade",
+                  "displayName": "Jade — Edenian Royal Guard (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Edenia / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_1_1",
+                "name": "Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                "leader": {
+                  "id": "sindel",
+                  "name": "Sindel — Outworld Queen Mother (New Era)",
+                  "baseName": "Sindel",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                  "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                  "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sindel New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sindel",
+                    "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Citadel Arena",
+              "Edenia Royal Fan Kingdom Citadel Portal Gate",
+              "Edenia Royal Fan Kingdom Citadel Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_1_2",
+            "name": "Edenia Royal Fan Kingdom Province",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "jade",
+                "name": "Jade — Edenian Royal Guard (Original Timeline)",
+                "baseName": "Jade",
+                "version": "Original timeline",
+                "realm": "Edenia / Outworld",
+                "role": "Ruler of Edenia Royal Fan Kingdom Province",
+                "personality": "Jade — Edenian Royal Guard (Original Timeline) is treated as a unique identity, not a duplicate of another Jade version.",
+                "background": "Version-specific record for Jade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jade — Edenian Royal Guard (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jade",
+                  "displayName": "Jade — Edenian Royal Guard (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Edenia / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Province",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_1_2",
+                "name": "Edenia Royal Fan Kingdom Province Kombat Guard",
+                "leader": {
+                  "id": "tanya",
+                  "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "baseName": "Tanya",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Province Kombat Guard",
+                  "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                  "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "cyber net launcher"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tanya New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tanya",
+                    "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Province Arena",
+              "Edenia Royal Fan Kingdom Province Portal Gate",
+              "Edenia Royal Fan Kingdom Province Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_1_3",
+            "name": "Edenia Royal Fan Kingdom Arena-State",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_1_3",
+                "name": "Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kitana",
+                  "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "baseName": "Kitana",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                  "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                  "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kitana New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kitana",
+                    "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Arena-State Arena",
+              "Edenia Royal Fan Kingdom Arena-State Portal Gate",
+              "Edenia Royal Fan Kingdom Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "edenia_royal_fan_kingdom_monster_1_1",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_1_2",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_1_3",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "edenia_royal_fan_kingdom_region_2",
+        "name": "Edenia Royal Fan Kingdom — Royal Arena",
+        "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+        "countries": [
+          {
+            "id": "edenia_royal_fan_kingdom_country_2_1",
+            "name": "Edenia Royal Fan Kingdom Citadel",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "jade",
+                "name": "Jade — Edenian Royal Guard (Original Timeline)",
+                "baseName": "Jade",
+                "version": "Original timeline",
+                "realm": "Edenia / Outworld",
+                "role": "Ruler of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Jade — Edenian Royal Guard (Original Timeline) is treated as a unique identity, not a duplicate of another Jade version.",
+                "background": "Version-specific record for Jade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jade — Edenian Royal Guard (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jade",
+                  "displayName": "Jade — Edenian Royal Guard (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Edenia / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_2_1",
+                "name": "Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                "leader": {
+                  "id": "tanya",
+                  "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "baseName": "Tanya",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                  "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                  "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "cyber net launcher"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tanya New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tanya",
+                    "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Citadel Arena",
+              "Edenia Royal Fan Kingdom Citadel Portal Gate",
+              "Edenia Royal Fan Kingdom Citadel Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_2_2",
+            "name": "Edenia Royal Fan Kingdom Province",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Province",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Edenia Royal Fan Kingdom Province",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_2_2",
+                "name": "Edenia Royal Fan Kingdom Province Kombat Guard",
+                "leader": {
+                  "id": "taven",
+                  "name": "Taven — Son of Argus (Armageddon Timeline)",
+                  "baseName": "Taven",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Province Kombat Guard",
+                  "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                  "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Taven Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Taven",
+                    "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Province Arena",
+              "Edenia Royal Fan Kingdom Province Portal Gate",
+              "Edenia Royal Fan Kingdom Province Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_2_3",
+            "name": "Edenia Royal Fan Kingdom Arena-State",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_2_3",
+                "name": "Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                "leader": {
+                  "id": "jade",
+                  "name": "Jade — Edenian Royal Guard (Original Timeline)",
+                  "baseName": "Jade",
+                  "version": "Original timeline",
+                  "realm": "Edenia / Outworld",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                  "personality": "Jade — Edenian Royal Guard (Original Timeline) is treated as a unique identity, not a duplicate of another Jade version.",
+                  "background": "Version-specific record for Jade inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Jade — Edenian Royal Guard (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Jade Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Jade",
+                    "displayName": "Jade — Edenian Royal Guard (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Edenia / Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Arena-State Arena",
+              "Edenia Royal Fan Kingdom Arena-State Portal Gate",
+              "Edenia Royal Fan Kingdom Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "edenia_royal_fan_kingdom_monster_2_1",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_2_2",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_2_3",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "edenia_royal_fan_kingdom_region_3",
+        "name": "Edenia Royal Fan Kingdom — Forbidden Shrine",
+        "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+        "countries": [
+          {
+            "id": "edenia_royal_fan_kingdom_country_3_1",
+            "name": "Edenia Royal Fan Kingdom Citadel",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_3_1",
+                "name": "Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                "leader": {
+                  "id": "taven",
+                  "name": "Taven — Son of Argus (Armageddon Timeline)",
+                  "baseName": "Taven",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                  "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                  "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Taven Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Taven",
+                    "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Citadel Arena",
+              "Edenia Royal Fan Kingdom Citadel Portal Gate",
+              "Edenia Royal Fan Kingdom Citadel Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_3_2",
+            "name": "Edenia Royal Fan Kingdom Province",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Edenia Royal Fan Kingdom Province",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Province",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_3_2",
+                "name": "Edenia Royal Fan Kingdom Province Kombat Guard",
+                "leader": {
+                  "id": "daegon",
+                  "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "baseName": "Daegon",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Province Kombat Guard",
+                  "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                  "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Daegon Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Daegon",
+                    "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Province Arena",
+              "Edenia Royal Fan Kingdom Province Portal Gate",
+              "Edenia Royal Fan Kingdom Province Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_3_3",
+            "name": "Edenia Royal Fan Kingdom Arena-State",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "daegon",
+                "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                "baseName": "Daegon",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Daegon Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Daegon",
+                  "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_3_3",
+                "name": "Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                "leader": {
+                  "id": "sindel",
+                  "name": "Sindel — Outworld Queen Mother (New Era)",
+                  "baseName": "Sindel",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                  "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                  "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sindel New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sindel",
+                    "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Arena-State Arena",
+              "Edenia Royal Fan Kingdom Arena-State Portal Gate",
+              "Edenia Royal Fan Kingdom Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "edenia_royal_fan_kingdom_monster_3_1",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_3_2",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_3_3",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "edenia_royal_fan_kingdom_region_4",
+        "name": "Edenia Royal Fan Kingdom — War Camp",
+        "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+        "countries": [
+          {
+            "id": "edenia_royal_fan_kingdom_country_4_1",
+            "name": "Edenia Royal Fan Kingdom Citadel",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tanya",
+                "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                "baseName": "Tanya",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "cyber net launcher"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tanya New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tanya",
+                  "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_4_1",
+                "name": "Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                "leader": {
+                  "id": "daegon",
+                  "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "baseName": "Daegon",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                  "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                  "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Daegon Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Daegon",
+                    "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Citadel Arena",
+              "Edenia Royal Fan Kingdom Citadel Portal Gate",
+              "Edenia Royal Fan Kingdom Citadel Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_4_2",
+            "name": "Edenia Royal Fan Kingdom Province",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Province",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "daegon",
+                "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                "baseName": "Daegon",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Province",
+                "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Daegon Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Daegon",
+                  "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_4_2",
+                "name": "Edenia Royal Fan Kingdom Province Kombat Guard",
+                "leader": {
+                  "id": "blaze",
+                  "name": "Blaze — Armageddon Fire Elemental",
+                  "baseName": "Blaze",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Province Kombat Guard",
+                  "personality": "Blaze — Armageddon Fire Elemental is treated as a unique identity, not a duplicate of another Blaze version.",
+                  "background": "Version-specific record for Blaze inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Blaze — Armageddon Fire Elemental, head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Blaze Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Blaze",
+                    "displayName": "Blaze — Armageddon Fire Elemental",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Province Arena",
+              "Edenia Royal Fan Kingdom Province Portal Gate",
+              "Edenia Royal Fan Kingdom Province Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_4_3",
+            "name": "Edenia Royal Fan Kingdom Arena-State",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "daegon",
+                "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                "baseName": "Daegon",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Daegon Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Daegon",
+                  "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "blaze",
+                "name": "Blaze — Armageddon Fire Elemental",
+                "baseName": "Blaze",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Blaze — Armageddon Fire Elemental is treated as a unique identity, not a duplicate of another Blaze version.",
+                "background": "Version-specific record for Blaze inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Blaze — Armageddon Fire Elemental, head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Blaze Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Blaze",
+                  "displayName": "Blaze — Armageddon Fire Elemental",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_4_3",
+                "name": "Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                "leader": {
+                  "id": "tanya",
+                  "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+                  "baseName": "Tanya",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                  "personality": "Tanya — Umgadi Priestess-Guard (New Era) is treated as a unique identity, not a duplicate of another Tanya version.",
+                  "background": "Version-specific record for Tanya inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tanya — Umgadi Priestess-Guard (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as cyber net launcher, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "cyber net launcher"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tanya New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tanya",
+                    "displayName": "Tanya — Umgadi Priestess-Guard (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Arena-State Arena",
+              "Edenia Royal Fan Kingdom Arena-State Portal Gate",
+              "Edenia Royal Fan Kingdom Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "edenia_royal_fan_kingdom_monster_4_1",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_4_2",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_4_3",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "edenia_royal_fan_kingdom_region_5",
+        "name": "Edenia Royal Fan Kingdom — Portal Market",
+        "theme": "floating gardens, fan-blade palaces, violet rivers, royal plazas",
+        "countries": [
+          {
+            "id": "edenia_royal_fan_kingdom_country_5_1",
+            "name": "Edenia Royal Fan Kingdom Citadel",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "taven",
+                "name": "Taven — Son of Argus (Armageddon Timeline)",
+                "baseName": "Taven",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Taven Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Taven",
+                  "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "daegon",
+                "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                "baseName": "Daegon",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Citadel",
+                "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Daegon Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Daegon",
+                  "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_5_1",
+                "name": "Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                "leader": {
+                  "id": "blaze",
+                  "name": "Blaze — Armageddon Fire Elemental",
+                  "baseName": "Blaze",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Citadel Kombat Guard",
+                  "personality": "Blaze — Armageddon Fire Elemental is treated as a unique identity, not a duplicate of another Blaze version.",
+                  "background": "Version-specific record for Blaze inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Blaze — Armageddon Fire Elemental, head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Blaze Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Blaze",
+                    "displayName": "Blaze — Armageddon Fire Elemental",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Citadel Arena",
+              "Edenia Royal Fan Kingdom Citadel Portal Gate",
+              "Edenia Royal Fan Kingdom Citadel Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_5_2",
+            "name": "Edenia Royal Fan Kingdom Province",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "daegon",
+                "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                "baseName": "Daegon",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Province",
+                "personality": "Daegon — Red Dragon Founder (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Daegon version.",
+                "background": "Version-specific record for Daegon inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Daegon — Red Dragon Founder (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Daegon Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Daegon",
+                  "displayName": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "blaze",
+                "name": "Blaze — Armageddon Fire Elemental",
+                "baseName": "Blaze",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Province",
+                "personality": "Blaze — Armageddon Fire Elemental is treated as a unique identity, not a duplicate of another Blaze version.",
+                "background": "Version-specific record for Blaze inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Blaze — Armageddon Fire Elemental, head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Blaze Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Blaze",
+                  "displayName": "Blaze — Armageddon Fire Elemental",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_5_2",
+                "name": "Edenia Royal Fan Kingdom Province Kombat Guard",
+                "leader": {
+                  "id": "kitana",
+                  "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "baseName": "Kitana",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Province Kombat Guard",
+                  "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                  "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kitana New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kitana",
+                    "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Province Arena",
+              "Edenia Royal Fan Kingdom Province Portal Gate",
+              "Edenia Royal Fan Kingdom Province Armory"
+            ]
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_country_5_3",
+            "name": "Edenia Royal Fan Kingdom Arena-State",
+            "government": "Edenia kombat hierarchy",
+            "rulers": [
+              {
+                "id": "blaze",
+                "name": "Blaze — Armageddon Fire Elemental",
+                "baseName": "Blaze",
+                "version": "Armageddon timeline",
+                "realm": "Edenia",
+                "role": "Ruler of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Blaze — Armageddon Fire Elemental is treated as a unique identity, not a duplicate of another Blaze version.",
+                "background": "Version-specific record for Blaze inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Blaze — Armageddon Fire Elemental, head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Blaze Armageddon timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Blaze",
+                  "displayName": "Blaze — Armageddon Fire Elemental",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kitana",
+                "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                "baseName": "Kitana",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Edenia Royal Fan Kingdom Arena-State",
+                "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kitana New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kitana",
+                  "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "edenia_royal_fan_kingdom_army_5_3",
+                "name": "Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                "leader": {
+                  "id": "taven",
+                  "name": "Taven — Son of Argus (Armageddon Timeline)",
+                  "baseName": "Taven",
+                  "version": "Armageddon timeline",
+                  "realm": "Edenia",
+                  "role": "Army Leader of Edenia Royal Fan Kingdom Arena-State Kombat Guard",
+                  "personality": "Taven — Son of Argus (Armageddon Timeline) is treated as a unique identity, not a duplicate of another Taven version.",
+                  "background": "Version-specific record for Taven inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Taven — Son of Argus (Armageddon Timeline), head marked by Armageddon timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from floating gardens, fan-blade palaces, violet rivers, royal plazas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Taven Armageddon timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Taven",
+                    "displayName": "Taven — Son of Argus (Armageddon Timeline)",
+                    "version": "Armageddon timeline",
+                    "realm": "Edenia"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Edenia Royal Fan Kingdom Arena-State Arena",
+              "Edenia Royal Fan Kingdom Arena-State Portal Gate",
+              "Edenia Royal Fan Kingdom Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "edenia_royal_fan_kingdom_monster_5_1",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_5_2",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "edenia_royal_fan_kingdom_monster_5_3",
+            "name": "Edenia Royal Fan Kingdom Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by floating gardens, fan-blade palaces, violet rivers, royal plazas.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Edenia Royal Fan Kingdom Grand Arena",
+      "Edenia Royal Fan Kingdom Portal Bridge",
+      "Edenia Royal Fan Kingdom Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

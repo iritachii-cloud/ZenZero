@@ -1,0 +1,27 @@
+# World of Marvel — Grand Multiverse V2
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.
+
+World label: World of Marvel — Grand Multiverse V2
+World name from JSON: World of Marvel
+Source: world_of_marvel_grand_multiverse_atlas_v2_package.zip
+
+Counts extracted into appearance files:
+- appearanceEntities: 29880
+- beastHumanForms: 126
+- beasts: 557
+- continents: 18
+- countries: 450
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- professions: 46
+- races: 49
+- regions: 90
+- settlements: 9000
+
+Files in this folder:
+- 01_continents_regions_countries_visual_appearance.txt
+- 02_characters_rulers_heroes_generals_gods_demons_appearance.txt
+- 03_beasts_monsters_human_forms_appearance.txt
+- 04_armies_settlements_key_locations_flora_fauna_visuals.txt
+- 05_races_professions_catalogs_visuals.txt

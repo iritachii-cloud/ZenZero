@@ -1,0 +1,410 @@
+# World of Naruto — Grand Shinobi Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human Shinobi
+Human Shinobi, category: Race / Species / Class, visual identity: Human Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Human Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fire Chakra Relic Tool
+Fire Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Uchiha Bloodline
+Uchiha Bloodline, category: Race / Species / Class, visual identity: Uchiha Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Uchiha Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wind Chakra Relic Tool
+Wind Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hyuga Bloodline
+Hyuga Bloodline, category: Race / Species / Class, visual identity: Hyuga Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Hyuga Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lightning Chakra Relic Tool
+Lightning Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Uzumaki Bloodline
+Uzumaki Bloodline, category: Race / Species / Class, visual identity: Uzumaki Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Uzumaki Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Earth Chakra Relic Tool
+Earth Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Senju Bloodline
+Senju Bloodline, category: Race / Species / Class, visual identity: Senju Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Senju Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Water Chakra Relic Tool
+Water Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nara Strategist Lineage
+Nara Strategist Lineage, category: Race / Species / Class, visual identity: Nara Strategist Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Nara Strategist Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yin Chakra Relic Tool
+Yin Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yamanaka Mind-Lineage
+Yamanaka Mind-Lineage, category: Race / Species / Class, visual identity: Yamanaka Mind-Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Yamanaka Mind-Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yang Chakra Relic Tool
+Yang Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Akimichi Expansion Clan
+Akimichi Expansion Clan, category: Race / Species / Class, visual identity: Akimichi Expansion Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Akimichi Expansion Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wood Chakra Relic Tool
+Wood Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Aburame Insect Clan
+Aburame Insect Clan, category: Race / Species / Class, visual identity: Aburame Insect Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Aburame Insect Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ice Chakra Relic Tool
+Ice Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Inuzuka Beast Clan
+Inuzuka Beast Clan, category: Race / Species / Class, visual identity: Inuzuka Beast Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Inuzuka Beast Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lava Chakra Relic Tool
+Lava Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kaguya Bone Clan
+Kaguya Bone Clan, category: Race / Species / Class, visual identity: Kaguya Bone Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Kaguya Bone Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boil Chakra Relic Tool
+Boil Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yuki Ice Bloodline
+Yuki Ice Bloodline, category: Race / Species / Class, visual identity: Yuki Ice Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Yuki Ice Bloodline is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magnet Chakra Relic Tool
+Magnet Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hozuki Liquefaction Lineage
+Hozuki Liquefaction Lineage, category: Race / Species / Class, visual identity: Hozuki Liquefaction Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Hozuki Liquefaction Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Storm Chakra Relic Tool
+Storm Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Puppet-Crafted Human
+Puppet-Crafted Human, category: Race / Species / Class, visual identity: Puppet-Crafted Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Puppet-Crafted Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Scorch Chakra Relic Tool
+Scorch Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Reanimated Edo Spirit
+Reanimated Edo Spirit, category: Race / Species / Class, visual identity: Reanimated Edo Spirit is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Reanimated Edo Spirit is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dust Chakra Relic Tool
+Dust Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jinchuriki Host
+Jinchuriki Host, category: Race / Species / Class, visual identity: Jinchuriki Host is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Jinchuriki Host is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Chakra Relic Tool
+Crystal Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tailed Beast Avatar
+Tailed Beast Avatar, category: Race / Species / Class, visual identity: Tailed Beast Avatar is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Tailed Beast Avatar is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sealing Chakra Relic Tool
+Sealing Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Otsutsuki Celestial
+Otsutsuki Celestial, category: Race / Species / Class, visual identity: Otsutsuki Celestial is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Otsutsuki Celestial is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sage Chakra Relic Tool
+Sage Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Synthetic Sage Human
+Synthetic Sage Human, category: Race / Species / Class, visual identity: Synthetic Sage Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Synthetic Sage Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tailed-Beast Chakra Relic Tool
+Tailed-Beast Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Toad Sage Kin
+Toad Sage Kin, category: Race / Species / Class, visual identity: Toad Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Toad Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Karma Chakra Relic Tool
+Karma Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snake Sage Kin
+Snake Sage Kin, category: Race / Species / Class, visual identity: Snake Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Snake Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fire Chakra Relic Tool
+Fire Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Slug Sage Kin
+Slug Sage Kin, category: Race / Species / Class, visual identity: Slug Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Slug Sage Kin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wind Chakra Relic Tool
+Wind Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Samurai of Iron
+Samurai of Iron, category: Race / Species / Class, visual identity: Samurai of Iron is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Samurai of Iron is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lightning Chakra Relic Tool
+Lightning Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mist Swordsman Lineage
+Mist Swordsman Lineage, category: Race / Species / Class, visual identity: Mist Swordsman Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Mist Swordsman Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Earth Chakra Relic Tool
+Earth Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sand Puppet Clan
+Sand Puppet Clan, category: Race / Species / Class, visual identity: Sand Puppet Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Sand Puppet Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Water Chakra Relic Tool
+Water Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cloud Lightning Clan
+Cloud Lightning Clan, category: Race / Species / Class, visual identity: Cloud Lightning Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Cloud Lightning Clan is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yin Chakra Relic Tool
+Yin Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Stone Golem-Bonded
+Stone Golem-Bonded, category: Race / Species / Class, visual identity: Stone Golem-Bonded is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Stone Golem-Bonded is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yang Chakra Relic Tool
+Yang Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rain Paper Adept
+Rain Paper Adept, category: Race / Species / Class, visual identity: Rain Paper Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Rain Paper Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wood Chakra Relic Tool
+Wood Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Whirlpool Seal Warden
+Whirlpool Seal Warden, category: Race / Species / Class, visual identity: Whirlpool Seal Warden is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Whirlpool Seal Warden is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ice Chakra Relic Tool
+Ice Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon Branch Hybrid
+Moon Branch Hybrid, category: Race / Species / Class, visual identity: Moon Branch Hybrid is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Moon Branch Hybrid is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lava Chakra Relic Tool
+Lava Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chakra Beastkin
+Chakra Beastkin, category: Race / Species / Class, visual identity: Chakra Beastkin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Chakra Beastkin is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boil Chakra Relic Tool
+Boil Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Summon-Bonded Human
+Summon-Bonded Human, category: Race / Species / Class, visual identity: Summon-Bonded Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Summon-Bonded Human is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magnet Chakra Relic Tool
+Magnet Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Mask Vessel
+Demon Mask Vessel, category: Race / Species / Class, visual identity: Demon Mask Vessel is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Demon Mask Vessel is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Storm Chakra Relic Tool
+Storm Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yokai-Touched Shinobi
+Yokai-Touched Shinobi, category: Race / Species / Class, visual identity: Yokai-Touched Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Yokai-Touched Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Scorch Chakra Relic Tool
+Scorch Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Release Lineage
+Crystal Release Lineage, category: Race / Species / Class, visual identity: Crystal Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Crystal Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dust Chakra Relic Tool
+Dust Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lava Release Lineage
+Lava Release Lineage, category: Race / Species / Class, visual identity: Lava Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Lava Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Chakra Relic Tool
+Crystal Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boil Release Lineage
+Boil Release Lineage, category: Race / Species / Class, visual identity: Boil Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Boil Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sealing Chakra Relic Tool
+Sealing Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magnet Release Lineage
+Magnet Release Lineage, category: Race / Species / Class, visual identity: Magnet Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Magnet Release Lineage is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sage Chakra Relic Tool
+Sage Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dust Release Adept
+Dust Release Adept, category: Race / Species / Class, visual identity: Dust Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Dust Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tailed-Beast Chakra Relic Tool
+Tailed-Beast Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Storm Release Adept
+Storm Release Adept, category: Race / Species / Class, visual identity: Storm Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Storm Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Karma Chakra Relic Tool
+Karma Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Scorch Release Adept
+Scorch Release Adept, category: Race / Species / Class, visual identity: Scorch Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Scorch Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fire Chakra Relic Tool
+Fire Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wood Release Adept
+Wood Release Adept, category: Race / Species / Class, visual identity: Wood Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Wood Release Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wind Chakra Relic Tool
+Wind Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Chakra Cultist
+Dark Chakra Cultist, category: Race / Species / Class, visual identity: Dark Chakra Cultist is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Dark Chakra Cultist is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lightning Chakra Relic Tool
+Lightning Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Root-Conditioned Operative
+Root-Conditioned Operative, category: Race / Species / Class, visual identity: Root-Conditioned Operative is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Root-Conditioned Operative is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Earth Chakra Relic Tool
+Earth Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Akatsuki Black-Cloak Adept
+Akatsuki Black-Cloak Adept, category: Race / Species / Class, visual identity: Akatsuki Black-Cloak Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Akatsuki Black-Cloak Adept is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Water Chakra Relic Tool
+Water Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Undersea Gill-Shinobi
+Undersea Gill-Shinobi, category: Race / Species / Class, visual identity: Undersea Gill-Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Undersea Gill-Shinobi is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yin Chakra Relic Tool
+Yin Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Serpent Hollow Mystic
+Serpent Hollow Mystic, category: Race / Species / Class, visual identity: Serpent Hollow Mystic is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Serpent Hollow Mystic is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yang Chakra Relic Tool
+Yang Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Abyssal Chakra Wraith
+Abyssal Chakra Wraith, category: Race / Species / Class, visual identity: Abyssal Chakra Wraith is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., landscape/body/structure: Abyssal Chakra Wraith is a Naruto-world race or lineage designed for fan-made atlas use. Its identity is shaped by chakra pathways, clan inheritance, profession training, war memory, summoning contracts, and the way villages turn bloodline gifts into political power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wood Chakra Relic Tool
+Wood Chakra Relic Tool, category: Race / Species / Class, visual identity: chakra weapon / scroll focus / shinobi armament, landscape/body/structure: chakra weapon / scroll focus / shinobi armament, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Academy Shinobi
+Academy Shinobi, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Academy Shinobi defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Academy Shinobi defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Genin Scout
+Genin Scout, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Genin Scout defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Genin Scout defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chunin Field Leader
+Chunin Field Leader, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Chunin Field Leader defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Chunin Field Leader defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jonin Commander
+Jonin Commander, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Jonin Commander defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Jonin Commander defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kage Regent
+Kage Regent, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Kage Regent defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Kage Regent defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Anbu Hunter
+Anbu Hunter, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Anbu Hunter defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Anbu Hunter defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Medical Ninja
+Medical Ninja, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Medical Ninja defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Medical Ninja defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sensor Ninja
+Sensor Ninja, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Sensor Ninja defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Sensor Ninja defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sealing Master
+Sealing Master, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Sealing Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Sealing Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Puppet Master
+Puppet Master, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Puppet Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Puppet Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Summoner defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Summoner defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sage Disciple
+Sage Disciple, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Sage Disciple defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Sage Disciple defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jinchuriki Warden
+Jinchuriki Warden, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Jinchuriki Warden defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Jinchuriki Warden defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kenjutsu Specialist
+Kenjutsu Specialist, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Kenjutsu Specialist defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Kenjutsu Specialist defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Taijutsu Master
+Taijutsu Master, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Taijutsu Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Taijutsu Master defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Genjutsu Weaver
+Genjutsu Weaver, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Genjutsu Weaver defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Genjutsu Weaver defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ninjutsu Scholar
+Ninjutsu Scholar, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Ninjutsu Scholar defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Ninjutsu Scholar defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Barrier Architect
+Barrier Architect, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Barrier Architect defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Barrier Architect defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Intelligence Operative
+Intelligence Operative, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Intelligence Operative defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Intelligence Operative defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Interrogation Specialist
+Interrogation Specialist, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Interrogation Specialist defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Interrogation Specialist defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Courier Shinobi
+Courier Shinobi, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Courier Shinobi defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Courier Shinobi defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Beast Tamer defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Beast Tamer defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Weapon Scroll Keeper
+Weapon Scroll Keeper, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Weapon Scroll Keeper defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Weapon Scroll Keeper defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chakra Smith
+Chakra Smith, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Chakra Smith defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Chakra Smith defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Samurai Retainer
+Samurai Retainer, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Samurai Retainer defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Samurai Retainer defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Curse-Mark Researcher
+Curse-Mark Researcher, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Curse-Mark Researcher defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Curse-Mark Researcher defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dojutsu Guardian
+Dojutsu Guardian, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Dojutsu Guardian defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Dojutsu Guardian defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Clan Diplomat
+Clan Diplomat, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Clan Diplomat defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Clan Diplomat defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oasis Protector
+Oasis Protector, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Oasis Protector defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Oasis Protector defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mist Assassin
+Mist Assassin, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Mist Assassin defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Mist Assassin defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Thunder Monk
+Thunder Monk, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Thunder Monk defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Thunder Monk defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Stone Fortress Engineer
+Stone Fortress Engineer, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Stone Fortress Engineer defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Stone Fortress Engineer defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rain Spy
+Rain Spy, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Rain Spy defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Rain Spy defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Whirlpool Priest
+Whirlpool Priest, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Whirlpool Priest defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Whirlpool Priest defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Undersea Sentinel
+Undersea Sentinel, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Undersea Sentinel defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Undersea Sentinel defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Root Agent
+Root Agent, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Root Agent defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Root Agent defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Akatsuki Cell Captain
+Akatsuki Cell Captain, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Akatsuki Cell Captain defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Akatsuki Cell Captain defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Otsutsuki Hunter
+Otsutsuki Hunter, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Otsutsuki Hunter defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Otsutsuki Hunter defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tailed Beast Negotiator
+Tailed Beast Negotiator, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Tailed Beast Negotiator defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Tailed Beast Negotiator defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Karma Seal Examiner
+Karma Seal Examiner, category: Profession, visual identity: A Naruto-world profession path for fan-made gameplay and lore. Karma Seal Examiner defines mission role, training style, chakra specialization, rank progression, and village responsibility., landscape/body/structure: A Naruto-world profession path for fan-made gameplay and lore. Karma Seal Examiner defines mission role, training style, chakra specialization, rank progression, and village responsibility., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

@@ -1,0 +1,22 @@
+# Planet Nepal — Swayambhu Vajra Mandala World List
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: Planet Nepal — Swayambhu Vajra Mandala World List
+Source: planet_nepal_swayambhu_vajra_mandala_world_list_package.zip
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 30008
+- armies: 3150
+- beastHumanForms: 128
+- beasts: 557
+- continents: 18
+- countries: 450
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- masterCatalogItems: 1102
+- professions: 81
+- races: 93
+- regions: 90
+- settlements: 9000

@@ -1,0 +1,2129 @@
+{
+  "splitPackage": "Planet Nepal — Swayambhu Mandala — Pretty Formatted Split Parts",
+  "sourceFile": "planet_nepal_swayambhu_mandala_grand_mythic_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_mythic_anchors",
+  "topLevelData": {
+    "id": "planet-nepal-swayambhu-mandala-grand-mythic-atlas",
+    "name": "Planet Nepal",
+    "coolTitle": "Swayambhu Mandala",
+    "subtitle": "Grand Nepal-Inspired Mythic Fantasy Atlas",
+    "canonStatus": "Original fantasy planet inspired by Nepal. Cultural and historical names are used as respectful inspiration, not as literal religious, ethnic, or historical claims.",
+    "safetyAndRespectRule": "Sacred deities, living traditions, youth-coded spirits, animals, and cultural figures are depicted respectfully. Female characters are beautiful adult fantasy figures in tasteful armor/textiles; explicit or objectifying sexualization is avoided.",
+    "referenceGrounding": {
+      "UNESCO": "UNESCO lists Nepal World Heritage properties including Kathmandu Valley, Lumbini, Sagarmatha National Park, and Chitwan National Park.",
+      "NepalTourismBoard": "Nepal Tourism Board pages describe Kumari as representing Taleju Bhawani and Indra Jatra as including chariot processions, masked dances, and Living Goddess Kumari celebrations.",
+      "CensusDiversity": "Nepal's 2021 census-related materials enumerate a very diverse caste/ethnic landscape; the atlas uses this as inspiration for fictional races and clans."
+    },
+    "corePillars": [
+      "Kathmandu Valley mandala fantasy",
+      "Himalayan snow kingdoms",
+      "Kirat-Mundhum highland myth",
+      "Mithila lotus plains",
+      "Gorkhali khukuri armies",
+      "Newar Lakhey/Bhairav/Kumari festival guardians",
+      "Tharu jungle beast realms",
+      "Tamang, Gurung, Magar, Rai, Limbu, Sherpa, Madhesi, Khas, and Newar-inspired fantasy cultures",
+      "Underwater naga kingdoms",
+      "Underground Lakhey, Patala, crystal, and dwarf realms",
+      "God/demon balance through regional mandalas"
+    ],
+    "culturalAnchorIndex": {
+      "deitiesAndDivineBeings": [
+        "Bhairava",
+        "Bhairavis",
+        "Brahmayani",
+        "Chamunda",
+        "Ganesh",
+        "Hanuman",
+        "Indra",
+        "Indrani",
+        "Ishwari",
+        "Kaumari",
+        "Krishna",
+        "Kumari",
+        "Lakshmi",
+        "Mahalakshmi",
+        "Mahamantranusarini",
+        "Mahamayuri",
+        "Mahasahasrapramardini",
+        "Mahasitavati",
+        "Mahadevi",
+        "Mahakali",
+        "Mahesvari",
+        "Matrikas",
+        "Pancaraksa",
+        "Pashupati",
+        "Saraswati",
+        "Seto Bhairava",
+        "Shiva",
+        "Sima",
+        "Duma",
+        "Swasthani",
+        "Taleju",
+        "Tara",
+        "Vaisnavi",
+        "Varahi",
+        "Vasundhara",
+        "Garuda",
+        "Bhadrakali",
+        "Dakshinkali",
+        "Manakamana",
+        "Gorakhkali",
+        "Gorakhnath",
+        "Paruhang",
+        "Sumnima",
+        "Tagera Ningwaphumang",
+        "Yuma Sammang",
+        "Sailung Phoi Sibda Karpo",
+        "Padmasambhava",
+        "Avalokitesvara",
+        "Miyolangsangma",
+        "Gonpo Yuldog Do",
+        "Lha-mo"
+      ],
+      "heroesAndLegends": [
+        "Araniko",
+        "Amar Singh Thapa",
+        "Bhanu Bhakta Acharya",
+        "Bhakti Thapa",
+        "Buddhahang",
+        "Ghantakarna",
+        "Janak",
+        "Jeevan Amrit",
+        "Lord Buddha",
+        "Machhendranath",
+        "Moti Ram",
+        "Prithvi Narayan Shah",
+        "Raja Man Sah",
+        "Ram Shah",
+        "Sahlesh",
+        "Sita",
+        "Anshubarma",
+        "Lakhan Thapa",
+        "Bhimsen Thapa",
+        "Tenzing Norgay",
+        "Nirmal Purja",
+        "Mahabir Pun",
+        "Sanduk Ruit",
+        "Anuradha Koirala",
+        "Pushpa Basnet"
+      ],
+      "creaturesAndSpirits": [
+        "Banjhakri",
+        "Banjhakrini",
+        "Bir",
+        "Boksi",
+        "Cheppu",
+        "Chhauda",
+        "Khyah",
+        "Kichkandi",
+        "Lakhey",
+        "Lasin",
+        "Masan",
+        "Michyah Lakhe",
+        "Murkatta",
+        "Yeti",
+        "Majipa Lakhey",
+        "Mi Pwa Lakhey",
+        "Gunla Lakhe",
+        "Jhyalincha",
+        "Pulukisi",
+        "Sutums",
+        "Nagi",
+        "Lu",
+        "Simhini",
+        "Vyagrihi",
+        "Garpake Baba",
+        "Guru Baba",
+        "Nagrahai",
+        "Banaspati",
+        "Nar Singh"
+      ],
+      "dynastiesAndRulers": [
+        "Gopal",
+        "Abhira",
+        "Kirat Kings",
+        "Soma Dynasty",
+        "Licchavi Dynasty",
+        "Malla Dynasty",
+        "Khasa Malla",
+        "Shah Dynasty",
+        "Rana Dynasty",
+        "Dravya Shah",
+        "Purandar Shah",
+        "Chatra Shah",
+        "Ram Shah",
+        "Prithvi Narayan Shah",
+        "Pratap Singh Shah",
+        "Rana Bahadur Shah",
+        "Girvan Yuddha Bikram Shah",
+        "Rajendra Bikram Shah",
+        "Surendra Bikram Shah",
+        "Trailokya Bikram Shah",
+        "Tribhuvan Bir Bikram Shah",
+        "Mahendra Bir Bikram Shah",
+        "Birendra Bir Bikram Shah",
+        "Dipendra Bir Bikram Shah",
+        "Gyanendra Bir Bikram Shah",
+        "Jung Bahadur Rana",
+        "Bam Bahadur Rana",
+        "Ranuddip Singh Rana",
+        "Bir Shamsher Jang Bahadur Rana",
+        "Subarna Shamsher Rana"
+      ],
+      "ethnicGroupsAndThars": [
+        "Bahun",
+        "Chhetri",
+        "Dalit",
+        "Khas",
+        "Parbatiya",
+        "Newar",
+        "Madhesi",
+        "Janajati",
+        "Magar",
+        "Gurung",
+        "Tamang",
+        "Rai",
+        "Limbu",
+        "Tharu",
+        "Sherpa",
+        "Rajopadhyaya",
+        "Jha",
+        "Mishra",
+        "Bhatta",
+        "Karmacharya",
+        "Gurubacharya",
+        "Shrestha",
+        "Malla",
+        "Maskay",
+        "Joshi",
+        "Pradhananga",
+        "Pradhan",
+        "Acharya",
+        "Amatya",
+        "Rajbhandari",
+        "Vajracharya",
+        "Shakya",
+        "Tuladhar",
+        "Bania",
+        "Sthapit",
+        "Tamrakar",
+        "Kansakar",
+        "Maharjan",
+        "Dangol",
+        "Suwal",
+        "Awale",
+        "Shilpakar",
+        "Pahari",
+        "Kumhal",
+        "Prajapati",
+        "Upadhyaya",
+        "Jaisi",
+        "Adhikari",
+        "Subedi",
+        "Kandel",
+        "Dhakal",
+        "Neupane",
+        "Sharma",
+        "Gautam",
+        "Sapkota",
+        "Rijal",
+        "Khanal",
+        "Poudel",
+        "Aryal",
+        "Lamichhane",
+        "Bhattarai",
+        "Ghimire",
+        "Thapa",
+        "Basnet",
+        "Khatri",
+        "Bista",
+        "Kunwar",
+        "Rana",
+        "Rawat",
+        "Shah",
+        "Thakuri",
+        "Chand",
+        "Sen",
+        "Bam",
+        "Pal",
+        "Rajput",
+        "Kayastha",
+        "Bhumihar",
+        "Yadav",
+        "Sah",
+        "Teli",
+        "Dhobi",
+        "Darzi",
+        "Sudi",
+        "Kalwar",
+        "Halwai",
+        "Baniya",
+        "Kami",
+        "Lohar",
+        "Sunar",
+        "Pariyar",
+        "Damai",
+        "Sarki",
+        "Mijar",
+        "Gandharva",
+        "Badi",
+        "Chyame",
+        "Ghale",
+        "Ghotane",
+        "Lama",
+        "Lamichane",
+        "Ale",
+        "Budhathoki",
+        "Roka",
+        "Gharti",
+        "Pun"
+      ],
+      "militaryUnits": [
+        "First Rifle",
+        "Second Rifle",
+        "Kalibox",
+        "Sumsher Dal",
+        "Jabbar Jung",
+        "Pasupati Prasad",
+        "Bhairab Nath",
+        "Bhairung",
+        "Srinath",
+        "Mahindra Dal",
+        "Surya Dal",
+        "Naya Gorakh",
+        "Barda Bahadur",
+        "Kali Bahadur",
+        "Sher",
+        "Devi Dutta",
+        "Jagannath",
+        "Purano Gorakh"
+      ],
+      "monumentsAndFestivals": [
+        "Swayambhunath Stupa",
+        "Boudhanath Stupa",
+        "Pashupatinath Temple",
+        "Kathmandu Durbar Square",
+        "Patan Durbar Square",
+        "Bhaktapur Durbar Square",
+        "Changu Narayan Temple",
+        "Lumbini",
+        "Sagarmatha National Park",
+        "Chitwan National Park",
+        "Indra Jatra",
+        "Kumari Jatra",
+        "Pulukisi Dance",
+        "Rato Machhindranath Jatra",
+        "Seto Machhindranath Jatra",
+        "Navadurga Dance",
+        "Astamatrika Dance",
+        "Neelbarahi Naach",
+        "Charya Nritya",
+        "Makali Nach",
+        "Mahakali Dance",
+        "Gai Jatra",
+        "Bisket Jatra"
+      ]
+    },
+    "races": [
+      {
+        "id": "khas-human",
+        "name": "Khas Human",
+        "description": "Khas Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/khas-human/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/khas-human/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/khas-human/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/khas-human/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/khas-human/anime.png",
+          "icon": "assets/images/planetNepal/races/khas-human/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/khas-human/gallery/01.png",
+            "assets/images/planetNepal/races/khas-human/gallery/02.png",
+            "assets/images/planetNepal/races/khas-human/gallery/03.png",
+            "assets/images/planetNepal/races/khas-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "newar-mandala-human",
+        "name": "Newar Mandala Human",
+        "description": "Newar Mandala Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/newar-mandala-human/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/newar-mandala-human/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/newar-mandala-human/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/newar-mandala-human/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/newar-mandala-human/anime.png",
+          "icon": "assets/images/planetNepal/races/newar-mandala-human/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/newar-mandala-human/gallery/01.png",
+            "assets/images/planetNepal/races/newar-mandala-human/gallery/02.png",
+            "assets/images/planetNepal/races/newar-mandala-human/gallery/03.png",
+            "assets/images/planetNepal/races/newar-mandala-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mithila-human",
+        "name": "Mithila Human",
+        "description": "Mithila Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/mithila-human/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/mithila-human/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/mithila-human/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/mithila-human/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/mithila-human/anime.png",
+          "icon": "assets/images/planetNepal/races/mithila-human/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/mithila-human/gallery/01.png",
+            "assets/images/planetNepal/races/mithila-human/gallery/02.png",
+            "assets/images/planetNepal/races/mithila-human/gallery/03.png",
+            "assets/images/planetNepal/races/mithila-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kirat-highlander",
+        "name": "Kirat Highlander",
+        "description": "Kirat Highlander is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/kirat-highlander/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/kirat-highlander/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/kirat-highlander/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/kirat-highlander/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/kirat-highlander/anime.png",
+          "icon": "assets/images/planetNepal/races/kirat-highlander/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/kirat-highlander/gallery/01.png",
+            "assets/images/planetNepal/races/kirat-highlander/gallery/02.png",
+            "assets/images/planetNepal/races/kirat-highlander/gallery/03.png",
+            "assets/images/planetNepal/races/kirat-highlander/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "limbu-yakthung",
+        "name": "Limbu Yakthung",
+        "description": "Limbu Yakthung is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/limbu-yakthung/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/limbu-yakthung/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/limbu-yakthung/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/limbu-yakthung/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/limbu-yakthung/anime.png",
+          "icon": "assets/images/planetNepal/races/limbu-yakthung/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/limbu-yakthung/gallery/01.png",
+            "assets/images/planetNepal/races/limbu-yakthung/gallery/02.png",
+            "assets/images/planetNepal/races/limbu-yakthung/gallery/03.png",
+            "assets/images/planetNepal/races/limbu-yakthung/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rai-khambu",
+        "name": "Rai Khambu",
+        "description": "Rai Khambu is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/rai-khambu/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/rai-khambu/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/rai-khambu/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/rai-khambu/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/rai-khambu/anime.png",
+          "icon": "assets/images/planetNepal/races/rai-khambu/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/rai-khambu/gallery/01.png",
+            "assets/images/planetNepal/races/rai-khambu/gallery/02.png",
+            "assets/images/planetNepal/races/rai-khambu/gallery/03.png",
+            "assets/images/planetNepal/races/rai-khambu/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "tamang-sky-clan",
+        "name": "Tamang Sky-Clan",
+        "description": "Tamang Sky-Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/tamang-sky-clan/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/tamang-sky-clan/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/tamang-sky-clan/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/tamang-sky-clan/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/tamang-sky-clan/anime.png",
+          "icon": "assets/images/planetNepal/races/tamang-sky-clan/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/tamang-sky-clan/gallery/01.png",
+            "assets/images/planetNepal/races/tamang-sky-clan/gallery/02.png",
+            "assets/images/planetNepal/races/tamang-sky-clan/gallery/03.png",
+            "assets/images/planetNepal/races/tamang-sky-clan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gurung-cloudborn",
+        "name": "Gurung Cloudborn",
+        "description": "Gurung Cloudborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/gurung-cloudborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/gurung-cloudborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/gurung-cloudborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/gurung-cloudborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/gurung-cloudborn/anime.png",
+          "icon": "assets/images/planetNepal/races/gurung-cloudborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/gurung-cloudborn/gallery/01.png",
+            "assets/images/planetNepal/races/gurung-cloudborn/gallery/02.png",
+            "assets/images/planetNepal/races/gurung-cloudborn/gallery/03.png",
+            "assets/images/planetNepal/races/gurung-cloudborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "magar-ridgeborn",
+        "name": "Magar Ridgeborn",
+        "description": "Magar Ridgeborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/magar-ridgeborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/magar-ridgeborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/magar-ridgeborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/magar-ridgeborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/magar-ridgeborn/anime.png",
+          "icon": "assets/images/planetNepal/races/magar-ridgeborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/magar-ridgeborn/gallery/01.png",
+            "assets/images/planetNepal/races/magar-ridgeborn/gallery/02.png",
+            "assets/images/planetNepal/races/magar-ridgeborn/gallery/03.png",
+            "assets/images/planetNepal/races/magar-ridgeborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "tharu-forestborn",
+        "name": "Tharu Forestborn",
+        "description": "Tharu Forestborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/tharu-forestborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/tharu-forestborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/tharu-forestborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/tharu-forestborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/tharu-forestborn/anime.png",
+          "icon": "assets/images/planetNepal/races/tharu-forestborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/tharu-forestborn/gallery/01.png",
+            "assets/images/planetNepal/races/tharu-forestborn/gallery/02.png",
+            "assets/images/planetNepal/races/tharu-forestborn/gallery/03.png",
+            "assets/images/planetNepal/races/tharu-forestborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sherpa-snowborn",
+        "name": "Sherpa Snowborn",
+        "description": "Sherpa Snowborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/sherpa-snowborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/sherpa-snowborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/sherpa-snowborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/sherpa-snowborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/sherpa-snowborn/anime.png",
+          "icon": "assets/images/planetNepal/races/sherpa-snowborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/sherpa-snowborn/gallery/01.png",
+            "assets/images/planetNepal/races/sherpa-snowborn/gallery/02.png",
+            "assets/images/planetNepal/races/sherpa-snowborn/gallery/03.png",
+            "assets/images/planetNepal/races/sherpa-snowborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "madhesi-plainsfolk",
+        "name": "Madhesi Plainsfolk",
+        "description": "Madhesi Plainsfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/madhesi-plainsfolk/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/madhesi-plainsfolk/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/madhesi-plainsfolk/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/madhesi-plainsfolk/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/madhesi-plainsfolk/anime.png",
+          "icon": "assets/images/planetNepal/races/madhesi-plainsfolk/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/madhesi-plainsfolk/gallery/01.png",
+            "assets/images/planetNepal/races/madhesi-plainsfolk/gallery/02.png",
+            "assets/images/planetNepal/races/madhesi-plainsfolk/gallery/03.png",
+            "assets/images/planetNepal/races/madhesi-plainsfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rajopadhyaya-ritualist",
+        "name": "Rajopadhyaya Ritualist",
+        "description": "Rajopadhyaya Ritualist is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/rajopadhyaya-ritualist/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/rajopadhyaya-ritualist/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/rajopadhyaya-ritualist/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/rajopadhyaya-ritualist/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/rajopadhyaya-ritualist/anime.png",
+          "icon": "assets/images/planetNepal/races/rajopadhyaya-ritualist/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/rajopadhyaya-ritualist/gallery/01.png",
+            "assets/images/planetNepal/races/rajopadhyaya-ritualist/gallery/02.png",
+            "assets/images/planetNepal/races/rajopadhyaya-ritualist/gallery/03.png",
+            "assets/images/planetNepal/races/rajopadhyaya-ritualist/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vajracharya-thunder-priest",
+        "name": "Vajracharya Thunder-Priest",
+        "description": "Vajracharya Thunder-Priest is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/vajracharya-thunder-priest/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/vajracharya-thunder-priest/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/vajracharya-thunder-priest/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/vajracharya-thunder-priest/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/vajracharya-thunder-priest/anime.png",
+          "icon": "assets/images/planetNepal/races/vajracharya-thunder-priest/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/vajracharya-thunder-priest/gallery/01.png",
+            "assets/images/planetNepal/races/vajracharya-thunder-priest/gallery/02.png",
+            "assets/images/planetNepal/races/vajracharya-thunder-priest/gallery/03.png",
+            "assets/images/planetNepal/races/vajracharya-thunder-priest/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shakya-lotus-blood",
+        "name": "Shakya Lotus-Blood",
+        "description": "Shakya Lotus-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/shakya-lotus-blood/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/shakya-lotus-blood/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/shakya-lotus-blood/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/shakya-lotus-blood/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/shakya-lotus-blood/anime.png",
+          "icon": "assets/images/planetNepal/races/shakya-lotus-blood/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/shakya-lotus-blood/gallery/01.png",
+            "assets/images/planetNepal/races/shakya-lotus-blood/gallery/02.png",
+            "assets/images/planetNepal/races/shakya-lotus-blood/gallery/03.png",
+            "assets/images/planetNepal/races/shakya-lotus-blood/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "jyapu-earth-kin",
+        "name": "Jyapu Earth-Kin",
+        "description": "Jyapu Earth-Kin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/jyapu-earth-kin/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/jyapu-earth-kin/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/jyapu-earth-kin/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/jyapu-earth-kin/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/jyapu-earth-kin/anime.png",
+          "icon": "assets/images/planetNepal/races/jyapu-earth-kin/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/jyapu-earth-kin/gallery/01.png",
+            "assets/images/planetNepal/races/jyapu-earth-kin/gallery/02.png",
+            "assets/images/planetNepal/races/jyapu-earth-kin/gallery/03.png",
+            "assets/images/planetNepal/races/jyapu-earth-kin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gorkhali-iron-blood",
+        "name": "Gorkhali Iron-Blood",
+        "description": "Gorkhali Iron-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/gorkhali-iron-blood/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/gorkhali-iron-blood/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/gorkhali-iron-blood/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/gorkhali-iron-blood/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/gorkhali-iron-blood/anime.png",
+          "icon": "assets/images/planetNepal/races/gorkhali-iron-blood/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/gorkhali-iron-blood/gallery/01.png",
+            "assets/images/planetNepal/races/gorkhali-iron-blood/gallery/02.png",
+            "assets/images/planetNepal/races/gorkhali-iron-blood/gallery/03.png",
+            "assets/images/planetNepal/races/gorkhali-iron-blood/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gandharva-songborn",
+        "name": "Gandharva Songborn",
+        "description": "Gandharva Songborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/gandharva-songborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/gandharva-songborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/gandharva-songborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/gandharva-songborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/gandharva-songborn/anime.png",
+          "icon": "assets/images/planetNepal/races/gandharva-songborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/gandharva-songborn/gallery/01.png",
+            "assets/images/planetNepal/races/gandharva-songborn/gallery/02.png",
+            "assets/images/planetNepal/races/gandharva-songborn/gallery/03.png",
+            "assets/images/planetNepal/races/gandharva-songborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kinnara-swan-elf",
+        "name": "Kinnara Swan-Elf",
+        "description": "Kinnara Swan-Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/kinnara-swan-elf/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/kinnara-swan-elf/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/kinnara-swan-elf/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/kinnara-swan-elf/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/kinnara-swan-elf/anime.png",
+          "icon": "assets/images/planetNepal/races/kinnara-swan-elf/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/kinnara-swan-elf/gallery/01.png",
+            "assets/images/planetNepal/races/kinnara-swan-elf/gallery/02.png",
+            "assets/images/planetNepal/races/kinnara-swan-elf/gallery/03.png",
+            "assets/images/planetNepal/races/kinnara-swan-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kimpurusha-lion-human",
+        "name": "Kimpurusha Lion-Human",
+        "description": "Kimpurusha Lion-Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/kimpurusha-lion-human/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/kimpurusha-lion-human/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/kimpurusha-lion-human/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/kimpurusha-lion-human/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/kimpurusha-lion-human/anime.png",
+          "icon": "assets/images/planetNepal/races/kimpurusha-lion-human/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/kimpurusha-lion-human/gallery/01.png",
+            "assets/images/planetNepal/races/kimpurusha-lion-human/gallery/02.png",
+            "assets/images/planetNepal/races/kimpurusha-lion-human/gallery/03.png",
+            "assets/images/planetNepal/races/kimpurusha-lion-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "naga-serpentfolk",
+        "name": "Naga Serpentfolk",
+        "description": "Naga Serpentfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/naga-serpentfolk/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/naga-serpentfolk/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/naga-serpentfolk/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/naga-serpentfolk/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/naga-serpentfolk/anime.png",
+          "icon": "assets/images/planetNepal/races/naga-serpentfolk/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/naga-serpentfolk/gallery/01.png",
+            "assets/images/planetNepal/races/naga-serpentfolk/gallery/02.png",
+            "assets/images/planetNepal/races/naga-serpentfolk/gallery/03.png",
+            "assets/images/planetNepal/races/naga-serpentfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "garuda-skyborn",
+        "name": "Garuda Skyborn",
+        "description": "Garuda Skyborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/garuda-skyborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/garuda-skyborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/garuda-skyborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/garuda-skyborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/garuda-skyborn/anime.png",
+          "icon": "assets/images/planetNepal/races/garuda-skyborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/garuda-skyborn/gallery/01.png",
+            "assets/images/planetNepal/races/garuda-skyborn/gallery/02.png",
+            "assets/images/planetNepal/races/garuda-skyborn/gallery/03.png",
+            "assets/images/planetNepal/races/garuda-skyborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "yaksha-treasure-keeper",
+        "name": "Yaksha Treasure-Keeper",
+        "description": "Yaksha Treasure-Keeper is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/yaksha-treasure-keeper/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/yaksha-treasure-keeper/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/yaksha-treasure-keeper/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/yaksha-treasure-keeper/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/yaksha-treasure-keeper/anime.png",
+          "icon": "assets/images/planetNepal/races/yaksha-treasure-keeper/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/yaksha-treasure-keeper/gallery/01.png",
+            "assets/images/planetNepal/races/yaksha-treasure-keeper/gallery/02.png",
+            "assets/images/planetNepal/races/yaksha-treasure-keeper/gallery/03.png",
+            "assets/images/planetNepal/races/yaksha-treasure-keeper/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "yakshini-grove-warden",
+        "name": "Yakshini Grove-Warden",
+        "description": "Yakshini Grove-Warden is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/yakshini-grove-warden/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/yakshini-grove-warden/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/yakshini-grove-warden/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/yakshini-grove-warden/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/yakshini-grove-warden/anime.png",
+          "icon": "assets/images/planetNepal/races/yakshini-grove-warden/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/yakshini-grove-warden/gallery/01.png",
+            "assets/images/planetNepal/races/yakshini-grove-warden/gallery/02.png",
+            "assets/images/planetNepal/races/yakshini-grove-warden/gallery/03.png",
+            "assets/images/planetNepal/races/yakshini-grove-warden/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rakshasa-demonkin",
+        "name": "Rakshasa Demonkin",
+        "description": "Rakshasa Demonkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/rakshasa-demonkin/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/rakshasa-demonkin/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/rakshasa-demonkin/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/rakshasa-demonkin/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/rakshasa-demonkin/anime.png",
+          "icon": "assets/images/planetNepal/races/rakshasa-demonkin/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/rakshasa-demonkin/gallery/01.png",
+            "assets/images/planetNepal/races/rakshasa-demonkin/gallery/02.png",
+            "assets/images/planetNepal/races/rakshasa-demonkin/gallery/03.png",
+            "assets/images/planetNepal/races/rakshasa-demonkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pishacha-night-eater",
+        "name": "Pishacha Night-Eater",
+        "description": "Pishacha Night-Eater is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/pishacha-night-eater/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/pishacha-night-eater/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/pishacha-night-eater/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/pishacha-night-eater/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/pishacha-night-eater/anime.png",
+          "icon": "assets/images/planetNepal/races/pishacha-night-eater/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/pishacha-night-eater/gallery/01.png",
+            "assets/images/planetNepal/races/pishacha-night-eater/gallery/02.png",
+            "assets/images/planetNepal/races/pishacha-night-eater/gallery/03.png",
+            "assets/images/planetNepal/races/pishacha-night-eater/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vetala-corpse-spirit",
+        "name": "Vetala Corpse-Spirit",
+        "description": "Vetala Corpse-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/vetala-corpse-spirit/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/vetala-corpse-spirit/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/vetala-corpse-spirit/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/vetala-corpse-spirit/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/vetala-corpse-spirit/anime.png",
+          "icon": "assets/images/planetNepal/races/vetala-corpse-spirit/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/vetala-corpse-spirit/gallery/01.png",
+            "assets/images/planetNepal/races/vetala-corpse-spirit/gallery/02.png",
+            "assets/images/planetNepal/races/vetala-corpse-spirit/gallery/03.png",
+            "assets/images/planetNepal/races/vetala-corpse-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "lakhey-maskborn",
+        "name": "Lakhey Maskborn",
+        "description": "Lakhey Maskborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/lakhey-maskborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/lakhey-maskborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/lakhey-maskborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/lakhey-maskborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/lakhey-maskborn/anime.png",
+          "icon": "assets/images/planetNepal/races/lakhey-maskborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/lakhey-maskborn/gallery/01.png",
+            "assets/images/planetNepal/races/lakhey-maskborn/gallery/02.png",
+            "assets/images/planetNepal/races/lakhey-maskborn/gallery/03.png",
+            "assets/images/planetNepal/races/lakhey-maskborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "bhairava-blooded",
+        "name": "Bhairava-Blooded",
+        "description": "Bhairava-Blooded is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/bhairava-blooded/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/bhairava-blooded/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/bhairava-blooded/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/bhairava-blooded/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/bhairava-blooded/anime.png",
+          "icon": "assets/images/planetNepal/races/bhairava-blooded/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/bhairava-blooded/gallery/01.png",
+            "assets/images/planetNepal/races/bhairava-blooded/gallery/02.png",
+            "assets/images/planetNepal/races/bhairava-blooded/gallery/03.png",
+            "assets/images/planetNepal/races/bhairava-blooded/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "bhairavi-flameborn",
+        "name": "Bhairavi Flameborn",
+        "description": "Bhairavi Flameborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/bhairavi-flameborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/bhairavi-flameborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/bhairavi-flameborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/bhairavi-flameborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/bhairavi-flameborn/anime.png",
+          "icon": "assets/images/planetNepal/races/bhairavi-flameborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/bhairavi-flameborn/gallery/01.png",
+            "assets/images/planetNepal/races/bhairavi-flameborn/gallery/02.png",
+            "assets/images/planetNepal/races/bhairavi-flameborn/gallery/03.png",
+            "assets/images/planetNepal/races/bhairavi-flameborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kumari-vessel",
+        "name": "Kumari Vessel",
+        "description": "Kumari Vessel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/kumari-vessel/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/kumari-vessel/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/kumari-vessel/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/kumari-vessel/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/kumari-vessel/anime.png",
+          "icon": "assets/images/planetNepal/races/kumari-vessel/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/kumari-vessel/gallery/01.png",
+            "assets/images/planetNepal/races/kumari-vessel/gallery/02.png",
+            "assets/images/planetNepal/races/kumari-vessel/gallery/03.png",
+            "assets/images/planetNepal/races/kumari-vessel/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "taleju-oracle",
+        "name": "Taleju Oracle",
+        "description": "Taleju Oracle is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/taleju-oracle/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/taleju-oracle/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/taleju-oracle/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/taleju-oracle/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/taleju-oracle/anime.png",
+          "icon": "assets/images/planetNepal/races/taleju-oracle/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/taleju-oracle/gallery/01.png",
+            "assets/images/planetNepal/races/taleju-oracle/gallery/02.png",
+            "assets/images/planetNepal/races/taleju-oracle/gallery/03.png",
+            "assets/images/planetNepal/races/taleju-oracle/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "matrika-descendant",
+        "name": "Matrika Descendant",
+        "description": "Matrika Descendant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/matrika-descendant/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/matrika-descendant/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/matrika-descendant/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/matrika-descendant/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/matrika-descendant/anime.png",
+          "icon": "assets/images/planetNepal/races/matrika-descendant/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/matrika-descendant/gallery/01.png",
+            "assets/images/planetNepal/races/matrika-descendant/gallery/02.png",
+            "assets/images/planetNepal/races/matrika-descendant/gallery/03.png",
+            "assets/images/planetNepal/races/matrika-descendant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pancaraksa-shield-mage",
+        "name": "Pancaraksa Shield-Mage",
+        "description": "Pancaraksa Shield-Mage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/pancaraksa-shield-mage/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/pancaraksa-shield-mage/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/pancaraksa-shield-mage/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/pancaraksa-shield-mage/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/pancaraksa-shield-mage/anime.png",
+          "icon": "assets/images/planetNepal/races/pancaraksa-shield-mage/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/pancaraksa-shield-mage/gallery/01.png",
+            "assets/images/planetNepal/races/pancaraksa-shield-mage/gallery/02.png",
+            "assets/images/planetNepal/races/pancaraksa-shield-mage/gallery/03.png",
+            "assets/images/planetNepal/races/pancaraksa-shield-mage/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "banjhakri-forest-shaman",
+        "name": "Banjhakri Forest Shaman",
+        "description": "Banjhakri Forest Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/banjhakri-forest-shaman/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/banjhakri-forest-shaman/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/banjhakri-forest-shaman/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/banjhakri-forest-shaman/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/banjhakri-forest-shaman/anime.png",
+          "icon": "assets/images/planetNepal/races/banjhakri-forest-shaman/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/banjhakri-forest-shaman/gallery/01.png",
+            "assets/images/planetNepal/races/banjhakri-forest-shaman/gallery/02.png",
+            "assets/images/planetNepal/races/banjhakri-forest-shaman/gallery/03.png",
+            "assets/images/planetNepal/races/banjhakri-forest-shaman/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "banjhakrini-moon-shaman",
+        "name": "Banjhakrini Moon Shaman",
+        "description": "Banjhakrini Moon Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/banjhakrini-moon-shaman/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/banjhakrini-moon-shaman/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/banjhakrini-moon-shaman/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/banjhakrini-moon-shaman/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/banjhakrini-moon-shaman/anime.png",
+          "icon": "assets/images/planetNepal/races/banjhakrini-moon-shaman/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/banjhakrini-moon-shaman/gallery/01.png",
+            "assets/images/planetNepal/races/banjhakrini-moon-shaman/gallery/02.png",
+            "assets/images/planetNepal/races/banjhakrini-moon-shaman/gallery/03.png",
+            "assets/images/planetNepal/races/banjhakrini-moon-shaman/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "yeti-snow-giant",
+        "name": "Yeti Snow Giant",
+        "description": "Yeti Snow Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/yeti-snow-giant/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/yeti-snow-giant/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/yeti-snow-giant/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/yeti-snow-giant/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/yeti-snow-giant/anime.png",
+          "icon": "assets/images/planetNepal/races/yeti-snow-giant/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/yeti-snow-giant/gallery/01.png",
+            "assets/images/planetNepal/races/yeti-snow-giant/gallery/02.png",
+            "assets/images/planetNepal/races/yeti-snow-giant/gallery/03.png",
+            "assets/images/planetNepal/races/yeti-snow-giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cheppu-lake-giant",
+        "name": "Cheppu Lake Giant",
+        "description": "Cheppu Lake Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/cheppu-lake-giant/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/cheppu-lake-giant/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/cheppu-lake-giant/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/cheppu-lake-giant/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/cheppu-lake-giant/anime.png",
+          "icon": "assets/images/planetNepal/races/cheppu-lake-giant/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/cheppu-lake-giant/gallery/01.png",
+            "assets/images/planetNepal/races/cheppu-lake-giant/gallery/02.png",
+            "assets/images/planetNepal/races/cheppu-lake-giant/gallery/03.png",
+            "assets/images/planetNepal/races/cheppu-lake-giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "khyah-hairy-guardian",
+        "name": "Khyah Hairy Guardian",
+        "description": "Khyah Hairy Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/khyah-hairy-guardian/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/khyah-hairy-guardian/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/khyah-hairy-guardian/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/khyah-hairy-guardian/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/khyah-hairy-guardian/anime.png",
+          "icon": "assets/images/planetNepal/races/khyah-hairy-guardian/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/khyah-hairy-guardian/gallery/01.png",
+            "assets/images/planetNepal/races/khyah-hairy-guardian/gallery/02.png",
+            "assets/images/planetNepal/races/khyah-hairy-guardian/gallery/03.png",
+            "assets/images/planetNepal/races/khyah-hairy-guardian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "murkatta-headless-wraith",
+        "name": "Murkatta Headless Wraith",
+        "description": "Murkatta Headless Wraith is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/murkatta-headless-wraith/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/murkatta-headless-wraith/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/murkatta-headless-wraith/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/murkatta-headless-wraith/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/murkatta-headless-wraith/anime.png",
+          "icon": "assets/images/planetNepal/races/murkatta-headless-wraith/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/murkatta-headless-wraith/gallery/01.png",
+            "assets/images/planetNepal/races/murkatta-headless-wraith/gallery/02.png",
+            "assets/images/planetNepal/races/murkatta-headless-wraith/gallery/03.png",
+            "assets/images/planetNepal/races/murkatta-headless-wraith/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "chhauda-childlike-ghost-spirit",
+        "name": "Chhauda Childlike Ghost-Spirit",
+        "description": "Chhauda Childlike Ghost-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/anime.png",
+          "icon": "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/gallery/01.png",
+            "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/gallery/02.png",
+            "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/gallery/03.png",
+            "assets/images/planetNepal/races/chhauda-childlike-ghost-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "boksi-witchborn",
+        "name": "Boksi Witchborn",
+        "description": "Boksi Witchborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/boksi-witchborn/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/boksi-witchborn/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/boksi-witchborn/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/boksi-witchborn/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/boksi-witchborn/anime.png",
+          "icon": "assets/images/planetNepal/races/boksi-witchborn/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/boksi-witchborn/gallery/01.png",
+            "assets/images/planetNepal/races/boksi-witchborn/gallery/02.png",
+            "assets/images/planetNepal/races/boksi-witchborn/gallery/03.png",
+            "assets/images/planetNepal/races/boksi-witchborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "masan-ash-demon",
+        "name": "Masan Ash-Demon",
+        "description": "Masan Ash-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/masan-ash-demon/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/masan-ash-demon/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/masan-ash-demon/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/masan-ash-demon/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/masan-ash-demon/anime.png",
+          "icon": "assets/images/planetNepal/races/masan-ash-demon/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/masan-ash-demon/gallery/01.png",
+            "assets/images/planetNepal/races/masan-ash-demon/gallery/02.png",
+            "assets/images/planetNepal/races/masan-ash-demon/gallery/03.png",
+            "assets/images/planetNepal/races/masan-ash-demon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "bir-war-demon",
+        "name": "Bir War-Demon",
+        "description": "Bir War-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/bir-war-demon/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/bir-war-demon/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/bir-war-demon/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/bir-war-demon/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/bir-war-demon/anime.png",
+          "icon": "assets/images/planetNepal/races/bir-war-demon/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/bir-war-demon/gallery/01.png",
+            "assets/images/planetNepal/races/bir-war-demon/gallery/02.png",
+            "assets/images/planetNepal/races/bir-war-demon/gallery/03.png",
+            "assets/images/planetNepal/races/bir-war-demon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ghoral-fae",
+        "name": "Ghoral-Fae",
+        "description": "Ghoral-Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/ghoral-fae/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/ghoral-fae/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/ghoral-fae/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/ghoral-fae/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/ghoral-fae/anime.png",
+          "icon": "assets/images/planetNepal/races/ghoral-fae/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/ghoral-fae/gallery/01.png",
+            "assets/images/planetNepal/races/ghoral-fae/gallery/02.png",
+            "assets/images/planetNepal/races/ghoral-fae/gallery/03.png",
+            "assets/images/planetNepal/races/ghoral-fae/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "himalayan-elf",
+        "name": "Himalayan Elf",
+        "description": "Himalayan Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/himalayan-elf/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/himalayan-elf/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/himalayan-elf/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/himalayan-elf/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/himalayan-elf/anime.png",
+          "icon": "assets/images/planetNepal/races/himalayan-elf/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/himalayan-elf/gallery/01.png",
+            "assets/images/planetNepal/races/himalayan-elf/gallery/02.png",
+            "assets/images/planetNepal/races/himalayan-elf/gallery/03.png",
+            "assets/images/planetNepal/races/himalayan-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sal-dwarf",
+        "name": "Sal-Dwarf",
+        "description": "Sal-Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/sal-dwarf/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/sal-dwarf/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/sal-dwarf/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/sal-dwarf/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/sal-dwarf/anime.png",
+          "icon": "assets/images/planetNepal/races/sal-dwarf/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/sal-dwarf/gallery/01.png",
+            "assets/images/planetNepal/races/sal-dwarf/gallery/02.png",
+            "assets/images/planetNepal/races/sal-dwarf/gallery/03.png",
+            "assets/images/planetNepal/races/sal-dwarf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rhododendron-fairy",
+        "name": "Rhododendron Fairy",
+        "description": "Rhododendron Fairy is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/rhododendron-fairy/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/rhododendron-fairy/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/rhododendron-fairy/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/rhododendron-fairy/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/rhododendron-fairy/anime.png",
+          "icon": "assets/images/planetNepal/races/rhododendron-fairy/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/rhododendron-fairy/gallery/01.png",
+            "assets/images/planetNepal/races/rhododendron-fairy/gallery/02.png",
+            "assets/images/planetNepal/races/rhododendron-fairy/gallery/03.png",
+            "assets/images/planetNepal/races/rhododendron-fairy/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "juniper-sprite",
+        "name": "Juniper Sprite",
+        "description": "Juniper Sprite is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/juniper-sprite/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/juniper-sprite/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/juniper-sprite/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/juniper-sprite/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/juniper-sprite/anime.png",
+          "icon": "assets/images/planetNepal/races/juniper-sprite/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/juniper-sprite/gallery/01.png",
+            "assets/images/planetNepal/races/juniper-sprite/gallery/02.png",
+            "assets/images/planetNepal/races/juniper-sprite/gallery/03.png",
+            "assets/images/planetNepal/races/juniper-sprite/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "crystal-dwarf",
+        "name": "Crystal Dwarf",
+        "description": "Crystal Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/crystal-dwarf/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/crystal-dwarf/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/crystal-dwarf/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/crystal-dwarf/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/crystal-dwarf/anime.png",
+          "icon": "assets/images/planetNepal/races/crystal-dwarf/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/crystal-dwarf/gallery/01.png",
+            "assets/images/planetNepal/races/crystal-dwarf/gallery/02.png",
+            "assets/images/planetNepal/races/crystal-dwarf/gallery/03.png",
+            "assets/images/planetNepal/races/crystal-dwarf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "river-nymph",
+        "name": "River Nymph",
+        "description": "River Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/river-nymph/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/river-nymph/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/river-nymph/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/river-nymph/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/river-nymph/anime.png",
+          "icon": "assets/images/planetNepal/races/river-nymph/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/river-nymph/gallery/01.png",
+            "assets/images/planetNepal/races/river-nymph/gallery/02.png",
+            "assets/images/planetNepal/races/river-nymph/gallery/03.png",
+            "assets/images/planetNepal/races/river-nymph/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cloud-giant",
+        "name": "Cloud Giant",
+        "description": "Cloud Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/cloud-giant/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/cloud-giant/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/cloud-giant/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/cloud-giant/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/cloud-giant/anime.png",
+          "icon": "assets/images/planetNepal/races/cloud-giant/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/cloud-giant/gallery/01.png",
+            "assets/images/planetNepal/races/cloud-giant/gallery/02.png",
+            "assets/images/planetNepal/races/cloud-giant/gallery/03.png",
+            "assets/images/planetNepal/races/cloud-giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "snow-angel",
+        "name": "Snow Angel",
+        "description": "Snow Angel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/snow-angel/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/snow-angel/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/snow-angel/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/snow-angel/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/snow-angel/anime.png",
+          "icon": "assets/images/planetNepal/races/snow-angel/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/snow-angel/gallery/01.png",
+            "assets/images/planetNepal/races/snow-angel/gallery/02.png",
+            "assets/images/planetNepal/races/snow-angel/gallery/03.png",
+            "assets/images/planetNepal/races/snow-angel/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vajra-devil",
+        "name": "Vajra Devil",
+        "description": "Vajra Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/vajra-devil/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/vajra-devil/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/vajra-devil/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/vajra-devil/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/vajra-devil/anime.png",
+          "icon": "assets/images/planetNepal/races/vajra-devil/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/vajra-devil/gallery/01.png",
+            "assets/images/planetNepal/races/vajra-devil/gallery/02.png",
+            "assets/images/planetNepal/races/vajra-devil/gallery/03.png",
+            "assets/images/planetNepal/races/vajra-devil/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "patala-devil",
+        "name": "Patala Devil",
+        "description": "Patala Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/patala-devil/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/patala-devil/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/patala-devil/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/patala-devil/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/patala-devil/anime.png",
+          "icon": "assets/images/planetNepal/races/patala-devil/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/patala-devil/gallery/01.png",
+            "assets/images/planetNepal/races/patala-devil/gallery/02.png",
+            "assets/images/planetNepal/races/patala-devil/gallery/03.png",
+            "assets/images/planetNepal/races/patala-devil/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "makara-merfolk",
+        "name": "Makara Merfolk",
+        "description": "Makara Merfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/makara-merfolk/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/makara-merfolk/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/makara-merfolk/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/makara-merfolk/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/makara-merfolk/anime.png",
+          "icon": "assets/images/planetNepal/races/makara-merfolk/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/makara-merfolk/gallery/01.png",
+            "assets/images/planetNepal/races/makara-merfolk/gallery/02.png",
+            "assets/images/planetNepal/races/makara-merfolk/gallery/03.png",
+            "assets/images/planetNepal/races/makara-merfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shankha-mermaid",
+        "name": "Shankha Mermaid",
+        "description": "Shankha Mermaid is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/shankha-mermaid/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/shankha-mermaid/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/shankha-mermaid/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/shankha-mermaid/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/shankha-mermaid/anime.png",
+          "icon": "assets/images/planetNepal/races/shankha-mermaid/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/shankha-mermaid/gallery/01.png",
+            "assets/images/planetNepal/races/shankha-mermaid/gallery/02.png",
+            "assets/images/planetNepal/races/shankha-mermaid/gallery/03.png",
+            "assets/images/planetNepal/races/shankha-mermaid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "lotus-nymph",
+        "name": "Lotus Nymph",
+        "description": "Lotus Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/lotus-nymph/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/lotus-nymph/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/lotus-nymph/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/lotus-nymph/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/lotus-nymph/anime.png",
+          "icon": "assets/images/planetNepal/races/lotus-nymph/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/lotus-nymph/gallery/01.png",
+            "assets/images/planetNepal/races/lotus-nymph/gallery/02.png",
+            "assets/images/planetNepal/races/lotus-nymph/gallery/03.png",
+            "assets/images/planetNepal/races/lotus-nymph/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "jal-naga",
+        "name": "Jal-Naga",
+        "description": "Jal-Naga is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/jal-naga/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/jal-naga/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/jal-naga/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/jal-naga/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/jal-naga/anime.png",
+          "icon": "assets/images/planetNepal/races/jal-naga/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/jal-naga/gallery/01.png",
+            "assets/images/planetNepal/races/jal-naga/gallery/02.png",
+            "assets/images/planetNepal/races/jal-naga/gallery/03.png",
+            "assets/images/planetNepal/races/jal-naga/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "underlake-dwarf",
+        "name": "Underlake Dwarf",
+        "description": "Underlake Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/underlake-dwarf/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/underlake-dwarf/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/underlake-dwarf/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/underlake-dwarf/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/underlake-dwarf/anime.png",
+          "icon": "assets/images/planetNepal/races/underlake-dwarf/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/underlake-dwarf/gallery/01.png",
+            "assets/images/planetNepal/races/underlake-dwarf/gallery/02.png",
+            "assets/images/planetNepal/races/underlake-dwarf/gallery/03.png",
+            "assets/images/planetNepal/races/underlake-dwarf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cave-yaksha",
+        "name": "Cave Yaksha",
+        "description": "Cave Yaksha is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/cave-yaksha/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/cave-yaksha/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/cave-yaksha/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/cave-yaksha/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/cave-yaksha/anime.png",
+          "icon": "assets/images/planetNepal/races/cave-yaksha/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/cave-yaksha/gallery/01.png",
+            "assets/images/planetNepal/races/cave-yaksha/gallery/02.png",
+            "assets/images/planetNepal/races/cave-yaksha/gallery/03.png",
+            "assets/images/planetNepal/races/cave-yaksha/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ruby-oni",
+        "name": "Ruby Oni",
+        "description": "Ruby Oni is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/ruby-oni/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/ruby-oni/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/ruby-oni/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/ruby-oni/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/ruby-oni/anime.png",
+          "icon": "assets/images/planetNepal/races/ruby-oni/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/ruby-oni/gallery/01.png",
+            "assets/images/planetNepal/races/ruby-oni/gallery/02.png",
+            "assets/images/planetNepal/races/ruby-oni/gallery/03.png",
+            "assets/images/planetNepal/races/ruby-oni/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "copper-automaton",
+        "name": "Copper Automaton",
+        "description": "Copper Automaton is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/copper-automaton/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/copper-automaton/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/copper-automaton/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/copper-automaton/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/copper-automaton/anime.png",
+          "icon": "assets/images/planetNepal/races/copper-automaton/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/copper-automaton/gallery/01.png",
+            "assets/images/planetNepal/races/copper-automaton/gallery/02.png",
+            "assets/images/planetNepal/races/copper-automaton/gallery/03.png",
+            "assets/images/planetNepal/races/copper-automaton/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "prayer-flag-sylph",
+        "name": "Prayer-Flag Sylph",
+        "description": "Prayer-Flag Sylph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/prayer-flag-sylph/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/prayer-flag-sylph/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/prayer-flag-sylph/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/prayer-flag-sylph/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/prayer-flag-sylph/anime.png",
+          "icon": "assets/images/planetNepal/races/prayer-flag-sylph/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/prayer-flag-sylph/gallery/01.png",
+            "assets/images/planetNepal/races/prayer-flag-sylph/gallery/02.png",
+            "assets/images/planetNepal/races/prayer-flag-sylph/gallery/03.png",
+            "assets/images/planetNepal/races/prayer-flag-sylph/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mantra-golem",
+        "name": "Mantra Golem",
+        "description": "Mantra Golem is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/mantra-golem/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/mantra-golem/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/mantra-golem/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/mantra-golem/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/mantra-golem/anime.png",
+          "icon": "assets/images/planetNepal/races/mantra-golem/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/mantra-golem/gallery/01.png",
+            "assets/images/planetNepal/races/mantra-golem/gallery/02.png",
+            "assets/images/planetNepal/races/mantra-golem/gallery/03.png",
+            "assets/images/planetNepal/races/mantra-golem/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "tigerkin",
+        "name": "Tigerkin",
+        "description": "Tigerkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/tigerkin/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/tigerkin/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/tigerkin/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/tigerkin/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/tigerkin/anime.png",
+          "icon": "assets/images/planetNepal/races/tigerkin/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/tigerkin/gallery/01.png",
+            "assets/images/planetNepal/races/tigerkin/gallery/02.png",
+            "assets/images/planetNepal/races/tigerkin/gallery/03.png",
+            "assets/images/planetNepal/races/tigerkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rhino-guardian",
+        "name": "Rhino Guardian",
+        "description": "Rhino Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/rhino-guardian/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/rhino-guardian/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/rhino-guardian/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/rhino-guardian/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/rhino-guardian/anime.png",
+          "icon": "assets/images/planetNepal/races/rhino-guardian/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/rhino-guardian/gallery/01.png",
+            "assets/images/planetNepal/races/rhino-guardian/gallery/02.png",
+            "assets/images/planetNepal/races/rhino-guardian/gallery/03.png",
+            "assets/images/planetNepal/races/rhino-guardian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "snow-leopard-beastfolk",
+        "name": "Snow-Leopard Beastfolk",
+        "description": "Snow-Leopard Beastfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/snow-leopard-beastfolk/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/snow-leopard-beastfolk/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/snow-leopard-beastfolk/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/snow-leopard-beastfolk/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/snow-leopard-beastfolk/anime.png",
+          "icon": "assets/images/planetNepal/races/snow-leopard-beastfolk/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/snow-leopard-beastfolk/gallery/01.png",
+            "assets/images/planetNepal/races/snow-leopard-beastfolk/gallery/02.png",
+            "assets/images/planetNepal/races/snow-leopard-beastfolk/gallery/03.png",
+            "assets/images/planetNepal/races/snow-leopard-beastfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "red-panda-fae",
+        "name": "Red-Panda Fae",
+        "description": "Red-Panda Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/red-panda-fae/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/red-panda-fae/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/red-panda-fae/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/red-panda-fae/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/red-panda-fae/anime.png",
+          "icon": "assets/images/planetNepal/races/red-panda-fae/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/red-panda-fae/gallery/01.png",
+            "assets/images/planetNepal/races/red-panda-fae/gallery/02.png",
+            "assets/images/planetNepal/races/red-panda-fae/gallery/03.png",
+            "assets/images/planetNepal/races/red-panda-fae/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "peacock-apsara",
+        "name": "Peacock Apsara",
+        "description": "Peacock Apsara is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/peacock-apsara/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/peacock-apsara/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/peacock-apsara/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/peacock-apsara/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/peacock-apsara/anime.png",
+          "icon": "assets/images/planetNepal/races/peacock-apsara/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/peacock-apsara/gallery/01.png",
+            "assets/images/planetNepal/races/peacock-apsara/gallery/02.png",
+            "assets/images/planetNepal/races/peacock-apsara/gallery/03.png",
+            "assets/images/planetNepal/races/peacock-apsara/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dragon-tamer-clan",
+        "name": "Dragon-Tamer Clan",
+        "description": "Dragon-Tamer Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/dragon-tamer-clan/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/dragon-tamer-clan/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/dragon-tamer-clan/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/dragon-tamer-clan/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/dragon-tamer-clan/anime.png",
+          "icon": "assets/images/planetNepal/races/dragon-tamer-clan/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/dragon-tamer-clan/gallery/01.png",
+            "assets/images/planetNepal/races/dragon-tamer-clan/gallery/02.png",
+            "assets/images/planetNepal/races/dragon-tamer-clan/gallery/03.png",
+            "assets/images/planetNepal/races/dragon-tamer-clan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "moon-monk-astral",
+        "name": "Moon-Monk Astral",
+        "description": "Moon-Monk Astral is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/moon-monk-astral/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/moon-monk-astral/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/moon-monk-astral/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/moon-monk-astral/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/moon-monk-astral/anime.png",
+          "icon": "assets/images/planetNepal/races/moon-monk-astral/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/moon-monk-astral/gallery/01.png",
+            "assets/images/planetNepal/races/moon-monk-astral/gallery/02.png",
+            "assets/images/planetNepal/races/moon-monk-astral/gallery/03.png",
+            "assets/images/planetNepal/races/moon-monk-astral/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sun-mage-lineage",
+        "name": "Sun-Mage Lineage",
+        "description": "Sun-Mage Lineage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/sun-mage-lineage/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/sun-mage-lineage/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/sun-mage-lineage/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/sun-mage-lineage/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/sun-mage-lineage/anime.png",
+          "icon": "assets/images/planetNepal/races/sun-mage-lineage/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/sun-mage-lineage/gallery/01.png",
+            "assets/images/planetNepal/races/sun-mage-lineage/gallery/02.png",
+            "assets/images/planetNepal/races/sun-mage-lineage/gallery/03.png",
+            "assets/images/planetNepal/races/sun-mage-lineage/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "thunder-wizard",
+        "name": "Thunder Wizard",
+        "description": "Thunder Wizard is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/thunder-wizard/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/thunder-wizard/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/thunder-wizard/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/thunder-wizard/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/thunder-wizard/anime.png",
+          "icon": "assets/images/planetNepal/races/thunder-wizard/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/thunder-wizard/gallery/01.png",
+            "assets/images/planetNepal/races/thunder-wizard/gallery/02.png",
+            "assets/images/planetNepal/races/thunder-wizard/gallery/03.png",
+            "assets/images/planetNepal/races/thunder-wizard/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-summoner",
+        "name": "Shadow Summoner",
+        "description": "Shadow Summoner is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/shadow-summoner/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/shadow-summoner/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/shadow-summoner/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/shadow-summoner/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/shadow-summoner/anime.png",
+          "icon": "assets/images/planetNepal/races/shadow-summoner/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/shadow-summoner/gallery/01.png",
+            "assets/images/planetNepal/races/shadow-summoner/gallery/02.png",
+            "assets/images/planetNepal/races/shadow-summoner/gallery/03.png",
+            "assets/images/planetNepal/races/shadow-summoner/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "holy-beast-tamer",
+        "name": "Holy Beast Tamer",
+        "description": "Holy Beast Tamer is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination.",
+        "images": {
+          "realistic": "assets/images/planetNepal/races/holy-beast-tamer/realistic.png",
+          "cinematic": "assets/images/planetNepal/races/holy-beast-tamer/cinematic.png",
+          "mythicNepal": "assets/images/planetNepal/races/holy-beast-tamer/mythic-nepal.png",
+          "festivalMask": "assets/images/planetNepal/races/holy-beast-tamer/festival-mask.png",
+          "anime": "assets/images/planetNepal/races/holy-beast-tamer/anime.png",
+          "icon": "assets/images/planetNepal/races/holy-beast-tamer/icon.png",
+          "gallery": [
+            "assets/images/planetNepal/races/holy-beast-tamer/gallery/01.png",
+            "assets/images/planetNepal/races/holy-beast-tamer/gallery/02.png",
+            "assets/images/planetNepal/races/holy-beast-tamer/gallery/03.png",
+            "assets/images/planetNepal/races/holy-beast-tamer/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "mage",
+        "name": "Mage",
+        "description": "Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "wizard",
+        "name": "Wizard",
+        "description": "Wizard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "summoner",
+        "name": "Summoner",
+        "description": "Summoner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "tamer",
+        "name": "Tamer",
+        "description": "Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "magic-swordsman",
+        "name": "Magic Swordsman",
+        "description": "Magic Swordsman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "khukuri-knight",
+        "name": "Khukuri Knight",
+        "description": "Khukuri Knight is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "vajra-monk",
+        "name": "Vajra Monk",
+        "description": "Vajra Monk is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "charya-dancer",
+        "name": "Charya Dancer",
+        "description": "Charya Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "lakhey-mask-dancer",
+        "name": "Lakhey Mask-Dancer",
+        "description": "Lakhey Mask-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "kumari-oracle",
+        "name": "Kumari Oracle",
+        "description": "Kumari Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "taleju-priestess",
+        "name": "Taleju Priestess",
+        "description": "Taleju Priestess is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "bhairava-guardian",
+        "name": "Bhairava Guardian",
+        "description": "Bhairava Guardian is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "bhairavi-blade-dancer",
+        "name": "Bhairavi Blade-Dancer",
+        "description": "Bhairavi Blade-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "pancaraksa-protector",
+        "name": "Pancaraksa Protector",
+        "description": "Pancaraksa Protector is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "naga-diplomat",
+        "name": "Naga Diplomat",
+        "description": "Naga Diplomat is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "garuda-rider",
+        "name": "Garuda Rider",
+        "description": "Garuda Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "yeti-warden",
+        "name": "Yeti Warden",
+        "description": "Yeti Warden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "forest-shaman",
+        "name": "Forest Shaman",
+        "description": "Forest Shaman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "banjhakri-healer",
+        "name": "Banjhakri Healer",
+        "description": "Banjhakri Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "banjhakrini-seer",
+        "name": "Banjhakrini Seer",
+        "description": "Banjhakrini Seer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "matrika-paladin",
+        "name": "Matrika Paladin",
+        "description": "Matrika Paladin is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "navadurga-champion",
+        "name": "Navadurga Champion",
+        "description": "Navadurga Champion is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "gorkhali-commander",
+        "name": "Gorkhali Commander",
+        "description": "Gorkhali Commander is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "khas-malla-warlord",
+        "name": "Khas-Malla Warlord",
+        "description": "Khas-Malla Warlord is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "malla-artisan-mage",
+        "name": "Malla Artisan-Mage",
+        "description": "Malla Artisan-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "licchavi-rune-scribe",
+        "name": "Licchavi Rune-Scribe",
+        "description": "Licchavi Rune-Scribe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "kirat-sun-stiller",
+        "name": "Kirat Sun-Stiller",
+        "description": "Kirat Sun-Stiller is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "limbu-mundhum-singer",
+        "name": "Limbu Mundhum Singer",
+        "description": "Limbu Mundhum Singer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "rai-hunter",
+        "name": "Rai Hunter",
+        "description": "Rai Hunter is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "tamang-drum-mage",
+        "name": "Tamang Drum-Mage",
+        "description": "Tamang Drum-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "gurung-cloud-lancer",
+        "name": "Gurung Cloud-Lancer",
+        "description": "Gurung Cloud-Lancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "magar-ridge-axe",
+        "name": "Magar Ridge-Axe",
+        "description": "Magar Ridge-Axe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "tharu-jungle-ranger",
+        "name": "Tharu Jungle Ranger",
+        "description": "Tharu Jungle Ranger is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "sherpa-ice-climber",
+        "name": "Sherpa Ice-Climber",
+        "description": "Sherpa Ice-Climber is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "mithila-lotus-scholar",
+        "name": "Mithila Lotus Scholar",
+        "description": "Mithila Lotus Scholar is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "newar-metalworker-mage",
+        "name": "Newar Metalworker-Mage",
+        "description": "Newar Metalworker-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "vajracharya-thunder-caster",
+        "name": "Vajracharya Thunder-Caster",
+        "description": "Vajracharya Thunder-Caster is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "shakya-lotus-sage",
+        "name": "Shakya Lotus-Sage",
+        "description": "Shakya Lotus-Sage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "rajopadhyaya-ritual-king",
+        "name": "Rajopadhyaya Ritual-King",
+        "description": "Rajopadhyaya Ritual-King is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "jyapu-earth-tamer",
+        "name": "Jyapu Earth-Tamer",
+        "description": "Jyapu Earth-Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "gandharva-bard",
+        "name": "Gandharva Bard",
+        "description": "Gandharva Bard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "kinnara-sky-dancer",
+        "name": "Kinnara Sky-Dancer",
+        "description": "Kinnara Sky-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "dwarf-smith",
+        "name": "Dwarf Smith",
+        "description": "Dwarf Smith is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "elf-archer",
+        "name": "Elf Archer",
+        "description": "Elf Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "fairy-herbalist",
+        "name": "Fairy Herbalist",
+        "description": "Fairy Herbalist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "devil-binder",
+        "name": "Devil Binder",
+        "description": "Devil Binder is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "demon-exorcist",
+        "name": "Demon Exorcist",
+        "description": "Demon Exorcist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "spirit-medium",
+        "name": "Spirit Medium",
+        "description": "Spirit Medium is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "mantra-engineer",
+        "name": "Mantra Engineer",
+        "description": "Mantra Engineer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "mandala-cartographer",
+        "name": "Mandala Cartographer",
+        "description": "Mandala Cartographer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "stupa-architect",
+        "name": "Stupa Architect",
+        "description": "Stupa Architect is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "temple-sentinel",
+        "name": "Temple Sentinel",
+        "description": "Temple Sentinel is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "river-oracle",
+        "name": "River Oracle",
+        "description": "River Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "underwater-spearman",
+        "name": "Underwater Spearman",
+        "description": "Underwater Spearman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "cave-crystal-miner",
+        "name": "Cave Crystal Miner",
+        "description": "Cave Crystal Miner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "yak-caravan-master",
+        "name": "Yak Caravan Master",
+        "description": "Yak Caravan Master is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "apsara-illusionist",
+        "name": "Apsara Illusionist",
+        "description": "Apsara Illusionist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "dragon-herald",
+        "name": "Dragon Herald",
+        "description": "Dragon Herald is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "cloudship-captain",
+        "name": "Cloudship Captain",
+        "description": "Cloudship Captain is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "holy-beast-rider",
+        "name": "Holy Beast Rider",
+        "description": "Holy Beast Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "royal-spy",
+        "name": "Royal Spy",
+        "description": "Royal Spy is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "battle-healer",
+        "name": "Battle Healer",
+        "description": "Battle Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "astrologer",
+        "name": "Astrologer",
+        "description": "Astrologer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "alchemist",
+        "name": "Alchemist",
+        "description": "Alchemist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "rune-archer",
+        "name": "Rune Archer",
+        "description": "Rune Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "shield-maiden",
+        "name": "Shield Maiden",
+        "description": "Shield Maiden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "plains-cavalier",
+        "name": "Plains Cavalier",
+        "description": "Plains Cavalier is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "snow-fortress-guard",
+        "name": "Snow Fortress Guard",
+        "description": "Snow Fortress Guard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      },
+      {
+        "id": "chitwan-beast-keeper",
+        "name": "Chitwan Beast-Keeper",
+        "description": "Chitwan Beast-Keeper is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "hiddenTranscendentBeast": 16,
+    "realmContinents": 18,
+    "globalBestiary": 108
+  }
+}

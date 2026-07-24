@@ -1,0 +1,23 @@
+# World of Zen — Hidden Continents
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.
+
+World label: World of Zen — Hidden Continents
+World name from JSON: World of Zen Five Hidden Continents Expansion Patch
+Source: world_of_zen_five_hidden_continents_expansion_patch.json
+
+Counts extracted into appearance files:
+- appearanceEntities: 60
+- beasts: 345
+- continents: 5
+- fauna: 265
+- flora: 245
+- keyLocations: 400
+- regions: 5
+- settlements: 480
+
+Files in this folder:
+- 01_continents_regions_countries_visual_appearance.txt
+- 02_characters_rulers_heroes_generals_gods_demons_appearance.txt
+- 03_beasts_monsters_human_forms_appearance.txt
+- 04_armies_settlements_key_locations_flora_fauna_visuals.txt
+- 05_races_professions_catalogs_visuals.txt

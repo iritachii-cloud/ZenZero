@@ -1,0 +1,2729 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 1,
+  "partName": "realmContinents_01_Earthrealm Shaolin Tournament Basin",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 1,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "earthrealm_shaolin_tournament_basin",
+    "name": "Earthrealm Shaolin Tournament Basin",
+    "realm": "Earthrealm",
+    "order": 1,
+    "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+    "summary": "Earthrealm Shaolin Tournament Basin is a realm-continent built around ancient monasteries, thunder temples, tournament courtyards, city skylines. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "liu_kang_fire_god",
+        "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+        "baseName": "Liu Kang",
+        "version": "New Era / Fire God",
+        "realm": "Earthrealm / Hourglass",
+        "role": "Keeper of Time"
+      },
+      {
+        "id": "raiden_mortal",
+        "name": "Raiden — Mortal Champion (New Era)",
+        "baseName": "Raiden",
+        "version": "New Era mortal champion",
+        "realm": "Earthrealm",
+        "role": "Thunder champion"
+      },
+      {
+        "id": "kung_lao",
+        "name": "Kung Lao — Shaolin Prodigy (New Era)",
+        "baseName": "Kung Lao",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Shaolin warrior"
+      },
+      {
+        "id": "johnny_cage",
+        "name": "Johnny Cage — Hollywood Champion (New Era)",
+        "baseName": "Johnny Cage",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Actor kombatant"
+      },
+      {
+        "id": "kenshi",
+        "name": "Kenshi Takahashi — Sento Heir (New Era)",
+        "baseName": "Kenshi Takahashi",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Blind swordsman"
+      },
+      {
+        "id": "sonya",
+        "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+        "baseName": "Sonya Blade",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Special Forces commander"
+      },
+      {
+        "id": "jax",
+        "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+        "baseName": "Jax Briggs",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Special Forces major"
+      },
+      {
+        "id": "nightwolf",
+        "name": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+        "baseName": "Nightwolf",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Spirit warrior"
+      },
+      {
+        "id": "fujin",
+        "name": "Fujin — Wind God (Original Timeline)",
+        "baseName": "Fujin",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Heavens",
+        "role": "Wind god"
+      }
+    ],
+    "regions": [
+      {
+        "id": "earthrealm_shaolin_tournament_basin_region_1",
+        "name": "Earthrealm Shaolin Tournament Basin — Tournament Gate",
+        "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+        "countries": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_1_1",
+            "name": "Earthrealm Shaolin Tournament Basin Citadel",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_1_1",
+                "name": "Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                "leader": {
+                  "id": "kung_lao",
+                  "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "baseName": "Kung Lao",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                  "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                  "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kung Lao New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kung Lao",
+                    "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Citadel Arena",
+              "Earthrealm Shaolin Tournament Basin Citadel Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Citadel Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_1_2",
+            "name": "Earthrealm Shaolin Tournament Basin Province",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_1_2",
+                "name": "Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                "leader": {
+                  "id": "johnny_cage",
+                  "name": "Johnny Cage — Hollywood Champion (New Era)",
+                  "baseName": "Johnny Cage",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                  "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                  "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Johnny Cage New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Johnny Cage",
+                    "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Province Arena",
+              "Earthrealm Shaolin Tournament Basin Province Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Province Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_1_3",
+            "name": "Earthrealm Shaolin Tournament Basin Arena-State",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_1_3",
+                "name": "Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Arena-State Arena",
+              "Earthrealm Shaolin Tournament Basin Arena-State Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_1_1",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_1_2",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_1_3",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "earthrealm_shaolin_tournament_basin_region_2",
+        "name": "Earthrealm Shaolin Tournament Basin — Royal Arena",
+        "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+        "countries": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_2_1",
+            "name": "Earthrealm Shaolin Tournament Basin Citadel",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_2_1",
+                "name": "Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                "leader": {
+                  "id": "johnny_cage",
+                  "name": "Johnny Cage — Hollywood Champion (New Era)",
+                  "baseName": "Johnny Cage",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                  "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                  "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Johnny Cage New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Johnny Cage",
+                    "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Citadel Arena",
+              "Earthrealm Shaolin Tournament Basin Citadel Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Citadel Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_2_2",
+            "name": "Earthrealm Shaolin Tournament Basin Province",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_2_2",
+                "name": "Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                "leader": {
+                  "id": "kenshi",
+                  "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "baseName": "Kenshi Takahashi",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                  "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                  "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kenshi Takahashi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kenshi Takahashi",
+                    "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Province Arena",
+              "Earthrealm Shaolin Tournament Basin Province Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Province Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_2_3",
+            "name": "Earthrealm Shaolin Tournament Basin Arena-State",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_2_3",
+                "name": "Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                "leader": {
+                  "id": "raiden_mortal",
+                  "name": "Raiden — Mortal Champion (New Era)",
+                  "baseName": "Raiden",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                  "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                  "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Raiden New Era mortal champion Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Raiden",
+                    "displayName": "Raiden — Mortal Champion (New Era)",
+                    "version": "New Era mortal champion",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Arena-State Arena",
+              "Earthrealm Shaolin Tournament Basin Arena-State Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_2_1",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_2_2",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_2_3",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "earthrealm_shaolin_tournament_basin_region_3",
+        "name": "Earthrealm Shaolin Tournament Basin — Forbidden Shrine",
+        "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+        "countries": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_3_1",
+            "name": "Earthrealm Shaolin Tournament Basin Citadel",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_3_1",
+                "name": "Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                "leader": {
+                  "id": "kenshi",
+                  "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "baseName": "Kenshi Takahashi",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                  "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                  "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kenshi Takahashi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kenshi Takahashi",
+                    "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Citadel Arena",
+              "Earthrealm Shaolin Tournament Basin Citadel Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Citadel Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_3_2",
+            "name": "Earthrealm Shaolin Tournament Basin Province",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_3_2",
+                "name": "Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                "leader": {
+                  "id": "sonya",
+                  "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "baseName": "Sonya Blade",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                  "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                  "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sonya Blade Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sonya Blade",
+                    "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Province Arena",
+              "Earthrealm Shaolin Tournament Basin Province Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Province Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_3_3",
+            "name": "Earthrealm Shaolin Tournament Basin Arena-State",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sonya",
+                "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                "baseName": "Sonya Blade",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sonya Blade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sonya Blade",
+                  "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_3_3",
+                "name": "Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kung_lao",
+                  "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "baseName": "Kung Lao",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                  "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                  "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kung Lao New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kung Lao",
+                    "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Arena-State Arena",
+              "Earthrealm Shaolin Tournament Basin Arena-State Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_3_1",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_3_2",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_3_3",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "earthrealm_shaolin_tournament_basin_region_4",
+        "name": "Earthrealm Shaolin Tournament Basin — War Camp",
+        "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+        "countries": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_4_1",
+            "name": "Earthrealm Shaolin Tournament Basin Citadel",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "johnny_cage",
+                "name": "Johnny Cage — Hollywood Champion (New Era)",
+                "baseName": "Johnny Cage",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Johnny Cage New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Johnny Cage",
+                  "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_4_1",
+                "name": "Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                "leader": {
+                  "id": "sonya",
+                  "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "baseName": "Sonya Blade",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                  "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                  "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sonya Blade Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sonya Blade",
+                    "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Citadel Arena",
+              "Earthrealm Shaolin Tournament Basin Citadel Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Citadel Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_4_2",
+            "name": "Earthrealm Shaolin Tournament Basin Province",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sonya",
+                "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                "baseName": "Sonya Blade",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sonya Blade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sonya Blade",
+                  "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_4_2",
+                "name": "Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                "leader": {
+                  "id": "jax",
+                  "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                  "baseName": "Jax Briggs",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                  "personality": "Jax Briggs — Cyber-Armed Major (Original Timeline) is treated as a unique identity, not a duplicate of another Jax Briggs version.",
+                  "background": "Version-specific record for Jax Briggs inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Jax Briggs — Cyber-Armed Major (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Jax Briggs Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Jax Briggs",
+                    "displayName": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Province Arena",
+              "Earthrealm Shaolin Tournament Basin Province Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Province Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_4_3",
+            "name": "Earthrealm Shaolin Tournament Basin Arena-State",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sonya",
+                "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                "baseName": "Sonya Blade",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sonya Blade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sonya Blade",
+                  "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "jax",
+                "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                "baseName": "Jax Briggs",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Jax Briggs — Cyber-Armed Major (Original Timeline) is treated as a unique identity, not a duplicate of another Jax Briggs version.",
+                "background": "Version-specific record for Jax Briggs inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jax Briggs — Cyber-Armed Major (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jax Briggs Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jax Briggs",
+                  "displayName": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_4_3",
+                "name": "Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                "leader": {
+                  "id": "johnny_cage",
+                  "name": "Johnny Cage — Hollywood Champion (New Era)",
+                  "baseName": "Johnny Cage",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                  "personality": "Johnny Cage — Hollywood Champion (New Era) is treated as a unique identity, not a duplicate of another Johnny Cage version.",
+                  "background": "Version-specific record for Johnny Cage inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Johnny Cage — Hollywood Champion (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Johnny Cage New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Johnny Cage",
+                    "displayName": "Johnny Cage — Hollywood Champion (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Arena-State Arena",
+              "Earthrealm Shaolin Tournament Basin Arena-State Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_4_1",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_4_2",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_4_3",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "earthrealm_shaolin_tournament_basin_region_5",
+        "name": "Earthrealm Shaolin Tournament Basin — Portal Market",
+        "theme": "ancient monasteries, thunder temples, tournament courtyards, city skylines",
+        "countries": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_5_1",
+            "name": "Earthrealm Shaolin Tournament Basin Citadel",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kenshi",
+                "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                "baseName": "Kenshi Takahashi",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kenshi Takahashi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kenshi Takahashi",
+                  "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sonya",
+                "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                "baseName": "Sonya Blade",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Citadel",
+                "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sonya Blade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sonya Blade",
+                  "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_5_1",
+                "name": "Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                "leader": {
+                  "id": "jax",
+                  "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                  "baseName": "Jax Briggs",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Citadel Kombat Guard",
+                  "personality": "Jax Briggs — Cyber-Armed Major (Original Timeline) is treated as a unique identity, not a duplicate of another Jax Briggs version.",
+                  "background": "Version-specific record for Jax Briggs inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Jax Briggs — Cyber-Armed Major (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Jax Briggs Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Jax Briggs",
+                    "displayName": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Citadel Arena",
+              "Earthrealm Shaolin Tournament Basin Citadel Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Citadel Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_5_2",
+            "name": "Earthrealm Shaolin Tournament Basin Province",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sonya",
+                "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                "baseName": "Sonya Blade",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Sonya Blade — Special Forces Commander (Original Timeline) is treated as a unique identity, not a duplicate of another Sonya Blade version.",
+                "background": "Version-specific record for Sonya Blade inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sonya Blade — Special Forces Commander (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sonya Blade Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sonya Blade",
+                  "displayName": "Sonya Blade — Special Forces Commander (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "jax",
+                "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                "baseName": "Jax Briggs",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Province",
+                "personality": "Jax Briggs — Cyber-Armed Major (Original Timeline) is treated as a unique identity, not a duplicate of another Jax Briggs version.",
+                "background": "Version-specific record for Jax Briggs inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jax Briggs — Cyber-Armed Major (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jax Briggs Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jax Briggs",
+                  "displayName": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_5_2",
+                "name": "Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                "leader": {
+                  "id": "nightwolf",
+                  "name": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+                  "baseName": "Nightwolf",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Province Kombat Guard",
+                  "personality": "Nightwolf — Matoka Spirit Warrior (Original Timeline) is treated as a unique identity, not a duplicate of another Nightwolf version.",
+                  "background": "Version-specific record for Nightwolf inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Nightwolf — Matoka Spirit Warrior (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hourglass gauntlet"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Nightwolf Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Nightwolf",
+                    "displayName": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Province Arena",
+              "Earthrealm Shaolin Tournament Basin Province Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Province Armory"
+            ]
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_country_5_3",
+            "name": "Earthrealm Shaolin Tournament Basin Arena-State",
+            "government": "Earthrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "jax",
+                "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                "baseName": "Jax Briggs",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Ruler of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Jax Briggs — Cyber-Armed Major (Original Timeline) is treated as a unique identity, not a duplicate of another Jax Briggs version.",
+                "background": "Version-specific record for Jax Briggs inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Jax Briggs — Cyber-Armed Major (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Jax Briggs Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Jax Briggs",
+                  "displayName": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "nightwolf",
+                "name": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+                "baseName": "Nightwolf",
+                "version": "Original timeline",
+                "realm": "Earthrealm",
+                "role": "Champion of Earthrealm Shaolin Tournament Basin Arena-State",
+                "personality": "Nightwolf — Matoka Spirit Warrior (Original Timeline) is treated as a unique identity, not a duplicate of another Nightwolf version.",
+                "background": "Version-specific record for Nightwolf inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Nightwolf — Matoka Spirit Warrior (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Nightwolf Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Nightwolf",
+                  "displayName": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "earthrealm_shaolin_tournament_basin_army_5_3",
+                "name": "Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kenshi",
+                  "name": "Kenshi Takahashi — Sento Heir (New Era)",
+                  "baseName": "Kenshi Takahashi",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Earthrealm Shaolin Tournament Basin Arena-State Kombat Guard",
+                  "personality": "Kenshi Takahashi — Sento Heir (New Era) is treated as a unique identity, not a duplicate of another Kenshi Takahashi version.",
+                  "background": "Version-specific record for Kenshi Takahashi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kenshi Takahashi — Sento Heir (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from ancient monasteries, thunder temples, tournament courtyards, city skylines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kenshi Takahashi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kenshi Takahashi",
+                    "displayName": "Kenshi Takahashi — Sento Heir (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Earthrealm Shaolin Tournament Basin Arena-State Arena",
+              "Earthrealm Shaolin Tournament Basin Arena-State Portal Gate",
+              "Earthrealm Shaolin Tournament Basin Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_5_1",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_5_2",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "earthrealm_shaolin_tournament_basin_monster_5_3",
+            "name": "Earthrealm Shaolin Tournament Basin Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by ancient monasteries, thunder temples, tournament courtyards, city skylines.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Earthrealm Shaolin Tournament Basin Grand Arena",
+      "Earthrealm Shaolin Tournament Basin Portal Bridge",
+      "Earthrealm Shaolin Tournament Basin Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

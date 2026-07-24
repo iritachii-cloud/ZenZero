@@ -1,0 +1,422 @@
+# World of Tekken — Grand Iron Fist
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human Martial Artist
+Human Martial Artist, category: Race / Species / Class, visual identity: Human Martial Artist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Human Martial Artist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Martial Artist Signature Iron Fist Style
+Human Martial Artist Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mishima Bloodline Human
+Mishima Bloodline Human, category: Race / Species / Class, visual identity: Mishima Bloodline Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Mishima Bloodline Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mishima Bloodline Human Signature Iron Fist Style
+Mishima Bloodline Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kazama Spirit-Blooded Human
+Kazama Spirit-Blooded Human, category: Race / Species / Class, visual identity: Kazama Spirit-Blooded Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Kazama Spirit-Blooded Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kazama Spirit-Blooded Human Signature Iron Fist Style
+Kazama Spirit-Blooded Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Gene Human
+Devil-Gene Human, category: Race / Species / Class, visual identity: Devil-Gene Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Devil-Gene Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Gene Human Signature Iron Fist Style
+Devil-Gene Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Gene Manifestation
+Devil-Gene Manifestation, category: Race / Species / Class, visual identity: Devil-Gene Manifestation represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Devil-Gene Manifestation represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Gene Manifestation Signature Iron Fist Style
+Devil-Gene Manifestation Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Combat Android
+Combat Android, category: Race / Species / Class, visual identity: Combat Android represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Combat Android represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Combat Android Signature Iron Fist Style
+Combat Android Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Combat Robot
+Combat Robot, category: Race / Species / Class, visual identity: Combat Robot represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Combat Robot represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Combat Robot Signature Iron Fist Style
+Combat Robot Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Human
+Cyborg Human, category: Race / Species / Class, visual identity: Cyborg Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Cyborg Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Human Signature Iron Fist Style
+Cyborg Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Ninja
+Cyborg Ninja, category: Race / Species / Class, visual identity: Cyborg Ninja represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Cyborg Ninja represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Ninja Signature Iron Fist Style
+Cyborg Ninja Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Manji Clan Ninja
+Manji Clan Ninja, category: Race / Species / Class, visual identity: Manji Clan Ninja represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Manji Clan Ninja represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Manji Clan Ninja Signature Iron Fist Style
+Manji Clan Ninja Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Assassin
+Human Assassin, category: Race / Species / Class, visual identity: Human Assassin represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Human Assassin represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Assassin Signature Iron Fist Style
+Human Assassin Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Exorcist
+Human Exorcist, category: Race / Species / Class, visual identity: Human Exorcist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Human Exorcist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Exorcist Signature Iron Fist Style
+Human Exorcist Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jaguar-Mask Human
+Jaguar-Mask Human, category: Race / Species / Class, visual identity: Jaguar-Mask Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Jaguar-Mask Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jaguar-Mask Human Signature Iron Fist Style
+Jaguar-Mask Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ascendant Fighting Bear
+Ascendant Fighting Bear, category: Race / Species / Class, visual identity: Ascendant Fighting Bear represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Ascendant Fighting Bear represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ascendant Fighting Bear Signature Iron Fist Style
+Ascendant Fighting Bear Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ascendant Fighting Panda
+Ascendant Fighting Panda, category: Race / Species / Class, visual identity: Ascendant Fighting Panda represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Ascendant Fighting Panda represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ascendant Fighting Panda Signature Iron Fist Style
+Ascendant Fighting Panda Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sealed-Arm Mystic Human
+Sealed-Arm Mystic Human, category: Race / Species / Class, visual identity: Sealed-Arm Mystic Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Sealed-Arm Mystic Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sealed-Arm Mystic Human Signature Iron Fist Style
+Sealed-Arm Mystic Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — G Corporation Soldier
+G Corporation Soldier, category: Race / Species / Class, visual identity: G Corporation Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: G Corporation Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — G Corporation Soldier Signature Iron Fist Style
+G Corporation Soldier Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tekken Force Soldier
+Tekken Force Soldier, category: Race / Species / Class, visual identity: Tekken Force Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Tekken Force Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tekken Force Soldier Signature Iron Fist Style
+Tekken Force Soldier Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yggdrasil Rebel
+Yggdrasil Rebel, category: Race / Species / Class, visual identity: Yggdrasil Rebel represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Yggdrasil Rebel represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yggdrasil Rebel Signature Iron Fist Style
+Yggdrasil Rebel Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sirius Exorcist
+Sirius Exorcist, category: Race / Species / Class, visual identity: Sirius Exorcist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Sirius Exorcist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sirius Exorcist Signature Iron Fist Style
+Sirius Exorcist Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Desert Guardian Human
+Desert Guardian Human, category: Race / Species / Class, visual identity: Desert Guardian Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Desert Guardian Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Desert Guardian Human Signature Iron Fist Style
+Desert Guardian Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon-School Human
+Dragon-School Human, category: Race / Species / Class, visual identity: Dragon-School Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Dragon-School Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon-School Human Signature Iron Fist Style
+Dragon-School Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Capoeira Clan Fighter
+Capoeira Clan Fighter, category: Race / Species / Class, visual identity: Capoeira Clan Fighter represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Capoeira Clan Fighter represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Capoeira Clan Fighter Signature Iron Fist Style
+Capoeira Clan Fighter Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Taekwondo Dojang Fighter
+Taekwondo Dojang Fighter, category: Race / Species / Class, visual identity: Taekwondo Dojang Fighter represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Taekwondo Dojang Fighter represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Taekwondo Dojang Fighter Signature Iron Fist Style
+Taekwondo Dojang Fighter Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boxing Ring Champion
+Boxing Ring Champion, category: Race / Species / Class, visual identity: Boxing Ring Champion represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Boxing Ring Champion represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boxing Ring Champion Signature Iron Fist Style
+Boxing Ring Champion Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wrestling Mask-Bearer
+Wrestling Mask-Bearer, category: Race / Species / Class, visual identity: Wrestling Mask-Bearer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Wrestling Mask-Bearer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wrestling Mask-Bearer Signature Iron Fist Style
+Wrestling Mask-Bearer Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mokujin Wood Spirit
+Mokujin Wood Spirit, category: Race / Species / Class, visual identity: Mokujin Wood Spirit represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Mokujin Wood Spirit represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mokujin Wood Spirit Signature Iron Fist Style
+Mokujin Wood Spirit Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ogre-Kin Ancient
+Ogre-Kin Ancient, category: Race / Species / Class, visual identity: Ogre-Kin Ancient represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Ogre-Kin Ancient represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ogre-Kin Ancient Signature Iron Fist Style
+Ogre-Kin Ancient Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Azazel Scarab Demon
+Azazel Scarab Demon, category: Race / Species / Class, visual identity: Azazel Scarab Demon represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Azazel Scarab Demon represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Azazel Scarab Demon Signature Iron Fist Style
+Azazel Scarab Demon Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel-Blessed Human
+Angel-Blessed Human, category: Race / Species / Class, visual identity: Angel-Blessed Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Angel-Blessed Human represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel-Blessed Human Signature Iron Fist Style
+Angel-Blessed Human Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Corporate Clone Soldier
+Corporate Clone Soldier, category: Race / Species / Class, visual identity: Corporate Clone Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Corporate Clone Soldier represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Corporate Clone Soldier Signature Iron Fist Style
+Corporate Clone Soldier Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bio-Weapon Hybrid
+Bio-Weapon Hybrid, category: Race / Species / Class, visual identity: Bio-Weapon Hybrid represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Bio-Weapon Hybrid represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bio-Weapon Hybrid Signature Iron Fist Style
+Bio-Weapon Hybrid Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nanite Knight
+Nanite Knight, category: Race / Species / Class, visual identity: Nanite Knight represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Nanite Knight represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nanite Knight Signature Iron Fist Style
+Nanite Knight Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Monk
+Iron Monk, category: Race / Species / Class, visual identity: Iron Monk represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Iron Monk represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Monk Signature Iron Fist Style
+Iron Monk Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street Brawler
+Street Brawler, category: Race / Species / Class, visual identity: Street Brawler represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Street Brawler represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street Brawler Signature Iron Fist Style
+Street Brawler Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tournament Healer
+Tournament Healer, category: Race / Species / Class, visual identity: Tournament Healer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Tournament Healer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tournament Healer Signature Iron Fist Style
+Tournament Healer Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spirit Beast Tamer
+Spirit Beast Tamer, category: Race / Species / Class, visual identity: Spirit Beast Tamer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Spirit Beast Tamer represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spirit Beast Tamer Signature Iron Fist Style
+Spirit Beast Tamer Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underground Lab Mutant
+Underground Lab Mutant, category: Race / Species / Class, visual identity: Underground Lab Mutant represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Underground Lab Mutant represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underground Lab Mutant Signature Iron Fist Style
+Underground Lab Mutant Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Agent
+Shadow Agent, category: Race / Species / Class, visual identity: Shadow Agent represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Shadow Agent represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Agent Signature Iron Fist Style
+Shadow Agent Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Weaponized Doll Android
+Weaponized Doll Android, category: Race / Species / Class, visual identity: Weaponized Doll Android represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Weaponized Doll Android represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Weaponized Doll Android Signature Iron Fist Style
+Weaponized Doll Android Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil Cultist
+Devil Cultist, category: Race / Species / Class, visual identity: Devil Cultist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Devil Cultist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil Cultist Signature Iron Fist Style
+Devil Cultist Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Fist Oracle
+Iron Fist Oracle, category: Race / Species / Class, visual identity: Iron Fist Oracle represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Iron Fist Oracle represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Fist Oracle Signature Iron Fist Style
+Iron Fist Oracle Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Arena Beastkin
+Arena Beastkin, category: Race / Species / Class, visual identity: Arena Beastkin represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Arena Beastkin represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Arena Beastkin Signature Iron Fist Style
+Arena Beastkin Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyber Bear Construct
+Cyber Bear Construct, category: Race / Species / Class, visual identity: Cyber Bear Construct represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Cyber Bear Construct represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyber Bear Construct Signature Iron Fist Style
+Cyber Bear Construct Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phantom Kunoichi
+Phantom Kunoichi, category: Race / Species / Class, visual identity: Phantom Kunoichi represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Phantom Kunoichi represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phantom Kunoichi Signature Iron Fist Style
+Phantom Kunoichi Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Fighting God Vessel
+Ancient Fighting God Vessel, category: Race / Species / Class, visual identity: Ancient Fighting God Vessel represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Ancient Fighting God Vessel represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Fighting God Vessel Signature Iron Fist Style
+Ancient Fighting God Vessel Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coffee Highland Duelist
+Coffee Highland Duelist, category: Race / Species / Class, visual identity: Coffee Highland Duelist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Coffee Highland Duelist represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coffee Highland Duelist Signature Iron Fist Style
+Coffee Highland Duelist Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Polish Karate Guard
+Polish Karate Guard, category: Race / Species / Class, visual identity: Polish Karate Guard represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Polish Karate Guard represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Polish Karate Guard Signature Iron Fist Style
+Polish Karate Guard Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Muay Thai Titan
+Muay Thai Titan, category: Race / Species / Class, visual identity: Muay Thai Titan represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Muay Thai Titan represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Muay Thai Titan Signature Iron Fist Style
+Muay Thai Titan Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sambo Winter Operative
+Sambo Winter Operative, category: Race / Species / Class, visual identity: Sambo Winter Operative represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., landscape/body/structure: Sambo Winter Operative represents one of the playable or worldbuilding body-cultures of the fan-made Tekken atlas. They are defined by fighting style, faction pressure, discipline, trauma, and the public spectacle of combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sambo Winter Operative Signature Iron Fist Style
+Sambo Winter Operative Signature Iron Fist Style, category: Race / Species / Class, visual identity: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, landscape/body/structure: Martial discipline, weapon system, devil technique, cybernetic loadout, or sacred combat form, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mishima Karate Tyrant
+Mishima Karate Tyrant, category: Profession, visual identity: Mishima Karate Tyrant is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Mishima Karate Tyrant is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kazama Purifier
+Kazama Purifier, category: Profession, visual identity: Kazama Purifier is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Kazama Purifier is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Devil Gene Vessel
+Devil Gene Vessel, category: Profession, visual identity: Devil Gene Vessel is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Devil Gene Vessel is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tekken Force Commander
+Tekken Force Commander, category: Profession, visual identity: Tekken Force Commander is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Tekken Force Commander is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — G Corp War Executive
+G Corp War Executive, category: Profession, visual identity: G Corp War Executive is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: G Corp War Executive is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yggdrasil Rebel Captain
+Yggdrasil Rebel Captain, category: Profession, visual identity: Yggdrasil Rebel Captain is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Yggdrasil Rebel Captain is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Manji Cyber-Ninja
+Manji Cyber-Ninja, category: Profession, visual identity: Manji Cyber-Ninja is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Manji Cyber-Ninja is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Assassin Duelist
+Assassin Duelist, category: Profession, visual identity: Assassin Duelist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Assassin Duelist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sirius Exorcist
+Sirius Exorcist, category: Profession, visual identity: Sirius Exorcist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Sirius Exorcist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jaguar Wrestler
+Jaguar Wrestler, category: Profession, visual identity: Jaguar Wrestler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Jaguar Wrestler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bear Guardian
+Bear Guardian, category: Profession, visual identity: Bear Guardian is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Bear Guardian is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Combat Android
+Combat Android, category: Profession, visual identity: Combat Android is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Combat Android is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Heavy Robot Unit
+Heavy Robot Unit, category: Profession, visual identity: Heavy Robot Unit is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Heavy Robot Unit is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Intelligence Agent
+Shadow Intelligence Agent, category: Profession, visual identity: Shadow Intelligence Agent is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Shadow Intelligence Agent is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Boxer Champion
+Boxer Champion, category: Profession, visual identity: Boxer Champion is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Boxer Champion is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Capoeira Avenger
+Capoeira Avenger, category: Profession, visual identity: Capoeira Avenger is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Capoeira Avenger is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Taekwondo Rival
+Taekwondo Rival, category: Profession, visual identity: Taekwondo Rival is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Taekwondo Rival is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wing Chun Grandmaster
+Wing Chun Grandmaster, category: Profession, visual identity: Wing Chun Grandmaster is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Wing Chun Grandmaster is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Muay Thai Colossus
+Muay Thai Colossus, category: Profession, visual identity: Muay Thai Colossus is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Muay Thai Colossus is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sambo Executioner
+Sambo Executioner, category: Profession, visual identity: Sambo Executioner is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Sambo Executioner is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Martial Chef
+Dragon Martial Chef, category: Profession, visual identity: Dragon Martial Chef is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Dragon Martial Chef is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Coffee Arena Heiress
+Coffee Arena Heiress, category: Profession, visual identity: Coffee Arena Heiress is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Coffee Arena Heiress is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ancient Ruin Sealer
+Ancient Ruin Sealer, category: Profession, visual identity: Ancient Ruin Sealer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Ancient Ruin Sealer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tournament Medic
+Tournament Medic, category: Profession, visual identity: Tournament Medic is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Tournament Medic is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arena Announcer Oracle
+Arena Announcer Oracle, category: Profession, visual identity: Arena Announcer Oracle is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Arena Announcer Oracle is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Clone Lab Engineer
+Clone Lab Engineer, category: Profession, visual identity: Clone Lab Engineer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Clone Lab Engineer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Beast Tamer
+Spirit Beast Tamer, category: Profession, visual identity: Spirit Beast Tamer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Spirit Beast Tamer is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Underground Smuggler
+Underground Smuggler, category: Profession, visual identity: Underground Smuggler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Underground Smuggler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Corporate Spy
+Corporate Spy, category: Profession, visual identity: Corporate Spy is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Corporate Spy is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Iron Monk
+Iron Monk, category: Profession, visual identity: Iron Monk is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Iron Monk is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street Brawler
+Street Brawler, category: Profession, visual identity: Street Brawler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Street Brawler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — God Fist Seeker
+God Fist Seeker, category: Profession, visual identity: God Fist Seeker is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: God Fist Seeker is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Masked Gladiator
+Masked Gladiator, category: Profession, visual identity: Masked Gladiator is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Masked Gladiator is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bio-Weapon Handler
+Bio-Weapon Handler, category: Profession, visual identity: Bio-Weapon Handler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Bio-Weapon Handler is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arcade Champion
+Arcade Champion, category: Profession, visual identity: Arcade Champion is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Arcade Champion is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demonic Archaeologist
+Demonic Archaeologist, category: Profession, visual identity: Demonic Archaeologist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Demonic Archaeologist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Noble Duelist
+Noble Duelist, category: Profession, visual identity: Noble Duelist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Noble Duelist is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Karate Stateswoman
+Karate Stateswoman, category: Profession, visual identity: Karate Stateswoman is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Karate Stateswoman is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cybernetic Surgeon
+Cybernetic Surgeon, category: Profession, visual identity: Cybernetic Surgeon is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Cybernetic Surgeon is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Void Arena Referee
+Void Arena Referee, category: Profession, visual identity: Void Arena Referee is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., landscape/body/structure: Void Arena Referee is a playable-style profession in the fan-made Tekken atlas, combining martial discipline, social function, rank progression, and tournament identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

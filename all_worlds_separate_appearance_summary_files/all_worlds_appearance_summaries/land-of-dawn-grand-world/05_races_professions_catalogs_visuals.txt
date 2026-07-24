@@ -1,0 +1,2 @@
+# Land of Dawn — Grand World
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.

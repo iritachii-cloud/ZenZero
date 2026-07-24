@@ -1,0 +1,140 @@
+# World of Transformers — Grand Cybertronian
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Profession — Autobot Commander
+Autobot Commander, category: Profession, visual identity: Autobot Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Autobot Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Decepticon Warlord
+Decepticon Warlord, category: Profession, visual identity: Decepticon Warlord is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Decepticon Warlord is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Scout
+Scout, category: Profession, visual identity: Scout is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Scout is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Medic
+Medic, category: Profession, visual identity: Medic is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Medic is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Engineer
+Engineer, category: Profession, visual identity: Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Scientist
+Scientist, category: Profession, visual identity: Scientist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Scientist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wrecker
+Wrecker, category: Profession, visual identity: Wrecker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Wrecker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Seeker Pilot
+Seeker Pilot, category: Profession, visual identity: Seeker Pilot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Seeker Pilot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Communications Officer
+Communications Officer, category: Profession, visual identity: Communications Officer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Communications Officer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spy
+Spy, category: Profession, visual identity: Spy is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Spy is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Infiltrator
+Infiltrator, category: Profession, visual identity: Infiltrator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Infiltrator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Titan Guardian
+Titan Guardian, category: Profession, visual identity: Titan Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Titan Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Combiner Core
+Combiner Core, category: Profession, visual identity: Combiner Core is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Combiner Core is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dinobot Warrior
+Dinobot Warrior, category: Profession, visual identity: Dinobot Warrior is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Dinobot Warrior is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cityspeaker
+Cityspeaker, category: Profession, visual identity: Cityspeaker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Cityspeaker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Archivist
+Archivist, category: Profession, visual identity: Archivist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Archivist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Prime
+Prime, category: Profession, visual identity: Prime is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Prime is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gladiator
+Gladiator, category: Profession, visual identity: Gladiator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Gladiator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Miner
+Miner, category: Profession, visual identity: Miner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Miner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Senator
+Senator, category: Profession, visual identity: Senator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Senator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Resistance Fighter
+Resistance Fighter, category: Profession, visual identity: Resistance Fighter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Resistance Fighter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mercenary
+Mercenary, category: Profession, visual identity: Mercenary is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Mercenary is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bounty Hunter
+Bounty Hunter, category: Profession, visual identity: Bounty Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Bounty Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rescue Bot
+Rescue Bot, category: Profession, visual identity: Rescue Bot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Rescue Bot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Police Liaison
+Police Liaison, category: Profession, visual identity: Police Liaison is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Police Liaison is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Human Ally
+Human Ally, category: Profession, visual identity: Human Ally is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Human Ally is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — NEST Soldier
+NEST Soldier, category: Profession, visual identity: NEST Soldier is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: NEST Soldier is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Quintesson Judge
+Quintesson Judge, category: Profession, visual identity: Quintesson Judge is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Quintesson Judge is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Space Bridge Technician
+Space Bridge Technician, category: Profession, visual identity: Space Bridge Technician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Space Bridge Technician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Energon Harvester
+Energon Harvester, category: Profession, visual identity: Energon Harvester is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Energon Harvester is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Weapons Specialist
+Weapons Specialist, category: Profession, visual identity: Weapons Specialist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Weapons Specialist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tactician
+Tactician, category: Profession, visual identity: Tactician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Tactician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Commander
+Beast Commander, category: Profession, visual identity: Beast Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Beast Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Maximal Explorer
+Maximal Explorer, category: Profession, visual identity: Maximal Explorer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Maximal Explorer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Predacon Schemer
+Predacon Schemer, category: Profession, visual identity: Predacon Schemer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Predacon Schemer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Herald of Unicron
+Herald of Unicron, category: Profession, visual identity: Herald of Unicron is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Herald of Unicron is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Matrix Keeper
+Matrix Keeper, category: Profession, visual identity: Matrix Keeper is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Matrix Keeper is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — AllSpark Researcher
+AllSpark Researcher, category: Profession, visual identity: AllSpark Researcher is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: AllSpark Researcher is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cybertronian Smith
+Cybertronian Smith, category: Profession, visual identity: Cybertronian Smith is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Cybertronian Smith is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spark Doctor
+Spark Doctor, category: Profession, visual identity: Spark Doctor is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Spark Doctor is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Alt-Mode Designer
+Alt-Mode Designer, category: Profession, visual identity: Alt-Mode Designer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Alt-Mode Designer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cyber-Ninja
+Cyber-Ninja, category: Profession, visual identity: Cyber-Ninja is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Cyber-Ninja is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chronal Guardian
+Chronal Guardian, category: Profession, visual identity: Chronal Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Chronal Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Minicon Partner
+Minicon Partner, category: Profession, visual identity: Minicon Partner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Minicon Partner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Combiner Engineer
+Combiner Engineer, category: Profession, visual identity: Combiner Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Combiner Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Terrorcon Hunter
+Terrorcon Hunter, category: Profession, visual identity: Terrorcon Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., landscape/body/structure: Terrorcon Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

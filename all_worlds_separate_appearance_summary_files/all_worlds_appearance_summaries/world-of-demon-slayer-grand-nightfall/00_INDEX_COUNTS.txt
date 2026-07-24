@@ -1,0 +1,18 @@
+# World of Demon Slayer — Grand Nightfall
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Demon Slayer — Grand Nightfall
+Source: world_of_demon_slayer_kimetsu_grand_nightfall_atlas_deep_appearance.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 26730
+- beasts: 109
+- continents: 18
+- countries: 450
+- fauna: 4500
+- flora: 4500
+- keyLocations: 13500
+- races: 40
+- regions: 90
+- settlements: 9000

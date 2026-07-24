@@ -1,0 +1,269 @@
+# World of Power Rangers — Grand Morphin Grid
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Alien
+Alien, category: Race / Species / Class, visual identity: Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Aquitian
+Aquitian, category: Race / Species / Class, visual identity: Aquitian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Aquitian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Eltarian
+Eltarian, category: Race / Species / Class, visual identity: Eltarian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Eltarian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Robot
+Robot, category: Race / Species / Class, visual identity: Robot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Robot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Android
+Android, category: Race / Species / Class, visual identity: Android appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Android appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg
+Cyborg, category: Race / Species / Class, visual identity: Cyborg appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Cyborg appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mutant
+Mutant, category: Race / Species / Class, visual identity: Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon
+Demon, category: Race / Species / Class, visual identity: Demon appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Demon appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Machine Empire Construct
+Machine Empire Construct, category: Race / Species / Class, visual identity: Machine Empire Construct appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Machine Empire Construct appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pirate Alien
+Pirate Alien, category: Race / Species / Class, visual identity: Pirate Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Pirate Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Insectoid Alien
+Insectoid Alien, category: Race / Species / Class, visual identity: Insectoid Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Insectoid Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Galaxy Warrior
+Galaxy Warrior, category: Race / Species / Class, visual identity: Galaxy Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Galaxy Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Time Force Mutant
+Time Force Mutant, category: Race / Species / Class, visual identity: Time Force Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Time Force Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Org
+Org, category: Race / Species / Class, visual identity: Org appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Org appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ninja Student
+Ninja Student, category: Race / Species / Class, visual identity: Ninja Student appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Ninja Student appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dinosaur Mutate
+Dinosaur Mutate, category: Race / Species / Class, visual identity: Dinosaur Mutate appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Dinosaur Mutate appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dog-Species Alien
+Dog-Species Alien, category: Race / Species / Class, visual identity: Dog-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Dog-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cat-Species Alien
+Cat-Species Alien, category: Race / Species / Class, visual identity: Cat-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Cat-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mystic Being
+Mystic Being, category: Race / Species / Class, visual identity: Mystic Being appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Mystic Being appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vampire
+Vampire, category: Race / Species / Class, visual identity: Vampire appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Vampire appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yeti
+Yeti, category: Race / Species / Class, visual identity: Yeti appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Yeti appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fearcat
+Fearcat, category: Race / Species / Class, visual identity: Fearcat appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Fearcat appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pai Zhua Spirit User
+Pai Zhua Spirit User, category: Race / Species / Class, visual identity: Pai Zhua Spirit User appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Pai Zhua Spirit User appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Venjix Machine
+Venjix Machine, category: Race / Species / Class, visual identity: Venjix Machine appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Venjix Machine appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nighlok
+Nighlok, category: Race / Species / Class, visual identity: Nighlok appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Nighlok appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Warstar Alien
+Warstar Alien, category: Race / Species / Class, visual identity: Warstar Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Warstar Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Armada Alien
+Armada Alien, category: Race / Species / Class, visual identity: Armada Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Armada Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Energems Bonded Human
+Energems Bonded Human, category: Race / Species / Class, visual identity: Energems Bonded Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Energems Bonded Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dinosaur Spirit
+Dinosaur Spirit, category: Race / Species / Class, visual identity: Dinosaur Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Dinosaur Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ninja Steel Alien
+Ninja Steel Alien, category: Race / Species / Class, visual identity: Ninja Steel Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Ninja Steel Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Morph-X Avatar
+Morph-X Avatar, category: Race / Species / Class, visual identity: Morph-X Avatar appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Morph-X Avatar appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sporix Beast
+Sporix Beast, category: Race / Species / Class, visual identity: Sporix Beast appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Sporix Beast appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rafkon Knight
+Rafkon Knight, category: Race / Species / Class, visual identity: Rafkon Knight appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Rafkon Knight appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Grid Entity
+Grid Entity, category: Race / Species / Class, visual identity: Grid Entity appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Grid Entity appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zord Spirit
+Zord Spirit, category: Race / Species / Class, visual identity: Zord Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Zord Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Morphin Master
+Morphin Master, category: Race / Species / Class, visual identity: Morphin Master appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Morphin Master appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ranger Key Spirit
+Ranger Key Spirit, category: Race / Species / Class, visual identity: Ranger Key Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Ranger Key Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Beast Bot
+Beast Bot, category: Race / Species / Class, visual identity: Beast Bot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Beast Bot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Putty Patrol
+Putty Patrol, category: Race / Species / Class, visual identity: Putty Patrol appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Putty Patrol appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tenga Warrior
+Tenga Warrior, category: Race / Species / Class, visual identity: Tenga Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Tenga Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Quantron
+Quantron, category: Race / Species / Class, visual identity: Quantron appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Quantron appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Stingwinger
+Stingwinger, category: Race / Species / Class, visual identity: Stingwinger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Stingwinger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Batling
+Batling, category: Race / Species / Class, visual identity: Batling appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Batling appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kelzak
+Kelzak, category: Race / Species / Class, visual identity: Kelzak appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Kelzak appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mooger
+Mooger, category: Race / Species / Class, visual identity: Mooger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Mooger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Loogie
+Loogie, category: Race / Species / Class, visual identity: Loogie appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Loogie appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hengeman
+Hengeman, category: Race / Species / Class, visual identity: Hengeman appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Hengeman appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Putties Variant
+Putties Variant, category: Race / Species / Class, visual identity: Putties Variant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., landscape/body/structure: Putties Variant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Power Ranger
+Power Ranger, category: Profession, visual identity: Power Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Power Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Red Ranger Leader
+Red Ranger Leader, category: Profession, visual identity: Red Ranger Leader is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Red Ranger Leader is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Blue Ranger Strategist
+Blue Ranger Strategist, category: Profession, visual identity: Blue Ranger Strategist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Blue Ranger Strategist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pink Ranger Specialist
+Pink Ranger Specialist, category: Profession, visual identity: Pink Ranger Specialist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Pink Ranger Specialist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yellow Ranger Scout
+Yellow Ranger Scout, category: Profession, visual identity: Yellow Ranger Scout is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Yellow Ranger Scout is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Black Ranger Defender
+Black Ranger Defender, category: Profession, visual identity: Black Ranger Defender is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Black Ranger Defender is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Green Ranger Fighter
+Green Ranger Fighter, category: Profession, visual identity: Green Ranger Fighter is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Green Ranger Fighter is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — White Ranger Guardian
+White Ranger Guardian, category: Profession, visual identity: White Ranger Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: White Ranger Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sixth Ranger
+Sixth Ranger, category: Profession, visual identity: Sixth Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Sixth Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mentor
+Mentor, category: Profession, visual identity: Mentor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Mentor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tech Genius
+Tech Genius, category: Profession, visual identity: Tech Genius is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Tech Genius is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Zord Pilot
+Zord Pilot, category: Profession, visual identity: Zord Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Zord Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Megazord Commander
+Megazord Commander, category: Profession, visual identity: Megazord Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Megazord Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Morphin Grid Scholar
+Morphin Grid Scholar, category: Profession, visual identity: Morphin Grid Scholar is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Morphin Grid Scholar is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Alien Warrior
+Alien Warrior, category: Profession, visual identity: Alien Warrior is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Alien Warrior is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Space Pirate
+Space Pirate, category: Profession, visual identity: Space Pirate is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Space Pirate is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon General
+Demon General, category: Profession, visual identity: Demon General is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Demon General is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Machine Emperor
+Machine Emperor, category: Profession, visual identity: Machine Emperor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Machine Emperor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ninja Master
+Ninja Master, category: Profession, visual identity: Ninja Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Ninja Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Samurai Retainer
+Samurai Retainer, category: Profession, visual identity: Samurai Retainer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Samurai Retainer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jungle Master
+Jungle Master, category: Profession, visual identity: Jungle Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Jungle Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — SPD Officer
+SPD Officer, category: Profession, visual identity: SPD Officer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: SPD Officer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rescue Commander
+Rescue Commander, category: Profession, visual identity: Rescue Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Rescue Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Time Agent
+Time Agent, category: Profession, visual identity: Time Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Time Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guild Scientist
+Guild Scientist, category: Profession, visual identity: Guild Scientist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Guild Scientist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Villain Sorcerer
+Villain Sorcerer, category: Profession, visual identity: Villain Sorcerer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Villain Sorcerer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Monster Maker
+Monster Maker, category: Profession, visual identity: Monster Maker is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Monster Maker is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Civilian Ally
+Civilian Ally, category: Profession, visual identity: Civilian Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Civilian Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Robot Assistant
+Robot Assistant, category: Profession, visual identity: Robot Assistant is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Robot Assistant is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Comic Relief Ally
+Comic Relief Ally, category: Profession, visual identity: Comic Relief Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Comic Relief Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Princess Guardian
+Princess Guardian, category: Profession, visual identity: Princess Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Princess Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Knight Ranger
+Knight Ranger, category: Profession, visual identity: Knight Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Knight Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Grid Battleforce Agent
+Grid Battleforce Agent, category: Profession, visual identity: Grid Battleforce Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Grid Battleforce Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hunter Drone Pilot
+Hunter Drone Pilot, category: Profession, visual identity: Hunter Drone Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Hunter Drone Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Bot Partner
+Beast Bot Partner, category: Profession, visual identity: Beast Bot Partner is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Beast Bot Partner is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Zord Engineer
+Zord Engineer, category: Profession, visual identity: Zord Engineer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Zord Engineer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Undercover Infiltrator
+Undercover Infiltrator, category: Profession, visual identity: Undercover Infiltrator is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Undercover Infiltrator is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ranger Historian
+Ranger Historian, category: Profession, visual identity: Ranger Historian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Ranger Historian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Morpher Smith
+Morpher Smith, category: Profession, visual identity: Morpher Smith is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Morpher Smith is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Legendary Ranger
+Legendary Ranger, category: Profession, visual identity: Legendary Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., landscape/body/structure: Legendary Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

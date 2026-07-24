@@ -1,0 +1,26 @@
+MORTAL KOMBAT GRAND REALMS — PRETTY FORMATTED SPLIT PARTS
+
+Created source file size: 2.71 MB
+Total valid JSON parts: 20
+Duplicate character anchor names: 0
+
+00. 00_metadata_catalogs_and_unique_character_anchors.json — 0.02 MB
+01. 01_realmContinents_01_earthrealm_shaolin_tournament_basin.json — 0.15 MB
+02. 02_realmContinents_02_outworld_imperial_wastelands.json — 0.14 MB
+03. 03_realmContinents_03_netherrealm_bonefire_abyss.json — 0.14 MB
+04. 04_realmContinents_04_edenia_royal_fan_kingdom.json — 0.14 MB
+05. 05_realmContinents_05_chaosrealm_havik_shattered_plane.json — 0.14 MB
+06. 06_realmContinents_06_orderrealm_seido_glass_law.json — 0.14 MB
+07. 07_realmContinents_07_lin_kuei_cryo_fortress.json — 0.14 MB
+08. 08_realmContinents_08_shirai_ryu_fire_garden.json — 0.14 MB
+09. 09_realmContinents_09_black_dragon_crime_territories.json — 0.15 MB
+10. 10_realmContinents_10_special_forces_command_earthfront.json — 0.15 MB
+11. 11_realmContinents_11_tarkatan_wastes.json — 0.14 MB
+12. 12_realmContinents_12_living_forest_soulwood.json — 0.14 MB
+13. 13_realmContinents_13_wu_shi_academy_dragon_mountain.json — 0.14 MB
+14. 14_realmContinents_14_shang_tsung_flesh_pits_island.json — 0.15 MB
+15. 15_realmContinents_15_hourglass_kronika_void.json — 0.14 MB
+16. 16_realmContinents_16_onaga_dragon_tomb.json — 0.14 MB
+17. 17_realmContinents_17_cyber_initiative_factory_zone.json — 0.15 MB
+18. 18_realmContinents_18_khaos_reigns_titan_rifts.json — 0.14 MB
+19. 19_bestiary_and_hidden_sections.json — 0.03 MB

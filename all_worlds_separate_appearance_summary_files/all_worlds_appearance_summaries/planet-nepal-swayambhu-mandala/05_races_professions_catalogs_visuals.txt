@@ -1,0 +1,437 @@
+# Planet Nepal — Swayambhu Mandala
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Khas Human
+Khas Human, category: Race / Species / Class, visual identity: Khas Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Khas Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Newar Mandala Human
+Newar Mandala Human, category: Race / Species / Class, visual identity: Newar Mandala Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Newar Mandala Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mithila Human
+Mithila Human, category: Race / Species / Class, visual identity: Mithila Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Mithila Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kirat Highlander
+Kirat Highlander, category: Race / Species / Class, visual identity: Kirat Highlander is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Kirat Highlander is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Limbu Yakthung
+Limbu Yakthung, category: Race / Species / Class, visual identity: Limbu Yakthung is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Limbu Yakthung is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rai Khambu
+Rai Khambu, category: Race / Species / Class, visual identity: Rai Khambu is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Rai Khambu is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamang Sky-Clan
+Tamang Sky-Clan, category: Race / Species / Class, visual identity: Tamang Sky-Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Tamang Sky-Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gurung Cloudborn
+Gurung Cloudborn, category: Race / Species / Class, visual identity: Gurung Cloudborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Gurung Cloudborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magar Ridgeborn
+Magar Ridgeborn, category: Race / Species / Class, visual identity: Magar Ridgeborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Magar Ridgeborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tharu Forestborn
+Tharu Forestborn, category: Race / Species / Class, visual identity: Tharu Forestborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Tharu Forestborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sherpa Snowborn
+Sherpa Snowborn, category: Race / Species / Class, visual identity: Sherpa Snowborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Sherpa Snowborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Madhesi Plainsfolk
+Madhesi Plainsfolk, category: Race / Species / Class, visual identity: Madhesi Plainsfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Madhesi Plainsfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rajopadhyaya Ritualist
+Rajopadhyaya Ritualist, category: Race / Species / Class, visual identity: Rajopadhyaya Ritualist is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Rajopadhyaya Ritualist is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vajracharya Thunder-Priest
+Vajracharya Thunder-Priest, category: Race / Species / Class, visual identity: Vajracharya Thunder-Priest is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Vajracharya Thunder-Priest is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shakya Lotus-Blood
+Shakya Lotus-Blood, category: Race / Species / Class, visual identity: Shakya Lotus-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Shakya Lotus-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jyapu Earth-Kin
+Jyapu Earth-Kin, category: Race / Species / Class, visual identity: Jyapu Earth-Kin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Jyapu Earth-Kin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gorkhali Iron-Blood
+Gorkhali Iron-Blood, category: Race / Species / Class, visual identity: Gorkhali Iron-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Gorkhali Iron-Blood is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gandharva Songborn
+Gandharva Songborn, category: Race / Species / Class, visual identity: Gandharva Songborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Gandharva Songborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kinnara Swan-Elf
+Kinnara Swan-Elf, category: Race / Species / Class, visual identity: Kinnara Swan-Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Kinnara Swan-Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kimpurusha Lion-Human
+Kimpurusha Lion-Human, category: Race / Species / Class, visual identity: Kimpurusha Lion-Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Kimpurusha Lion-Human is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Naga Serpentfolk
+Naga Serpentfolk, category: Race / Species / Class, visual identity: Naga Serpentfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Naga Serpentfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Garuda Skyborn
+Garuda Skyborn, category: Race / Species / Class, visual identity: Garuda Skyborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Garuda Skyborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yaksha Treasure-Keeper
+Yaksha Treasure-Keeper, category: Race / Species / Class, visual identity: Yaksha Treasure-Keeper is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Yaksha Treasure-Keeper is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yakshini Grove-Warden
+Yakshini Grove-Warden, category: Race / Species / Class, visual identity: Yakshini Grove-Warden is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Yakshini Grove-Warden is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rakshasa Demonkin
+Rakshasa Demonkin, category: Race / Species / Class, visual identity: Rakshasa Demonkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Rakshasa Demonkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pishacha Night-Eater
+Pishacha Night-Eater, category: Race / Species / Class, visual identity: Pishacha Night-Eater is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Pishacha Night-Eater is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vetala Corpse-Spirit
+Vetala Corpse-Spirit, category: Race / Species / Class, visual identity: Vetala Corpse-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Vetala Corpse-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lakhey Maskborn
+Lakhey Maskborn, category: Race / Species / Class, visual identity: Lakhey Maskborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Lakhey Maskborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhairava-Blooded
+Bhairava-Blooded, category: Race / Species / Class, visual identity: Bhairava-Blooded is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Bhairava-Blooded is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhairavi Flameborn
+Bhairavi Flameborn, category: Race / Species / Class, visual identity: Bhairavi Flameborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Bhairavi Flameborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kumari Vessel
+Kumari Vessel, category: Race / Species / Class, visual identity: Kumari Vessel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Kumari Vessel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Taleju Oracle
+Taleju Oracle, category: Race / Species / Class, visual identity: Taleju Oracle is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Taleju Oracle is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Matrika Descendant
+Matrika Descendant, category: Race / Species / Class, visual identity: Matrika Descendant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Matrika Descendant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pancaraksa Shield-Mage
+Pancaraksa Shield-Mage, category: Race / Species / Class, visual identity: Pancaraksa Shield-Mage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Pancaraksa Shield-Mage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Banjhakri Forest Shaman
+Banjhakri Forest Shaman, category: Race / Species / Class, visual identity: Banjhakri Forest Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Banjhakri Forest Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Banjhakrini Moon Shaman
+Banjhakrini Moon Shaman, category: Race / Species / Class, visual identity: Banjhakrini Moon Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Banjhakrini Moon Shaman is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yeti Snow Giant
+Yeti Snow Giant, category: Race / Species / Class, visual identity: Yeti Snow Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Yeti Snow Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cheppu Lake Giant
+Cheppu Lake Giant, category: Race / Species / Class, visual identity: Cheppu Lake Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Cheppu Lake Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Khyah Hairy Guardian
+Khyah Hairy Guardian, category: Race / Species / Class, visual identity: Khyah Hairy Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Khyah Hairy Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Murkatta Headless Wraith
+Murkatta Headless Wraith, category: Race / Species / Class, visual identity: Murkatta Headless Wraith is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Murkatta Headless Wraith is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chhauda Childlike Ghost-Spirit
+Chhauda Childlike Ghost-Spirit, category: Race / Species / Class, visual identity: Chhauda Childlike Ghost-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Chhauda Childlike Ghost-Spirit is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Boksi Witchborn
+Boksi Witchborn, category: Race / Species / Class, visual identity: Boksi Witchborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Boksi Witchborn is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Masan Ash-Demon
+Masan Ash-Demon, category: Race / Species / Class, visual identity: Masan Ash-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Masan Ash-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bir War-Demon
+Bir War-Demon, category: Race / Species / Class, visual identity: Bir War-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Bir War-Demon is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ghoral-Fae
+Ghoral-Fae, category: Race / Species / Class, visual identity: Ghoral-Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Ghoral-Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Himalayan Elf
+Himalayan Elf, category: Race / Species / Class, visual identity: Himalayan Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Himalayan Elf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sal-Dwarf
+Sal-Dwarf, category: Race / Species / Class, visual identity: Sal-Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Sal-Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rhododendron Fairy
+Rhododendron Fairy, category: Race / Species / Class, visual identity: Rhododendron Fairy is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Rhododendron Fairy is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Juniper Sprite
+Juniper Sprite, category: Race / Species / Class, visual identity: Juniper Sprite is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Juniper Sprite is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Dwarf
+Crystal Dwarf, category: Race / Species / Class, visual identity: Crystal Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Crystal Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — River Nymph
+River Nymph, category: Race / Species / Class, visual identity: River Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: River Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cloud Giant
+Cloud Giant, category: Race / Species / Class, visual identity: Cloud Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Cloud Giant is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snow Angel
+Snow Angel, category: Race / Species / Class, visual identity: Snow Angel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Snow Angel is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vajra Devil
+Vajra Devil, category: Race / Species / Class, visual identity: Vajra Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Vajra Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Patala Devil
+Patala Devil, category: Race / Species / Class, visual identity: Patala Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Patala Devil is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Makara Merfolk
+Makara Merfolk, category: Race / Species / Class, visual identity: Makara Merfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Makara Merfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shankha Mermaid
+Shankha Mermaid, category: Race / Species / Class, visual identity: Shankha Mermaid is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Shankha Mermaid is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lotus Nymph
+Lotus Nymph, category: Race / Species / Class, visual identity: Lotus Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Lotus Nymph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jal-Naga
+Jal-Naga, category: Race / Species / Class, visual identity: Jal-Naga is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Jal-Naga is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underlake Dwarf
+Underlake Dwarf, category: Race / Species / Class, visual identity: Underlake Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Underlake Dwarf is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cave Yaksha
+Cave Yaksha, category: Race / Species / Class, visual identity: Cave Yaksha is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Cave Yaksha is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ruby Oni
+Ruby Oni, category: Race / Species / Class, visual identity: Ruby Oni is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Ruby Oni is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Copper Automaton
+Copper Automaton, category: Race / Species / Class, visual identity: Copper Automaton is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Copper Automaton is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Prayer-Flag Sylph
+Prayer-Flag Sylph, category: Race / Species / Class, visual identity: Prayer-Flag Sylph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Prayer-Flag Sylph is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mantra Golem
+Mantra Golem, category: Race / Species / Class, visual identity: Mantra Golem is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Mantra Golem is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tigerkin
+Tigerkin, category: Race / Species / Class, visual identity: Tigerkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Tigerkin is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rhino Guardian
+Rhino Guardian, category: Race / Species / Class, visual identity: Rhino Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Rhino Guardian is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snow-Leopard Beastfolk
+Snow-Leopard Beastfolk, category: Race / Species / Class, visual identity: Snow-Leopard Beastfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Snow-Leopard Beastfolk is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Red-Panda Fae
+Red-Panda Fae, category: Race / Species / Class, visual identity: Red-Panda Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Red-Panda Fae is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Peacock Apsara
+Peacock Apsara, category: Race / Species / Class, visual identity: Peacock Apsara is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Peacock Apsara is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon-Tamer Clan
+Dragon-Tamer Clan, category: Race / Species / Class, visual identity: Dragon-Tamer Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Dragon-Tamer Clan is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon-Monk Astral
+Moon-Monk Astral, category: Race / Species / Class, visual identity: Moon-Monk Astral is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Moon-Monk Astral is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sun-Mage Lineage
+Sun-Mage Lineage, category: Race / Species / Class, visual identity: Sun-Mage Lineage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Sun-Mage Lineage is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thunder Wizard
+Thunder Wizard, category: Race / Species / Class, visual identity: Thunder Wizard is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Thunder Wizard is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Summoner
+Shadow Summoner, category: Race / Species / Class, visual identity: Shadow Summoner is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Shadow Summoner is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Holy Beast Tamer
+Holy Beast Tamer, category: Race / Species / Class, visual identity: Holy Beast Tamer is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., landscape/body/structure: Holy Beast Tamer is a fictional fantasy race/class inspired by Nepal's mythic, ecological, linguistic, or cultural imagination., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mage
+Mage, category: Profession, visual identity: Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wizard
+Wizard, category: Profession, visual identity: Wizard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Wizard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: Summoner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Summoner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tamer
+Tamer, category: Profession, visual identity: Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Swordsman
+Magic Swordsman, category: Profession, visual identity: Magic Swordsman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Magic Swordsman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Khukuri Knight
+Khukuri Knight, category: Profession, visual identity: Khukuri Knight is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Khukuri Knight is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vajra Monk
+Vajra Monk, category: Profession, visual identity: Vajra Monk is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Vajra Monk is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Charya Dancer
+Charya Dancer, category: Profession, visual identity: Charya Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Charya Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lakhey Mask-Dancer
+Lakhey Mask-Dancer, category: Profession, visual identity: Lakhey Mask-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Lakhey Mask-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kumari Oracle
+Kumari Oracle, category: Profession, visual identity: Kumari Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Kumari Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Taleju Priestess
+Taleju Priestess, category: Profession, visual identity: Taleju Priestess is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Taleju Priestess is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bhairava Guardian
+Bhairava Guardian, category: Profession, visual identity: Bhairava Guardian is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Bhairava Guardian is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bhairavi Blade-Dancer
+Bhairavi Blade-Dancer, category: Profession, visual identity: Bhairavi Blade-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Bhairavi Blade-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pancaraksa Protector
+Pancaraksa Protector, category: Profession, visual identity: Pancaraksa Protector is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Pancaraksa Protector is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Naga Diplomat
+Naga Diplomat, category: Profession, visual identity: Naga Diplomat is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Naga Diplomat is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Garuda Rider
+Garuda Rider, category: Profession, visual identity: Garuda Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Garuda Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yeti Warden
+Yeti Warden, category: Profession, visual identity: Yeti Warden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Yeti Warden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Forest Shaman
+Forest Shaman, category: Profession, visual identity: Forest Shaman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Forest Shaman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Banjhakri Healer
+Banjhakri Healer, category: Profession, visual identity: Banjhakri Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Banjhakri Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Banjhakrini Seer
+Banjhakrini Seer, category: Profession, visual identity: Banjhakrini Seer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Banjhakrini Seer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Matrika Paladin
+Matrika Paladin, category: Profession, visual identity: Matrika Paladin is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Matrika Paladin is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Navadurga Champion
+Navadurga Champion, category: Profession, visual identity: Navadurga Champion is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Navadurga Champion is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gorkhali Commander
+Gorkhali Commander, category: Profession, visual identity: Gorkhali Commander is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Gorkhali Commander is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Khas-Malla Warlord
+Khas-Malla Warlord, category: Profession, visual identity: Khas-Malla Warlord is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Khas-Malla Warlord is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Malla Artisan-Mage
+Malla Artisan-Mage, category: Profession, visual identity: Malla Artisan-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Malla Artisan-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Licchavi Rune-Scribe
+Licchavi Rune-Scribe, category: Profession, visual identity: Licchavi Rune-Scribe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Licchavi Rune-Scribe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kirat Sun-Stiller
+Kirat Sun-Stiller, category: Profession, visual identity: Kirat Sun-Stiller is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Kirat Sun-Stiller is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Limbu Mundhum Singer
+Limbu Mundhum Singer, category: Profession, visual identity: Limbu Mundhum Singer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Limbu Mundhum Singer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rai Hunter
+Rai Hunter, category: Profession, visual identity: Rai Hunter is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Rai Hunter is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tamang Drum-Mage
+Tamang Drum-Mage, category: Profession, visual identity: Tamang Drum-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Tamang Drum-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gurung Cloud-Lancer
+Gurung Cloud-Lancer, category: Profession, visual identity: Gurung Cloud-Lancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Gurung Cloud-Lancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magar Ridge-Axe
+Magar Ridge-Axe, category: Profession, visual identity: Magar Ridge-Axe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Magar Ridge-Axe is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tharu Jungle Ranger
+Tharu Jungle Ranger, category: Profession, visual identity: Tharu Jungle Ranger is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Tharu Jungle Ranger is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sherpa Ice-Climber
+Sherpa Ice-Climber, category: Profession, visual identity: Sherpa Ice-Climber is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Sherpa Ice-Climber is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mithila Lotus Scholar
+Mithila Lotus Scholar, category: Profession, visual identity: Mithila Lotus Scholar is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Mithila Lotus Scholar is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Newar Metalworker-Mage
+Newar Metalworker-Mage, category: Profession, visual identity: Newar Metalworker-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Newar Metalworker-Mage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vajracharya Thunder-Caster
+Vajracharya Thunder-Caster, category: Profession, visual identity: Vajracharya Thunder-Caster is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Vajracharya Thunder-Caster is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shakya Lotus-Sage
+Shakya Lotus-Sage, category: Profession, visual identity: Shakya Lotus-Sage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Shakya Lotus-Sage is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rajopadhyaya Ritual-King
+Rajopadhyaya Ritual-King, category: Profession, visual identity: Rajopadhyaya Ritual-King is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Rajopadhyaya Ritual-King is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jyapu Earth-Tamer
+Jyapu Earth-Tamer, category: Profession, visual identity: Jyapu Earth-Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Jyapu Earth-Tamer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gandharva Bard
+Gandharva Bard, category: Profession, visual identity: Gandharva Bard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Gandharva Bard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kinnara Sky-Dancer
+Kinnara Sky-Dancer, category: Profession, visual identity: Kinnara Sky-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Kinnara Sky-Dancer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dwarf Smith
+Dwarf Smith, category: Profession, visual identity: Dwarf Smith is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Dwarf Smith is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Elf Archer
+Elf Archer, category: Profession, visual identity: Elf Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Elf Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fairy Herbalist
+Fairy Herbalist, category: Profession, visual identity: Fairy Herbalist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Fairy Herbalist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Devil Binder
+Devil Binder, category: Profession, visual identity: Devil Binder is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Devil Binder is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Exorcist
+Demon Exorcist, category: Profession, visual identity: Demon Exorcist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Demon Exorcist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Medium
+Spirit Medium, category: Profession, visual identity: Spirit Medium is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Spirit Medium is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mantra Engineer
+Mantra Engineer, category: Profession, visual identity: Mantra Engineer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Mantra Engineer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mandala Cartographer
+Mandala Cartographer, category: Profession, visual identity: Mandala Cartographer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Mandala Cartographer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Stupa Architect
+Stupa Architect, category: Profession, visual identity: Stupa Architect is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Stupa Architect is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Temple Sentinel
+Temple Sentinel, category: Profession, visual identity: Temple Sentinel is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Temple Sentinel is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — River Oracle
+River Oracle, category: Profession, visual identity: River Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: River Oracle is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Underwater Spearman
+Underwater Spearman, category: Profession, visual identity: Underwater Spearman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Underwater Spearman is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cave Crystal Miner
+Cave Crystal Miner, category: Profession, visual identity: Cave Crystal Miner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Cave Crystal Miner is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yak Caravan Master
+Yak Caravan Master, category: Profession, visual identity: Yak Caravan Master is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Yak Caravan Master is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Apsara Illusionist
+Apsara Illusionist, category: Profession, visual identity: Apsara Illusionist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Apsara Illusionist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Herald
+Dragon Herald, category: Profession, visual identity: Dragon Herald is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Dragon Herald is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cloudship Captain
+Cloudship Captain, category: Profession, visual identity: Cloudship Captain is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Cloudship Captain is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Holy Beast Rider
+Holy Beast Rider, category: Profession, visual identity: Holy Beast Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Holy Beast Rider is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Royal Spy
+Royal Spy, category: Profession, visual identity: Royal Spy is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Royal Spy is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Battle Healer
+Battle Healer, category: Profession, visual identity: Battle Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Battle Healer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Astrologer
+Astrologer, category: Profession, visual identity: Astrologer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Astrologer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Alchemist
+Alchemist, category: Profession, visual identity: Alchemist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Alchemist is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rune Archer
+Rune Archer, category: Profession, visual identity: Rune Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Rune Archer is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shield Maiden
+Shield Maiden, category: Profession, visual identity: Shield Maiden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Shield Maiden is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Plains Cavalier
+Plains Cavalier, category: Profession, visual identity: Plains Cavalier is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Plains Cavalier is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Snow Fortress Guard
+Snow Fortress Guard, category: Profession, visual identity: Snow Fortress Guard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Snow Fortress Guard is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chitwan Beast-Keeper
+Chitwan Beast-Keeper, category: Profession, visual identity: Chitwan Beast-Keeper is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., landscape/body/structure: Chitwan Beast-Keeper is a fantasy profession used in Planet Nepal for magic, warfare, ritual, crafting, scholarship, beast taming, or divine/demon politics., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

@@ -1,0 +1,21 @@
+# World of Power Rangers — Grand Morphin Grid
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Power Rangers — Grand Morphin Grid
+Source: world_of_power_rangers_grand_morphin_grid_atlas.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 11028
+- armies: 3150
+- beastHumanForms: 125
+- beasts: 557
+- continents: 18
+- countries: 450
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- professions: 40
+- races: 49
+- regions: 90
+- settlements: 9000

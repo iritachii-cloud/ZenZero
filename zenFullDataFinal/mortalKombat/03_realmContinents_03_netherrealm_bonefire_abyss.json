@@ -1,0 +1,2697 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 3,
+  "partName": "realmContinents_03_Netherrealm Bonefire Abyss",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 3,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "netherrealm_bonefire_abyss",
+    "name": "Netherrealm Bonefire Abyss",
+    "realm": "Netherrealm",
+    "order": 3,
+    "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+    "summary": "Netherrealm Bonefire Abyss is a realm-continent built around hellfire ravines, bone bridges, soul prisons, ash temples. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "scorpion_hanzo",
+        "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+        "baseName": "Scorpion",
+        "version": "Original timeline / Hanzo Hasashi",
+        "realm": "Netherrealm / Shirai Ryu",
+        "role": "Hellfire specter"
+      },
+      {
+        "id": "noob_bihan",
+        "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+        "baseName": "Noob Saibot",
+        "version": "Shadow wraith / Bi-Han",
+        "realm": "Netherrealm",
+        "role": "Shadow assassin"
+      },
+      {
+        "id": "quan_chi",
+        "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+        "baseName": "Quan Chi",
+        "version": "New Era",
+        "realm": "Netherrealm",
+        "role": "Necromancer"
+      },
+      {
+        "id": "shinnok",
+        "name": "Shinnok — Fallen Elder God (Original Timeline)",
+        "baseName": "Shinnok",
+        "version": "Original timeline",
+        "realm": "Netherrealm",
+        "role": "Fallen Elder God"
+      },
+      {
+        "id": "ashrah",
+        "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+        "baseName": "Ashrah",
+        "version": "New Era",
+        "realm": "Netherrealm",
+        "role": "Redeemed demon"
+      }
+    ],
+    "regions": [
+      {
+        "id": "netherrealm_bonefire_abyss_region_1",
+        "name": "Netherrealm Bonefire Abyss — Tournament Gate",
+        "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+        "countries": [
+          {
+            "id": "netherrealm_bonefire_abyss_country_1_1",
+            "name": "Netherrealm Bonefire Abyss Citadel",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_1_1",
+                "name": "Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Citadel Arena",
+              "Netherrealm Bonefire Abyss Citadel Portal Gate",
+              "Netherrealm Bonefire Abyss Citadel Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_1_2",
+            "name": "Netherrealm Bonefire Abyss Province",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Province",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Province",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_1_2",
+                "name": "Netherrealm Bonefire Abyss Province Kombat Guard",
+                "leader": {
+                  "id": "shinnok",
+                  "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "baseName": "Shinnok",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Province Kombat Guard",
+                  "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                  "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shinnok Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shinnok",
+                    "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Province Arena",
+              "Netherrealm Bonefire Abyss Province Portal Gate",
+              "Netherrealm Bonefire Abyss Province Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_1_3",
+            "name": "Netherrealm Bonefire Abyss Arena-State",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_1_3",
+                "name": "Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Arena-State Arena",
+              "Netherrealm Bonefire Abyss Arena-State Portal Gate",
+              "Netherrealm Bonefire Abyss Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "netherrealm_bonefire_abyss_monster_1_1",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_1_2",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_1_3",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "netherrealm_bonefire_abyss_region_2",
+        "name": "Netherrealm Bonefire Abyss — Royal Arena",
+        "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+        "countries": [
+          {
+            "id": "netherrealm_bonefire_abyss_country_2_1",
+            "name": "Netherrealm Bonefire Abyss Citadel",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_2_1",
+                "name": "Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                "leader": {
+                  "id": "shinnok",
+                  "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "baseName": "Shinnok",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                  "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                  "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shinnok Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shinnok",
+                    "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Citadel Arena",
+              "Netherrealm Bonefire Abyss Citadel Portal Gate",
+              "Netherrealm Bonefire Abyss Citadel Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_2_2",
+            "name": "Netherrealm Bonefire Abyss Province",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Province",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Province",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_2_2",
+                "name": "Netherrealm Bonefire Abyss Province Kombat Guard",
+                "leader": {
+                  "id": "ashrah",
+                  "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "baseName": "Ashrah",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Province Kombat Guard",
+                  "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                  "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ashrah New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ashrah",
+                    "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Province Arena",
+              "Netherrealm Bonefire Abyss Province Portal Gate",
+              "Netherrealm Bonefire Abyss Province Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_2_3",
+            "name": "Netherrealm Bonefire Abyss Arena-State",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_2_3",
+                "name": "Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Arena-State Arena",
+              "Netherrealm Bonefire Abyss Arena-State Portal Gate",
+              "Netherrealm Bonefire Abyss Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "netherrealm_bonefire_abyss_monster_2_1",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_2_2",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_2_3",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "netherrealm_bonefire_abyss_region_3",
+        "name": "Netherrealm Bonefire Abyss — Forbidden Shrine",
+        "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+        "countries": [
+          {
+            "id": "netherrealm_bonefire_abyss_country_3_1",
+            "name": "Netherrealm Bonefire Abyss Citadel",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_3_1",
+                "name": "Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                "leader": {
+                  "id": "ashrah",
+                  "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "baseName": "Ashrah",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                  "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                  "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ashrah New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ashrah",
+                    "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Citadel Arena",
+              "Netherrealm Bonefire Abyss Citadel Portal Gate",
+              "Netherrealm Bonefire Abyss Citadel Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_3_2",
+            "name": "Netherrealm Bonefire Abyss Province",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Province",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Province",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_3_2",
+                "name": "Netherrealm Bonefire Abyss Province Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Province Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Province Arena",
+              "Netherrealm Bonefire Abyss Province Portal Gate",
+              "Netherrealm Bonefire Abyss Province Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_3_3",
+            "name": "Netherrealm Bonefire Abyss Arena-State",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_3_3",
+                "name": "Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Arena-State Arena",
+              "Netherrealm Bonefire Abyss Arena-State Portal Gate",
+              "Netherrealm Bonefire Abyss Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "netherrealm_bonefire_abyss_monster_3_1",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_3_2",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_3_3",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "netherrealm_bonefire_abyss_region_4",
+        "name": "Netherrealm Bonefire Abyss — War Camp",
+        "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+        "countries": [
+          {
+            "id": "netherrealm_bonefire_abyss_country_4_1",
+            "name": "Netherrealm Bonefire Abyss Citadel",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shinnok",
+                "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                "baseName": "Shinnok",
+                "version": "Original timeline",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shinnok Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shinnok",
+                  "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_4_1",
+                "name": "Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Citadel Arena",
+              "Netherrealm Bonefire Abyss Citadel Portal Gate",
+              "Netherrealm Bonefire Abyss Citadel Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_4_2",
+            "name": "Netherrealm Bonefire Abyss Province",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Province",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Netherrealm Bonefire Abyss Province",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_4_2",
+                "name": "Netherrealm Bonefire Abyss Province Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Province Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Province Arena",
+              "Netherrealm Bonefire Abyss Province Portal Gate",
+              "Netherrealm Bonefire Abyss Province Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_4_3",
+            "name": "Netherrealm Bonefire Abyss Arena-State",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_4_3",
+                "name": "Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                "leader": {
+                  "id": "shinnok",
+                  "name": "Shinnok — Fallen Elder God (Original Timeline)",
+                  "baseName": "Shinnok",
+                  "version": "Original timeline",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                  "personality": "Shinnok — Fallen Elder God (Original Timeline) is treated as a unique identity, not a duplicate of another Shinnok version.",
+                  "background": "Version-specific record for Shinnok inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shinnok — Fallen Elder God (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shinnok Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shinnok",
+                    "displayName": "Shinnok — Fallen Elder God (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Arena-State Arena",
+              "Netherrealm Bonefire Abyss Arena-State Portal Gate",
+              "Netherrealm Bonefire Abyss Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "netherrealm_bonefire_abyss_monster_4_1",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_4_2",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_4_3",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "netherrealm_bonefire_abyss_region_5",
+        "name": "Netherrealm Bonefire Abyss — Portal Market",
+        "theme": "hellfire ravines, bone bridges, soul prisons, ash temples",
+        "countries": [
+          {
+            "id": "netherrealm_bonefire_abyss_country_5_1",
+            "name": "Netherrealm Bonefire Abyss Citadel",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ashrah",
+                "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                "baseName": "Ashrah",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ashrah New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ashrah",
+                  "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Netherrealm Bonefire Abyss Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_5_1",
+                "name": "Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Citadel Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Citadel Arena",
+              "Netherrealm Bonefire Abyss Citadel Portal Gate",
+              "Netherrealm Bonefire Abyss Citadel Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_5_2",
+            "name": "Netherrealm Bonefire Abyss Province",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Netherrealm Bonefire Abyss Province",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Province",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_5_2",
+                "name": "Netherrealm Bonefire Abyss Province Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Province Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Province Arena",
+              "Netherrealm Bonefire Abyss Province Portal Gate",
+              "Netherrealm Bonefire Abyss Province Armory"
+            ]
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_country_5_3",
+            "name": "Netherrealm Bonefire Abyss Arena-State",
+            "government": "Netherrealm kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Netherrealm Bonefire Abyss Arena-State",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "netherrealm_bonefire_abyss_army_5_3",
+                "name": "Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                "leader": {
+                  "id": "ashrah",
+                  "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                  "baseName": "Ashrah",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Netherrealm Bonefire Abyss Arena-State Kombat Guard",
+                  "personality": "Ashrah — Redeemed Netherrealm Demon (New Era) is treated as a unique identity, not a duplicate of another Ashrah version.",
+                  "background": "Version-specific record for Ashrah inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ashrah — Redeemed Netherrealm Demon (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from hellfire ravines, bone bridges, soul prisons, ash temples, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ashrah New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ashrah",
+                    "displayName": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Netherrealm Bonefire Abyss Arena-State Arena",
+              "Netherrealm Bonefire Abyss Arena-State Portal Gate",
+              "Netherrealm Bonefire Abyss Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "netherrealm_bonefire_abyss_monster_5_1",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_5_2",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "netherrealm_bonefire_abyss_monster_5_3",
+            "name": "Netherrealm Bonefire Abyss Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by hellfire ravines, bone bridges, soul prisons, ash temples.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Netherrealm Bonefire Abyss Grand Arena",
+      "Netherrealm Bonefire Abyss Portal Bridge",
+      "Netherrealm Bonefire Abyss Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

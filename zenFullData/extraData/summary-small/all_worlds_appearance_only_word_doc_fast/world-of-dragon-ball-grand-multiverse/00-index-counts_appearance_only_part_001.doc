@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>world-of-dragon-ball-grand-multiverse — 00_INDEX_COUNTS — Part 001</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;line-height:1.25}h1{font-size:20pt;margin-top:18pt}h2{font-size:16pt;margin-top:14pt}h3{font-size:13pt;margin-top:10pt}p{margin:0 0 8pt 0}</style></head><body><h1>world-of-dragon-ball-grand-multiverse — 00_INDEX_COUNTS — Part 001</h1><p>Appearance-only version: no levels, no abilities, no stats, no drops. Entries are unified comma-separated paragraphs focusing on head, upper body, lower body, feet, weapon, and visual aura only.</p><h1>World of Dragon Ball — Grand Multiverse</h1>
+<p>Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.</p>
+<p>World label: World of Dragon Ball — Grand Multiverse</p>
+<p>Source: world_of_dragon_ball_grand_multiverse_deep_appearance.json</p>
+<p>Mode: fast full-appearance extraction with compact environment counts</p>
+<p>Counts:</p>
+<p>appearanceEntities: 8320</p>
+<p>armies: 3150</p>
+<p>beasts: 109</p>
+<p>countries: 450</p>
+<p>fauna: 3600</p>
+<p>flora: 3600</p>
+<p>keyLocations: 13500</p>
+<p>professions: 40</p>
+<p>races: 80</p>
+<p>regions: 90</p>
+<p>settlements: 9000</p>
+</body></html>

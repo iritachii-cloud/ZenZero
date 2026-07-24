@@ -1,0 +1,2191 @@
+{
+  "splitPackage": "World of Ben 10 Grand Omnitrix — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_ben_10_grand_omnitrix_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_alien_anchors",
+  "topLevelData": {
+    "id": "world-of-ben-10-grand-omnitrix-atlas",
+    "name": "World of Ben 10",
+    "subtitle": "Grand Omnitrix / Ben 10,000 Atlas",
+    "canonStatus": "Unofficial fan-made database inspired by Ben 10 characters, aliens, planets, Plumbers, villains, Omnitrix forms, Ultimate forms, and Ben 10,000 future concepts; not official Cartoon Network canon.",
+    "referenceGrounding": {
+      "officialCartoonNetworkSummary": "Cartoon Network official material describes Ben as an ordinary kid who becomes a hero with the Omnitrix, a device that transforms him into alien species.",
+      "broadTransformationReference": "Fan-maintained transformation indexes list many alien transformations across Classic, Alien Force, Ultimate Alien, Omniverse, reboot, Ultimate forms, and future/fusion forms."
+    },
+    "corePillars": [
+      "Ben Tennyson and the Omnitrix",
+      "Ben 10,000 future Master Control",
+      "Gwen, Kevin, Max, Rook, and Plumbers",
+      "Classic aliens and additional Omnitrix transformations",
+      "Ultimate forms and future fusion forms",
+      "Alien planets, Null Void, Anur System, Galvan Prime, Petropia, Khoros, and cosmic zones",
+      "Vilgax, Eon, Malware, Albedo, Aggregor, Khyber, Hex, and other threats"
+    ],
+    "characterAnchors": [
+      {
+        "id": "ben-tennyson",
+        "name": "Ben Tennyson",
+        "role": "Omnitrix Bearer / Plumber Hero",
+        "gender": "male",
+        "rank": "X+",
+        "group": "Ben"
+      },
+      {
+        "id": "ben-10-000",
+        "name": "Ben 10,000",
+        "role": "Future Master-Control Omnitrix Hero",
+        "gender": "male",
+        "rank": "X+",
+        "group": "Ben 10000"
+      },
+      {
+        "id": "gwen-tennyson",
+        "name": "Gwen Tennyson",
+        "role": "Anodite-powered spellcaster and Plumber ally",
+        "gender": "female",
+        "rank": "SS",
+        "group": "Tennyson"
+      },
+      {
+        "id": "kevin-levin",
+        "name": "Kevin Levin",
+        "role": "Osmosian energy absorber and anti-hero ally",
+        "gender": "male",
+        "rank": "S+",
+        "group": "Tennyson"
+      },
+      {
+        "id": "max-tennyson",
+        "name": "Max Tennyson",
+        "role": "Veteran Plumber grandfather and mentor",
+        "gender": "male",
+        "rank": "S",
+        "group": "Plumbers"
+      },
+      {
+        "id": "rook-blonko",
+        "name": "Rook Blonko",
+        "role": "Revonnahgander Plumber partner",
+        "gender": "male",
+        "rank": "S",
+        "group": "Plumbers"
+      },
+      {
+        "id": "julie-yamamoto",
+        "name": "Julie Yamamoto",
+        "role": "civilian ally and Ship companion",
+        "gender": "female",
+        "rank": "A",
+        "group": "Earth"
+      },
+      {
+        "id": "kai-green",
+        "name": "Kai Green",
+        "role": "adventurer and future partner figure",
+        "gender": "female",
+        "rank": "A+",
+        "group": "Earth"
+      },
+      {
+        "id": "azmuth",
+        "name": "Azmuth",
+        "role": "Galvan genius creator of the Omnitrix",
+        "gender": "male",
+        "rank": "X",
+        "group": "Galvan"
+      },
+      {
+        "id": "albedo",
+        "name": "Albedo",
+        "role": "Galvan rival and corrupted Omnitrix user",
+        "gender": "male",
+        "rank": "SS+",
+        "group": "Galvan"
+      },
+      {
+        "id": "vilgax",
+        "name": "Vilgax",
+        "role": "intergalactic conqueror and Ben's greatest enemy",
+        "gender": "male",
+        "rank": "SSS",
+        "group": "Villain"
+      },
+      {
+        "id": "eon",
+        "name": "Eon",
+        "role": "time-manipulating enemy",
+        "gender": "male",
+        "rank": "SSS-",
+        "group": "Villain"
+      },
+      {
+        "id": "hex",
+        "name": "Hex",
+        "role": "master magician villain",
+        "gender": "male",
+        "rank": "SS",
+        "group": "Villain"
+      },
+      {
+        "id": "charmcaster",
+        "name": "Charmcaster",
+        "role": "sorceress rival and magic-user",
+        "gender": "female",
+        "rank": "S+",
+        "group": "Villain"
+      },
+      {
+        "id": "doctor-animo",
+        "name": "Doctor Animo",
+        "role": "mad scientist and mutant-beast maker",
+        "gender": "male",
+        "rank": "S",
+        "group": "Villain"
+      },
+      {
+        "id": "aggregor",
+        "name": "Aggregor",
+        "role": "Osmosian villain and power thief",
+        "gender": "male",
+        "rank": "SS+",
+        "group": "Villain"
+      },
+      {
+        "id": "khyber",
+        "name": "Khyber",
+        "role": "intergalactic hunter and predator tracker",
+        "gender": "male",
+        "rank": "SS",
+        "group": "Villain"
+      },
+      {
+        "id": "malware",
+        "name": "Malware",
+        "role": "corrupted Galvanic Mechamorph villain",
+        "gender": "male",
+        "rank": "SSS-",
+        "group": "Villain"
+      },
+      {
+        "id": "zsskayr",
+        "name": "Zs'Skayr",
+        "role": "Ectonurite ghost villain",
+        "gender": "male",
+        "rank": "SS",
+        "group": "Villain"
+      },
+      {
+        "id": "sixsix",
+        "name": "SixSix",
+        "role": "bounty hunter assassin",
+        "gender": "male",
+        "rank": "S",
+        "group": "Villain"
+      },
+      {
+        "id": "tetrax-shard",
+        "name": "Tetrax Shard",
+        "role": "Petrosapien bounty hunter and ally",
+        "gender": "male",
+        "rank": "S+",
+        "group": "Ally"
+      },
+      {
+        "id": "xylene",
+        "name": "Xylene",
+        "role": "Uxorite Plumber ally",
+        "gender": "female",
+        "rank": "S",
+        "group": "Plumbers"
+      },
+      {
+        "id": "professor-paradox",
+        "name": "Professor Paradox",
+        "role": "time traveler and cosmic guide",
+        "gender": "male",
+        "rank": "X",
+        "group": "Cosmic"
+      },
+      {
+        "id": "lucy-mann",
+        "name": "Lucy Mann",
+        "role": "Lenopan Plumber family ally",
+        "gender": "female",
+        "rank": "A+",
+        "group": "Plumbers"
+      },
+      {
+        "id": "cooper-daniels",
+        "name": "Cooper Daniels",
+        "role": "tech prodigy ally",
+        "gender": "male",
+        "rank": "A",
+        "group": "Earth"
+      },
+      {
+        "id": "elena-validus",
+        "name": "Elena Validus",
+        "role": "nanochip-linked rival/ally",
+        "gender": "female",
+        "rank": "A+",
+        "group": "Earth"
+      },
+      {
+        "id": "patelliday",
+        "name": "Patelliday",
+        "role": "Plumber judge and alien official",
+        "gender": "male",
+        "rank": "A",
+        "group": "Plumbers"
+      },
+      {
+        "id": "argit",
+        "name": "Argit",
+        "role": "alien scammer and uneasy ally",
+        "gender": "male",
+        "rank": "A",
+        "group": "Undertown"
+      },
+      {
+        "id": "manny-armstrong",
+        "name": "Manny Armstrong",
+        "role": "Tetramand Plumber kid ally",
+        "gender": "male",
+        "rank": "A+",
+        "group": "Plumbers"
+      },
+      {
+        "id": "helen-wheels",
+        "name": "Helen Wheels",
+        "role": "Kineceleran Plumber kid ally",
+        "gender": "female",
+        "rank": "A+",
+        "group": "Plumbers"
+      },
+      {
+        "id": "alan-albright",
+        "name": "Alan Albright",
+        "role": "Pyronite-powered Plumber kid ally",
+        "gender": "male",
+        "rank": "A+",
+        "group": "Plumbers"
+      },
+      {
+        "id": "pierce-wheels",
+        "name": "Pierce Wheels",
+        "role": "Porcupine-like Plumber kid ally",
+        "gender": "male",
+        "rank": "A",
+        "group": "Plumbers"
+      },
+      {
+        "id": "ester",
+        "name": "Ester",
+        "role": "Kraaho ally and underground leader",
+        "gender": "female",
+        "rank": "S-",
+        "group": "Undertown"
+      },
+      {
+        "id": "attea",
+        "name": "Attea",
+        "role": "Incursean princess and rival",
+        "gender": "female",
+        "rank": "S",
+        "group": "Incursean"
+      },
+      {
+        "id": "looma-red-wind",
+        "name": "Looma Red Wind",
+        "role": "Tetramand princess warrior",
+        "gender": "female",
+        "rank": "S+",
+        "group": "Tetramand"
+      },
+      {
+        "id": "ma-vreedle",
+        "name": "Ma Vreedle",
+        "role": "Vreedle matriarch villain",
+        "gender": "female",
+        "rank": "S",
+        "group": "Villain"
+      },
+      {
+        "id": "billy-billions",
+        "name": "Billy Billions",
+        "role": "tech-rich villain kid mastermind",
+        "gender": "male",
+        "rank": "A",
+        "group": "Villain"
+      },
+      {
+        "id": "psyphon",
+        "name": "Psyphon",
+        "role": "Vilgax's loyal servant",
+        "gender": "male",
+        "rank": "A+",
+        "group": "Villain"
+      }
+    ],
+    "omnitrixTransformationAnchors": [
+      {
+        "id": "heatblast",
+        "name": "Heatblast",
+        "speciesOrForm": "Pyronite fire alien",
+        "homeworldOrSource": "Pyros",
+        "corePower": "fire, magma, plasma control",
+        "rank": "S"
+      },
+      {
+        "id": "wildmutt",
+        "name": "Wildmutt",
+        "speciesOrForm": "Vulpimancer tracking beast",
+        "homeworldOrSource": "Vulpin",
+        "corePower": "scent tracking, beast agility",
+        "rank": "A+"
+      },
+      {
+        "id": "diamondhead",
+        "name": "Diamondhead",
+        "speciesOrForm": "Petrosapien crystal warrior",
+        "homeworldOrSource": "Petropia",
+        "corePower": "crystal armor, shard weapons",
+        "rank": "S"
+      },
+      {
+        "id": "xlr8",
+        "name": "XLR8",
+        "speciesOrForm": "Kineceleran speed alien",
+        "homeworldOrSource": "Kinet",
+        "corePower": "super speed, friction control",
+        "rank": "S+"
+      },
+      {
+        "id": "grey-matter",
+        "name": "Grey Matter",
+        "speciesOrForm": "Galvan genius alien",
+        "homeworldOrSource": "Galvan Prime",
+        "corePower": "tiny genius intellect, tech hacking",
+        "rank": "A+"
+      },
+      {
+        "id": "four-arms",
+        "name": "Four Arms",
+        "speciesOrForm": "Tetramand four-armed powerhouse",
+        "homeworldOrSource": "Khoros",
+        "corePower": "super strength, shockwave claps",
+        "rank": "S"
+      },
+      {
+        "id": "stinkfly",
+        "name": "Stinkfly",
+        "speciesOrForm": "Lepidopterran aerial insectoid",
+        "homeworldOrSource": "Lepidopterra",
+        "corePower": "flight, slime projectiles",
+        "rank": "A+"
+      },
+      {
+        "id": "ripjaws",
+        "name": "Ripjaws",
+        "speciesOrForm": "Piscciss Volann aquatic predator",
+        "homeworldOrSource": "Piscciss",
+        "corePower": "underwater speed, bite power",
+        "rank": "A+"
+      },
+      {
+        "id": "upgrade",
+        "name": "Upgrade",
+        "speciesOrForm": "Galvanic Mechamorph technomorphic alien",
+        "homeworldOrSource": "Galvan B",
+        "corePower": "technology merging and enhancement",
+        "rank": "S+"
+      },
+      {
+        "id": "ghostfreak",
+        "name": "Ghostfreak",
+        "speciesOrForm": "Ectonurite ghost alien",
+        "homeworldOrSource": "Anur Phaetos",
+        "corePower": "intangibility, possession, fear",
+        "rank": "SS-"
+      },
+      {
+        "id": "cannonbolt",
+        "name": "Cannonbolt",
+        "speciesOrForm": "Arburian Pelarota rolling alien",
+        "homeworldOrSource": "Arburia",
+        "corePower": "rolling armor, impact defense",
+        "rank": "S-"
+      },
+      {
+        "id": "wildvine",
+        "name": "Wildvine",
+        "speciesOrForm": "Florauna plant alien",
+        "homeworldOrSource": "Flors Verdance",
+        "corePower": "vines, seeds, regeneration",
+        "rank": "A+"
+      },
+      {
+        "id": "spitter",
+        "name": "Spitter",
+        "speciesOrForm": "Spheroid pressure-spitting alien",
+        "homeworldOrSource": "Scalpasc",
+        "corePower": "liquid pressure blasts",
+        "rank": "A"
+      },
+      {
+        "id": "buzzshock",
+        "name": "Buzzshock",
+        "speciesOrForm": "Megawhatt electric alien",
+        "homeworldOrSource": "Nosedeen Quasar",
+        "corePower": "electricity, duplication, energy travel",
+        "rank": "A+"
+      },
+      {
+        "id": "arctiguana",
+        "name": "Arctiguana",
+        "speciesOrForm": "Polar Manzardill ice alien",
+        "homeworldOrSource": "X'Nelli",
+        "corePower": "ice breath, freezing",
+        "rank": "A+"
+      },
+      {
+        "id": "blitzwolfer",
+        "name": "Blitzwolfer",
+        "speciesOrForm": "Loboan sonic wolf alien",
+        "homeworldOrSource": "Luna Lobo",
+        "corePower": "sonic howl, claws, agility",
+        "rank": "S-"
+      },
+      {
+        "id": "snare-oh",
+        "name": "Snare-oh",
+        "speciesOrForm": "Thep Khufan mummy alien",
+        "homeworldOrSource": "Anur Khufos",
+        "corePower": "bandage body, stretching, ancient resilience",
+        "rank": "S-"
+      },
+      {
+        "id": "frankenstrike",
+        "name": "Frankenstrike",
+        "speciesOrForm": "Transylian electric titan",
+        "homeworldOrSource": "Anur Transyl",
+        "corePower": "electromagnetism, strength, machinery sync",
+        "rank": "S"
+      },
+      {
+        "id": "upchuck-perk",
+        "name": "Upchuck Perk",
+        "speciesOrForm": "Perk Gourmand eater alien",
+        "homeworldOrSource": "Peptos XI",
+        "corePower": "energy eating and explosive regurgitation",
+        "rank": "A+"
+      },
+      {
+        "id": "upchuck-murk",
+        "name": "Upchuck Murk",
+        "speciesOrForm": "Murk Gourmand eater alien",
+        "homeworldOrSource": "Peptos XI",
+        "corePower": "energy eating and explosive regurgitation",
+        "rank": "A+"
+      },
+      {
+        "id": "ditto",
+        "name": "Ditto",
+        "speciesOrForm": "Splixson duplicating alien",
+        "homeworldOrSource": "Hathor",
+        "corePower": "duplication, swarm coordination",
+        "rank": "A"
+      },
+      {
+        "id": "eye-guy",
+        "name": "Eye Guy",
+        "speciesOrForm": "Opticoid multi-eye alien",
+        "homeworldOrSource": "Sightra",
+        "corePower": "many eye beams, elemental vision blasts",
+        "rank": "S-"
+      },
+      {
+        "id": "way-big",
+        "name": "Way Big",
+        "speciesOrForm": "To'kustar cosmic giant",
+        "homeworldOrSource": "Cosmic Storm Nebula",
+        "corePower": "gigantic size, cosmic rays",
+        "rank": "SSS-"
+      },
+      {
+        "id": "swampfire",
+        "name": "Swampfire",
+        "speciesOrForm": "Methanosian plant-fire alien",
+        "homeworldOrSource": "Methanos",
+        "corePower": "fire, plant growth, regeneration",
+        "rank": "S+"
+      },
+      {
+        "id": "echo-echo",
+        "name": "Echo Echo",
+        "speciesOrForm": "Sonorosian sonic duplicator",
+        "homeworldOrSource": "Sonorosia",
+        "corePower": "sound waves, duplication",
+        "rank": "S"
+      },
+      {
+        "id": "humungousaur",
+        "name": "Humungousaur",
+        "speciesOrForm": "Vaxasaurian dinosaur titan",
+        "homeworldOrSource": "Terradino",
+        "corePower": "size growth, raw strength",
+        "rank": "SS-"
+      },
+      {
+        "id": "jetray",
+        "name": "Jetray",
+        "speciesOrForm": "Aerophibian space-speed flyer",
+        "homeworldOrSource": "Aeropela",
+        "corePower": "flight, neuroshock rays, space travel",
+        "rank": "S+"
+      },
+      {
+        "id": "big-chill",
+        "name": "Big Chill",
+        "speciesOrForm": "Necrofriggian ice phantom",
+        "homeworldOrSource": "Kylmyys",
+        "corePower": "ice breath, intangibility, flight",
+        "rank": "S+"
+      },
+      {
+        "id": "chromastone",
+        "name": "Chromastone",
+        "speciesOrForm": "Crystalsapien energy prism",
+        "homeworldOrSource": "Petropia/Crystalsapien line",
+        "corePower": "energy absorption and redirection",
+        "rank": "SS-"
+      },
+      {
+        "id": "brainstorm",
+        "name": "Brainstorm",
+        "speciesOrForm": "Cerebrocrustacean genius crab",
+        "homeworldOrSource": "Encephalonus IV",
+        "corePower": "super intellect, electricity",
+        "rank": "S"
+      },
+      {
+        "id": "spidermonkey",
+        "name": "Spidermonkey",
+        "speciesOrForm": "Arachnachimp web ape",
+        "homeworldOrSource": "Arachnascimmia",
+        "corePower": "webbing, agility, four arms",
+        "rank": "S-"
+      },
+      {
+        "id": "goop",
+        "name": "Goop",
+        "speciesOrForm": "Polymorph gel alien",
+        "homeworldOrSource": "Viscosia",
+        "corePower": "liquid body, anti-gravity projector",
+        "rank": "S-"
+      },
+      {
+        "id": "alien-x",
+        "name": "Alien X",
+        "speciesOrForm": "Celestialsapien reality being",
+        "homeworldOrSource": "Forge of Creation",
+        "corePower": "reality warping, cosmic judgment",
+        "rank": "X+"
+      },
+      {
+        "id": "lodestar",
+        "name": "Lodestar",
+        "speciesOrForm": "Biot-Savartian magnet alien",
+        "homeworldOrSource": "Unknown magnetic world",
+        "corePower": "magnetism, metal control",
+        "rank": "S"
+      },
+      {
+        "id": "rath",
+        "name": "Rath",
+        "speciesOrForm": "Appoplexian rage tiger alien",
+        "homeworldOrSource": "Appoplexia",
+        "corePower": "brute force, claws, wrestling rage",
+        "rank": "S"
+      },
+      {
+        "id": "nanomech",
+        "name": "Nanomech",
+        "speciesOrForm": "Nanochip-human hybrid alien",
+        "homeworldOrSource": "Nanochip hive line",
+        "corePower": "tiny scale, energy blasts, infiltration",
+        "rank": "A+"
+      },
+      {
+        "id": "water-hazard",
+        "name": "Water Hazard",
+        "speciesOrForm": "Orishan water armored alien",
+        "homeworldOrSource": "Kiusana",
+        "corePower": "pressurized water, armor",
+        "rank": "S-"
+      },
+      {
+        "id": "ampfibian",
+        "name": "AmpFibian",
+        "speciesOrForm": "Amperi jellyfish alien",
+        "homeworldOrSource": "Ampfibian world",
+        "corePower": "electricity, intangibility, mind reading",
+        "rank": "S"
+      },
+      {
+        "id": "armodrillo",
+        "name": "Armodrillo",
+        "speciesOrForm": "Talpaedan drill alien",
+        "homeworldOrSource": "Terraexcava",
+        "corePower": "drilling, shockwaves, armor",
+        "rank": "S"
+      },
+      {
+        "id": "terraspin",
+        "name": "Terraspin",
+        "speciesOrForm": "Geochelone Aerio wind turtle alien",
+        "homeworldOrSource": "Aldabra",
+        "corePower": "wind spinning, mana resistance",
+        "rank": "S"
+      },
+      {
+        "id": "nrg",
+        "name": "NRG",
+        "speciesOrForm": "Prypiatosian-B energy alien",
+        "homeworldOrSource": "Prypiatos",
+        "corePower": "radiation, containment armor",
+        "rank": "S+"
+      },
+      {
+        "id": "fasttrack",
+        "name": "Fasttrack",
+        "speciesOrForm": "Citrakayah speed alien",
+        "homeworldOrSource": "Chalybeas",
+        "corePower": "speed and agility",
+        "rank": "A+"
+      },
+      {
+        "id": "clockwork",
+        "name": "Clockwork",
+        "speciesOrForm": "Chronosapien time alien",
+        "homeworldOrSource": "Chronia",
+        "corePower": "time beams, temporal control",
+        "rank": "SS"
+      },
+      {
+        "id": "chamalien",
+        "name": "Chamalien",
+        "speciesOrForm": "Merlinisapien camouflage alien",
+        "homeworldOrSource": "Unknown stealth world",
+        "corePower": "invisibility, stealth tail",
+        "rank": "A+"
+      },
+      {
+        "id": "eatle",
+        "name": "Eatle",
+        "speciesOrForm": "Oryctini eater alien",
+        "homeworldOrSource": "Coleop Terra",
+        "corePower": "energy eating, horn lasers",
+        "rank": "A+"
+      },
+      {
+        "id": "juryrigg",
+        "name": "Juryrigg",
+        "speciesOrForm": "Planchaküle gremlin engineer",
+        "homeworldOrSource": "Aul-Turrhen",
+        "corePower": "rapid engineering and dismantling",
+        "rank": "A+"
+      },
+      {
+        "id": "shocksquatch",
+        "name": "Shocksquatch",
+        "speciesOrForm": "Gimlinopithecus electric yeti",
+        "homeworldOrSource": "Pattersonea",
+        "corePower": "electric strength, punches",
+        "rank": "S-"
+      },
+      {
+        "id": "feedback",
+        "name": "Feedback",
+        "speciesOrForm": "Conductoid energy absorber",
+        "homeworldOrSource": "Teslavorr",
+        "corePower": "energy absorption and redirection",
+        "rank": "SS-"
+      },
+      {
+        "id": "bloxx",
+        "name": "Bloxx",
+        "speciesOrForm": "Segmentasapien block alien",
+        "homeworldOrSource": "Polyominus",
+        "corePower": "construct body, shape-building",
+        "rank": "A+"
+      },
+      {
+        "id": "gravattack",
+        "name": "Gravattack",
+        "speciesOrForm": "Galilean gravity alien",
+        "homeworldOrSource": "Keplorr",
+        "corePower": "gravity wells, orbit manipulation",
+        "rank": "SS-"
+      },
+      {
+        "id": "crashhopper",
+        "name": "Crashhopper",
+        "speciesOrForm": "Orthopterran jumping alien",
+        "homeworldOrSource": "Unknown insect world",
+        "corePower": "jumping force, crash kicks",
+        "rank": "A+"
+      },
+      {
+        "id": "ball-weevil",
+        "name": "Ball Weevil",
+        "speciesOrForm": "Insectoid plasma-ball alien",
+        "homeworldOrSource": "Unknown insect world",
+        "corePower": "sticky plasma spheres",
+        "rank": "A"
+      },
+      {
+        "id": "walkatrout",
+        "name": "Walkatrout",
+        "speciesOrForm": "Ickthyperambuloid slippery fish alien",
+        "homeworldOrSource": "Unknown aquatic world",
+        "corePower": "slipperiness, small evasive body",
+        "rank": "B+"
+      },
+      {
+        "id": "pesky-dust",
+        "name": "Pesky Dust",
+        "speciesOrForm": "Nemuina dream fairy alien",
+        "homeworldOrSource": "Nemunia",
+        "corePower": "sleep dust, dream manipulation",
+        "rank": "A+"
+      },
+      {
+        "id": "mole-stache",
+        "name": "Mole-Stache",
+        "speciesOrForm": "Mole-like moustache alien",
+        "homeworldOrSource": "Unknown burrow world",
+        "corePower": "prehensile moustache, digging",
+        "rank": "A"
+      },
+      {
+        "id": "the-worst",
+        "name": "The Worst",
+        "speciesOrForm": "Atrocian indestructible alien",
+        "homeworldOrSource": "Atrocius 0",
+        "corePower": "pain tolerance, durability",
+        "rank": "A"
+      },
+      {
+        "id": "kickin-hawk",
+        "name": "Kickin Hawk",
+        "speciesOrForm": "Kickin Hawk species martial bird",
+        "homeworldOrSource": "Unknown avian world",
+        "corePower": "martial kicks, claws",
+        "rank": "S-"
+      },
+      {
+        "id": "toepick",
+        "name": "Toepick",
+        "speciesOrForm": "Nightmarish fear-face alien",
+        "homeworldOrSource": "Unknown fear world",
+        "corePower": "fear visage, strength",
+        "rank": "S"
+      },
+      {
+        "id": "astrodactyl",
+        "name": "Astrodactyl",
+        "speciesOrForm": "Pterodactyl energy flyer",
+        "homeworldOrSource": "Terradino orbit line",
+        "corePower": "jetpack flight, energy whips",
+        "rank": "S"
+      },
+      {
+        "id": "bullfrag",
+        "name": "Bullfrag",
+        "speciesOrForm": "Incursean infiltration alien",
+        "homeworldOrSource": "Incursean empire",
+        "corePower": "tongue strikes, agility, espionage",
+        "rank": "A+"
+      },
+      {
+        "id": "atomix",
+        "name": "Atomix",
+        "speciesOrForm": "Nuclear energy alien",
+        "homeworldOrSource": "Unknown atomic realm",
+        "corePower": "nuclear force, energy strikes",
+        "rank": "SS+"
+      },
+      {
+        "id": "gutrot",
+        "name": "Gutrot",
+        "speciesOrForm": "Gas-generating alien",
+        "homeworldOrSource": "Unknown chemical world",
+        "corePower": "gas chemistry, toxins, antidotes",
+        "rank": "S"
+      },
+      {
+        "id": "whampire",
+        "name": "Whampire",
+        "speciesOrForm": "Vladat vampire alien",
+        "homeworldOrSource": "Anur Vladias",
+        "corePower": "hypnosis, flight, energy drain",
+        "rank": "SS-"
+      },
+      {
+        "id": "overflow",
+        "name": "Overflow",
+        "speciesOrForm": "Cascan water alien",
+        "homeworldOrSource": "Cascan world",
+        "corePower": "water projection, pressure armor",
+        "rank": "S-"
+      },
+      {
+        "id": "gax",
+        "name": "Gax",
+        "speciesOrForm": "Chimera Sui Generis transformation",
+        "homeworldOrSource": "Vilgaxia",
+        "corePower": "tentacles, power armor strength",
+        "rank": "S+"
+      },
+      {
+        "id": "shock-rock",
+        "name": "Shock Rock",
+        "speciesOrForm": "Fulmini energy rock alien",
+        "homeworldOrSource": "Fulmas",
+        "corePower": "electric constructs, energy weapons",
+        "rank": "S+"
+      },
+      {
+        "id": "slapback",
+        "name": "Slapback",
+        "speciesOrForm": "Ekoplektoid duplicating density alien",
+        "homeworldOrSource": "Unknown echo world",
+        "corePower": "duplication with density shift",
+        "rank": "A+"
+      },
+      {
+        "id": "surge",
+        "name": "Surge",
+        "speciesOrForm": "Xerge hive letter alien",
+        "homeworldOrSource": "Unknown xerge world",
+        "corePower": "hive networking, energy arcs",
+        "rank": "B+"
+      },
+      {
+        "id": "bashmouth",
+        "name": "Bashmouth",
+        "speciesOrForm": "wolf-like armored alien",
+        "homeworldOrSource": "Unknown canine world",
+        "corePower": "metal armor, bite force",
+        "rank": "A+"
+      },
+      {
+        "id": "ultimate-swampfire",
+        "name": "Ultimate Swampfire",
+        "speciesOrForm": "evolved Methanosian form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "blue flame, heavy plant armor",
+        "rank": "SS-"
+      },
+      {
+        "id": "ultimate-echo-echo",
+        "name": "Ultimate Echo Echo",
+        "speciesOrForm": "evolved Sonorosian form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "sonic discs, overwhelming sound",
+        "rank": "SS"
+      },
+      {
+        "id": "ultimate-humungousaur",
+        "name": "Ultimate Humungousaur",
+        "speciesOrForm": "evolved Vaxasaurian form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "missile plates, mega strength",
+        "rank": "SS"
+      },
+      {
+        "id": "ultimate-big-chill",
+        "name": "Ultimate Big Chill",
+        "speciesOrForm": "evolved Necrofriggian form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "fire-ice aura, spectral wings",
+        "rank": "SS"
+      },
+      {
+        "id": "ultimate-spidermonkey",
+        "name": "Ultimate Spidermonkey",
+        "speciesOrForm": "evolved Arachnachimp form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "gorilla body, web vents",
+        "rank": "S+"
+      },
+      {
+        "id": "ultimate-cannonbolt",
+        "name": "Ultimate Cannonbolt",
+        "speciesOrForm": "evolved Arburian Pelarota form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "spiked armor, impact power",
+        "rank": "S+"
+      },
+      {
+        "id": "ultimate-wildmutt",
+        "name": "Ultimate Wildmutt",
+        "speciesOrForm": "evolved Vulpimancer form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "speech, spikes, enhanced senses",
+        "rank": "S"
+      },
+      {
+        "id": "ultimate-way-big",
+        "name": "Ultimate Way Big",
+        "speciesOrForm": "evolved To'kustar form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "cosmic giant energy",
+        "rank": "SSS"
+      },
+      {
+        "id": "ultimate-rath",
+        "name": "Ultimate Rath",
+        "speciesOrForm": "evolved Appoplexian form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "enhanced rage martial combat",
+        "rank": "S+"
+      },
+      {
+        "id": "ultimate-arctiguana",
+        "name": "Ultimate Arctiguana",
+        "speciesOrForm": "evolved Polar Manzardill form",
+        "homeworldOrSource": "Evolutionary Simulation",
+        "corePower": "greater freezing power",
+        "rank": "S+"
+      },
+      {
+        "id": "atomic-x",
+        "name": "Atomic-X",
+        "speciesOrForm": "Ben 10,000 fusion of Atomix and Alien X",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "atomic cosmic reality pressure",
+        "rank": "X"
+      },
+      {
+        "id": "fourmungousaur",
+        "name": "Fourmungousaur",
+        "speciesOrForm": "Ben 10,000 fusion of Four Arms and Humungousaur",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "four-armed dinosaur strength",
+        "rank": "SS"
+      },
+      {
+        "id": "diamondmatter",
+        "name": "Diamondmatter",
+        "speciesOrForm": "Ben 10,000 fusion of Diamondhead and Grey Matter",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "crystal genius strategy",
+        "rank": "SS-"
+      },
+      {
+        "id": "stink-arms",
+        "name": "Stink Arms",
+        "speciesOrForm": "Ben 10,000 fusion of Stinkfly and Four Arms",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "flight slime and brute strength",
+        "rank": "S+"
+      },
+      {
+        "id": "uprigg",
+        "name": "Uprigg",
+        "speciesOrForm": "Ben 10,000 fusion of Upgrade and Juryrigg",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "instant machine redesign",
+        "rank": "SS"
+      },
+      {
+        "id": "big-chuck",
+        "name": "Big Chuck",
+        "speciesOrForm": "Ben 10,000 fusion of Way Big and Upchuck",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "giant energy devouring",
+        "rank": "SSS-"
+      },
+      {
+        "id": "humungoopsaur",
+        "name": "Humungoopsaur",
+        "speciesOrForm": "Ben 10,000 fusion of Humungousaur and Goop",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "giant elastic dinosaur mass",
+        "rank": "SS-"
+      },
+      {
+        "id": "crashocker",
+        "name": "Crashocker",
+        "speciesOrForm": "Ben 10,000 fusion of Crashhopper and Shocksquatch",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "electric jumping impacts",
+        "rank": "S+"
+      },
+      {
+        "id": "xlrg",
+        "name": "XLRG",
+        "speciesOrForm": "Ben 10,000 speed-heavy future fusion",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "speed and heavy strength",
+        "rank": "S+"
+      },
+      {
+        "id": "armodrilloblast",
+        "name": "Armodrilloblast",
+        "speciesOrForm": "future drill-flame fusion concept",
+        "homeworldOrSource": "Future Omnitrix Fusion",
+        "corePower": "magma drilling",
+        "rank": "S+"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/human/realistic.png",
+          "animated": "assets/images/ben10World/races/human/animated.png",
+          "classic": "assets/images/ben10World/races/human/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/human/omniverse.png",
+          "pixel": "assets/images/ben10World/races/human/pixel.png",
+          "icon": "assets/images/ben10World/races/human/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/human/gallery/01.png",
+            "assets/images/ben10World/races/human/gallery/02.png",
+            "assets/images/ben10World/races/human/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "plumber",
+        "name": "Plumber",
+        "description": "Plumber appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/plumber/realistic.png",
+          "animated": "assets/images/ben10World/races/plumber/animated.png",
+          "classic": "assets/images/ben10World/races/plumber/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/plumber/omniverse.png",
+          "pixel": "assets/images/ben10World/races/plumber/pixel.png",
+          "icon": "assets/images/ben10World/races/plumber/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/plumber/gallery/01.png",
+            "assets/images/ben10World/races/plumber/gallery/02.png",
+            "assets/images/ben10World/races/plumber/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "anodite",
+        "name": "Anodite",
+        "description": "Anodite appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/anodite/realistic.png",
+          "animated": "assets/images/ben10World/races/anodite/animated.png",
+          "classic": "assets/images/ben10World/races/anodite/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/anodite/omniverse.png",
+          "pixel": "assets/images/ben10World/races/anodite/pixel.png",
+          "icon": "assets/images/ben10World/races/anodite/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/anodite/gallery/01.png",
+            "assets/images/ben10World/races/anodite/gallery/02.png",
+            "assets/images/ben10World/races/anodite/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "osmosian",
+        "name": "Osmosian",
+        "description": "Osmosian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/osmosian/realistic.png",
+          "animated": "assets/images/ben10World/races/osmosian/animated.png",
+          "classic": "assets/images/ben10World/races/osmosian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/osmosian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/osmosian/pixel.png",
+          "icon": "assets/images/ben10World/races/osmosian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/osmosian/gallery/01.png",
+            "assets/images/ben10World/races/osmosian/gallery/02.png",
+            "assets/images/ben10World/races/osmosian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "galvan",
+        "name": "Galvan",
+        "description": "Galvan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/galvan/realistic.png",
+          "animated": "assets/images/ben10World/races/galvan/animated.png",
+          "classic": "assets/images/ben10World/races/galvan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/galvan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/galvan/pixel.png",
+          "icon": "assets/images/ben10World/races/galvan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/galvan/gallery/01.png",
+            "assets/images/ben10World/races/galvan/gallery/02.png",
+            "assets/images/ben10World/races/galvan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "galvanic-mechamorph",
+        "name": "Galvanic Mechamorph",
+        "description": "Galvanic Mechamorph appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/galvanic-mechamorph/realistic.png",
+          "animated": "assets/images/ben10World/races/galvanic-mechamorph/animated.png",
+          "classic": "assets/images/ben10World/races/galvanic-mechamorph/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/galvanic-mechamorph/omniverse.png",
+          "pixel": "assets/images/ben10World/races/galvanic-mechamorph/pixel.png",
+          "icon": "assets/images/ben10World/races/galvanic-mechamorph/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/galvanic-mechamorph/gallery/01.png",
+            "assets/images/ben10World/races/galvanic-mechamorph/gallery/02.png",
+            "assets/images/ben10World/races/galvanic-mechamorph/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "pyronite",
+        "name": "Pyronite",
+        "description": "Pyronite appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/pyronite/realistic.png",
+          "animated": "assets/images/ben10World/races/pyronite/animated.png",
+          "classic": "assets/images/ben10World/races/pyronite/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/pyronite/omniverse.png",
+          "pixel": "assets/images/ben10World/races/pyronite/pixel.png",
+          "icon": "assets/images/ben10World/races/pyronite/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/pyronite/gallery/01.png",
+            "assets/images/ben10World/races/pyronite/gallery/02.png",
+            "assets/images/ben10World/races/pyronite/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "tetramand",
+        "name": "Tetramand",
+        "description": "Tetramand appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/tetramand/realistic.png",
+          "animated": "assets/images/ben10World/races/tetramand/animated.png",
+          "classic": "assets/images/ben10World/races/tetramand/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/tetramand/omniverse.png",
+          "pixel": "assets/images/ben10World/races/tetramand/pixel.png",
+          "icon": "assets/images/ben10World/races/tetramand/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/tetramand/gallery/01.png",
+            "assets/images/ben10World/races/tetramand/gallery/02.png",
+            "assets/images/ben10World/races/tetramand/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "petrosapien",
+        "name": "Petrosapien",
+        "description": "Petrosapien appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/petrosapien/realistic.png",
+          "animated": "assets/images/ben10World/races/petrosapien/animated.png",
+          "classic": "assets/images/ben10World/races/petrosapien/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/petrosapien/omniverse.png",
+          "pixel": "assets/images/ben10World/races/petrosapien/pixel.png",
+          "icon": "assets/images/ben10World/races/petrosapien/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/petrosapien/gallery/01.png",
+            "assets/images/ben10World/races/petrosapien/gallery/02.png",
+            "assets/images/ben10World/races/petrosapien/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "kineceleran",
+        "name": "Kineceleran",
+        "description": "Kineceleran appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/kineceleran/realistic.png",
+          "animated": "assets/images/ben10World/races/kineceleran/animated.png",
+          "classic": "assets/images/ben10World/races/kineceleran/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/kineceleran/omniverse.png",
+          "pixel": "assets/images/ben10World/races/kineceleran/pixel.png",
+          "icon": "assets/images/ben10World/races/kineceleran/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/kineceleran/gallery/01.png",
+            "assets/images/ben10World/races/kineceleran/gallery/02.png",
+            "assets/images/ben10World/races/kineceleran/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "vulpimancer",
+        "name": "Vulpimancer",
+        "description": "Vulpimancer appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/vulpimancer/realistic.png",
+          "animated": "assets/images/ben10World/races/vulpimancer/animated.png",
+          "classic": "assets/images/ben10World/races/vulpimancer/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/vulpimancer/omniverse.png",
+          "pixel": "assets/images/ben10World/races/vulpimancer/pixel.png",
+          "icon": "assets/images/ben10World/races/vulpimancer/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/vulpimancer/gallery/01.png",
+            "assets/images/ben10World/races/vulpimancer/gallery/02.png",
+            "assets/images/ben10World/races/vulpimancer/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "lepidopterran",
+        "name": "Lepidopterran",
+        "description": "Lepidopterran appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/lepidopterran/realistic.png",
+          "animated": "assets/images/ben10World/races/lepidopterran/animated.png",
+          "classic": "assets/images/ben10World/races/lepidopterran/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/lepidopterran/omniverse.png",
+          "pixel": "assets/images/ben10World/races/lepidopterran/pixel.png",
+          "icon": "assets/images/ben10World/races/lepidopterran/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/lepidopterran/gallery/01.png",
+            "assets/images/ben10World/races/lepidopterran/gallery/02.png",
+            "assets/images/ben10World/races/lepidopterran/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "piscciss-volann",
+        "name": "Piscciss Volann",
+        "description": "Piscciss Volann appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/piscciss-volann/realistic.png",
+          "animated": "assets/images/ben10World/races/piscciss-volann/animated.png",
+          "classic": "assets/images/ben10World/races/piscciss-volann/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/piscciss-volann/omniverse.png",
+          "pixel": "assets/images/ben10World/races/piscciss-volann/pixel.png",
+          "icon": "assets/images/ben10World/races/piscciss-volann/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/piscciss-volann/gallery/01.png",
+            "assets/images/ben10World/races/piscciss-volann/gallery/02.png",
+            "assets/images/ben10World/races/piscciss-volann/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "ectonurite",
+        "name": "Ectonurite",
+        "description": "Ectonurite appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/ectonurite/realistic.png",
+          "animated": "assets/images/ben10World/races/ectonurite/animated.png",
+          "classic": "assets/images/ben10World/races/ectonurite/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/ectonurite/omniverse.png",
+          "pixel": "assets/images/ben10World/races/ectonurite/pixel.png",
+          "icon": "assets/images/ben10World/races/ectonurite/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/ectonurite/gallery/01.png",
+            "assets/images/ben10World/races/ectonurite/gallery/02.png",
+            "assets/images/ben10World/races/ectonurite/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "tokustar",
+        "name": "To'kustar",
+        "description": "To'kustar appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/tokustar/realistic.png",
+          "animated": "assets/images/ben10World/races/tokustar/animated.png",
+          "classic": "assets/images/ben10World/races/tokustar/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/tokustar/omniverse.png",
+          "pixel": "assets/images/ben10World/races/tokustar/pixel.png",
+          "icon": "assets/images/ben10World/races/tokustar/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/tokustar/gallery/01.png",
+            "assets/images/ben10World/races/tokustar/gallery/02.png",
+            "assets/images/ben10World/races/tokustar/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "methanosian",
+        "name": "Methanosian",
+        "description": "Methanosian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/methanosian/realistic.png",
+          "animated": "assets/images/ben10World/races/methanosian/animated.png",
+          "classic": "assets/images/ben10World/races/methanosian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/methanosian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/methanosian/pixel.png",
+          "icon": "assets/images/ben10World/races/methanosian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/methanosian/gallery/01.png",
+            "assets/images/ben10World/races/methanosian/gallery/02.png",
+            "assets/images/ben10World/races/methanosian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "sonorosian",
+        "name": "Sonorosian",
+        "description": "Sonorosian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/sonorosian/realistic.png",
+          "animated": "assets/images/ben10World/races/sonorosian/animated.png",
+          "classic": "assets/images/ben10World/races/sonorosian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/sonorosian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/sonorosian/pixel.png",
+          "icon": "assets/images/ben10World/races/sonorosian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/sonorosian/gallery/01.png",
+            "assets/images/ben10World/races/sonorosian/gallery/02.png",
+            "assets/images/ben10World/races/sonorosian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "vaxasaurian",
+        "name": "Vaxasaurian",
+        "description": "Vaxasaurian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/vaxasaurian/realistic.png",
+          "animated": "assets/images/ben10World/races/vaxasaurian/animated.png",
+          "classic": "assets/images/ben10World/races/vaxasaurian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/vaxasaurian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/vaxasaurian/pixel.png",
+          "icon": "assets/images/ben10World/races/vaxasaurian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/vaxasaurian/gallery/01.png",
+            "assets/images/ben10World/races/vaxasaurian/gallery/02.png",
+            "assets/images/ben10World/races/vaxasaurian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "necrofriggian",
+        "name": "Necrofriggian",
+        "description": "Necrofriggian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/necrofriggian/realistic.png",
+          "animated": "assets/images/ben10World/races/necrofriggian/animated.png",
+          "classic": "assets/images/ben10World/races/necrofriggian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/necrofriggian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/necrofriggian/pixel.png",
+          "icon": "assets/images/ben10World/races/necrofriggian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/necrofriggian/gallery/01.png",
+            "assets/images/ben10World/races/necrofriggian/gallery/02.png",
+            "assets/images/ben10World/races/necrofriggian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "celestialsapien",
+        "name": "Celestialsapien",
+        "description": "Celestialsapien appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/celestialsapien/realistic.png",
+          "animated": "assets/images/ben10World/races/celestialsapien/animated.png",
+          "classic": "assets/images/ben10World/races/celestialsapien/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/celestialsapien/omniverse.png",
+          "pixel": "assets/images/ben10World/races/celestialsapien/pixel.png",
+          "icon": "assets/images/ben10World/races/celestialsapien/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/celestialsapien/gallery/01.png",
+            "assets/images/ben10World/races/celestialsapien/gallery/02.png",
+            "assets/images/ben10World/races/celestialsapien/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "cerebrocrustacean",
+        "name": "Cerebrocrustacean",
+        "description": "Cerebrocrustacean appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/cerebrocrustacean/realistic.png",
+          "animated": "assets/images/ben10World/races/cerebrocrustacean/animated.png",
+          "classic": "assets/images/ben10World/races/cerebrocrustacean/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/cerebrocrustacean/omniverse.png",
+          "pixel": "assets/images/ben10World/races/cerebrocrustacean/pixel.png",
+          "icon": "assets/images/ben10World/races/cerebrocrustacean/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/cerebrocrustacean/gallery/01.png",
+            "assets/images/ben10World/races/cerebrocrustacean/gallery/02.png",
+            "assets/images/ben10World/races/cerebrocrustacean/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "arachnachimp",
+        "name": "Arachnachimp",
+        "description": "Arachnachimp appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/arachnachimp/realistic.png",
+          "animated": "assets/images/ben10World/races/arachnachimp/animated.png",
+          "classic": "assets/images/ben10World/races/arachnachimp/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/arachnachimp/omniverse.png",
+          "pixel": "assets/images/ben10World/races/arachnachimp/pixel.png",
+          "icon": "assets/images/ben10World/races/arachnachimp/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/arachnachimp/gallery/01.png",
+            "assets/images/ben10World/races/arachnachimp/gallery/02.png",
+            "assets/images/ben10World/races/arachnachimp/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "polymorph",
+        "name": "Polymorph",
+        "description": "Polymorph appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/polymorph/realistic.png",
+          "animated": "assets/images/ben10World/races/polymorph/animated.png",
+          "classic": "assets/images/ben10World/races/polymorph/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/polymorph/omniverse.png",
+          "pixel": "assets/images/ben10World/races/polymorph/pixel.png",
+          "icon": "assets/images/ben10World/races/polymorph/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/polymorph/gallery/01.png",
+            "assets/images/ben10World/races/polymorph/gallery/02.png",
+            "assets/images/ben10World/races/polymorph/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "biot-savartian",
+        "name": "Biot-Savartian",
+        "description": "Biot-Savartian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/biot-savartian/realistic.png",
+          "animated": "assets/images/ben10World/races/biot-savartian/animated.png",
+          "classic": "assets/images/ben10World/races/biot-savartian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/biot-savartian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/biot-savartian/pixel.png",
+          "icon": "assets/images/ben10World/races/biot-savartian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/biot-savartian/gallery/01.png",
+            "assets/images/ben10World/races/biot-savartian/gallery/02.png",
+            "assets/images/ben10World/races/biot-savartian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "appoplexian",
+        "name": "Appoplexian",
+        "description": "Appoplexian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/appoplexian/realistic.png",
+          "animated": "assets/images/ben10World/races/appoplexian/animated.png",
+          "classic": "assets/images/ben10World/races/appoplexian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/appoplexian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/appoplexian/pixel.png",
+          "icon": "assets/images/ben10World/races/appoplexian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/appoplexian/gallery/01.png",
+            "assets/images/ben10World/races/appoplexian/gallery/02.png",
+            "assets/images/ben10World/races/appoplexian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "amperi",
+        "name": "Amperi",
+        "description": "Amperi appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/amperi/realistic.png",
+          "animated": "assets/images/ben10World/races/amperi/animated.png",
+          "classic": "assets/images/ben10World/races/amperi/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/amperi/omniverse.png",
+          "pixel": "assets/images/ben10World/races/amperi/pixel.png",
+          "icon": "assets/images/ben10World/races/amperi/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/amperi/gallery/01.png",
+            "assets/images/ben10World/races/amperi/gallery/02.png",
+            "assets/images/ben10World/races/amperi/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "talpaedan",
+        "name": "Talpaedan",
+        "description": "Talpaedan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/talpaedan/realistic.png",
+          "animated": "assets/images/ben10World/races/talpaedan/animated.png",
+          "classic": "assets/images/ben10World/races/talpaedan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/talpaedan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/talpaedan/pixel.png",
+          "icon": "assets/images/ben10World/races/talpaedan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/talpaedan/gallery/01.png",
+            "assets/images/ben10World/races/talpaedan/gallery/02.png",
+            "assets/images/ben10World/races/talpaedan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "prypiatosian-b",
+        "name": "Prypiatosian-B",
+        "description": "Prypiatosian-B appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/prypiatosian-b/realistic.png",
+          "animated": "assets/images/ben10World/races/prypiatosian-b/animated.png",
+          "classic": "assets/images/ben10World/races/prypiatosian-b/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/prypiatosian-b/omniverse.png",
+          "pixel": "assets/images/ben10World/races/prypiatosian-b/pixel.png",
+          "icon": "assets/images/ben10World/races/prypiatosian-b/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/prypiatosian-b/gallery/01.png",
+            "assets/images/ben10World/races/prypiatosian-b/gallery/02.png",
+            "assets/images/ben10World/races/prypiatosian-b/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "chronosapien",
+        "name": "Chronosapien",
+        "description": "Chronosapien appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/chronosapien/realistic.png",
+          "animated": "assets/images/ben10World/races/chronosapien/animated.png",
+          "classic": "assets/images/ben10World/races/chronosapien/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/chronosapien/omniverse.png",
+          "pixel": "assets/images/ben10World/races/chronosapien/pixel.png",
+          "icon": "assets/images/ben10World/races/chronosapien/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/chronosapien/gallery/01.png",
+            "assets/images/ben10World/races/chronosapien/gallery/02.png",
+            "assets/images/ben10World/races/chronosapien/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "conductoid",
+        "name": "Conductoid",
+        "description": "Conductoid appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/conductoid/realistic.png",
+          "animated": "assets/images/ben10World/races/conductoid/animated.png",
+          "classic": "assets/images/ben10World/races/conductoid/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/conductoid/omniverse.png",
+          "pixel": "assets/images/ben10World/races/conductoid/pixel.png",
+          "icon": "assets/images/ben10World/races/conductoid/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/conductoid/gallery/01.png",
+            "assets/images/ben10World/races/conductoid/gallery/02.png",
+            "assets/images/ben10World/races/conductoid/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "galilean",
+        "name": "Galilean",
+        "description": "Galilean appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/galilean/realistic.png",
+          "animated": "assets/images/ben10World/races/galilean/animated.png",
+          "classic": "assets/images/ben10World/races/galilean/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/galilean/omniverse.png",
+          "pixel": "assets/images/ben10World/races/galilean/pixel.png",
+          "icon": "assets/images/ben10World/races/galilean/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/galilean/gallery/01.png",
+            "assets/images/ben10World/races/galilean/gallery/02.png",
+            "assets/images/ben10World/races/galilean/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "segmentasapien",
+        "name": "Segmentasapien",
+        "description": "Segmentasapien appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/segmentasapien/realistic.png",
+          "animated": "assets/images/ben10World/races/segmentasapien/animated.png",
+          "classic": "assets/images/ben10World/races/segmentasapien/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/segmentasapien/omniverse.png",
+          "pixel": "assets/images/ben10World/races/segmentasapien/pixel.png",
+          "icon": "assets/images/ben10World/races/segmentasapien/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/segmentasapien/gallery/01.png",
+            "assets/images/ben10World/races/segmentasapien/gallery/02.png",
+            "assets/images/ben10World/races/segmentasapien/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "nemuina",
+        "name": "Nemuina",
+        "description": "Nemuina appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/nemuina/realistic.png",
+          "animated": "assets/images/ben10World/races/nemuina/animated.png",
+          "classic": "assets/images/ben10World/races/nemuina/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/nemuina/omniverse.png",
+          "pixel": "assets/images/ben10World/races/nemuina/pixel.png",
+          "icon": "assets/images/ben10World/races/nemuina/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/nemuina/gallery/01.png",
+            "assets/images/ben10World/races/nemuina/gallery/02.png",
+            "assets/images/ben10World/races/nemuina/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "vladat",
+        "name": "Vladat",
+        "description": "Vladat appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/vladat/realistic.png",
+          "animated": "assets/images/ben10World/races/vladat/animated.png",
+          "classic": "assets/images/ben10World/races/vladat/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/vladat/omniverse.png",
+          "pixel": "assets/images/ben10World/races/vladat/pixel.png",
+          "icon": "assets/images/ben10World/races/vladat/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/vladat/gallery/01.png",
+            "assets/images/ben10World/races/vladat/gallery/02.png",
+            "assets/images/ben10World/races/vladat/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "fulmini",
+        "name": "Fulmini",
+        "description": "Fulmini appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/fulmini/realistic.png",
+          "animated": "assets/images/ben10World/races/fulmini/animated.png",
+          "classic": "assets/images/ben10World/races/fulmini/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/fulmini/omniverse.png",
+          "pixel": "assets/images/ben10World/races/fulmini/pixel.png",
+          "icon": "assets/images/ben10World/races/fulmini/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/fulmini/gallery/01.png",
+            "assets/images/ben10World/races/fulmini/gallery/02.png",
+            "assets/images/ben10World/races/fulmini/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "chimera-sui-generis",
+        "name": "Chimera Sui Generis",
+        "description": "Chimera Sui Generis appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/chimera-sui-generis/realistic.png",
+          "animated": "assets/images/ben10World/races/chimera-sui-generis/animated.png",
+          "classic": "assets/images/ben10World/races/chimera-sui-generis/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/chimera-sui-generis/omniverse.png",
+          "pixel": "assets/images/ben10World/races/chimera-sui-generis/pixel.png",
+          "icon": "assets/images/ben10World/races/chimera-sui-generis/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/chimera-sui-generis/gallery/01.png",
+            "assets/images/ben10World/races/chimera-sui-generis/gallery/02.png",
+            "assets/images/ben10World/races/chimera-sui-generis/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "incursean",
+        "name": "Incursean",
+        "description": "Incursean appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/incursean/realistic.png",
+          "animated": "assets/images/ben10World/races/incursean/animated.png",
+          "classic": "assets/images/ben10World/races/incursean/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/incursean/omniverse.png",
+          "pixel": "assets/images/ben10World/races/incursean/pixel.png",
+          "icon": "assets/images/ben10World/races/incursean/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/incursean/gallery/01.png",
+            "assets/images/ben10World/races/incursean/gallery/02.png",
+            "assets/images/ben10World/races/incursean/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "revonnahgander",
+        "name": "Revonnahgander",
+        "description": "Revonnahgander appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/revonnahgander/realistic.png",
+          "animated": "assets/images/ben10World/races/revonnahgander/animated.png",
+          "classic": "assets/images/ben10World/races/revonnahgander/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/revonnahgander/omniverse.png",
+          "pixel": "assets/images/ben10World/races/revonnahgander/pixel.png",
+          "icon": "assets/images/ben10World/races/revonnahgander/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/revonnahgander/gallery/01.png",
+            "assets/images/ben10World/races/revonnahgander/gallery/02.png",
+            "assets/images/ben10World/races/revonnahgander/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "kraaho",
+        "name": "Kraaho",
+        "description": "Kraaho appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/kraaho/realistic.png",
+          "animated": "assets/images/ben10World/races/kraaho/animated.png",
+          "classic": "assets/images/ben10World/races/kraaho/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/kraaho/omniverse.png",
+          "pixel": "assets/images/ben10World/races/kraaho/pixel.png",
+          "icon": "assets/images/ben10World/races/kraaho/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/kraaho/gallery/01.png",
+            "assets/images/ben10World/races/kraaho/gallery/02.png",
+            "assets/images/ben10World/races/kraaho/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "lenopan",
+        "name": "Lenopan",
+        "description": "Lenopan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/lenopan/realistic.png",
+          "animated": "assets/images/ben10World/races/lenopan/animated.png",
+          "classic": "assets/images/ben10World/races/lenopan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/lenopan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/lenopan/pixel.png",
+          "icon": "assets/images/ben10World/races/lenopan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/lenopan/gallery/01.png",
+            "assets/images/ben10World/races/lenopan/gallery/02.png",
+            "assets/images/ben10World/races/lenopan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "uxorite",
+        "name": "Uxorite",
+        "description": "Uxorite appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/uxorite/realistic.png",
+          "animated": "assets/images/ben10World/races/uxorite/animated.png",
+          "classic": "assets/images/ben10World/races/uxorite/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/uxorite/omniverse.png",
+          "pixel": "assets/images/ben10World/races/uxorite/pixel.png",
+          "icon": "assets/images/ben10World/races/uxorite/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/uxorite/gallery/01.png",
+            "assets/images/ben10World/races/uxorite/gallery/02.png",
+            "assets/images/ben10World/races/uxorite/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "thep-khufan",
+        "name": "Thep Khufan",
+        "description": "Thep Khufan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/thep-khufan/realistic.png",
+          "animated": "assets/images/ben10World/races/thep-khufan/animated.png",
+          "classic": "assets/images/ben10World/races/thep-khufan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/thep-khufan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/thep-khufan/pixel.png",
+          "icon": "assets/images/ben10World/races/thep-khufan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/thep-khufan/gallery/01.png",
+            "assets/images/ben10World/races/thep-khufan/gallery/02.png",
+            "assets/images/ben10World/races/thep-khufan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "transylian",
+        "name": "Transylian",
+        "description": "Transylian appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/transylian/realistic.png",
+          "animated": "assets/images/ben10World/races/transylian/animated.png",
+          "classic": "assets/images/ben10World/races/transylian/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/transylian/omniverse.png",
+          "pixel": "assets/images/ben10World/races/transylian/pixel.png",
+          "icon": "assets/images/ben10World/races/transylian/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/transylian/gallery/01.png",
+            "assets/images/ben10World/races/transylian/gallery/02.png",
+            "assets/images/ben10World/races/transylian/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "loboan",
+        "name": "Loboan",
+        "description": "Loboan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/loboan/realistic.png",
+          "animated": "assets/images/ben10World/races/loboan/animated.png",
+          "classic": "assets/images/ben10World/races/loboan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/loboan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/loboan/pixel.png",
+          "icon": "assets/images/ben10World/races/loboan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/loboan/gallery/01.png",
+            "assets/images/ben10World/races/loboan/gallery/02.png",
+            "assets/images/ben10World/races/loboan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "orishan",
+        "name": "Orishan",
+        "description": "Orishan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/orishan/realistic.png",
+          "animated": "assets/images/ben10World/races/orishan/animated.png",
+          "classic": "assets/images/ben10World/races/orishan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/orishan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/orishan/pixel.png",
+          "icon": "assets/images/ben10World/races/orishan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/orishan/gallery/01.png",
+            "assets/images/ben10World/races/orishan/gallery/02.png",
+            "assets/images/ben10World/races/orishan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "citrakayah",
+        "name": "Citrakayah",
+        "description": "Citrakayah appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/citrakayah/realistic.png",
+          "animated": "assets/images/ben10World/races/citrakayah/animated.png",
+          "classic": "assets/images/ben10World/races/citrakayah/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/citrakayah/omniverse.png",
+          "pixel": "assets/images/ben10World/races/citrakayah/pixel.png",
+          "icon": "assets/images/ben10World/races/citrakayah/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/citrakayah/gallery/01.png",
+            "assets/images/ben10World/races/citrakayah/gallery/02.png",
+            "assets/images/ben10World/races/citrakayah/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "planchakule",
+        "name": "Planchakule",
+        "description": "Planchakule appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/planchakule/realistic.png",
+          "animated": "assets/images/ben10World/races/planchakule/animated.png",
+          "classic": "assets/images/ben10World/races/planchakule/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/planchakule/omniverse.png",
+          "pixel": "assets/images/ben10World/races/planchakule/pixel.png",
+          "icon": "assets/images/ben10World/races/planchakule/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/planchakule/gallery/01.png",
+            "assets/images/ben10World/races/planchakule/gallery/02.png",
+            "assets/images/ben10World/races/planchakule/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "orthopterran",
+        "name": "Orthopterran",
+        "description": "Orthopterran appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/orthopterran/realistic.png",
+          "animated": "assets/images/ben10World/races/orthopterran/animated.png",
+          "classic": "assets/images/ben10World/races/orthopterran/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/orthopterran/omniverse.png",
+          "pixel": "assets/images/ben10World/races/orthopterran/pixel.png",
+          "icon": "assets/images/ben10World/races/orthopterran/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/orthopterran/gallery/01.png",
+            "assets/images/ben10World/races/orthopterran/gallery/02.png",
+            "assets/images/ben10World/races/orthopterran/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "cascan",
+        "name": "Cascan",
+        "description": "Cascan appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/cascan/realistic.png",
+          "animated": "assets/images/ben10World/races/cascan/animated.png",
+          "classic": "assets/images/ben10World/races/cascan/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/cascan/omniverse.png",
+          "pixel": "assets/images/ben10World/races/cascan/pixel.png",
+          "icon": "assets/images/ben10World/races/cascan/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/cascan/gallery/01.png",
+            "assets/images/ben10World/races/cascan/gallery/02.png",
+            "assets/images/ben10World/races/cascan/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "ekoplektoid",
+        "name": "Ekoplektoid",
+        "description": "Ekoplektoid appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/ekoplektoid/realistic.png",
+          "animated": "assets/images/ben10World/races/ekoplektoid/animated.png",
+          "classic": "assets/images/ben10World/races/ekoplektoid/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/ekoplektoid/omniverse.png",
+          "pixel": "assets/images/ben10World/races/ekoplektoid/pixel.png",
+          "icon": "assets/images/ben10World/races/ekoplektoid/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/ekoplektoid/gallery/01.png",
+            "assets/images/ben10World/races/ekoplektoid/gallery/02.png",
+            "assets/images/ben10World/races/ekoplektoid/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-anur-entity",
+        "name": "Demon/Anur Entity",
+        "description": "Demon/Anur Entity appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/demon-anur-entity/realistic.png",
+          "animated": "assets/images/ben10World/races/demon-anur-entity/animated.png",
+          "classic": "assets/images/ben10World/races/demon-anur-entity/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/demon-anur-entity/omniverse.png",
+          "pixel": "assets/images/ben10World/races/demon-anur-entity/pixel.png",
+          "icon": "assets/images/ben10World/races/demon-anur-entity/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/demon-anur-entity/gallery/01.png",
+            "assets/images/ben10World/races/demon-anur-entity/gallery/02.png",
+            "assets/images/ben10World/races/demon-anur-entity/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "future-fusion-form",
+        "name": "Future Fusion Form",
+        "description": "Future Fusion Form appears in this fan-made Ben 10 atlas as a species/race category for alien society, Omnitrix DNA, Plumber missions, or villain factions.",
+        "images": {
+          "realistic": "assets/images/ben10World/races/future-fusion-form/realistic.png",
+          "animated": "assets/images/ben10World/races/future-fusion-form/animated.png",
+          "classic": "assets/images/ben10World/races/future-fusion-form/classic-cartoon.png",
+          "omniverse": "assets/images/ben10World/races/future-fusion-form/omniverse.png",
+          "pixel": "assets/images/ben10World/races/future-fusion-form/pixel.png",
+          "icon": "assets/images/ben10World/races/future-fusion-form/icon.png",
+          "gallery": [
+            "assets/images/ben10World/races/future-fusion-form/gallery/01.png",
+            "assets/images/ben10World/races/future-fusion-form/gallery/02.png",
+            "assets/images/ben10World/races/future-fusion-form/gallery/03.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "omnitrix-bearer",
+        "name": "Omnitrix Bearer",
+        "description": "Omnitrix Bearer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "plumber-agent",
+        "name": "Plumber Agent",
+        "description": "Plumber Agent is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "plumber-commander",
+        "name": "Plumber Commander",
+        "description": "Plumber Commander is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "alien-hero",
+        "name": "Alien Hero",
+        "description": "Alien Hero is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "alien-monarch",
+        "name": "Alien Monarch",
+        "description": "Alien Monarch is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "bounty-hunter",
+        "name": "Bounty Hunter",
+        "description": "Bounty Hunter is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "tech-genius",
+        "name": "Tech Genius",
+        "description": "Tech Genius is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "galactic-warlord",
+        "name": "Galactic Warlord",
+        "description": "Galactic Warlord is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "dna-archivist",
+        "name": "DNA Archivist",
+        "description": "DNA Archivist is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "chronal-traveler",
+        "name": "Chronal Traveler",
+        "description": "Chronal Traveler is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "magic-user",
+        "name": "Magic User",
+        "description": "Magic User is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "anodite-spellcaster",
+        "name": "Anodite Spellcaster",
+        "description": "Anodite Spellcaster is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "osmosian-absorber",
+        "name": "Osmosian Absorber",
+        "description": "Osmosian Absorber is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "null-void-warden",
+        "name": "Null Void Warden",
+        "description": "Null Void Warden is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "undertown-broker",
+        "name": "Undertown Broker",
+        "description": "Undertown Broker is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "incursean-soldier",
+        "name": "Incursean Soldier",
+        "description": "Incursean Soldier is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "tetramand-gladiator",
+        "name": "Tetramand Gladiator",
+        "description": "Tetramand Gladiator is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "petrosapien-crystal-knight",
+        "name": "Petrosapien Crystal Knight",
+        "description": "Petrosapien Crystal Knight is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "kineceleran-courier",
+        "name": "Kineceleran Courier",
+        "description": "Kineceleran Courier is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "galvan-engineer",
+        "name": "Galvan Engineer",
+        "description": "Galvan Engineer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "mechamorph-hacker",
+        "name": "Mechamorph Hacker",
+        "description": "Mechamorph Hacker is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "anur-necromancer",
+        "name": "Anur Necromancer",
+        "description": "Anur Necromancer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "time-guardian",
+        "name": "Time Guardian",
+        "description": "Time Guardian is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "space-ranger",
+        "name": "Space Ranger",
+        "description": "Space Ranger is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "omnitrix-scientist",
+        "name": "Omnitrix Scientist",
+        "description": "Omnitrix Scientist is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "transformation-trainer",
+        "name": "Transformation Trainer",
+        "description": "Transformation Trainer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "rustbucket-explorer",
+        "name": "Rustbucket Explorer",
+        "description": "Rustbucket Explorer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "intergalactic-diplomat",
+        "name": "Intergalactic Diplomat",
+        "description": "Intergalactic Diplomat is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "alien-beast-tamer",
+        "name": "Alien Beast Tamer",
+        "description": "Alien Beast Tamer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "cosmic-judge",
+        "name": "Cosmic Judge",
+        "description": "Cosmic Judge is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "dna-lab-analyst",
+        "name": "DNA Lab Analyst",
+        "description": "DNA Lab Analyst is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "alien-gladiator",
+        "name": "Alien Gladiator",
+        "description": "Alien Gladiator is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "future-hero",
+        "name": "Future Hero",
+        "description": "Future Hero is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "ultimate-form-specialist",
+        "name": "Ultimate Form Specialist",
+        "description": "Ultimate Form Specialist is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "fusion-form-strategist",
+        "name": "Fusion Form Strategist",
+        "description": "Fusion Form Strategist is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "villain-commander",
+        "name": "Villain Commander",
+        "description": "Villain Commander is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "monster-maker",
+        "name": "Monster Maker",
+        "description": "Monster Maker is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "energy-absorber",
+        "name": "Energy Absorber",
+        "description": "Energy Absorber is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "galactic-medic",
+        "name": "Galactic Medic",
+        "description": "Galactic Medic is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      },
+      {
+        "id": "dimension-cartographer",
+        "name": "Dimension Cartographer",
+        "description": "Dimension Cartographer is a worldbuilding profession tied to Omnitrix adventures, alien law, Plumber duty, intergalactic conflict, or future Ben 10,000 stories."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "hiddenTranscendentBeast": 11,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

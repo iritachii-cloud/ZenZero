@@ -1,0 +1,269 @@
+# World of Disney — Grand Storybook
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Human appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Princess
+Princess, category: Race / Species / Class, visual identity: Princess appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Princess appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Prince
+Prince, category: Race / Species / Class, visual identity: Prince appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Prince appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Queen
+Queen, category: Race / Species / Class, visual identity: Queen appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Queen appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — King
+King, category: Race / Species / Class, visual identity: King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fairy
+Fairy, category: Race / Species / Class, visual identity: Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Good Fairy
+Good Fairy, category: Race / Species / Class, visual identity: Good Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Good Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Fairy
+Dark Fairy, category: Race / Species / Class, visual identity: Dark Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Dark Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mermaid
+Mermaid, category: Race / Species / Class, visual identity: Mermaid appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Mermaid appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea King
+Sea King, category: Race / Species / Class, visual identity: Sea King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Sea King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea Witch
+Sea Witch, category: Race / Species / Class, visual identity: Sea Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Sea Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Talking Animal
+Talking Animal, category: Race / Species / Class, visual identity: Talking Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Talking Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Royal Animal
+Royal Animal, category: Race / Species / Class, visual identity: Royal Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Royal Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon
+Dragon, category: Race / Species / Class, visual identity: Dragon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Dragon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demigod
+Demigod, category: Race / Species / Class, visual identity: Demigod appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Demigod appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — God
+God, category: Race / Species / Class, visual identity: God appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: God appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spirit
+Spirit, category: Race / Species / Class, visual identity: Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Snowman
+Living Snowman, category: Race / Species / Class, visual identity: Living Snowman appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Living Snowman appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Star
+Living Star, category: Race / Species / Class, visual identity: Living Star appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Living Star appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Enchanted Object
+Enchanted Object, category: Race / Species / Class, visual identity: Enchanted Object appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Enchanted Object appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Puppet
+Living Puppet, category: Race / Species / Class, visual identity: Living Puppet appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Living Puppet appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pixie
+Pixie, category: Race / Species / Class, visual identity: Pixie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Pixie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Genie
+Genie, category: Race / Species / Class, visual identity: Genie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Genie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon
+Demon, category: Race / Species / Class, visual identity: Demon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Demon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean
+Atlantean, category: Race / Species / Class, visual identity: Atlantean appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Atlantean appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Robot
+Robot, category: Race / Species / Class, visual identity: Robot appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Robot appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Alien Experiment
+Alien Experiment, category: Race / Species / Class, visual identity: Alien Experiment appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Alien Experiment appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Game Character
+Game Character, category: Race / Species / Class, visual identity: Game Character appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Game Character appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Toy-Like Being
+Toy-Like Being, category: Race / Species / Class, visual identity: Toy-Like Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Toy-Like Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Forest Spirit
+Forest Spirit, category: Race / Species / Class, visual identity: Forest Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Forest Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dwarf
+Dwarf, category: Race / Species / Class, visual identity: Dwarf appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Dwarf appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant
+Giant, category: Race / Species / Class, visual identity: Giant appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Giant appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ogre
+Ogre, category: Race / Species / Class, visual identity: Ogre appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Ogre appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sorcerer
+Sorcerer, category: Race / Species / Class, visual identity: Sorcerer appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Sorcerer appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Witch
+Witch, category: Race / Species / Class, visual identity: Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Warrior
+Warrior, category: Race / Species / Class, visual identity: Warrior appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Warrior appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wayfinder
+Wayfinder, category: Race / Species / Class, visual identity: Wayfinder appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Wayfinder appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Villager
+Villager, category: Race / Species / Class, visual identity: Villager appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Villager appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pirate
+Pirate, category: Race / Species / Class, visual identity: Pirate appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Pirate appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Animal Kingdom Noble
+Animal Kingdom Noble, category: Race / Species / Class, visual identity: Animal Kingdom Noble appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Animal Kingdom Noble appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Monster
+Monster, category: Race / Species / Class, visual identity: Monster appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Monster appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Shadow
+Living Shadow, category: Race / Species / Class, visual identity: Living Shadow appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Living Shadow appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wish-Magic Being
+Wish-Magic Being, category: Race / Species / Class, visual identity: Wish-Magic Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Wish-Magic Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Arcade Avatar
+Arcade Avatar, category: Race / Species / Class, visual identity: Arcade Avatar appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Arcade Avatar appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magical Family Member
+Magical Family Member, category: Race / Species / Class, visual identity: Magical Family Member appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Magical Family Member appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Elemental Being
+Elemental Being, category: Race / Species / Class, visual identity: Elemental Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Elemental Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underworld Spirit
+Underworld Spirit, category: Race / Species / Class, visual identity: Underworld Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Underworld Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jungle Guardian
+Jungle Guardian, category: Race / Species / Class, visual identity: Jungle Guardian appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., landscape/body/structure: Jungle Guardian appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Princess Heroine
+Princess Heroine, category: Profession, visual identity: Princess Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Princess Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Prince Hero
+Prince Hero, category: Profession, visual identity: Prince Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Prince Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fairy Godmother
+Fairy Godmother, category: Profession, visual identity: Fairy Godmother is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Fairy Godmother is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sorceress
+Sorceress, category: Profession, visual identity: Sorceress is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Sorceress is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Witch Queen
+Witch Queen, category: Profession, visual identity: Witch Queen is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Witch Queen is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Knight
+Knight, category: Profession, visual identity: Knight is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Knight is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Archer Princess
+Archer Princess, category: Profession, visual identity: Archer Princess is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Archer Princess is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wayfinder
+Wayfinder, category: Profession, visual identity: Wayfinder is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Wayfinder is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Warrior Heroine
+Warrior Heroine, category: Profession, visual identity: Warrior Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Warrior Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demigod Trickster
+Demigod Trickster, category: Profession, visual identity: Demigod Trickster is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Demigod Trickster is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sea King
+Sea King, category: Profession, visual identity: Sea King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Sea King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mermaid Singer
+Mermaid Singer, category: Profession, visual identity: Mermaid Singer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Mermaid Singer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street Thief Hero
+Street Thief Hero, category: Profession, visual identity: Street Thief Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Street Thief Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Genie
+Genie, category: Profession, visual identity: Genie is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Genie is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lion King
+Lion King, category: Profession, visual identity: Lion King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Lion King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Animal Guardian
+Animal Guardian, category: Profession, visual identity: Animal Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Animal Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pirate Captain
+Pirate Captain, category: Profession, visual identity: Pirate Captain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Pirate Captain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Forest Guide
+Forest Guide, category: Profession, visual identity: Forest Guide is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Forest Guide is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Book-Loving Heroine
+Book-Loving Heroine, category: Profession, visual identity: Book-Loving Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Book-Loving Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Inventor
+Inventor, category: Profession, visual identity: Inventor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Inventor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Explorer
+Explorer, category: Profession, visual identity: Explorer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Explorer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guardian Robot
+Guardian Robot, category: Profession, visual identity: Guardian Robot is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Guardian Robot is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guild Artisan
+Guild Artisan, category: Profession, visual identity: Guild Artisan is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Guild Artisan is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Royal Advisor
+Royal Advisor, category: Profession, visual identity: Royal Advisor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Royal Advisor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dwarf Miner
+Dwarf Miner, category: Profession, visual identity: Dwarf Miner is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Dwarf Miner is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Court Composer
+Court Composer, category: Profession, visual identity: Court Composer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Court Composer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Sorcerer
+Shadow Sorcerer, category: Profession, visual identity: Shadow Sorcerer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Shadow Sorcerer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Guardian
+Dragon Guardian, category: Profession, visual identity: Dragon Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Dragon Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bayou Mystic
+Bayou Mystic, category: Profession, visual identity: Bayou Mystic is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Bayou Mystic is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hunter Villain
+Hunter Villain, category: Profession, visual identity: Hunter Villain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Hunter Villain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Healer
+Healer, category: Profession, visual identity: Healer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Healer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Messenger Bird
+Messenger Bird, category: Profession, visual identity: Messenger Bird is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Messenger Bird is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Royal Guard
+Royal Guard, category: Profession, visual identity: Royal Guard is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Royal Guard is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sailor
+Sailor, category: Profession, visual identity: Sailor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Sailor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Keeper
+Dream Keeper, category: Profession, visual identity: Dream Keeper is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Dream Keeper is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wish Bearer
+Wish Bearer, category: Profession, visual identity: Wish Bearer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Wish Bearer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Castle Steward
+Castle Steward, category: Profession, visual identity: Castle Steward is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Castle Steward is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Village Leader
+Village Leader, category: Profession, visual identity: Village Leader is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Village Leader is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Outlaw Archer
+Outlaw Archer, category: Profession, visual identity: Outlaw Archer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Outlaw Archer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Mirror Oracle
+Magic Mirror Oracle, category: Profession, visual identity: Magic Mirror Oracle is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Magic Mirror Oracle is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Underworld Ruler
+Underworld Ruler, category: Profession, visual identity: Underworld Ruler is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., landscape/body/structure: Underworld Ruler is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

@@ -1,0 +1,272 @@
+# World of Street Fighter — Grand World Warrior
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human World Warrior
+Human World Warrior, category: Race / Species / Class, visual identity: Baseline humans awakened by relentless training, tournament vows, national martial arts lineages, and the pressure of the World Warrior circuit., landscape/body/structure: Baseline humans awakened by relentless training, tournament vows, national martial arts lineages, and the pressure of the World Warrior circuit., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hadou-Blessed Human
+Hadou-Blessed Human, category: Race / Species / Class, visual identity: Humans whose ki burns as blue, gold, or crimson Hadou flame after surviving disciplined spiritual combat., landscape/body/structure: Humans whose ki burns as blue, gold, or crimson Hadou flame after surviving disciplined spiritual combat., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Psycho-Touched Human
+Psycho-Touched Human, category: Race / Species / Class, visual identity: Fighters altered by Psycho Power exposure, often gaining violet aura, dream scars, and unstable emotional resonance., landscape/body/structure: Fighters altered by Psycho Power exposure, often gaining violet aura, dream scars, and unstable emotional resonance., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Soul-Power Adept
+Soul-Power Adept, category: Race / Species / Class, visual identity: Mystics who channel fate, soul mirrors, divination orbs, and aura-thread healing through their bodies., landscape/body/structure: Mystics who channel fate, soul mirrors, divination orbs, and aura-thread healing through their bodies., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bushin Shadowkin
+Bushin Shadowkin, category: Race / Species / Class, visual identity: Ninja-lineage fighters trained for rooftop movement, rhythm strikes, substitution feints, and graffiti-coded signals., landscape/body/structure: Ninja-lineage fighters trained for rooftop movement, rhythm strikes, substitution feints, and graffiti-coded signals., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Metro Mutant
+Metro Mutant, category: Race / Species / Class, visual identity: Urban survivors transformed by waste energy, experiments, and street wars; some become heroic guardians, others monsters., landscape/body/structure: Urban survivors transformed by waste energy, experiments, and street wars; some become heroic guardians, others monsters., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Doll-Born Clone
+Doll-Born Clone, category: Race / Species / Class, visual identity: Artificial or conditioned soldiers once shaped by Shadaloo programs, now seeking selfhood beyond commands., landscape/body/structure: Artificial or conditioned soldiers once shaped by Shadaloo programs, now seeking selfhood beyond commands., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tanden Synthetic
+Tanden Synthetic, category: Race / Species / Class, visual identity: Engine-born mimic beings capable of copying movements, reshaping limbs, and rewriting combat data., landscape/body/structure: Engine-born mimic beings capable of copying movements, reshaping limbs, and rewriting combat data., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Illuminati Seraph
+Illuminati Seraph, category: Race / Species / Class, visual identity: Gene-altered or spiritually initiated elites who worship balance, prophecy, and beautiful tyranny., landscape/body/structure: Gene-altered or spiritually initiated elites who worship balance, prophecy, and beautiful tyranny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tiger-Blood Champion
+Tiger-Blood Champion, category: Race / Species / Class, visual identity: Muay-temple lineages with scarred shins, oath tattoos, and predator-like battlefield instincts., landscape/body/structure: Muay-temple lineages with scarred shins, oath tattoos, and predator-like battlefield instincts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yoga Flame Mystic
+Yoga Flame Mystic, category: Race / Species / Class, visual identity: Ascetic elemental masters whose bodies stretch, breathe fire, and move beyond ordinary limits., landscape/body/structure: Ascetic elemental masters whose bodies stretch, breathe fire, and move beyond ordinary limits., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jungle Electric Beastfolk
+Jungle Electric Beastfolk, category: Race / Species / Class, visual identity: Bioelectric wildlings and transformed humans shaped by storm forests, animal instinct, and kindness beneath ferocity., landscape/body/structure: Bioelectric wildlings and transformed humans shaped by storm forests, animal instinct, and kindness beneath ferocity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coral Ki Merfolk
+Coral Ki Merfolk, category: Race / Species / Class, visual identity: Underwater ki-breathers who turn pressure and tide into martial rhythm., landscape/body/structure: Underwater ki-breathers who turn pressure and tide into martial rhythm., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Abyssal Psycho Spawn
+Abyssal Psycho Spawn, category: Race / Species / Class, visual identity: Deep-sea entities warped by sunken Psycho Power arrays and abandoned mind-control devices., landscape/body/structure: Deep-sea entities warped by sunken Psycho Power arrays and abandoned mind-control devices., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Garage Giant
+Garage Giant, category: Race / Species / Class, visual identity: Massive industrial bruiser lineages with engine-like hearts and steelworker endurance., landscape/body/structure: Massive industrial bruiser lineages with engine-like hearts and steelworker endurance., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ring Titan
+Ring Titan, category: Race / Species / Class, visual identity: Wrestling giants whose bodies carry crowd belief like a second muscle system., landscape/body/structure: Wrestling giants whose bodies carry crowd belief like a second muscle system., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street Imp
+Street Imp, category: Race / Species / Class, visual identity: Small trickster racers, couriers, and fight promoters who survive by speed, wit, and impossible timing., landscape/body/structure: Small trickster racers, couriers, and fight promoters who survive by speed, wit, and impossible timing., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ki Automaton
+Ki Automaton, category: Race / Species / Class, visual identity: Construct fighters built to read stances, train champions, and guard sealed martial libraries., landscape/body/structure: Construct fighters built to read stances, train champions, and guard sealed martial libraries., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Satsui Wraith
+Satsui Wraith, category: Race / Species / Class, visual identity: Killing-intent spirits born where warriors surrendered completely to murderous hunger., landscape/body/structure: Killing-intent spirits born where warriors surrendered completely to murderous hunger., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crimson Hadou Revenant
+Crimson Hadou Revenant, category: Race / Species / Class, visual identity: Fallen masters who return as warning shades whenever Raging Demon rites are disturbed., landscape/body/structure: Fallen masters who return as warning shades whenever Raging Demon rites are disturbed., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sonic-Boom Avian
+Sonic-Boom Avian, category: Race / Species / Class, visual identity: Wind-adapted winged humanoids from military sky islands and storm bases., landscape/body/structure: Wind-adapted winged humanoids from military sky islands and storm bases., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sumo Kappa Clan
+Sumo Kappa Clan, category: Race / Species / Class, visual identity: Water-ring yokai wrestlers who guard underwater dohyos and enforce salt-purification law., landscape/body/structure: Water-ring yokai wrestlers who guard underwater dohyos and enforce salt-purification law., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Neon Fairy Broker
+Neon Fairy Broker, category: Race / Species / Class, visual identity: Tiny luminous dealmakers who trade fight rumors, sponsor contracts, and forbidden combos., landscape/body/structure: Tiny luminous dealmakers who trade fight rumors, sponsor contracts, and forbidden combos., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oracle Mothkin
+Oracle Mothkin, category: Race / Species / Class, visual identity: Soul-Power forest beings with wings patterned like tarot cards and tournament brackets., landscape/body/structure: Soul-Power forest beings with wings patterned like tarot cards and tournament brackets., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pankration Giantkin
+Pankration Giantkin, category: Race / Species / Class, visual identity: Ancient arena descendants with marble-like skin, dramatic crests, and colossal grappling strength., landscape/body/structure: Ancient arena descendants with marble-like skin, dramatic crests, and colossal grappling strength., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Poison Lotus Serpentfolk
+Poison Lotus Serpentfolk, category: Race / Species / Class, visual identity: Venom mystics with elegant posture, pale eyes, and alchemical toxin discipline., landscape/body/structure: Venom mystics with elegant posture, pale eyes, and alchemical toxin discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyber-Ninja Remnant
+Cyber-Ninja Remnant, category: Race / Species / Class, visual identity: Armored shinobi with techno-organic limbs, mask lenses, and data-scroll combat memory., landscape/body/structure: Armored shinobi with techno-organic limbs, mask lenses, and data-scroll combat memory., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chain Ogre
+Chain Ogre, category: Race / Species / Class, visual identity: Brawling underworld humanoids who use chains, pipes, and concrete slabs as cultural weapons., landscape/body/structure: Brawling underworld humanoids who use chains, pipes, and concrete slabs as cultural weapons., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Flame-Ki Oni
+Flame-Ki Oni, category: Race / Species / Class, visual identity: Horned aura-beasts born from distorted martial pride and volcanic training grounds., landscape/body/structure: Horned aura-beasts born from distorted martial pride and volcanic training grounds., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Temple Crane Elf
+Temple Crane Elf, category: Race / Species / Class, visual identity: Long-lived, graceful martial elves who preserve lost kata in mountain libraries., landscape/body/structure: Long-lived, graceful martial elves who preserve lost kata in mountain libraries., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thunderfoot Windling
+Thunderfoot Windling, category: Race / Species / Class, visual identity: Small wind-spirit touched tribes who speak with birds and fight with weighted clubs., landscape/body/structure: Small wind-spirit touched tribes who speak with birds and fight with weighted clubs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nocturne Savate Shade
+Nocturne Savate Shade, category: Race / Species / Class, visual identity: Blue-lit urban spirits tied to grief, rhythm, and cold sonic kicks., landscape/body/structure: Blue-lit urban spirits tied to grief, rhythm, and cold sonic kicks., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Violet Ledger Devil
+Violet Ledger Devil, category: Race / Species / Class, visual identity: Contract demons who write debts in Psycho Power and collect failed ambitions., landscape/body/structure: Contract demons who write debts in Psycho Power and collect failed ambitions., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hadou Dragonkin
+Hadou Dragonkin, category: Race / Species / Class, visual identity: Rare draconic humanoids whose breath is disciplined ki rather than flame., landscape/body/structure: Rare draconic humanoids whose breath is disciplined ki rather than flame., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rose-Court Fae
+Rose-Court Fae, category: Race / Species / Class, visual identity: Elegant duel fairies who worship manners, gloves, roses, and perfect footwork., landscape/body/structure: Elegant duel fairies who worship manners, gloves, roses, and perfect footwork., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Arena Minotaur
+Arena Minotaur, category: Race / Species / Class, visual identity: Horned colosseum guardians who judge courage by impact and audience silence., landscape/body/structure: Horned colosseum guardians who judge courage by impact and audience silence., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mirror-Mask Assassin
+Mirror-Mask Assassin, category: Race / Species / Class, visual identity: Beautiful masked killers who believe the face is merely another weapon., landscape/body/structure: Beautiful masked killers who believe the face is merely another weapon., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gear-Blood Mechanic
+Gear-Blood Mechanic, category: Race / Species / Class, visual identity: Hybrid engineers whose veins hum like engines and whose punches carry tool-spark force., landscape/body/structure: Hybrid engineers whose veins hum like engines and whose punches carry tool-spark force., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Palm Dwarf
+Iron Palm Dwarf, category: Race / Species / Class, visual identity: Compact forge warriors who temper fists in steam, steel, and long apprenticeship., landscape/body/structure: Compact forge warriors who temper fists in steam, steel, and long apprenticeship., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Psycho Angel Fragment
+Psycho Angel Fragment, category: Race / Species / Class, visual identity: Haloed artificial beings born from failed attempts to weaponize hope and obedience., landscape/body/structure: Haloed artificial beings born from failed attempts to weaponize hope and obedience., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wandering Monk Giant
+Wandering Monk Giant, category: Race / Species / Class, visual identity: Huge peaceful ascetics who carry shrines on their backs and fight only when compassion fails., landscape/body/structure: Huge peaceful ascetics who carry shrines on their backs and fight only when compassion fails., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tournament Homunculus
+Tournament Homunculus, category: Race / Species / Class, visual identity: Sponsor-created artificial competitors designed to embody entire fighting styles., landscape/body/structure: Sponsor-created artificial competitors designed to embody entire fighting styles., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadowloo Devilkin
+Shadowloo Devilkin, category: Race / Species / Class, visual identity: Demonic descendants of military sorcery, crime laboratories, and broken dictator rituals., landscape/body/structure: Demonic descendants of military sorcery, crime laboratories, and broken dictator rituals., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Delta Red Valkyrie
+Delta Red Valkyrie, category: Race / Species / Class, visual identity: Elite aerial commandos raised in discipline, loyalty, and anti-terror combat doctrine., landscape/body/structure: Elite aerial commandos raised in discipline, loyalty, and anti-terror combat doctrine., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Scarlet Pantherkin
+Scarlet Pantherkin, category: Race / Species / Class, visual identity: Agile beastfolk duelists with claws, perfume poisons, and stage-mask beauty traditions., landscape/body/structure: Agile beastfolk duelists with claws, perfume poisons, and stage-mask beauty traditions., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street Dragon Human
+Street Dragon Human, category: Race / Species / Class, visual identity: Ordinary humans whose fighting spirit is so strong that crowds swear they see dragon silhouettes behind them., landscape/body/structure: Ordinary humans whose fighting spirit is so strong that crowds swear they see dragon silhouettes behind them., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Circuit Sage
+Circuit Sage, category: Race / Species / Class, visual identity: Elder tournament judges who remember every fight, every betrayal, and every forbidden technique., landscape/body/structure: Elder tournament judges who remember every fight, every betrayal, and every forbidden technique., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ki-Tide Leviathanborn
+Ki-Tide Leviathanborn, category: Race / Species / Class, visual identity: Large amphibious warriors who train beneath ocean pressure until their bones sing., landscape/body/structure: Large amphibious warriors who train beneath ocean pressure until their bones sing., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raging Demon Echo
+Raging Demon Echo, category: Race / Species / Class, visual identity: Almost-human living afterimages left behind by true Raging Demon impacts., landscape/body/structure: Almost-human living afterimages left behind by true Raging Demon impacts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Golden Sponsor Djinn
+Golden Sponsor Djinn, category: Race / Species / Class, visual identity: Wish-contract spirits that fund tournaments and twist fame into obligation., landscape/body/structure: Wish-contract spirits that fund tournaments and twist fame into obligation., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — World Warrior
+World Warrior, category: Profession, visual identity: World Warrior is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: World Warrior is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ansatsuken Disciple
+Ansatsuken Disciple, category: Profession, visual identity: Ansatsuken Disciple is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Ansatsuken Disciple is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hadou Monk
+Hadou Monk, category: Profession, visual identity: Hadou Monk is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Hadou Monk is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Satsui Exorcist
+Satsui Exorcist, category: Profession, visual identity: Satsui Exorcist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Satsui Exorcist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Psycho Power Agent
+Psycho Power Agent, category: Profession, visual identity: Psycho Power Agent is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Psycho Power Agent is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Interpol Striker
+Interpol Striker, category: Profession, visual identity: Interpol Striker is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Interpol Striker is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Delta Red Operative
+Delta Red Operative, category: Profession, visual identity: Delta Red Operative is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Delta Red Operative is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Muay Thai Emperor
+Muay Thai Emperor, category: Profession, visual identity: Muay Thai Emperor is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Muay Thai Emperor is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sumo Yokozuna
+Sumo Yokozuna, category: Profession, visual identity: Sumo Yokozuna is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Sumo Yokozuna is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yoga Flame Sage
+Yoga Flame Sage, category: Profession, visual identity: Yoga Flame Sage is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Yoga Flame Sage is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bushin Ninja
+Bushin Ninja, category: Profession, visual identity: Bushin Ninja is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Bushin Ninja is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Neon Courier
+Neon Courier, category: Profession, visual identity: Neon Courier is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Neon Courier is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street Brawler
+Street Brawler, category: Profession, visual identity: Street Brawler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Street Brawler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ring Wrestler
+Ring Wrestler, category: Profession, visual identity: Ring Wrestler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Ring Wrestler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pankration Gladiator
+Pankration Gladiator, category: Profession, visual identity: Pankration Gladiator is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Pankration Gladiator is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Soul Oracle
+Soul Oracle, category: Profession, visual identity: Soul Oracle is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Soul Oracle is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Poison Alchemist
+Poison Alchemist, category: Profession, visual identity: Poison Alchemist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Poison Alchemist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tanden Engineer
+Tanden Engineer, category: Profession, visual identity: Tanden Engineer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Tanden Engineer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mimic Fighter
+Mimic Fighter, category: Profession, visual identity: Mimic Fighter is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Mimic Fighter is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tournament Promoter
+Tournament Promoter, category: Profession, visual identity: Tournament Promoter is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Tournament Promoter is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arena Judge
+Arena Judge, category: Profession, visual identity: Arena Judge is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Arena Judge is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dojo Heir
+Dojo Heir, category: Profession, visual identity: Dojo Heir is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Dojo Heir is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Combat Medic
+Combat Medic, category: Profession, visual identity: Combat Medic is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Combat Medic is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ki Tamer
+Ki Tamer, category: Profession, visual identity: Ki Tamer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Ki Tamer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Handler
+Beast Handler, category: Profession, visual identity: Beast Handler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Beast Handler is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sonic Soldier
+Sonic Soldier, category: Profession, visual identity: Sonic Soldier is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Sonic Soldier is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crane Duelist
+Crane Duelist, category: Profession, visual identity: Crane Duelist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Crane Duelist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Boxer
+Dragon Boxer, category: Profession, visual identity: Dragon Boxer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Dragon Boxer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Whip Specialist
+Whip Specialist, category: Profession, visual identity: Whip Specialist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Whip Specialist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Claw Assassin
+Claw Assassin, category: Profession, visual identity: Claw Assassin is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Claw Assassin is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chain Bruiser
+Chain Bruiser, category: Profession, visual identity: Chain Bruiser is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Chain Bruiser is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Garage Mechanic
+Garage Mechanic, category: Profession, visual identity: Garage Mechanic is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Garage Mechanic is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Coral Martialist
+Coral Martialist, category: Profession, visual identity: Coral Martialist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Coral Martialist is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Abyss Diver
+Abyss Diver, category: Profession, visual identity: Abyss Diver is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Abyss Diver is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oracle Dancer
+Oracle Dancer, category: Profession, visual identity: Oracle Dancer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Oracle Dancer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cyber Shinobi
+Cyber Shinobi, category: Profession, visual identity: Cyber Shinobi is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Cyber Shinobi is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Broker
+Shadow Broker, category: Profession, visual identity: Shadow Broker is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Shadow Broker is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Champion Chef
+Champion Chef, category: Profession, visual identity: Champion Chef is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Champion Chef is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rhythm Kickboxer
+Rhythm Kickboxer, category: Profession, visual identity: Rhythm Kickboxer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Rhythm Kickboxer is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Battle Commentator
+Battle Commentator, category: Profession, visual identity: Battle Commentator is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., landscape/body/structure: Battle Commentator is a profession-path in which livelihood, fighting style, aura discipline, and reputation become one social identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

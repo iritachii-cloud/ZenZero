@@ -1,0 +1,4256 @@
+{
+  "splitPackage": "World of Power Rangers Grand Morphin Grid — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_power_rangers_grand_morphin_grid_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_ranger_anchors",
+  "topLevelData": {
+    "id": "world-of-power-rangers-grand-morphin-grid-atlas",
+    "name": "World of Power Rangers",
+    "subtitle": "Grand Morphin Grid Atlas from Mighty Morphin to Cosmic Fury",
+    "canonStatus": "Unofficial fan-made world database inspired by Power Rangers seasons, teams, villains, monsters, zords, mentors, and Morphin Grid concepts; not official canon.",
+    "referenceGrounding": {
+      "seasonRange": "Built around the user's requested sequence from Mighty Morphin Power Rangers (1993-1995) through Power Rangers Cosmic Fury (2023).",
+      "cosmicFuryNote": "Netflix describes Cosmic Fury as a 2023 series where Lord Zedd returns more powerful than ever and Team Cosmic Fury goes to space to save the universe.",
+      "seriesIndexNote": "The atlas includes all seasons listed by the user as a season index, plus major Ranger, ally, mentor, villain, monster, and zord anchors."
+    },
+    "contentSafety": "Family-friendly action-adventure profiles. Teen, youth-coded, animal, robot, mascot, and monster characters are not sexualized.",
+    "corePillars": [
+      "Morphin Grid and Ranger teams",
+      "Mentors and command centers",
+      "Villains and monster armies",
+      "Zords and Megazords",
+      "Alien worlds and space police",
+      "Mystic, ninja, samurai, dinosaur, time, rescue, and cosmic powers",
+      "Anniversary team-ups from 1993 to 2023"
+    ],
+    "seriesIndex": [
+      {
+        "order": 1,
+        "title": "Mighty Morphin Power Rangers",
+        "years": "1993-1995",
+        "label": "MMPR",
+        "theme": "Dino Coins, Angel Grove, Zordon, Rita Repulsa, Lord Zedd",
+        "anchorCharacterIds": [
+          "jason-lee-scott",
+          "kimberly-hart",
+          "zack-taylor",
+          "trini-kwan",
+          "billy-cranston",
+          "tommy-oliver",
+          "rocky-desantos",
+          "adam-park",
+          "aisha-campbell",
+          "katherine-hillard",
+          "zordon",
+          "alpha-5",
+          "rita-repulsa",
+          "lord-zedd",
+          "goldar",
+          "scorpina",
+          "bulk",
+          "skull",
+          "ninjor",
+          "rito-revolto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/cover.png",
+          "map": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/map.png",
+          "banner": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/gallery/01.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/gallery/02.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/gallery/03.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-power-rangers/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 2,
+        "title": "Mighty Morphin Alien Rangers",
+        "years": "1996",
+        "label": "Alien Rangers",
+        "theme": "Aquitar, alien ranger powers, Master Vile crisis",
+        "anchorCharacterIds": [
+          "delphine",
+          "aurico",
+          "cestro",
+          "corcus",
+          "tideus",
+          "master-vile",
+          "rito-revolto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/cover.png",
+          "map": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/map.png",
+          "banner": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/gallery/01.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/gallery/02.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/gallery/03.png",
+            "assets/images/powerRangersWorld/series/mighty-morphin-alien-rangers/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "title": "Power Rangers Zeo",
+        "years": "1996",
+        "label": "Zeo",
+        "theme": "Zeo Crystal, Machine Empire, Gold Ranger legacy",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "rocky-desantos",
+          "adam-park",
+          "katherine-hillard",
+          "tanya-sloan",
+          "jason-zeo-gold",
+          "king-mondo",
+          "queen-machina",
+          "prince-sprocket",
+          "klank"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-zeo",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-zeo/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-zeo/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-zeo/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-zeo/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-zeo/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-zeo/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-zeo/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-zeo/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-zeo/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 4,
+        "title": "Power Rangers Turbo",
+        "years": "1997",
+        "label": "Turbo",
+        "theme": "Turbo morphers, speed rescue, Divatox, Phantom Ranger",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "adam-park",
+          "katherine-hillard",
+          "tanya-sloan",
+          "justin-stewart",
+          "tj-johnson",
+          "carlos-vallerte",
+          "ashley-hammond",
+          "cassie-chan",
+          "divatox",
+          "dimitria",
+          "blue-senturion",
+          "phantom-ranger"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-turbo",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-turbo/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-turbo/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-turbo/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-turbo/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-turbo/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-turbo/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-turbo/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-turbo/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-turbo/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 5,
+        "title": "Power Rangers in Space",
+        "years": "1998",
+        "label": "In Space",
+        "theme": "Astro Megaship, Dark Specter, Astronema, Zordon era finale",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "zordon",
+          "alpha-5",
+          "tj-johnson",
+          "carlos-vallerte",
+          "ashley-hammond",
+          "cassie-chan",
+          "phantom-ranger",
+          "andros",
+          "zhane",
+          "karone-astronema",
+          "ecliptor",
+          "dark-specter",
+          "darkonda",
+          "shane-clarke",
+          "tori-hanson",
+          "dustin-brooks",
+          "hunter-bradley",
+          "blake-bradley",
+          "cam-watanabe",
+          "sensei-kanoi-watanabe",
+          "lothor",
+          "marah",
+          "kapri",
+          "conner-mcknight"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-in-space",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-in-space/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-in-space/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-in-space/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-in-space/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-in-space/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-in-space/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-in-space/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-in-space/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-in-space/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 6,
+        "title": "Power Rangers Lost Galaxy",
+        "years": "1999",
+        "label": "Lost Galaxy",
+        "theme": "Terra Venture, Quasar Sabers, Magna Defender, Trakeena",
+        "anchorCharacterIds": [
+          "karone-astronema",
+          "leo-corbett",
+          "kai-chen",
+          "damon-henderson",
+          "maya",
+          "kendrix-morgan",
+          "mike-corbett",
+          "magna-defender",
+          "scorpius",
+          "trakeena",
+          "villamax",
+          "deviot"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lost-galaxy/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 7,
+        "title": "Power Rangers Lightspeed Rescue",
+        "years": "2000",
+        "label": "Lightspeed",
+        "theme": "Mariner Bay, rescue tech, Titanium Ranger, demons",
+        "anchorCharacterIds": [
+          "carter-grayson",
+          "chad-lee",
+          "joel-rawlings",
+          "kelsey-winslow",
+          "dana-mitchell",
+          "ryan-mitchell",
+          "captain-mitchell",
+          "diabolico",
+          "queen-bansheera",
+          "olympius"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-lightspeed-rescue/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 8,
+        "title": "Power Rangers Time Force",
+        "years": "2001",
+        "label": "Time Force",
+        "theme": "year 3000, Chrono Morphers, Ransik, Quantum Ranger",
+        "anchorCharacterIds": [
+          "wes-collins",
+          "jen-scotts",
+          "lucas-kendall",
+          "katie-walker",
+          "trip",
+          "eric-myers",
+          "ransik",
+          "nadira",
+          "frax",
+          "circuit"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-time-force",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-time-force/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-time-force/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-time-force/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-time-force/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-time-force/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-time-force/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-time-force/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-time-force/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-time-force/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 9,
+        "title": "Power Rangers Wild Force",
+        "years": "2002",
+        "label": "Wild Force",
+        "theme": "Animarium, Wild Zords, Orgs, Zen-Aku",
+        "anchorCharacterIds": [
+          "cole-evans",
+          "taylor-earhardt",
+          "max-cooper",
+          "alyssa-enrile",
+          "danny-delgado",
+          "merrick-baliton",
+          "princess-shayla",
+          "master-org",
+          "toxica",
+          "jindrax",
+          "zen-aku"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-wild-force",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-wild-force/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-wild-force/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-wild-force/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-wild-force/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-wild-force/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-wild-force/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-wild-force/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-wild-force/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-wild-force/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 10,
+        "title": "Power Rangers Ninja Storm",
+        "years": "2003",
+        "label": "Ninja Storm",
+        "theme": "Wind Ninja Academy, Thunder Rangers, Lothor",
+        "anchorCharacterIds": [
+          "shane-clarke",
+          "tori-hanson",
+          "dustin-brooks",
+          "hunter-bradley",
+          "blake-bradley",
+          "cam-watanabe",
+          "sensei-kanoi-watanabe",
+          "lothor",
+          "marah",
+          "kapri",
+          "brody-romero",
+          "calvin-maxwell",
+          "hayley-foster",
+          "preston-tien",
+          "sarah-thompson",
+          "levi-weston",
+          "mick-kanic",
+          "redbot",
+          "galvanax",
+          "madame-odius",
+          "cosmo-royale",
+          "victor-vincent",
+          "monty"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-storm/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 11,
+        "title": "Power Rangers Dino Thunder",
+        "years": "2004",
+        "label": "Dino Thunder",
+        "theme": "Dino Gems, Reefside, Tommy return, Mesogog",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "conner-mcknight",
+          "ethan-james",
+          "kira-ford",
+          "trent-fernandez-mercer",
+          "mesogog",
+          "elsa-randall",
+          "zeltrax",
+          "hayley-ziktor",
+          "tyler-navarro",
+          "shelby-watkins",
+          "koda",
+          "riley-griffin",
+          "chase-randall",
+          "ivan",
+          "kendall-morgan",
+          "prince-phillip-iii",
+          "james-navarro",
+          "keeper",
+          "sledge",
+          "fury",
+          "poisandra",
+          "heckyl",
+          "snide",
+          "zayto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-thunder/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 12,
+        "title": "Power Rangers S.P.D.",
+        "years": "2005",
+        "label": "SPD",
+        "theme": "Space Patrol Delta, alien police, Emperor Gruumm",
+        "anchorCharacterIds": [
+          "jack-landors",
+          "sky-tate",
+          "bridge-carson",
+          "z-delgado",
+          "syd-drew",
+          "sam",
+          "doggie-cruger",
+          "kat-manx",
+          "boom",
+          "emperor-gruumm",
+          "mora-morgana",
+          "broodwing",
+          "piggy",
+          "nova-ranger"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-spd",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-spd/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-spd/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-spd/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-spd/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-spd/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-spd/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-spd/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-spd/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-spd/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 13,
+        "title": "Power Rangers Mystic Force",
+        "years": "2006",
+        "label": "Mystic Force",
+        "theme": "magic wands, Briarwood, Koragg, Octomus",
+        "anchorCharacterIds": [
+          "nick-russell",
+          "xander-bly",
+          "chip-thorn",
+          "madison-rocca",
+          "vida-rocca",
+          "udonna",
+          "daggeron",
+          "leanbow-koragg",
+          "clare-langtree",
+          "necrolai",
+          "imperious",
+          "morticon",
+          "octomus"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-mystic-force",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-mystic-force/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-mystic-force/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-mystic-force/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-mystic-force/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-mystic-force/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-mystic-force/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-mystic-force/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-mystic-force/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-mystic-force/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 14,
+        "title": "Power Rangers Operation Overdrive",
+        "years": "2007",
+        "label": "Operation Overdrive",
+        "theme": "Corona Aurora, relic hunts, Fearcats, Flurious",
+        "anchorCharacterIds": [
+          "mack-hartford",
+          "will-aston",
+          "dax-lo",
+          "ronny-robinson",
+          "rose-ortiz",
+          "tyzonn",
+          "andrew-hartford",
+          "spencer",
+          "flurious",
+          "moltor",
+          "miratrix",
+          "kamdor",
+          "crazar"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-operation-overdrive/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 15,
+        "title": "Power Rangers Jungle Fury",
+        "years": "2008",
+        "label": "Jungle Fury",
+        "theme": "Pai Zhua, animal spirits, Dai Shi, Jungle Masters",
+        "anchorCharacterIds": [
+          "casey-rhodes",
+          "lily-chilman",
+          "theo-martin",
+          "rj",
+          "dominic-hargan",
+          "master-mao",
+          "dai-shi",
+          "jarrod",
+          "camille",
+          "flit"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-jungle-fury/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 16,
+        "title": "Power Rangers RPM",
+        "years": "2009",
+        "label": "RPM",
+        "theme": "Corinth, Venjix virus, wasteland machines",
+        "anchorCharacterIds": [
+          "scott-truman",
+          "flynn-mcallistair",
+          "summer-landsdown",
+          "ziggy-grover",
+          "dillon",
+          "gem",
+          "gemma",
+          "doctor-k",
+          "venjix",
+          "tenaya-7",
+          "colonel-truman",
+          "evox-venjix"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-rpm",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-rpm/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-rpm/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-rpm/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-rpm/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-rpm/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-rpm/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-rpm/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-rpm/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-rpm/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 17,
+        "title": "Power Rangers Samurai",
+        "years": "2011",
+        "label": "Samurai",
+        "theme": "Samurai Symbols, Shiba clan, Nighloks, Xandred",
+        "anchorCharacterIds": [
+          "jayden-shiba",
+          "kevin-douglas",
+          "mia-watanabe",
+          "mike-fernandez",
+          "emily-stewart",
+          "antonio-garcia",
+          "lauren-shiba",
+          "mentor-ji",
+          "master-xandred",
+          "dayu",
+          "deker",
+          "octoroo",
+          "serrator"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-samurai",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-samurai/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-samurai/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-samurai/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-samurai/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-samurai/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-samurai/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-samurai/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-samurai/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-samurai/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 18,
+        "title": "Power Rangers Super Samurai",
+        "years": "2012",
+        "label": "Super Samurai",
+        "theme": "Black Box, Super Mode, Serrator, final Nighlok war",
+        "anchorCharacterIds": [
+          "jayden-shiba",
+          "kevin-douglas",
+          "mia-watanabe",
+          "mike-fernandez",
+          "emily-stewart",
+          "antonio-garcia",
+          "lauren-shiba",
+          "mentor-ji",
+          "master-xandred",
+          "dayu",
+          "deker",
+          "octoroo",
+          "serrator",
+          "troy-burrows",
+          "noah-carver",
+          "gia-moran",
+          "emma-goodall",
+          "jake-holling",
+          "orion",
+          "prince-vekar",
+          "emperor-mavro",
+          "argus",
+          "levira",
+          "tyler-navarro",
+          "shelby-watkins"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-super-samurai",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-super-samurai/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-super-samurai/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-super-samurai/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-super-samurai/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-super-samurai/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-super-samurai/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-samurai/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-samurai/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-samurai/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 19,
+        "title": "Power Rangers Megaforce",
+        "years": "2013",
+        "label": "Megaforce",
+        "theme": "Gosei, Warstar, Earth defenders, Tensou",
+        "anchorCharacterIds": [
+          "troy-burrows",
+          "noah-carver",
+          "gia-moran",
+          "emma-goodall",
+          "jake-holling",
+          "orion",
+          "gosei",
+          "tensou",
+          "vrak",
+          "admiral-malkor",
+          "creepox",
+          "prince-vekar",
+          "emperor-mavro",
+          "argus",
+          "levira"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-megaforce",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-megaforce/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-megaforce/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-megaforce/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-megaforce/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-megaforce/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-megaforce/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-megaforce/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-megaforce/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-megaforce/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 20,
+        "title": "Power Rangers Super Megaforce",
+        "years": "2014",
+        "label": "Super Megaforce",
+        "theme": "Legendary Ranger Keys, Armada, Orion, final legendary war",
+        "anchorCharacterIds": [
+          "jayden-shiba",
+          "kevin-douglas",
+          "mia-watanabe",
+          "mike-fernandez",
+          "emily-stewart",
+          "antonio-garcia",
+          "lauren-shiba",
+          "mentor-ji",
+          "master-xandred",
+          "dayu",
+          "deker",
+          "octoroo",
+          "serrator",
+          "troy-burrows",
+          "noah-carver",
+          "gia-moran",
+          "emma-goodall",
+          "jake-holling",
+          "orion",
+          "prince-vekar",
+          "emperor-mavro",
+          "argus",
+          "levira",
+          "tyler-navarro",
+          "shelby-watkins"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-megaforce/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 21,
+        "title": "Power Rangers Dino Charge",
+        "years": "2015",
+        "label": "Dino Charge",
+        "theme": "Energems, Keeper, Sledge, dinosaurs",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "conner-mcknight",
+          "ethan-james",
+          "kira-ford",
+          "trent-fernandez-mercer",
+          "mesogog",
+          "elsa-randall",
+          "zeltrax",
+          "hayley-ziktor",
+          "tyler-navarro",
+          "shelby-watkins",
+          "koda",
+          "riley-griffin",
+          "chase-randall",
+          "ivan",
+          "kendall-morgan",
+          "prince-phillip-iii",
+          "james-navarro",
+          "keeper",
+          "sledge",
+          "fury",
+          "poisandra",
+          "heckyl",
+          "snide",
+          "zayto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-dino-charge",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-dino-charge/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-dino-charge/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-dino-charge/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-dino-charge/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-dino-charge/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-dino-charge/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-charge/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-charge/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-charge/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 22,
+        "title": "Power Rangers Dino Super Charge",
+        "years": "2016",
+        "label": "Dino Super Charge",
+        "theme": "ten Energems, Heckyl, Snide, dark energy",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "conner-mcknight",
+          "ethan-james",
+          "kira-ford",
+          "trent-fernandez-mercer",
+          "mesogog",
+          "elsa-randall",
+          "zeltrax",
+          "hayley-ziktor",
+          "tyler-navarro",
+          "shelby-watkins",
+          "koda",
+          "riley-griffin",
+          "chase-randall",
+          "ivan",
+          "kendall-morgan",
+          "prince-phillip-iii",
+          "james-navarro",
+          "keeper",
+          "sledge",
+          "fury",
+          "poisandra",
+          "heckyl",
+          "snide",
+          "zayto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-super-charge/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 23,
+        "title": "Power Rangers Ninja Steel",
+        "years": "2017",
+        "label": "Ninja Steel",
+        "theme": "Ninja Nexus Prism, Galvanax, game show battles",
+        "anchorCharacterIds": [
+          "shane-clarke",
+          "tori-hanson",
+          "dustin-brooks",
+          "hunter-bradley",
+          "blake-bradley",
+          "cam-watanabe",
+          "sensei-kanoi-watanabe",
+          "lothor",
+          "marah",
+          "kapri",
+          "brody-romero",
+          "calvin-maxwell",
+          "hayley-foster",
+          "preston-tien",
+          "sarah-thompson",
+          "levi-weston",
+          "mick-kanic",
+          "redbot",
+          "galvanax",
+          "madame-odius",
+          "cosmo-royale",
+          "victor-vincent",
+          "monty"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-ninja-steel/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 24,
+        "title": "Power Rangers Super Ninja Steel",
+        "years": "2018",
+        "label": "Super Ninja Steel",
+        "theme": "Super Ninja Steel powers, Madame Odius, anniversary legends",
+        "anchorCharacterIds": [
+          "jayden-shiba",
+          "kevin-douglas",
+          "mia-watanabe",
+          "mike-fernandez",
+          "emily-stewart",
+          "antonio-garcia",
+          "lauren-shiba",
+          "mentor-ji",
+          "master-xandred",
+          "dayu",
+          "deker",
+          "octoroo",
+          "serrator",
+          "troy-burrows",
+          "noah-carver",
+          "gia-moran",
+          "emma-goodall",
+          "jake-holling",
+          "orion",
+          "prince-vekar",
+          "emperor-mavro",
+          "argus",
+          "levira",
+          "tyler-navarro",
+          "shelby-watkins"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-super-ninja-steel/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 25,
+        "title": "Power Rangers Beast Morphers",
+        "years": "2019-2020",
+        "label": "Beast Morphers",
+        "theme": "Morph-X, Grid Battleforce, Evox, cyber avatars",
+        "anchorCharacterIds": [
+          "devon-daniels",
+          "ravi-shaw",
+          "zoey-reeves",
+          "nate-silva",
+          "steel",
+          "commander-shaw",
+          "ben-burke",
+          "betty-burke",
+          "evox-venjix",
+          "cyber-blaze",
+          "cyber-roxy",
+          "scrozzle",
+          "vargoyle"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-beast-morphers/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 26,
+        "title": "Power Rangers Dino Fury",
+        "years": "2021-2022",
+        "label": "Dino Fury",
+        "theme": "Dinohenge, Sporix, Rafkon knights, Void Knight",
+        "anchorCharacterIds": [
+          "tommy-oliver",
+          "conner-mcknight",
+          "ethan-james",
+          "kira-ford",
+          "trent-fernandez-mercer",
+          "mesogog",
+          "elsa-randall",
+          "zeltrax",
+          "hayley-ziktor",
+          "tyler-navarro",
+          "shelby-watkins",
+          "koda",
+          "riley-griffin",
+          "chase-randall",
+          "ivan",
+          "kendall-morgan",
+          "prince-phillip-iii",
+          "james-navarro",
+          "keeper",
+          "sledge",
+          "fury",
+          "poisandra",
+          "heckyl",
+          "snide",
+          "zayto"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-dino-fury",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-dino-fury/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-dino-fury/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-dino-fury/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-dino-fury/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-dino-fury/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-dino-fury/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-fury/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-fury/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-dino-fury/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "order": 27,
+        "title": "Power Rangers Cosmic Fury",
+        "years": "2023",
+        "label": "Cosmic Fury",
+        "theme": "cosmic orbs, Lord Zedd's return, space campaign, Zenith Ranger",
+        "anchorCharacterIds": [
+          "billy-cranston",
+          "lord-zedd",
+          "zayto",
+          "amelia-jones",
+          "ollie-akana",
+          "izzy-garcia",
+          "javi-garcia",
+          "aiyon",
+          "fern",
+          "solon",
+          "bajillia-naire",
+          "squillia-naire"
+        ],
+        "imageFolder": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury",
+        "images": {
+          "cover": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/cover.png",
+          "map": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/map.png",
+          "banner": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/banner.png",
+          "emblem": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/emblem.png",
+          "icon": "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/gallery/01.png",
+            "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/gallery/02.png",
+            "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/gallery/03.png",
+            "assets/images/powerRangersWorld/series/power-rangers-cosmic-fury/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "characterAnchors": [
+      {
+        "id": "jason-lee-scott",
+        "name": "Jason Lee Scott",
+        "series": "MMPR",
+        "role": "Red Ranger leader",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "kimberly-hart",
+        "name": "Kimberly Hart",
+        "series": "MMPR",
+        "role": "Pink Ranger gymnast",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "zack-taylor",
+        "name": "Zack Taylor",
+        "series": "MMPR",
+        "role": "Black Ranger dancer fighter",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "trini-kwan",
+        "name": "Trini Kwan",
+        "series": "MMPR",
+        "role": "Yellow Ranger martial artist",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "billy-cranston",
+        "name": "Billy Cranston",
+        "series": "MMPR / Cosmic Fury",
+        "role": "Blue Ranger genius and mentor",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "tommy-oliver",
+        "name": "Tommy Oliver",
+        "series": "MMPR / Zeo / Turbo / Dino Thunder",
+        "role": "Green, White, Red Zeo, Red Turbo, Black Dino Ranger legend",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "rocky-desantos",
+        "name": "Rocky DeSantos",
+        "series": "MMPR / Zeo",
+        "role": "Red Ranger and Blue Zeo Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "adam-park",
+        "name": "Adam Park",
+        "series": "MMPR / Zeo / Turbo",
+        "role": "Black Ranger, Green Zeo, Green Turbo Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "aisha-campbell",
+        "name": "Aisha Campbell",
+        "series": "MMPR",
+        "role": "Yellow Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "katherine-hillard",
+        "name": "Katherine Hillard",
+        "series": "MMPR / Zeo / Turbo",
+        "role": "Pink Ranger, Pink Zeo, Pink Turbo Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "tanya-sloan",
+        "name": "Tanya Sloan",
+        "series": "Zeo / Turbo",
+        "role": "Yellow Zeo and Yellow Turbo Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "zordon",
+        "name": "Zordon",
+        "series": "MMPR-In Space",
+        "role": "interdimensional mentor",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "alpha-5",
+        "name": "Alpha 5",
+        "series": "MMPR-In Space",
+        "role": "robot assistant",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "rita-repulsa",
+        "name": "Rita Repulsa",
+        "series": "MMPR",
+        "role": "witch empress villain",
+        "gender": "female",
+        "rank": "SS-"
+      },
+      {
+        "id": "lord-zedd",
+        "name": "Lord Zedd",
+        "series": "MMPR / Cosmic Fury",
+        "role": "emperor of evil",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "goldar",
+        "name": "Goldar",
+        "series": "MMPR",
+        "role": "gold-armored monster general",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "scorpina",
+        "name": "Scorpina",
+        "series": "MMPR",
+        "role": "scorpion warrior villain",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "bulk",
+        "name": "Bulk",
+        "series": "MMPR",
+        "role": "civilian comic ally",
+        "gender": "male",
+        "rank": "B"
+      },
+      {
+        "id": "skull",
+        "name": "Skull",
+        "series": "MMPR",
+        "role": "civilian comic ally",
+        "gender": "male",
+        "rank": "B"
+      },
+      {
+        "id": "ninjor",
+        "name": "Ninjor",
+        "series": "MMPR",
+        "role": "ninja power creator",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "delphine",
+        "name": "Delphine",
+        "series": "Alien Rangers",
+        "role": "White Alien Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "aurico",
+        "name": "Aurico",
+        "series": "Alien Rangers",
+        "role": "Red Alien Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "cestro",
+        "name": "Cestro",
+        "series": "Alien Rangers",
+        "role": "Blue Alien Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "corcus",
+        "name": "Corcus",
+        "series": "Alien Rangers",
+        "role": "Black Alien Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "tideus",
+        "name": "Tideus",
+        "series": "Alien Rangers",
+        "role": "Yellow Alien Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "master-vile",
+        "name": "Master Vile",
+        "series": "Alien Rangers",
+        "role": "ancient evil sorcerer",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "rito-revolto",
+        "name": "Rito Revolto",
+        "series": "MMPR / Alien Rangers",
+        "role": "skeleton warrior villain",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "jason-zeo-gold",
+        "name": "Jason Zeo Gold",
+        "series": "Zeo",
+        "role": "Gold Zeo Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "king-mondo",
+        "name": "King Mondo",
+        "series": "Zeo",
+        "role": "Machine Empire king",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "queen-machina",
+        "name": "Queen Machina",
+        "series": "Zeo",
+        "role": "Machine Empire queen",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "prince-sprocket",
+        "name": "Prince Sprocket",
+        "series": "Zeo",
+        "role": "Machine Empire prince",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "klank",
+        "name": "Klank",
+        "series": "Zeo",
+        "role": "Machine Empire advisor",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "justin-stewart",
+        "name": "Justin Stewart",
+        "series": "Turbo",
+        "role": "Blue Turbo Ranger",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "tj-johnson",
+        "name": "T.J. Johnson",
+        "series": "Turbo / In Space",
+        "role": "Red Turbo and Blue Space Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "carlos-vallerte",
+        "name": "Carlos Vallerte",
+        "series": "Turbo / In Space",
+        "role": "Green Turbo and Black Space Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "ashley-hammond",
+        "name": "Ashley Hammond",
+        "series": "Turbo / In Space",
+        "role": "Yellow Turbo and Yellow Space Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "cassie-chan",
+        "name": "Cassie Chan",
+        "series": "Turbo / In Space",
+        "role": "Pink Turbo and Pink Space Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "divatox",
+        "name": "Divatox",
+        "series": "Turbo",
+        "role": "space pirate queen villain",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "dimitria",
+        "name": "Dimitria",
+        "series": "Turbo",
+        "role": "mentor from Inquiris",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "blue-senturion",
+        "name": "Blue Senturion",
+        "series": "Turbo",
+        "role": "robot law enforcer",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "phantom-ranger",
+        "name": "Phantom Ranger",
+        "series": "Turbo / In Space",
+        "role": "mysterious armored ally",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "andros",
+        "name": "Andros",
+        "series": "In Space",
+        "role": "Red Space Ranger",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "zhane",
+        "name": "Zhane",
+        "series": "In Space",
+        "role": "Silver Space Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "karone-astronema",
+        "name": "Karone Astronema",
+        "series": "In Space / Lost Galaxy",
+        "role": "Astronema and later Pink Galaxy Ranger",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "ecliptor",
+        "name": "Ecliptor",
+        "series": "In Space",
+        "role": "honorable villain general",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "dark-specter",
+        "name": "Dark Specter",
+        "series": "In Space",
+        "role": "monarch of evil",
+        "gender": "male",
+        "rank": "SSS-"
+      },
+      {
+        "id": "darkonda",
+        "name": "Darkonda",
+        "series": "In Space",
+        "role": "treacherous space villain",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "leo-corbett",
+        "name": "Leo Corbett",
+        "series": "Lost Galaxy",
+        "role": "Red Galaxy Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "kai-chen",
+        "name": "Kai Chen",
+        "series": "Lost Galaxy",
+        "role": "Blue Galaxy Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "damon-henderson",
+        "name": "Damon Henderson",
+        "series": "Lost Galaxy",
+        "role": "Green Galaxy Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "maya",
+        "name": "Maya",
+        "series": "Lost Galaxy",
+        "role": "Yellow Galaxy Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "kendrix-morgan",
+        "name": "Kendrix Morgan",
+        "series": "Lost Galaxy",
+        "role": "Pink Galaxy Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "mike-corbett",
+        "name": "Mike Corbett",
+        "series": "Lost Galaxy",
+        "role": "Magna Defender successor",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "magna-defender",
+        "name": "Magna Defender",
+        "series": "Lost Galaxy",
+        "role": "ancient armored warrior",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "scorpius",
+        "name": "Scorpius",
+        "series": "Lost Galaxy",
+        "role": "alien warlord",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "trakeena",
+        "name": "Trakeena",
+        "series": "Lost Galaxy",
+        "role": "insectoid princess villain",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "villamax",
+        "name": "Villamax",
+        "series": "Lost Galaxy",
+        "role": "noble villain swordsman",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "deviot",
+        "name": "Deviot",
+        "series": "Lost Galaxy",
+        "role": "scheming robot villain",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "carter-grayson",
+        "name": "Carter Grayson",
+        "series": "Lightspeed Rescue",
+        "role": "Red Lightspeed Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "chad-lee",
+        "name": "Chad Lee",
+        "series": "Lightspeed Rescue",
+        "role": "Blue Lightspeed Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "joel-rawlings",
+        "name": "Joel Rawlings",
+        "series": "Lightspeed Rescue",
+        "role": "Green Lightspeed Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "kelsey-winslow",
+        "name": "Kelsey Winslow",
+        "series": "Lightspeed Rescue",
+        "role": "Yellow Lightspeed Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "dana-mitchell",
+        "name": "Dana Mitchell",
+        "series": "Lightspeed Rescue",
+        "role": "Pink Lightspeed Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "ryan-mitchell",
+        "name": "Ryan Mitchell",
+        "series": "Lightspeed Rescue",
+        "role": "Titanium Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "captain-mitchell",
+        "name": "Captain Mitchell",
+        "series": "Lightspeed Rescue",
+        "role": "Lightspeed commander",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "diabolico",
+        "name": "Diabolico",
+        "series": "Lightspeed Rescue",
+        "role": "demon general",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "queen-bansheera",
+        "name": "Queen Bansheera",
+        "series": "Lightspeed Rescue",
+        "role": "demon queen",
+        "gender": "female",
+        "rank": "SS-"
+      },
+      {
+        "id": "olympius",
+        "name": "Olympius",
+        "series": "Lightspeed Rescue",
+        "role": "demon prince",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "wes-collins",
+        "name": "Wes Collins",
+        "series": "Time Force",
+        "role": "Red Time Force Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "jen-scotts",
+        "name": "Jen Scotts",
+        "series": "Time Force",
+        "role": "Pink Time Force commander",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "lucas-kendall",
+        "name": "Lucas Kendall",
+        "series": "Time Force",
+        "role": "Blue Time Force Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "katie-walker",
+        "name": "Katie Walker",
+        "series": "Time Force",
+        "role": "Yellow Time Force Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "trip",
+        "name": "Trip",
+        "series": "Time Force",
+        "role": "Green Time Force Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "eric-myers",
+        "name": "Eric Myers",
+        "series": "Time Force",
+        "role": "Quantum Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "ransik",
+        "name": "Ransik",
+        "series": "Time Force",
+        "role": "mutant warlord",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "nadira",
+        "name": "Nadira",
+        "series": "Time Force",
+        "role": "Ransik's daughter",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "frax",
+        "name": "Frax",
+        "series": "Time Force",
+        "role": "robot scientist villain",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "circuit",
+        "name": "Circuit",
+        "series": "Time Force",
+        "role": "time owl assistant",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "cole-evans",
+        "name": "Cole Evans",
+        "series": "Wild Force",
+        "role": "Red Wild Force Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "taylor-earhardt",
+        "name": "Taylor Earhardt",
+        "series": "Wild Force",
+        "role": "Yellow Wild Force Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "max-cooper",
+        "name": "Max Cooper",
+        "series": "Wild Force",
+        "role": "Blue Wild Force Ranger",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "alyssa-enrile",
+        "name": "Alyssa Enrile",
+        "series": "Wild Force",
+        "role": "White Wild Force Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "danny-delgado",
+        "name": "Danny Delgado",
+        "series": "Wild Force",
+        "role": "Black Wild Force Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "merrick-baliton",
+        "name": "Merrick Baliton",
+        "series": "Wild Force",
+        "role": "Lunar Wolf Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "princess-shayla",
+        "name": "Princess Shayla",
+        "series": "Wild Force",
+        "role": "Animarium guardian",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "master-org",
+        "name": "Master Org",
+        "series": "Wild Force",
+        "role": "Org villain leader",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "toxica",
+        "name": "Toxica",
+        "series": "Wild Force",
+        "role": "Org duchess",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "jindrax",
+        "name": "Jindrax",
+        "series": "Wild Force",
+        "role": "Org duke",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "zen-aku",
+        "name": "Zen-Aku",
+        "series": "Wild Force",
+        "role": "wolf cursed warrior",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "shane-clarke",
+        "name": "Shane Clarke",
+        "series": "Ninja Storm",
+        "role": "Red Wind Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "tori-hanson",
+        "name": "Tori Hanson",
+        "series": "Ninja Storm",
+        "role": "Blue Wind Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "dustin-brooks",
+        "name": "Dustin Brooks",
+        "series": "Ninja Storm",
+        "role": "Yellow Wind Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "hunter-bradley",
+        "name": "Hunter Bradley",
+        "series": "Ninja Storm",
+        "role": "Crimson Thunder Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "blake-bradley",
+        "name": "Blake Bradley",
+        "series": "Ninja Storm",
+        "role": "Navy Thunder Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "cam-watanabe",
+        "name": "Cam Watanabe",
+        "series": "Ninja Storm",
+        "role": "Green Samurai Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "sensei-kanoi-watanabe",
+        "name": "Sensei Kanoi Watanabe",
+        "series": "Ninja Storm",
+        "role": "guinea pig mentor ninja master",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "lothor",
+        "name": "Lothor",
+        "series": "Ninja Storm",
+        "role": "space ninja villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "marah",
+        "name": "Marah",
+        "series": "Ninja Storm",
+        "role": "comic villain niece",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "kapri",
+        "name": "Kapri",
+        "series": "Ninja Storm",
+        "role": "comic villain niece",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "conner-mcknight",
+        "name": "Conner McKnight",
+        "series": "Dino Thunder",
+        "role": "Red Dino Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "ethan-james",
+        "name": "Ethan James",
+        "series": "Dino Thunder",
+        "role": "Blue Dino Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "kira-ford",
+        "name": "Kira Ford",
+        "series": "Dino Thunder",
+        "role": "Yellow Dino Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "trent-fernandez-mercer",
+        "name": "Trent Fernandez-Mercer",
+        "series": "Dino Thunder",
+        "role": "White Dino Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "mesogog",
+        "name": "Mesogog",
+        "series": "Dino Thunder",
+        "role": "dinosaur mutant villain",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "elsa-randall",
+        "name": "Elsa Randall",
+        "series": "Dino Thunder",
+        "role": "villain warrior and principal",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "zeltrax",
+        "name": "Zeltrax",
+        "series": "Dino Thunder",
+        "role": "cyborg general",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "hayley-ziktor",
+        "name": "Hayley Ziktor",
+        "series": "Dino Thunder",
+        "role": "tech ally",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "jack-landors",
+        "name": "Jack Landors",
+        "series": "SPD",
+        "role": "Red SPD Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "sky-tate",
+        "name": "Sky Tate",
+        "series": "SPD",
+        "role": "Blue then Red SPD Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "bridge-carson",
+        "name": "Bridge Carson",
+        "series": "SPD",
+        "role": "Green then Blue SPD Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "z-delgado",
+        "name": "Z Delgado",
+        "series": "SPD",
+        "role": "Yellow SPD Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "syd-drew",
+        "name": "Syd Drew",
+        "series": "SPD",
+        "role": "Pink SPD Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "series": "SPD",
+        "role": "Omega Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "doggie-cruger",
+        "name": "Doggie Cruger",
+        "series": "SPD",
+        "role": "Shadow Ranger and commander",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kat-manx",
+        "name": "Kat Manx",
+        "series": "SPD",
+        "role": "Kat Ranger scientist",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "boom",
+        "name": "Boom",
+        "series": "SPD",
+        "role": "tech comic ally",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "emperor-gruumm",
+        "name": "Emperor Gruumm",
+        "series": "SPD",
+        "role": "alien emperor villain",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "mora-morgana",
+        "name": "Mora Morgana",
+        "series": "SPD",
+        "role": "villainous childlike artist",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "broodwing",
+        "name": "Broodwing",
+        "series": "SPD",
+        "role": "arms dealer villain",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "piggy",
+        "name": "Piggy",
+        "series": "SPD",
+        "role": "informant",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "nova-ranger",
+        "name": "Nova Ranger",
+        "series": "SPD",
+        "role": "future ranger ally",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "nick-russell",
+        "name": "Nick Russell",
+        "series": "Mystic Force",
+        "role": "Red Mystic Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "xander-bly",
+        "name": "Xander Bly",
+        "series": "Mystic Force",
+        "role": "Green Mystic Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "chip-thorn",
+        "name": "Chip Thorn",
+        "series": "Mystic Force",
+        "role": "Yellow Mystic Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "madison-rocca",
+        "name": "Madison Rocca",
+        "series": "Mystic Force",
+        "role": "Blue Mystic Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "vida-rocca",
+        "name": "Vida Rocca",
+        "series": "Mystic Force",
+        "role": "Pink Mystic Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "udonna",
+        "name": "Udonna",
+        "series": "Mystic Force",
+        "role": "White Mystic Ranger",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "daggeron",
+        "name": "Daggeron",
+        "series": "Mystic Force",
+        "role": "Solaris Knight",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "leanbow-koragg",
+        "name": "Leanbow Koragg",
+        "series": "Mystic Force",
+        "role": "Wolf Warrior and Koragg",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "clare-langtree",
+        "name": "Clare Langtree",
+        "series": "Mystic Force",
+        "role": "sorceress apprentice",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "necrolai",
+        "name": "Necrolai",
+        "series": "Mystic Force",
+        "role": "queen of vampires",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "imperious",
+        "name": "Imperious",
+        "series": "Mystic Force",
+        "role": "traitor wizard villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "morticon",
+        "name": "Morticon",
+        "series": "Mystic Force",
+        "role": "underworld warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "octomus",
+        "name": "Octomus",
+        "series": "Mystic Force",
+        "role": "the Master of darkness",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "mack-hartford",
+        "name": "Mack Hartford",
+        "series": "Operation Overdrive",
+        "role": "Red Overdrive Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "will-aston",
+        "name": "Will Aston",
+        "series": "Operation Overdrive",
+        "role": "Black Overdrive Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "dax-lo",
+        "name": "Dax Lo",
+        "series": "Operation Overdrive",
+        "role": "Blue Overdrive Ranger",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "ronny-robinson",
+        "name": "Ronny Robinson",
+        "series": "Operation Overdrive",
+        "role": "Yellow Overdrive Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "rose-ortiz",
+        "name": "Rose Ortiz",
+        "series": "Operation Overdrive",
+        "role": "Pink Overdrive Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "tyzonn",
+        "name": "Tyzonn",
+        "series": "Operation Overdrive",
+        "role": "Mercury Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "andrew-hartford",
+        "name": "Andrew Hartford",
+        "series": "Operation Overdrive",
+        "role": "mentor adventurer",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "spencer",
+        "name": "Spencer",
+        "series": "Operation Overdrive",
+        "role": "butler ally",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "flurious",
+        "name": "Flurious",
+        "series": "Operation Overdrive",
+        "role": "ice villain brother",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "moltor",
+        "name": "Moltor",
+        "series": "Operation Overdrive",
+        "role": "lava villain brother",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "miratrix",
+        "name": "Miratrix",
+        "series": "Operation Overdrive",
+        "role": "villain treasure hunter",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "kamdor",
+        "name": "Kamdor",
+        "series": "Operation Overdrive",
+        "role": "villain warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "crazar",
+        "name": "Crazar",
+        "series": "Operation Overdrive",
+        "role": "Fearcat villain",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "casey-rhodes",
+        "name": "Casey Rhodes",
+        "series": "Jungle Fury",
+        "role": "Red Jungle Fury Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "lily-chilman",
+        "name": "Lily Chilman",
+        "series": "Jungle Fury",
+        "role": "Yellow Jungle Fury Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "theo-martin",
+        "name": "Theo Martin",
+        "series": "Jungle Fury",
+        "role": "Blue Jungle Fury Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "rj",
+        "name": "RJ",
+        "series": "Jungle Fury",
+        "role": "Wolf Ranger and mentor",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "dominic-hargan",
+        "name": "Dominic Hargan",
+        "series": "Jungle Fury",
+        "role": "Rhino Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "master-mao",
+        "name": "Master Mao",
+        "series": "Jungle Fury",
+        "role": "Pai Zhua master",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "dai-shi",
+        "name": "Dai Shi",
+        "series": "Jungle Fury",
+        "role": "ancient evil dragon spirit",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "jarrod",
+        "name": "Jarrod",
+        "series": "Jungle Fury",
+        "role": "Dai Shi host and warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "camille",
+        "name": "Camille",
+        "series": "Jungle Fury",
+        "role": "chameleon villainess",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "flit",
+        "name": "Flit",
+        "series": "Jungle Fury",
+        "role": "fly announcer ally",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "scott-truman",
+        "name": "Scott Truman",
+        "series": "RPM",
+        "role": "Red RPM Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "flynn-mcallistair",
+        "name": "Flynn McAllistair",
+        "series": "RPM",
+        "role": "Blue RPM Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "summer-landsdown",
+        "name": "Summer Landsdown",
+        "series": "RPM",
+        "role": "Yellow RPM Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "ziggy-grover",
+        "name": "Ziggy Grover",
+        "series": "RPM",
+        "role": "Green RPM Ranger",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "dillon",
+        "name": "Dillon",
+        "series": "RPM",
+        "role": "Black RPM Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "gem",
+        "name": "Gem",
+        "series": "RPM",
+        "role": "Gold RPM Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "gemma",
+        "name": "Gemma",
+        "series": "RPM",
+        "role": "Silver RPM Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "doctor-k",
+        "name": "Doctor K",
+        "series": "RPM",
+        "role": "creator and command genius",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "venjix",
+        "name": "Venjix",
+        "series": "RPM",
+        "role": "sentient computer virus villain",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "tenaya-7",
+        "name": "Tenaya 7",
+        "series": "RPM",
+        "role": "cyborg infiltrator",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "colonel-truman",
+        "name": "Colonel Truman",
+        "series": "RPM",
+        "role": "Corinth commander",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "jayden-shiba",
+        "name": "Jayden Shiba",
+        "series": "Samurai / Super Samurai",
+        "role": "Red Samurai Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "kevin-douglas",
+        "name": "Kevin Douglas",
+        "series": "Samurai / Super Samurai",
+        "role": "Blue Samurai Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "mia-watanabe",
+        "name": "Mia Watanabe",
+        "series": "Samurai / Super Samurai",
+        "role": "Pink Samurai Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "mike-fernandez",
+        "name": "Mike Fernandez",
+        "series": "Samurai / Super Samurai",
+        "role": "Green Samurai Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "emily-stewart",
+        "name": "Emily Stewart",
+        "series": "Samurai / Super Samurai",
+        "role": "Yellow Samurai Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "antonio-garcia",
+        "name": "Antonio Garcia",
+        "series": "Samurai / Super Samurai",
+        "role": "Gold Samurai Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "lauren-shiba",
+        "name": "Lauren Shiba",
+        "series": "Samurai / Super Samurai",
+        "role": "true Red Samurai Ranger",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "mentor-ji",
+        "name": "Mentor Ji",
+        "series": "Samurai / Super Samurai",
+        "role": "Shiba mentor",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "master-xandred",
+        "name": "Master Xandred",
+        "series": "Samurai / Super Samurai",
+        "role": "Nighlok master",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "dayu",
+        "name": "Dayu",
+        "series": "Samurai / Super Samurai",
+        "role": "tragic Nighlok musician",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "deker",
+        "name": "Deker",
+        "series": "Samurai / Super Samurai",
+        "role": "cursed sword duelist",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "octoroo",
+        "name": "Octoroo",
+        "series": "Samurai / Super Samurai",
+        "role": "Nighlok strategist",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "serrator",
+        "name": "Serrator",
+        "series": "Super Samurai",
+        "role": "ancient Nighlok schemer",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "troy-burrows",
+        "name": "Troy Burrows",
+        "series": "Megaforce / Super Megaforce",
+        "role": "Red Megaforce and Super Megaforce Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "noah-carver",
+        "name": "Noah Carver",
+        "series": "Megaforce / Super Megaforce",
+        "role": "Blue Megaforce Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "gia-moran",
+        "name": "Gia Moran",
+        "series": "Megaforce / Super Megaforce",
+        "role": "Yellow Megaforce Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "emma-goodall",
+        "name": "Emma Goodall",
+        "series": "Megaforce / Super Megaforce",
+        "role": "Pink Megaforce Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "jake-holling",
+        "name": "Jake Holling",
+        "series": "Megaforce / Super Megaforce",
+        "role": "Black then Green Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "orion",
+        "name": "Orion",
+        "series": "Super Megaforce",
+        "role": "Silver Super Megaforce Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "gosei",
+        "name": "Gosei",
+        "series": "Megaforce",
+        "role": "mentor guardian",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "tensou",
+        "name": "Tensou",
+        "series": "Megaforce",
+        "role": "robot assistant",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "vrak",
+        "name": "Vrak",
+        "series": "Megaforce",
+        "role": "alien prince villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "admiral-malkor",
+        "name": "Admiral Malkor",
+        "series": "Megaforce",
+        "role": "Warstar admiral",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "creepox",
+        "name": "Creepox",
+        "series": "Megaforce",
+        "role": "insect warrior villain",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "prince-vekar",
+        "name": "Prince Vekar",
+        "series": "Super Megaforce",
+        "role": "Armada prince",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "emperor-mavro",
+        "name": "Emperor Mavro",
+        "series": "Super Megaforce",
+        "role": "Armada emperor",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "argus",
+        "name": "Argus",
+        "series": "Super Megaforce",
+        "role": "armored bodyguard villain",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "levira",
+        "name": "Levira",
+        "series": "Super Megaforce",
+        "role": "evil scientist",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "tyler-navarro",
+        "name": "Tyler Navarro",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Red Dino Charge Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "shelby-watkins",
+        "name": "Shelby Watkins",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Pink Dino Charge Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "koda",
+        "name": "Koda",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Blue Dino Charge Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "riley-griffin",
+        "name": "Riley Griffin",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Green Dino Charge Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "chase-randall",
+        "name": "Chase Randall",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Black Dino Charge Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "ivan",
+        "name": "Ivan",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Gold Dino Charge Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "kendall-morgan",
+        "name": "Kendall Morgan",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Purple Dino Charge Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "prince-phillip-iii",
+        "name": "Prince Phillip III",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Graphite Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "james-navarro",
+        "name": "James Navarro",
+        "series": "Dino Charge / Dino Super Charge",
+        "role": "Aqua Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "keeper",
+        "name": "Keeper",
+        "series": "Dino Charge",
+        "role": "alien guardian",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "sledge",
+        "name": "Sledge",
+        "series": "Dino Charge",
+        "role": "bounty hunter villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "fury",
+        "name": "Fury",
+        "series": "Dino Charge",
+        "role": "armored villain",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "poisandra",
+        "name": "Poisandra",
+        "series": "Dino Charge",
+        "role": "villain bride",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "heckyl",
+        "name": "Heckyl",
+        "series": "Dino Super Charge",
+        "role": "reformed dark warrior",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "snide",
+        "name": "Snide",
+        "series": "Dino Super Charge",
+        "role": "dark split villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "brody-romero",
+        "name": "Brody Romero",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "Red Ninja Steel Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "calvin-maxwell",
+        "name": "Calvin Maxwell",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "Yellow Ninja Steel Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "hayley-foster",
+        "name": "Hayley Foster",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "White Ninja Steel Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "preston-tien",
+        "name": "Preston Tien",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "Blue Ninja Steel Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "sarah-thompson",
+        "name": "Sarah Thompson",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "Pink Ninja Steel Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "levi-weston",
+        "name": "Levi Weston",
+        "series": "Ninja Steel / Super Ninja Steel",
+        "role": "Gold Ninja Steel Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "mick-kanic",
+        "name": "Mick Kanic",
+        "series": "Ninja Steel",
+        "role": "shape-shifting mentor",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "redbot",
+        "name": "Redbot",
+        "series": "Ninja Steel",
+        "role": "robot friend",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "galvanax",
+        "name": "Galvanax",
+        "series": "Ninja Steel",
+        "role": "galactic game show champion villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "madame-odius",
+        "name": "Madame Odius",
+        "series": "Super Ninja Steel",
+        "role": "sorceress villain",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "cosmo-royale",
+        "name": "Cosmo Royale",
+        "series": "Ninja Steel",
+        "role": "game show host villain",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "victor-vincent",
+        "name": "Victor Vincent",
+        "series": "Ninja Steel",
+        "role": "comic civilian rival",
+        "gender": "male",
+        "rank": "B"
+      },
+      {
+        "id": "monty",
+        "name": "Monty",
+        "series": "Ninja Steel",
+        "role": "comic civilian rival",
+        "gender": "male",
+        "rank": "B"
+      },
+      {
+        "id": "devon-daniels",
+        "name": "Devon Daniels",
+        "series": "Beast Morphers",
+        "role": "Red Beast Morphers Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "ravi-shaw",
+        "name": "Ravi Shaw",
+        "series": "Beast Morphers",
+        "role": "Blue Beast Morphers Ranger",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "zoey-reeves",
+        "name": "Zoey Reeves",
+        "series": "Beast Morphers",
+        "role": "Yellow Beast Morphers Ranger",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "nate-silva",
+        "name": "Nate Silva",
+        "series": "Beast Morphers",
+        "role": "Gold Beast Morphers Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "steel",
+        "name": "Steel",
+        "series": "Beast Morphers",
+        "role": "Silver Beast Morphers Ranger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "commander-shaw",
+        "name": "Commander Shaw",
+        "series": "Beast Morphers",
+        "role": "Grid Battleforce commander",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "ben-burke",
+        "name": "Ben Burke",
+        "series": "Beast Morphers",
+        "role": "comic technician",
+        "gender": "male",
+        "rank": "B"
+      },
+      {
+        "id": "betty-burke",
+        "name": "Betty Burke",
+        "series": "Beast Morphers",
+        "role": "comic technician",
+        "gender": "female",
+        "rank": "B"
+      },
+      {
+        "id": "evox-venjix",
+        "name": "Evox Venjix",
+        "series": "Beast Morphers / RPM",
+        "role": "virus overlord villain",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "cyber-blaze",
+        "name": "Cyber Blaze",
+        "series": "Beast Morphers",
+        "role": "evil avatar warrior",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "cyber-roxy",
+        "name": "Cyber Roxy",
+        "series": "Beast Morphers",
+        "role": "evil avatar warrior",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "scrozzle",
+        "name": "Scrozzle",
+        "series": "Beast Morphers",
+        "role": "robot scientist villain",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "vargoyle",
+        "name": "Vargoyle",
+        "series": "Beast Morphers",
+        "role": "robot general",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "zayto",
+        "name": "Zayto",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Red Dino Fury Ranger and Zenith Cosmic Fury Ranger",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "amelia-jones",
+        "name": "Amelia Jones",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Pink Dino Fury and Red Cosmic Fury Ranger",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "ollie-akana",
+        "name": "Ollie Akana",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Blue Dino Fury and Blue Cosmic Fury Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "izzy-garcia",
+        "name": "Izzy Garcia",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Green Dino Fury and Green Cosmic Fury Ranger",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "javi-garcia",
+        "name": "Javi Garcia",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Black Dino Fury and Black Cosmic Fury Ranger",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "aiyon",
+        "name": "Aiyon",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "Gold Dino Fury and Gold Cosmic Fury Ranger",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "fern",
+        "name": "Fern",
+        "series": "Cosmic Fury",
+        "role": "Orange Cosmic Fury Ranger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "solon",
+        "name": "Solon",
+        "series": "Dino Fury / Cosmic Fury",
+        "role": "cyborg dinosaur mentor",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "tarrick-void-knight",
+        "name": "Tarrick Void Knight",
+        "series": "Dino Fury",
+        "role": "Void Knight and Void King",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "santaura-void-queen",
+        "name": "Santaura Void Queen",
+        "series": "Dino Fury",
+        "role": "Void Queen",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "mucus",
+        "name": "Mucus",
+        "series": "Dino Fury",
+        "role": "Sporix mushroom villain",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "slyther",
+        "name": "Slyther",
+        "series": "Dino Fury",
+        "role": "illusionist Sporix villain",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "bajillia-naire",
+        "name": "Bajillia Naire",
+        "series": "Cosmic Fury",
+        "role": "Squid Ink corporate villain",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "squillia-naire",
+        "name": "Squillia Naire",
+        "series": "Cosmic Fury",
+        "role": "spoiled alien villainess",
+        "gender": "female",
+        "rank": "A+"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/human/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/human/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/human/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/human/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/human/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/human/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/human/gallery/01.png",
+            "assets/images/powerRangersWorld/races/human/gallery/02.png",
+            "assets/images/powerRangersWorld/races/human/gallery/03.png",
+            "assets/images/powerRangersWorld/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "alien",
+        "name": "Alien",
+        "description": "Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "aquitian",
+        "name": "Aquitian",
+        "description": "Aquitian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/aquitian/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/aquitian/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/aquitian/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/aquitian/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/aquitian/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/aquitian/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/aquitian/gallery/01.png",
+            "assets/images/powerRangersWorld/races/aquitian/gallery/02.png",
+            "assets/images/powerRangersWorld/races/aquitian/gallery/03.png",
+            "assets/images/powerRangersWorld/races/aquitian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "eltarian",
+        "name": "Eltarian",
+        "description": "Eltarian appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/eltarian/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/eltarian/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/eltarian/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/eltarian/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/eltarian/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/eltarian/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/eltarian/gallery/01.png",
+            "assets/images/powerRangersWorld/races/eltarian/gallery/02.png",
+            "assets/images/powerRangersWorld/races/eltarian/gallery/03.png",
+            "assets/images/powerRangersWorld/races/eltarian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "robot",
+        "name": "Robot",
+        "description": "Robot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/robot/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/robot/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/robot/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/robot/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/robot/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/robot/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/robot/gallery/01.png",
+            "assets/images/powerRangersWorld/races/robot/gallery/02.png",
+            "assets/images/powerRangersWorld/races/robot/gallery/03.png",
+            "assets/images/powerRangersWorld/races/robot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "android",
+        "name": "Android",
+        "description": "Android appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/android/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/android/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/android/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/android/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/android/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/android/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/android/gallery/01.png",
+            "assets/images/powerRangersWorld/races/android/gallery/02.png",
+            "assets/images/powerRangersWorld/races/android/gallery/03.png",
+            "assets/images/powerRangersWorld/races/android/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cyborg",
+        "name": "Cyborg",
+        "description": "Cyborg appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/cyborg/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/cyborg/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/cyborg/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/cyborg/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/cyborg/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/cyborg/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/cyborg/gallery/01.png",
+            "assets/images/powerRangersWorld/races/cyborg/gallery/02.png",
+            "assets/images/powerRangersWorld/races/cyborg/gallery/03.png",
+            "assets/images/powerRangersWorld/races/cyborg/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mutant",
+        "name": "Mutant",
+        "description": "Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/mutant/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/mutant/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/mutant/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/mutant/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/mutant/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/mutant/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/mutant/gallery/01.png",
+            "assets/images/powerRangersWorld/races/mutant/gallery/02.png",
+            "assets/images/powerRangersWorld/races/mutant/gallery/03.png",
+            "assets/images/powerRangersWorld/races/mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon",
+        "name": "Demon",
+        "description": "Demon appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/demon/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/demon/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/demon/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/demon/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/demon/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/demon/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/demon/gallery/01.png",
+            "assets/images/powerRangersWorld/races/demon/gallery/02.png",
+            "assets/images/powerRangersWorld/races/demon/gallery/03.png",
+            "assets/images/powerRangersWorld/races/demon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "machine-empire-construct",
+        "name": "Machine Empire Construct",
+        "description": "Machine Empire Construct appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/machine-empire-construct/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/machine-empire-construct/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/machine-empire-construct/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/machine-empire-construct/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/machine-empire-construct/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/machine-empire-construct/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/machine-empire-construct/gallery/01.png",
+            "assets/images/powerRangersWorld/races/machine-empire-construct/gallery/02.png",
+            "assets/images/powerRangersWorld/races/machine-empire-construct/gallery/03.png",
+            "assets/images/powerRangersWorld/races/machine-empire-construct/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pirate-alien",
+        "name": "Pirate Alien",
+        "description": "Pirate Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/pirate-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/pirate-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/pirate-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/pirate-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/pirate-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/pirate-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/pirate-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/pirate-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/pirate-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/pirate-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "insectoid-alien",
+        "name": "Insectoid Alien",
+        "description": "Insectoid Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/insectoid-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/insectoid-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/insectoid-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/insectoid-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/insectoid-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/insectoid-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/insectoid-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/insectoid-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/insectoid-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/insectoid-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "galaxy-warrior",
+        "name": "Galaxy Warrior",
+        "description": "Galaxy Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/galaxy-warrior/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/galaxy-warrior/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/galaxy-warrior/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/galaxy-warrior/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/galaxy-warrior/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/galaxy-warrior/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/galaxy-warrior/gallery/01.png",
+            "assets/images/powerRangersWorld/races/galaxy-warrior/gallery/02.png",
+            "assets/images/powerRangersWorld/races/galaxy-warrior/gallery/03.png",
+            "assets/images/powerRangersWorld/races/galaxy-warrior/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "time-force-mutant",
+        "name": "Time Force Mutant",
+        "description": "Time Force Mutant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/time-force-mutant/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/time-force-mutant/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/time-force-mutant/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/time-force-mutant/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/time-force-mutant/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/time-force-mutant/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/time-force-mutant/gallery/01.png",
+            "assets/images/powerRangersWorld/races/time-force-mutant/gallery/02.png",
+            "assets/images/powerRangersWorld/races/time-force-mutant/gallery/03.png",
+            "assets/images/powerRangersWorld/races/time-force-mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "org",
+        "name": "Org",
+        "description": "Org appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/org/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/org/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/org/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/org/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/org/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/org/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/org/gallery/01.png",
+            "assets/images/powerRangersWorld/races/org/gallery/02.png",
+            "assets/images/powerRangersWorld/races/org/gallery/03.png",
+            "assets/images/powerRangersWorld/races/org/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ninja-student",
+        "name": "Ninja Student",
+        "description": "Ninja Student appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/ninja-student/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/ninja-student/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/ninja-student/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/ninja-student/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/ninja-student/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/ninja-student/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/ninja-student/gallery/01.png",
+            "assets/images/powerRangersWorld/races/ninja-student/gallery/02.png",
+            "assets/images/powerRangersWorld/races/ninja-student/gallery/03.png",
+            "assets/images/powerRangersWorld/races/ninja-student/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dinosaur-mutate",
+        "name": "Dinosaur Mutate",
+        "description": "Dinosaur Mutate appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/dinosaur-mutate/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/dinosaur-mutate/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/dinosaur-mutate/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/dinosaur-mutate/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/dinosaur-mutate/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/dinosaur-mutate/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/dinosaur-mutate/gallery/01.png",
+            "assets/images/powerRangersWorld/races/dinosaur-mutate/gallery/02.png",
+            "assets/images/powerRangersWorld/races/dinosaur-mutate/gallery/03.png",
+            "assets/images/powerRangersWorld/races/dinosaur-mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dog-species-alien",
+        "name": "Dog-Species Alien",
+        "description": "Dog-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/dog-species-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/dog-species-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/dog-species-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/dog-species-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/dog-species-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/dog-species-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/dog-species-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/dog-species-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/dog-species-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/dog-species-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cat-species-alien",
+        "name": "Cat-Species Alien",
+        "description": "Cat-Species Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/cat-species-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/cat-species-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/cat-species-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/cat-species-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/cat-species-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/cat-species-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/cat-species-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/cat-species-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/cat-species-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/cat-species-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mystic-being",
+        "name": "Mystic Being",
+        "description": "Mystic Being appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/mystic-being/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/mystic-being/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/mystic-being/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/mystic-being/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/mystic-being/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/mystic-being/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/mystic-being/gallery/01.png",
+            "assets/images/powerRangersWorld/races/mystic-being/gallery/02.png",
+            "assets/images/powerRangersWorld/races/mystic-being/gallery/03.png",
+            "assets/images/powerRangersWorld/races/mystic-being/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vampire",
+        "name": "Vampire",
+        "description": "Vampire appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/vampire/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/vampire/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/vampire/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/vampire/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/vampire/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/vampire/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/vampire/gallery/01.png",
+            "assets/images/powerRangersWorld/races/vampire/gallery/02.png",
+            "assets/images/powerRangersWorld/races/vampire/gallery/03.png",
+            "assets/images/powerRangersWorld/races/vampire/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "yeti",
+        "name": "Yeti",
+        "description": "Yeti appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/yeti/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/yeti/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/yeti/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/yeti/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/yeti/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/yeti/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/yeti/gallery/01.png",
+            "assets/images/powerRangersWorld/races/yeti/gallery/02.png",
+            "assets/images/powerRangersWorld/races/yeti/gallery/03.png",
+            "assets/images/powerRangersWorld/races/yeti/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fearcat",
+        "name": "Fearcat",
+        "description": "Fearcat appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/fearcat/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/fearcat/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/fearcat/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/fearcat/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/fearcat/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/fearcat/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/fearcat/gallery/01.png",
+            "assets/images/powerRangersWorld/races/fearcat/gallery/02.png",
+            "assets/images/powerRangersWorld/races/fearcat/gallery/03.png",
+            "assets/images/powerRangersWorld/races/fearcat/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pai-zhua-spirit-user",
+        "name": "Pai Zhua Spirit User",
+        "description": "Pai Zhua Spirit User appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/gallery/01.png",
+            "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/gallery/02.png",
+            "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/gallery/03.png",
+            "assets/images/powerRangersWorld/races/pai-zhua-spirit-user/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "venjix-machine",
+        "name": "Venjix Machine",
+        "description": "Venjix Machine appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/venjix-machine/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/venjix-machine/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/venjix-machine/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/venjix-machine/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/venjix-machine/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/venjix-machine/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/venjix-machine/gallery/01.png",
+            "assets/images/powerRangersWorld/races/venjix-machine/gallery/02.png",
+            "assets/images/powerRangersWorld/races/venjix-machine/gallery/03.png",
+            "assets/images/powerRangersWorld/races/venjix-machine/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "nighlok",
+        "name": "Nighlok",
+        "description": "Nighlok appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/nighlok/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/nighlok/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/nighlok/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/nighlok/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/nighlok/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/nighlok/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/nighlok/gallery/01.png",
+            "assets/images/powerRangersWorld/races/nighlok/gallery/02.png",
+            "assets/images/powerRangersWorld/races/nighlok/gallery/03.png",
+            "assets/images/powerRangersWorld/races/nighlok/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "warstar-alien",
+        "name": "Warstar Alien",
+        "description": "Warstar Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/warstar-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/warstar-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/warstar-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/warstar-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/warstar-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/warstar-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/warstar-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/warstar-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/warstar-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/warstar-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "armada-alien",
+        "name": "Armada Alien",
+        "description": "Armada Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/armada-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/armada-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/armada-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/armada-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/armada-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/armada-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/armada-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/armada-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/armada-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/armada-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "energems-bonded-human",
+        "name": "Energems Bonded Human",
+        "description": "Energems Bonded Human appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/energems-bonded-human/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/energems-bonded-human/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/energems-bonded-human/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/energems-bonded-human/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/energems-bonded-human/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/energems-bonded-human/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/energems-bonded-human/gallery/01.png",
+            "assets/images/powerRangersWorld/races/energems-bonded-human/gallery/02.png",
+            "assets/images/powerRangersWorld/races/energems-bonded-human/gallery/03.png",
+            "assets/images/powerRangersWorld/races/energems-bonded-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dinosaur-spirit",
+        "name": "Dinosaur Spirit",
+        "description": "Dinosaur Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/dinosaur-spirit/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/dinosaur-spirit/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/dinosaur-spirit/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/dinosaur-spirit/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/dinosaur-spirit/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/dinosaur-spirit/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/dinosaur-spirit/gallery/01.png",
+            "assets/images/powerRangersWorld/races/dinosaur-spirit/gallery/02.png",
+            "assets/images/powerRangersWorld/races/dinosaur-spirit/gallery/03.png",
+            "assets/images/powerRangersWorld/races/dinosaur-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ninja-steel-alien",
+        "name": "Ninja Steel Alien",
+        "description": "Ninja Steel Alien appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/ninja-steel-alien/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/ninja-steel-alien/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/ninja-steel-alien/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/ninja-steel-alien/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/ninja-steel-alien/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/ninja-steel-alien/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/ninja-steel-alien/gallery/01.png",
+            "assets/images/powerRangersWorld/races/ninja-steel-alien/gallery/02.png",
+            "assets/images/powerRangersWorld/races/ninja-steel-alien/gallery/03.png",
+            "assets/images/powerRangersWorld/races/ninja-steel-alien/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "morph-x-avatar",
+        "name": "Morph-X Avatar",
+        "description": "Morph-X Avatar appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/morph-x-avatar/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/morph-x-avatar/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/morph-x-avatar/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/morph-x-avatar/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/morph-x-avatar/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/morph-x-avatar/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/morph-x-avatar/gallery/01.png",
+            "assets/images/powerRangersWorld/races/morph-x-avatar/gallery/02.png",
+            "assets/images/powerRangersWorld/races/morph-x-avatar/gallery/03.png",
+            "assets/images/powerRangersWorld/races/morph-x-avatar/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sporix-beast",
+        "name": "Sporix Beast",
+        "description": "Sporix Beast appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/sporix-beast/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/sporix-beast/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/sporix-beast/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/sporix-beast/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/sporix-beast/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/sporix-beast/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/sporix-beast/gallery/01.png",
+            "assets/images/powerRangersWorld/races/sporix-beast/gallery/02.png",
+            "assets/images/powerRangersWorld/races/sporix-beast/gallery/03.png",
+            "assets/images/powerRangersWorld/races/sporix-beast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rafkon-knight",
+        "name": "Rafkon Knight",
+        "description": "Rafkon Knight appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/rafkon-knight/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/rafkon-knight/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/rafkon-knight/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/rafkon-knight/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/rafkon-knight/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/rafkon-knight/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/rafkon-knight/gallery/01.png",
+            "assets/images/powerRangersWorld/races/rafkon-knight/gallery/02.png",
+            "assets/images/powerRangersWorld/races/rafkon-knight/gallery/03.png",
+            "assets/images/powerRangersWorld/races/rafkon-knight/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "grid-entity",
+        "name": "Grid Entity",
+        "description": "Grid Entity appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/grid-entity/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/grid-entity/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/grid-entity/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/grid-entity/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/grid-entity/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/grid-entity/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/grid-entity/gallery/01.png",
+            "assets/images/powerRangersWorld/races/grid-entity/gallery/02.png",
+            "assets/images/powerRangersWorld/races/grid-entity/gallery/03.png",
+            "assets/images/powerRangersWorld/races/grid-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "zord-spirit",
+        "name": "Zord Spirit",
+        "description": "Zord Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/zord-spirit/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/zord-spirit/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/zord-spirit/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/zord-spirit/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/zord-spirit/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/zord-spirit/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/zord-spirit/gallery/01.png",
+            "assets/images/powerRangersWorld/races/zord-spirit/gallery/02.png",
+            "assets/images/powerRangersWorld/races/zord-spirit/gallery/03.png",
+            "assets/images/powerRangersWorld/races/zord-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "morphin-master",
+        "name": "Morphin Master",
+        "description": "Morphin Master appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/morphin-master/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/morphin-master/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/morphin-master/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/morphin-master/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/morphin-master/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/morphin-master/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/morphin-master/gallery/01.png",
+            "assets/images/powerRangersWorld/races/morphin-master/gallery/02.png",
+            "assets/images/powerRangersWorld/races/morphin-master/gallery/03.png",
+            "assets/images/powerRangersWorld/races/morphin-master/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ranger-key-spirit",
+        "name": "Ranger Key Spirit",
+        "description": "Ranger Key Spirit appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/ranger-key-spirit/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/ranger-key-spirit/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/ranger-key-spirit/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/ranger-key-spirit/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/ranger-key-spirit/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/ranger-key-spirit/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/ranger-key-spirit/gallery/01.png",
+            "assets/images/powerRangersWorld/races/ranger-key-spirit/gallery/02.png",
+            "assets/images/powerRangersWorld/races/ranger-key-spirit/gallery/03.png",
+            "assets/images/powerRangersWorld/races/ranger-key-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "beast-bot",
+        "name": "Beast Bot",
+        "description": "Beast Bot appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/beast-bot/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/beast-bot/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/beast-bot/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/beast-bot/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/beast-bot/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/beast-bot/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/beast-bot/gallery/01.png",
+            "assets/images/powerRangersWorld/races/beast-bot/gallery/02.png",
+            "assets/images/powerRangersWorld/races/beast-bot/gallery/03.png",
+            "assets/images/powerRangersWorld/races/beast-bot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "putty-patrol",
+        "name": "Putty Patrol",
+        "description": "Putty Patrol appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/putty-patrol/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/putty-patrol/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/putty-patrol/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/putty-patrol/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/putty-patrol/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/putty-patrol/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/putty-patrol/gallery/01.png",
+            "assets/images/powerRangersWorld/races/putty-patrol/gallery/02.png",
+            "assets/images/powerRangersWorld/races/putty-patrol/gallery/03.png",
+            "assets/images/powerRangersWorld/races/putty-patrol/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "tenga-warrior",
+        "name": "Tenga Warrior",
+        "description": "Tenga Warrior appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/tenga-warrior/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/tenga-warrior/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/tenga-warrior/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/tenga-warrior/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/tenga-warrior/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/tenga-warrior/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/tenga-warrior/gallery/01.png",
+            "assets/images/powerRangersWorld/races/tenga-warrior/gallery/02.png",
+            "assets/images/powerRangersWorld/races/tenga-warrior/gallery/03.png",
+            "assets/images/powerRangersWorld/races/tenga-warrior/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "quantron",
+        "name": "Quantron",
+        "description": "Quantron appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/quantron/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/quantron/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/quantron/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/quantron/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/quantron/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/quantron/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/quantron/gallery/01.png",
+            "assets/images/powerRangersWorld/races/quantron/gallery/02.png",
+            "assets/images/powerRangersWorld/races/quantron/gallery/03.png",
+            "assets/images/powerRangersWorld/races/quantron/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "stingwinger",
+        "name": "Stingwinger",
+        "description": "Stingwinger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/stingwinger/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/stingwinger/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/stingwinger/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/stingwinger/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/stingwinger/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/stingwinger/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/stingwinger/gallery/01.png",
+            "assets/images/powerRangersWorld/races/stingwinger/gallery/02.png",
+            "assets/images/powerRangersWorld/races/stingwinger/gallery/03.png",
+            "assets/images/powerRangersWorld/races/stingwinger/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "batling",
+        "name": "Batling",
+        "description": "Batling appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/batling/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/batling/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/batling/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/batling/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/batling/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/batling/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/batling/gallery/01.png",
+            "assets/images/powerRangersWorld/races/batling/gallery/02.png",
+            "assets/images/powerRangersWorld/races/batling/gallery/03.png",
+            "assets/images/powerRangersWorld/races/batling/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kelzak",
+        "name": "Kelzak",
+        "description": "Kelzak appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/kelzak/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/kelzak/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/kelzak/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/kelzak/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/kelzak/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/kelzak/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/kelzak/gallery/01.png",
+            "assets/images/powerRangersWorld/races/kelzak/gallery/02.png",
+            "assets/images/powerRangersWorld/races/kelzak/gallery/03.png",
+            "assets/images/powerRangersWorld/races/kelzak/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mooger",
+        "name": "Mooger",
+        "description": "Mooger appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/mooger/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/mooger/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/mooger/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/mooger/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/mooger/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/mooger/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/mooger/gallery/01.png",
+            "assets/images/powerRangersWorld/races/mooger/gallery/02.png",
+            "assets/images/powerRangersWorld/races/mooger/gallery/03.png",
+            "assets/images/powerRangersWorld/races/mooger/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "loogie",
+        "name": "Loogie",
+        "description": "Loogie appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/loogie/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/loogie/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/loogie/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/loogie/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/loogie/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/loogie/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/loogie/gallery/01.png",
+            "assets/images/powerRangersWorld/races/loogie/gallery/02.png",
+            "assets/images/powerRangersWorld/races/loogie/gallery/03.png",
+            "assets/images/powerRangersWorld/races/loogie/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hengeman",
+        "name": "Hengeman",
+        "description": "Hengeman appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/hengeman/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/hengeman/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/hengeman/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/hengeman/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/hengeman/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/hengeman/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/hengeman/gallery/01.png",
+            "assets/images/powerRangersWorld/races/hengeman/gallery/02.png",
+            "assets/images/powerRangersWorld/races/hengeman/gallery/03.png",
+            "assets/images/powerRangersWorld/races/hengeman/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "putties-variant",
+        "name": "Putties Variant",
+        "description": "Putties Variant appears in this fan-made Power Rangers atlas as a species/race/category for Rangers, allies, villains, monsters, zords, robots, or Morphin Grid beings.",
+        "images": {
+          "realistic": "assets/images/powerRangersWorld/races/putties-variant/realistic.png",
+          "rangerSuit": "assets/images/powerRangersWorld/races/putties-variant/rangerSuit.png",
+          "sentaiStyle": "assets/images/powerRangersWorld/races/putties-variant/sentaiStyle.png",
+          "nineties": "assets/images/powerRangersWorld/races/putties-variant/90s.png",
+          "pixel": "assets/images/powerRangersWorld/races/putties-variant/pixel.png",
+          "icon": "assets/images/powerRangersWorld/races/putties-variant/icon.png",
+          "gallery": [
+            "assets/images/powerRangersWorld/races/putties-variant/gallery/01.png",
+            "assets/images/powerRangersWorld/races/putties-variant/gallery/02.png",
+            "assets/images/powerRangersWorld/races/putties-variant/gallery/03.png",
+            "assets/images/powerRangersWorld/races/putties-variant/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "power-ranger",
+        "name": "Power Ranger",
+        "description": "Power Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "red-ranger-leader",
+        "name": "Red Ranger Leader",
+        "description": "Red Ranger Leader is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "blue-ranger-strategist",
+        "name": "Blue Ranger Strategist",
+        "description": "Blue Ranger Strategist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "pink-ranger-specialist",
+        "name": "Pink Ranger Specialist",
+        "description": "Pink Ranger Specialist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "yellow-ranger-scout",
+        "name": "Yellow Ranger Scout",
+        "description": "Yellow Ranger Scout is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "black-ranger-defender",
+        "name": "Black Ranger Defender",
+        "description": "Black Ranger Defender is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "green-ranger-fighter",
+        "name": "Green Ranger Fighter",
+        "description": "Green Ranger Fighter is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "white-ranger-guardian",
+        "name": "White Ranger Guardian",
+        "description": "White Ranger Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "sixth-ranger",
+        "name": "Sixth Ranger",
+        "description": "Sixth Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor",
+        "description": "Mentor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "tech-genius",
+        "name": "Tech Genius",
+        "description": "Tech Genius is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "zord-pilot",
+        "name": "Zord Pilot",
+        "description": "Zord Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "megazord-commander",
+        "name": "Megazord Commander",
+        "description": "Megazord Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "morphin-grid-scholar",
+        "name": "Morphin Grid Scholar",
+        "description": "Morphin Grid Scholar is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "alien-warrior",
+        "name": "Alien Warrior",
+        "description": "Alien Warrior is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "space-pirate",
+        "name": "Space Pirate",
+        "description": "Space Pirate is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "demon-general",
+        "name": "Demon General",
+        "description": "Demon General is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "machine-emperor",
+        "name": "Machine Emperor",
+        "description": "Machine Emperor is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "ninja-master",
+        "name": "Ninja Master",
+        "description": "Ninja Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "samurai-retainer",
+        "name": "Samurai Retainer",
+        "description": "Samurai Retainer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "jungle-master",
+        "name": "Jungle Master",
+        "description": "Jungle Master is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "spd-officer",
+        "name": "SPD Officer",
+        "description": "SPD Officer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "rescue-commander",
+        "name": "Rescue Commander",
+        "description": "Rescue Commander is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "time-agent",
+        "name": "Time Agent",
+        "description": "Time Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "guild-scientist",
+        "name": "Guild Scientist",
+        "description": "Guild Scientist is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "villain-sorcerer",
+        "name": "Villain Sorcerer",
+        "description": "Villain Sorcerer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "monster-maker",
+        "name": "Monster Maker",
+        "description": "Monster Maker is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "civilian-ally",
+        "name": "Civilian Ally",
+        "description": "Civilian Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "robot-assistant",
+        "name": "Robot Assistant",
+        "description": "Robot Assistant is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "comic-relief-ally",
+        "name": "Comic Relief Ally",
+        "description": "Comic Relief Ally is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "princess-guardian",
+        "name": "Princess Guardian",
+        "description": "Princess Guardian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "knight-ranger",
+        "name": "Knight Ranger",
+        "description": "Knight Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "grid-battleforce-agent",
+        "name": "Grid Battleforce Agent",
+        "description": "Grid Battleforce Agent is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "hunter-drone-pilot",
+        "name": "Hunter Drone Pilot",
+        "description": "Hunter Drone Pilot is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "beast-bot-partner",
+        "name": "Beast Bot Partner",
+        "description": "Beast Bot Partner is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "zord-engineer",
+        "name": "Zord Engineer",
+        "description": "Zord Engineer is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "undercover-infiltrator",
+        "name": "Undercover Infiltrator",
+        "description": "Undercover Infiltrator is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "ranger-historian",
+        "name": "Ranger Historian",
+        "description": "Ranger Historian is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "morpher-smith",
+        "name": "Morpher Smith",
+        "description": "Morpher Smith is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      },
+      {
+        "id": "legendary-ranger",
+        "name": "Legendary Ranger",
+        "description": "Legendary Ranger is a playable/worldbuilding profession tied to Ranger teams, mentor systems, villain armies, monster crafting, zord command, or Morphin Grid history."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "zordAnchors": 48,
+    "hiddenTranscendentBeast": 16,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

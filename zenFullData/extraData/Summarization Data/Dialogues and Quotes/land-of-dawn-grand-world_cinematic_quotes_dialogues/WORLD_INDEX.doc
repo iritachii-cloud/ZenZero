@@ -1,0 +1,23 @@
+<html><head><meta charset='utf-8'><title>Land of Dawn Grand World — World Index</title>
+<style>body{font-family:Arial, sans-serif; line-height:1.35;} h1{font-size:22pt;} h2{font-size:16pt; margin-top:18px;} h3{font-size:13pt; margin-top:14px;} p{font-size:10.5pt; text-align:justify;}</style>
+</head><body>
+<h1>Land of Dawn Grand World — World Index</h1>
+<p><b>World:</b> Land of Dawn Grand World</p>
+<p><b>Coverage:</b> continent, region, country, location, settlement, race, god, demon, helping god, helping demon, ruler, hero, NPC, beast, army, weapon, relic, symbol. These are cinematic quote and dialogue banks, designed to apply to every entity in this world without adding abilities, stats, or level information.</p>
+<p><b>How to use:</b> replace the entry title with the exact entity name from the world file, keep the category heading, and use the quote/dialogue set. The tone is manga/film-style, long, dramatic, and English-only.</p>
+<p>continent: file <b>continent_10_quotes_10_dialogues.doc</b></p>
+<p>region: file <b>region_10_quotes_10_dialogues.doc</b></p>
+<p>country: file <b>country_10_quotes_10_dialogues.doc</b></p>
+<p>location: file <b>location_10_quotes_10_dialogues.doc</b></p>
+<p>god: file <b>god_10_quotes_10_dialogues.doc</b></p>
+<p>demon: file <b>demon_10_quotes_10_dialogues.doc</b></p>
+<p>ruler: file <b>ruler_10_quotes_10_dialogues.doc</b></p>
+<p>hero: file <b>hero_10_quotes_10_dialogues.doc</b></p>
+<p>npc: file <b>npc_10_quotes_10_dialogues.doc</b></p>
+<p>race: file <b>race_10_quotes_10_dialogues.doc</b></p>
+<p>settlement: file <b>settlement_10_quotes_10_dialogues.doc</b></p>
+<p>beast: file <b>beast_10_quotes_10_dialogues.doc</b></p>
+<p>army: file <b>army_10_quotes_10_dialogues.doc</b></p>
+<p>weapon: file <b>weapon_10_quotes_10_dialogues.doc</b></p>
+<p>Expanded named samples: <b>EXPANDED_NAMED_SAMPLES_12_ENTITIES.doc</b></p>
+</body></html>

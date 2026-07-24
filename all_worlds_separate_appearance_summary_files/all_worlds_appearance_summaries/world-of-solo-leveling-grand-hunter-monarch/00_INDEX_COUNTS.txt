@@ -1,0 +1,21 @@
+# World of Solo Leveling — Grand Hunter Monarch
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Solo Leveling — Grand Hunter Monarch
+Source: world_of_solo_leveling_grand_hunter_monarch_atlas.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 10980
+- armies: 3150
+- beastHumanForms: 131
+- beasts: 557
+- continents: 18
+- countries: 450
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- professions: 40
+- races: 48
+- regions: 90
+- settlements: 9000

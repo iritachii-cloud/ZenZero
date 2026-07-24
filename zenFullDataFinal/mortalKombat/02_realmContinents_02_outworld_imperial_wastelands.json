@@ -1,0 +1,2745 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 2,
+  "partName": "realmContinents_02_Outworld Imperial Wastelands",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 2,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "outworld_imperial_wastelands",
+    "name": "Outworld Imperial Wastelands",
+    "realm": "Outworld",
+    "order": 2,
+    "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+    "summary": "Outworld Imperial Wastelands is a realm-continent built around desert arenas, royal cities, tarkatan colonies, shokan fortresses. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "mileena_empress",
+        "name": "Mileena — Outworld Empress (New Era)",
+        "baseName": "Mileena",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Empress"
+      },
+      {
+        "id": "kitana",
+        "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+        "baseName": "Kitana",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Royal fan warrior"
+      },
+      {
+        "id": "sindel",
+        "name": "Sindel — Outworld Queen Mother (New Era)",
+        "baseName": "Sindel",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Banshee queen"
+      },
+      {
+        "id": "general_shao",
+        "name": "General Shao — Outworld War General (New Era)",
+        "baseName": "Shao",
+        "version": "New Era / General Shao",
+        "realm": "Outworld",
+        "role": "War general"
+      },
+      {
+        "id": "reiko",
+        "name": "Reiko — General Shao's War Captain (New Era)",
+        "baseName": "Reiko",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "War captain"
+      },
+      {
+        "id": "li_mei",
+        "name": "Li Mei — Sun Do Constable (New Era)",
+        "baseName": "Li Mei",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Constable"
+      },
+      {
+        "id": "rain",
+        "name": "Rain — High Mage of Outworld (New Era)",
+        "baseName": "Rain",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Hydromancer"
+      },
+      {
+        "id": "baraka",
+        "name": "Baraka — Tarkat Colony Defender (New Era)",
+        "baseName": "Baraka",
+        "version": "New Era",
+        "realm": "Outworld / Tarkatan Wastes",
+        "role": "Tarkat warrior"
+      },
+      {
+        "id": "reptile",
+        "name": "Reptile — Syzoth Zaterran Exile (New Era)",
+        "baseName": "Reptile",
+        "version": "New Era / Syzoth",
+        "realm": "Zaterra / Outworld",
+        "role": "Zaterran shapeshifter"
+      },
+      {
+        "id": "goro",
+        "name": "Goro — Shokan Champion (Original Tournament)",
+        "baseName": "Goro",
+        "version": "Original tournament",
+        "realm": "Outworld / Shokan",
+        "role": "Shokan champion"
+      },
+      {
+        "id": "motaro",
+        "name": "Motaro — Centaurian Vanguard (Original Timeline)",
+        "baseName": "Motaro",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Centaurian warlord"
+      }
+    ],
+    "regions": [
+      {
+        "id": "outworld_imperial_wastelands_region_1",
+        "name": "Outworld Imperial Wastelands — Tournament Gate",
+        "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+        "countries": [
+          {
+            "id": "outworld_imperial_wastelands_country_1_1",
+            "name": "Outworld Imperial Wastelands Citadel",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Citadel",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kitana",
+                "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                "baseName": "Kitana",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Outworld Imperial Wastelands Citadel",
+                "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kitana New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kitana",
+                  "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_1_1",
+                "name": "Outworld Imperial Wastelands Citadel Kombat Guard",
+                "leader": {
+                  "id": "sindel",
+                  "name": "Sindel — Outworld Queen Mother (New Era)",
+                  "baseName": "Sindel",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Outworld Imperial Wastelands Citadel Kombat Guard",
+                  "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                  "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sindel New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sindel",
+                    "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Citadel Arena",
+              "Outworld Imperial Wastelands Citadel Portal Gate",
+              "Outworld Imperial Wastelands Citadel Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_1_2",
+            "name": "Outworld Imperial Wastelands Province",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kitana",
+                "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                "baseName": "Kitana",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Outworld Imperial Wastelands Province",
+                "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kitana New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kitana",
+                  "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Outworld Imperial Wastelands Province",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_1_2",
+                "name": "Outworld Imperial Wastelands Province Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Province Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Province Arena",
+              "Outworld Imperial Wastelands Province Portal Gate",
+              "Outworld Imperial Wastelands Province Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_1_3",
+            "name": "Outworld Imperial Wastelands Arena-State",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Outworld Imperial Wastelands Arena-State",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Arena-State",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_1_3",
+                "name": "Outworld Imperial Wastelands Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Arena-State Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Arena-State Arena",
+              "Outworld Imperial Wastelands Arena-State Portal Gate",
+              "Outworld Imperial Wastelands Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "outworld_imperial_wastelands_monster_1_1",
+            "name": "Outworld Imperial Wastelands Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_1_2",
+            "name": "Outworld Imperial Wastelands Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_1_3",
+            "name": "Outworld Imperial Wastelands Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "outworld_imperial_wastelands_region_2",
+        "name": "Outworld Imperial Wastelands — Royal Arena",
+        "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+        "countries": [
+          {
+            "id": "outworld_imperial_wastelands_country_2_1",
+            "name": "Outworld Imperial Wastelands Citadel",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kitana",
+                "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                "baseName": "Kitana",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Outworld Imperial Wastelands Citadel",
+                "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kitana New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kitana",
+                  "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Champion of Outworld Imperial Wastelands Citadel",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_2_1",
+                "name": "Outworld Imperial Wastelands Citadel Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Citadel Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Citadel Arena",
+              "Outworld Imperial Wastelands Citadel Portal Gate",
+              "Outworld Imperial Wastelands Citadel Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_2_2",
+            "name": "Outworld Imperial Wastelands Province",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Outworld Imperial Wastelands Province",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Province",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_2_2",
+                "name": "Outworld Imperial Wastelands Province Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Province Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Province Arena",
+              "Outworld Imperial Wastelands Province Portal Gate",
+              "Outworld Imperial Wastelands Province Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_2_3",
+            "name": "Outworld Imperial Wastelands Arena-State",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Arena-State",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Arena-State",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_2_3",
+                "name": "Outworld Imperial Wastelands Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kitana",
+                  "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+                  "baseName": "Kitana",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Outworld Imperial Wastelands Arena-State Kombat Guard",
+                  "personality": "Kitana — Edenian Princess (New Era Outworld Court) is treated as a unique identity, not a duplicate of another Kitana version.",
+                  "background": "Version-specific record for Kitana inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kitana — Edenian Princess (New Era Outworld Court), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kitana New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kitana",
+                    "displayName": "Kitana — Edenian Princess (New Era Outworld Court)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Arena-State Arena",
+              "Outworld Imperial Wastelands Arena-State Portal Gate",
+              "Outworld Imperial Wastelands Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "outworld_imperial_wastelands_monster_2_1",
+            "name": "Outworld Imperial Wastelands Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_2_2",
+            "name": "Outworld Imperial Wastelands Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_2_3",
+            "name": "Outworld Imperial Wastelands Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "outworld_imperial_wastelands_region_3",
+        "name": "Outworld Imperial Wastelands — Forbidden Shrine",
+        "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+        "countries": [
+          {
+            "id": "outworld_imperial_wastelands_country_3_1",
+            "name": "Outworld Imperial Wastelands Citadel",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sindel",
+                "name": "Sindel — Outworld Queen Mother (New Era)",
+                "baseName": "Sindel",
+                "version": "New Era",
+                "realm": "Outworld / Edenia",
+                "role": "Ruler of Outworld Imperial Wastelands Citadel",
+                "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sindel New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sindel",
+                  "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Citadel",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_3_1",
+                "name": "Outworld Imperial Wastelands Citadel Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Citadel Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Citadel Arena",
+              "Outworld Imperial Wastelands Citadel Portal Gate",
+              "Outworld Imperial Wastelands Citadel Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_3_2",
+            "name": "Outworld Imperial Wastelands Province",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Province",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Province",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_3_2",
+                "name": "Outworld Imperial Wastelands Province Kombat Guard",
+                "leader": {
+                  "id": "li_mei",
+                  "name": "Li Mei — Sun Do Constable (New Era)",
+                  "baseName": "Li Mei",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Province Kombat Guard",
+                  "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                  "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Li Mei New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Li Mei",
+                    "displayName": "Li Mei — Sun Do Constable (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Province Arena",
+              "Outworld Imperial Wastelands Province Portal Gate",
+              "Outworld Imperial Wastelands Province Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_3_3",
+            "name": "Outworld Imperial Wastelands Arena-State",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Arena-State",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "li_mei",
+                "name": "Li Mei — Sun Do Constable (New Era)",
+                "baseName": "Li Mei",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Arena-State",
+                "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Li Mei New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Li Mei",
+                  "displayName": "Li Mei — Sun Do Constable (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_3_3",
+                "name": "Outworld Imperial Wastelands Arena-State Kombat Guard",
+                "leader": {
+                  "id": "sindel",
+                  "name": "Sindel — Outworld Queen Mother (New Era)",
+                  "baseName": "Sindel",
+                  "version": "New Era",
+                  "realm": "Outworld / Edenia",
+                  "role": "Army Leader of Outworld Imperial Wastelands Arena-State Kombat Guard",
+                  "personality": "Sindel — Outworld Queen Mother (New Era) is treated as a unique identity, not a duplicate of another Sindel version.",
+                  "background": "Version-specific record for Sindel inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sindel — Outworld Queen Mother (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sindel New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sindel",
+                    "displayName": "Sindel — Outworld Queen Mother (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Edenia"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Arena-State Arena",
+              "Outworld Imperial Wastelands Arena-State Portal Gate",
+              "Outworld Imperial Wastelands Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "outworld_imperial_wastelands_monster_3_1",
+            "name": "Outworld Imperial Wastelands Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_3_2",
+            "name": "Outworld Imperial Wastelands Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_3_3",
+            "name": "Outworld Imperial Wastelands Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "outworld_imperial_wastelands_region_4",
+        "name": "Outworld Imperial Wastelands — War Camp",
+        "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+        "countries": [
+          {
+            "id": "outworld_imperial_wastelands_country_4_1",
+            "name": "Outworld Imperial Wastelands Citadel",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Citadel",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Citadel",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_4_1",
+                "name": "Outworld Imperial Wastelands Citadel Kombat Guard",
+                "leader": {
+                  "id": "li_mei",
+                  "name": "Li Mei — Sun Do Constable (New Era)",
+                  "baseName": "Li Mei",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Citadel Kombat Guard",
+                  "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                  "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Li Mei New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Li Mei",
+                    "displayName": "Li Mei — Sun Do Constable (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Citadel Arena",
+              "Outworld Imperial Wastelands Citadel Portal Gate",
+              "Outworld Imperial Wastelands Citadel Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_4_2",
+            "name": "Outworld Imperial Wastelands Province",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Province",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "li_mei",
+                "name": "Li Mei — Sun Do Constable (New Era)",
+                "baseName": "Li Mei",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Province",
+                "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Li Mei New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Li Mei",
+                  "displayName": "Li Mei — Sun Do Constable (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_4_2",
+                "name": "Outworld Imperial Wastelands Province Kombat Guard",
+                "leader": {
+                  "id": "rain",
+                  "name": "Rain — High Mage of Outworld (New Era)",
+                  "baseName": "Rain",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Province Kombat Guard",
+                  "personality": "Rain — High Mage of Outworld (New Era) is treated as a unique identity, not a duplicate of another Rain version.",
+                  "background": "Version-specific record for Rain inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Rain — High Mage of Outworld (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Rain New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Rain",
+                    "displayName": "Rain — High Mage of Outworld (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Province Arena",
+              "Outworld Imperial Wastelands Province Portal Gate",
+              "Outworld Imperial Wastelands Province Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_4_3",
+            "name": "Outworld Imperial Wastelands Arena-State",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "li_mei",
+                "name": "Li Mei — Sun Do Constable (New Era)",
+                "baseName": "Li Mei",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Arena-State",
+                "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Li Mei New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Li Mei",
+                  "displayName": "Li Mei — Sun Do Constable (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "rain",
+                "name": "Rain — High Mage of Outworld (New Era)",
+                "baseName": "Rain",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Arena-State",
+                "personality": "Rain — High Mage of Outworld (New Era) is treated as a unique identity, not a duplicate of another Rain version.",
+                "background": "Version-specific record for Rain inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Rain — High Mage of Outworld (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Rain New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Rain",
+                  "displayName": "Rain — High Mage of Outworld (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_4_3",
+                "name": "Outworld Imperial Wastelands Arena-State Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Arena-State Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Arena-State Arena",
+              "Outworld Imperial Wastelands Arena-State Portal Gate",
+              "Outworld Imperial Wastelands Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "outworld_imperial_wastelands_monster_4_1",
+            "name": "Outworld Imperial Wastelands Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_4_2",
+            "name": "Outworld Imperial Wastelands Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_4_3",
+            "name": "Outworld Imperial Wastelands Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "outworld_imperial_wastelands_region_5",
+        "name": "Outworld Imperial Wastelands — Portal Market",
+        "theme": "desert arenas, royal cities, tarkatan colonies, shokan fortresses",
+        "countries": [
+          {
+            "id": "outworld_imperial_wastelands_country_5_1",
+            "name": "Outworld Imperial Wastelands Citadel",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Citadel",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "li_mei",
+                "name": "Li Mei — Sun Do Constable (New Era)",
+                "baseName": "Li Mei",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Citadel",
+                "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Li Mei New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Li Mei",
+                  "displayName": "Li Mei — Sun Do Constable (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_5_1",
+                "name": "Outworld Imperial Wastelands Citadel Kombat Guard",
+                "leader": {
+                  "id": "rain",
+                  "name": "Rain — High Mage of Outworld (New Era)",
+                  "baseName": "Rain",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Citadel Kombat Guard",
+                  "personality": "Rain — High Mage of Outworld (New Era) is treated as a unique identity, not a duplicate of another Rain version.",
+                  "background": "Version-specific record for Rain inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Rain — High Mage of Outworld (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Rain New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Rain",
+                    "displayName": "Rain — High Mage of Outworld (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Citadel Arena",
+              "Outworld Imperial Wastelands Citadel Portal Gate",
+              "Outworld Imperial Wastelands Citadel Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_5_2",
+            "name": "Outworld Imperial Wastelands Province",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "li_mei",
+                "name": "Li Mei — Sun Do Constable (New Era)",
+                "baseName": "Li Mei",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Province",
+                "personality": "Li Mei — Sun Do Constable (New Era) is treated as a unique identity, not a duplicate of another Li Mei version.",
+                "background": "Version-specific record for Li Mei inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Li Mei — Sun Do Constable (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Li Mei New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Li Mei",
+                  "displayName": "Li Mei — Sun Do Constable (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "rain",
+                "name": "Rain — High Mage of Outworld (New Era)",
+                "baseName": "Rain",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Outworld Imperial Wastelands Province",
+                "personality": "Rain — High Mage of Outworld (New Era) is treated as a unique identity, not a duplicate of another Rain version.",
+                "background": "Version-specific record for Rain inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Rain — High Mage of Outworld (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Rain New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Rain",
+                  "displayName": "Rain — High Mage of Outworld (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_5_2",
+                "name": "Outworld Imperial Wastelands Province Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Outworld Imperial Wastelands Province Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Province Arena",
+              "Outworld Imperial Wastelands Province Portal Gate",
+              "Outworld Imperial Wastelands Province Armory"
+            ]
+          },
+          {
+            "id": "outworld_imperial_wastelands_country_5_3",
+            "name": "Outworld Imperial Wastelands Arena-State",
+            "government": "Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "rain",
+                "name": "Rain — High Mage of Outworld (New Era)",
+                "baseName": "Rain",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Outworld Imperial Wastelands Arena-State",
+                "personality": "Rain — High Mage of Outworld (New Era) is treated as a unique identity, not a duplicate of another Rain version.",
+                "background": "Version-specific record for Rain inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Rain — High Mage of Outworld (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Rain New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Rain",
+                  "displayName": "Rain — High Mage of Outworld (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Outworld Imperial Wastelands Arena-State",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "outworld_imperial_wastelands_army_5_3",
+                "name": "Outworld Imperial Wastelands Arena-State Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Outworld Imperial Wastelands Arena-State Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from desert arenas, royal cities, tarkatan colonies, shokan fortresses, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Outworld Imperial Wastelands Arena-State Arena",
+              "Outworld Imperial Wastelands Arena-State Portal Gate",
+              "Outworld Imperial Wastelands Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "outworld_imperial_wastelands_monster_5_1",
+            "name": "Outworld Imperial Wastelands Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_5_2",
+            "name": "Outworld Imperial Wastelands Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "outworld_imperial_wastelands_monster_5_3",
+            "name": "Outworld Imperial Wastelands Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by desert arenas, royal cities, tarkatan colonies, shokan fortresses.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Outworld Imperial Wastelands Grand Arena",
+      "Outworld Imperial Wastelands Portal Bridge",
+      "Outworld Imperial Wastelands Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

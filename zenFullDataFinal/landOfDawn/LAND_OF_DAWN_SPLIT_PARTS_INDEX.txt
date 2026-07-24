@@ -1,0 +1,27 @@
+LAND OF DAWN GRAND WORLD — PRETTY FORMATTED SPLIT PARTS
+
+Original file size: 178.32 MB
+Total valid JSON parts: 20
+
+00. 00_metadata_catalogs_and_top_level_overview.json — 0.29 MB
+01. 01_continents_01_moniyan_crownlands.json — 13.2 MB
+02. 02_continents_02_cadia_dragonlands.json — 13.11 MB
+03. 03_continents_03_northern_vale_expanse.json — 13.31 MB
+04. 04_continents_04_azrya_elderwood.json — 13.04 MB
+05. 05_continents_05_agelta_sunscar.json — 13.08 MB
+06. 06_continents_06_eruditio_gearspine.json — 13.26 MB
+07. 07_continents_07_abyssal_barrenlands.json — 13.22 MB
+08. 08_continents_08_vonetis_arcsea.json — 13.1 MB
+09. 09_continents_09_celestial_palace_rim.json — 13.37 MB
+10. 10_continents_10_twilight_frontier.json — 13.24 MB
+11. 11_continents_11_thalassa_mirrordeep.json — 13.29 MB
+12. 12_continents_12_coralyn_sunbelow.json — 13.2 MB
+13. 13_continents_13_leviathan_maw.json — 13.19 MB
+14. 14_continents_14_pearlshade_abyss.json — 13.36 MB
+15. 15_continents_15_sunken_cadia.json — 13.01 MB
+16. 16_continents_16_subterra_ironroot.json — 13.25 MB
+17. 17_continents_17_umbral_deepforge.json — 13.08 MB
+18. 18_continents_18_crystal_nocturne.json — 13.18 MB
+19. 19_bestiary_and_hidden_sections.json — 0.91 MB
+
+Open the files one by one. Each file is valid JSON and formatted with indentation/line breaks.

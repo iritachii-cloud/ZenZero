@@ -1,0 +1,2681 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 8,
+  "partName": "realmContinents_08_Shirai Ryu Fire Garden",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 8,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "shirai_ryu_fire_garden",
+    "name": "Shirai Ryu Fire Garden",
+    "realm": "Earthrealm / Shirai Ryu",
+    "order": 8,
+    "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+    "summary": "Shirai Ryu Fire Garden is a realm-continent built around maple courtyards, forge temples, hellfire gardens, spear arenas. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "scorpion_kuai",
+        "name": "Scorpion — Kuai Liang (New Era)",
+        "baseName": "Scorpion",
+        "version": "New Era / Kuai Liang",
+        "realm": "Earthrealm / Shirai Ryu",
+        "role": "Fire ninja grandmaster"
+      },
+      {
+        "id": "scorpion_hanzo",
+        "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+        "baseName": "Scorpion",
+        "version": "Original timeline / Hanzo Hasashi",
+        "realm": "Netherrealm / Shirai Ryu",
+        "role": "Hellfire specter"
+      },
+      {
+        "id": "smoke",
+        "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+        "baseName": "Smoke",
+        "version": "New Era / Tomas Vrbada",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Smoke ninja"
+      }
+    ],
+    "regions": [
+      {
+        "id": "shirai_ryu_fire_garden_region_1",
+        "name": "Shirai Ryu Fire Garden — Tournament Gate",
+        "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+        "countries": [
+          {
+            "id": "shirai_ryu_fire_garden_country_1_1",
+            "name": "Shirai Ryu Fire Garden Citadel",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_1_1",
+                "name": "Shirai Ryu Fire Garden Citadel Kombat Guard",
+                "leader": {
+                  "id": "smoke",
+                  "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "baseName": "Smoke",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Citadel Kombat Guard",
+                  "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                  "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Smoke New Era / Tomas Vrbada Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Smoke",
+                    "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                    "version": "New Era / Tomas Vrbada",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Citadel Arena",
+              "Shirai Ryu Fire Garden Citadel Portal Gate",
+              "Shirai Ryu Fire Garden Citadel Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_1_2",
+            "name": "Shirai Ryu Fire Garden Province",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Shirai Ryu Fire Garden Province",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_1_2",
+                "name": "Shirai Ryu Fire Garden Province Kombat Guard",
+                "leader": {
+                  "id": "scorpion_kuai",
+                  "name": "Scorpion — Kuai Liang (New Era)",
+                  "baseName": "Scorpion",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Province Kombat Guard",
+                  "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion New Era / Kuai Liang Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Kuai Liang (New Era)",
+                    "version": "New Era / Kuai Liang",
+                    "realm": "Earthrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Province Arena",
+              "Shirai Ryu Fire Garden Province Portal Gate",
+              "Shirai Ryu Fire Garden Province Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_1_3",
+            "name": "Shirai Ryu Fire Garden Arena-State",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_1_3",
+                "name": "Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Arena-State Arena",
+              "Shirai Ryu Fire Garden Arena-State Portal Gate",
+              "Shirai Ryu Fire Garden Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shirai_ryu_fire_garden_monster_1_1",
+            "name": "Shirai Ryu Fire Garden Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_1_2",
+            "name": "Shirai Ryu Fire Garden Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_1_3",
+            "name": "Shirai Ryu Fire Garden Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shirai_ryu_fire_garden_region_2",
+        "name": "Shirai Ryu Fire Garden — Royal Arena",
+        "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+        "countries": [
+          {
+            "id": "shirai_ryu_fire_garden_country_2_1",
+            "name": "Shirai Ryu Fire Garden Citadel",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Shirai Ryu Fire Garden Citadel",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_2_1",
+                "name": "Shirai Ryu Fire Garden Citadel Kombat Guard",
+                "leader": {
+                  "id": "scorpion_kuai",
+                  "name": "Scorpion — Kuai Liang (New Era)",
+                  "baseName": "Scorpion",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Citadel Kombat Guard",
+                  "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion New Era / Kuai Liang Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Kuai Liang (New Era)",
+                    "version": "New Era / Kuai Liang",
+                    "realm": "Earthrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Citadel Arena",
+              "Shirai Ryu Fire Garden Citadel Portal Gate",
+              "Shirai Ryu Fire Garden Citadel Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_2_2",
+            "name": "Shirai Ryu Fire Garden Province",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Shirai Ryu Fire Garden Province",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_2_2",
+                "name": "Shirai Ryu Fire Garden Province Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Province Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Province Arena",
+              "Shirai Ryu Fire Garden Province Portal Gate",
+              "Shirai Ryu Fire Garden Province Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_2_3",
+            "name": "Shirai Ryu Fire Garden Arena-State",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_2_3",
+                "name": "Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                "leader": {
+                  "id": "smoke",
+                  "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "baseName": "Smoke",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                  "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                  "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Smoke New Era / Tomas Vrbada Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Smoke",
+                    "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                    "version": "New Era / Tomas Vrbada",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Arena-State Arena",
+              "Shirai Ryu Fire Garden Arena-State Portal Gate",
+              "Shirai Ryu Fire Garden Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shirai_ryu_fire_garden_monster_2_1",
+            "name": "Shirai Ryu Fire Garden Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_2_2",
+            "name": "Shirai Ryu Fire Garden Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_2_3",
+            "name": "Shirai Ryu Fire Garden Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shirai_ryu_fire_garden_region_3",
+        "name": "Shirai Ryu Fire Garden — Forbidden Shrine",
+        "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+        "countries": [
+          {
+            "id": "shirai_ryu_fire_garden_country_3_1",
+            "name": "Shirai Ryu Fire Garden Citadel",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Shirai Ryu Fire Garden Citadel",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_3_1",
+                "name": "Shirai Ryu Fire Garden Citadel Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Citadel Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Citadel Arena",
+              "Shirai Ryu Fire Garden Citadel Portal Gate",
+              "Shirai Ryu Fire Garden Citadel Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_3_2",
+            "name": "Shirai Ryu Fire Garden Province",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_3_2",
+                "name": "Shirai Ryu Fire Garden Province Kombat Guard",
+                "leader": {
+                  "id": "smoke",
+                  "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "baseName": "Smoke",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Province Kombat Guard",
+                  "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                  "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Smoke New Era / Tomas Vrbada Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Smoke",
+                    "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                    "version": "New Era / Tomas Vrbada",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Province Arena",
+              "Shirai Ryu Fire Garden Province Portal Gate",
+              "Shirai Ryu Fire Garden Province Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_3_3",
+            "name": "Shirai Ryu Fire Garden Arena-State",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_3_3",
+                "name": "Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                "leader": {
+                  "id": "scorpion_kuai",
+                  "name": "Scorpion — Kuai Liang (New Era)",
+                  "baseName": "Scorpion",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                  "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion New Era / Kuai Liang Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Kuai Liang (New Era)",
+                    "version": "New Era / Kuai Liang",
+                    "realm": "Earthrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Arena-State Arena",
+              "Shirai Ryu Fire Garden Arena-State Portal Gate",
+              "Shirai Ryu Fire Garden Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shirai_ryu_fire_garden_monster_3_1",
+            "name": "Shirai Ryu Fire Garden Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_3_2",
+            "name": "Shirai Ryu Fire Garden Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_3_3",
+            "name": "Shirai Ryu Fire Garden Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shirai_ryu_fire_garden_region_4",
+        "name": "Shirai Ryu Fire Garden — War Camp",
+        "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+        "countries": [
+          {
+            "id": "shirai_ryu_fire_garden_country_4_1",
+            "name": "Shirai Ryu Fire Garden Citadel",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_4_1",
+                "name": "Shirai Ryu Fire Garden Citadel Kombat Guard",
+                "leader": {
+                  "id": "smoke",
+                  "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "baseName": "Smoke",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Citadel Kombat Guard",
+                  "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                  "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Smoke New Era / Tomas Vrbada Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Smoke",
+                    "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                    "version": "New Era / Tomas Vrbada",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Citadel Arena",
+              "Shirai Ryu Fire Garden Citadel Portal Gate",
+              "Shirai Ryu Fire Garden Citadel Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_4_2",
+            "name": "Shirai Ryu Fire Garden Province",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Shirai Ryu Fire Garden Province",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_4_2",
+                "name": "Shirai Ryu Fire Garden Province Kombat Guard",
+                "leader": {
+                  "id": "scorpion_kuai",
+                  "name": "Scorpion — Kuai Liang (New Era)",
+                  "baseName": "Scorpion",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Province Kombat Guard",
+                  "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion New Era / Kuai Liang Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Kuai Liang (New Era)",
+                    "version": "New Era / Kuai Liang",
+                    "realm": "Earthrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Province Arena",
+              "Shirai Ryu Fire Garden Province Portal Gate",
+              "Shirai Ryu Fire Garden Province Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_4_3",
+            "name": "Shirai Ryu Fire Garden Arena-State",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_4_3",
+                "name": "Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Arena-State Arena",
+              "Shirai Ryu Fire Garden Arena-State Portal Gate",
+              "Shirai Ryu Fire Garden Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shirai_ryu_fire_garden_monster_4_1",
+            "name": "Shirai Ryu Fire Garden Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_4_2",
+            "name": "Shirai Ryu Fire Garden Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_4_3",
+            "name": "Shirai Ryu Fire Garden Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shirai_ryu_fire_garden_region_5",
+        "name": "Shirai Ryu Fire Garden — Portal Market",
+        "theme": "maple courtyards, forge temples, hellfire gardens, spear arenas",
+        "countries": [
+          {
+            "id": "shirai_ryu_fire_garden_country_5_1",
+            "name": "Shirai Ryu Fire Garden Citadel",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Citadel",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Shirai Ryu Fire Garden Citadel",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_5_1",
+                "name": "Shirai Ryu Fire Garden Citadel Kombat Guard",
+                "leader": {
+                  "id": "scorpion_kuai",
+                  "name": "Scorpion — Kuai Liang (New Era)",
+                  "baseName": "Scorpion",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Citadel Kombat Guard",
+                  "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion New Era / Kuai Liang Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Kuai Liang (New Era)",
+                    "version": "New Era / Kuai Liang",
+                    "realm": "Earthrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Citadel Arena",
+              "Shirai Ryu Fire Garden Citadel Portal Gate",
+              "Shirai Ryu Fire Garden Citadel Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_5_2",
+            "name": "Shirai Ryu Fire Garden Province",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "smoke",
+                "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                "baseName": "Smoke",
+                "version": "New Era / Tomas Vrbada",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Shirai Ryu Fire Garden Province",
+                "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Smoke New Era / Tomas Vrbada Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Smoke",
+                  "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Province",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_5_2",
+                "name": "Shirai Ryu Fire Garden Province Kombat Guard",
+                "leader": {
+                  "id": "scorpion_hanzo",
+                  "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "baseName": "Scorpion",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Province Kombat Guard",
+                  "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                  "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Scorpion",
+                    "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                    "version": "Original timeline / Hanzo Hasashi",
+                    "realm": "Netherrealm / Shirai Ryu"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Province Arena",
+              "Shirai Ryu Fire Garden Province Portal Gate",
+              "Shirai Ryu Fire Garden Province Armory"
+            ]
+          },
+          {
+            "id": "shirai_ryu_fire_garden_country_5_3",
+            "name": "Shirai Ryu Fire Garden Arena-State",
+            "government": "Earthrealm / Shirai Ryu kombat hierarchy",
+            "rulers": [
+              {
+                "id": "scorpion_kuai",
+                "name": "Scorpion — Kuai Liang (New Era)",
+                "baseName": "Scorpion",
+                "version": "New Era / Kuai Liang",
+                "realm": "Earthrealm / Shirai Ryu",
+                "role": "Ruler of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Kuai Liang (New Era) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Kuai Liang (New Era), head marked by New Era / Kuai Liang identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion New Era / Kuai Liang Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Kuai Liang (New Era)",
+                  "version": "New Era / Kuai Liang",
+                  "realm": "Earthrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "scorpion_hanzo",
+                "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                "baseName": "Scorpion",
+                "version": "Original timeline / Hanzo Hasashi",
+                "realm": "Netherrealm / Shirai Ryu",
+                "role": "Champion of Shirai Ryu Fire Garden Arena-State",
+                "personality": "Scorpion — Hanzo Hasashi (Original Timeline) is treated as a unique identity, not a duplicate of another Scorpion version.",
+                "background": "Version-specific record for Scorpion inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Scorpion — Hanzo Hasashi (Original Timeline), head marked by Original timeline / Hanzo Hasashi identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Scorpion Original timeline / Hanzo Hasashi Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Scorpion",
+                  "displayName": "Scorpion — Hanzo Hasashi (Original Timeline)",
+                  "version": "Original timeline / Hanzo Hasashi",
+                  "realm": "Netherrealm / Shirai Ryu"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shirai_ryu_fire_garden_army_5_3",
+                "name": "Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                "leader": {
+                  "id": "smoke",
+                  "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                  "baseName": "Smoke",
+                  "version": "New Era / Tomas Vrbada",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Shirai Ryu Fire Garden Arena-State Kombat Guard",
+                  "personality": "Smoke — Tomas Vrbada (New Era Lin Kuei) is treated as a unique identity, not a duplicate of another Smoke version.",
+                  "background": "Version-specific record for Smoke inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Smoke — Tomas Vrbada (New Era Lin Kuei), head marked by New Era / Tomas Vrbada identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from maple courtyards, forge temples, hellfire gardens, spear arenas, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Smoke New Era / Tomas Vrbada Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Smoke",
+                    "displayName": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+                    "version": "New Era / Tomas Vrbada",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shirai Ryu Fire Garden Arena-State Arena",
+              "Shirai Ryu Fire Garden Arena-State Portal Gate",
+              "Shirai Ryu Fire Garden Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shirai_ryu_fire_garden_monster_5_1",
+            "name": "Shirai Ryu Fire Garden Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_5_2",
+            "name": "Shirai Ryu Fire Garden Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shirai_ryu_fire_garden_monster_5_3",
+            "name": "Shirai Ryu Fire Garden Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by maple courtyards, forge temples, hellfire gardens, spear arenas.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Shirai Ryu Fire Garden Grand Arena",
+      "Shirai Ryu Fire Garden Portal Bridge",
+      "Shirai Ryu Fire Garden Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

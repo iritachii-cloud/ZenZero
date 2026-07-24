@@ -1,0 +1,2697 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 17,
+  "partName": "realmContinents_17_Cyber Initiative Factory Zone",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 17,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "cyber_initiative_factory_zone",
+    "name": "Cyber Initiative Factory Zone",
+    "realm": "Earthrealm / Lin Kuei Cyber Grid",
+    "order": 17,
+    "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+    "summary": "Cyber Initiative Factory Zone is a realm-continent built around assembly halls, processor shrines, neon coolant rivers, conversion theaters. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "cyrax_cyber",
+        "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+        "baseName": "Cyrax",
+        "version": "Original cyber initiative",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cyber ninja"
+      },
+      {
+        "id": "sektor_cyber",
+        "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+        "baseName": "Sektor",
+        "version": "Original cyber initiative",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cyber commander"
+      },
+      {
+        "id": "frost",
+        "name": "Frost — Cyber Cryomancer Variant",
+        "baseName": "Frost",
+        "version": "Cyberized variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cryomancer rebel"
+      },
+      {
+        "id": "cyrax_human",
+        "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+        "baseName": "Cyrax",
+        "version": "New Era human variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Tech ninja"
+      },
+      {
+        "id": "sektor_human",
+        "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+        "baseName": "Sektor",
+        "version": "New Era human variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "War-tech ninja"
+      }
+    ],
+    "regions": [
+      {
+        "id": "cyber_initiative_factory_zone_region_1",
+        "name": "Cyber Initiative Factory Zone — Tournament Gate",
+        "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+        "countries": [
+          {
+            "id": "cyber_initiative_factory_zone_country_1_1",
+            "name": "Cyber Initiative Factory Zone Citadel",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Citadel",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Citadel",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_1_1",
+                "name": "Cyber Initiative Factory Zone Citadel Kombat Guard",
+                "leader": {
+                  "id": "frost",
+                  "name": "Frost — Cyber Cryomancer Variant",
+                  "baseName": "Frost",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Citadel Kombat Guard",
+                  "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                  "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Frost Cyberized variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Frost",
+                    "displayName": "Frost — Cyber Cryomancer Variant",
+                    "version": "Cyberized variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Citadel Arena",
+              "Cyber Initiative Factory Zone Citadel Portal Gate",
+              "Cyber Initiative Factory Zone Citadel Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_1_2",
+            "name": "Cyber Initiative Factory Zone Province",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Province",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Province",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_1_2",
+                "name": "Cyber Initiative Factory Zone Province Kombat Guard",
+                "leader": {
+                  "id": "cyrax_human",
+                  "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "baseName": "Cyrax",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Province Kombat Guard",
+                  "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Province Arena",
+              "Cyber Initiative Factory Zone Province Portal Gate",
+              "Cyber Initiative Factory Zone Province Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_1_3",
+            "name": "Cyber Initiative Factory Zone Arena-State",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_1_3",
+                "name": "Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                "leader": {
+                  "id": "cyrax_cyber",
+                  "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "baseName": "Cyrax",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                  "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Arena-State Arena",
+              "Cyber Initiative Factory Zone Arena-State Portal Gate",
+              "Cyber Initiative Factory Zone Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "cyber_initiative_factory_zone_monster_1_1",
+            "name": "Cyber Initiative Factory Zone Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_1_2",
+            "name": "Cyber Initiative Factory Zone Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_1_3",
+            "name": "Cyber Initiative Factory Zone Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "cyber_initiative_factory_zone_region_2",
+        "name": "Cyber Initiative Factory Zone — Royal Arena",
+        "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+        "countries": [
+          {
+            "id": "cyber_initiative_factory_zone_country_2_1",
+            "name": "Cyber Initiative Factory Zone Citadel",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Citadel",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Citadel",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_2_1",
+                "name": "Cyber Initiative Factory Zone Citadel Kombat Guard",
+                "leader": {
+                  "id": "cyrax_human",
+                  "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "baseName": "Cyrax",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Citadel Kombat Guard",
+                  "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Citadel Arena",
+              "Cyber Initiative Factory Zone Citadel Portal Gate",
+              "Cyber Initiative Factory Zone Citadel Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_2_2",
+            "name": "Cyber Initiative Factory Zone Province",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Province",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Province",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_2_2",
+                "name": "Cyber Initiative Factory Zone Province Kombat Guard",
+                "leader": {
+                  "id": "sektor_human",
+                  "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "baseName": "Sektor",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Province Kombat Guard",
+                  "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Province Arena",
+              "Cyber Initiative Factory Zone Province Portal Gate",
+              "Cyber Initiative Factory Zone Province Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_2_3",
+            "name": "Cyber Initiative Factory Zone Arena-State",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_2_3",
+                "name": "Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                "leader": {
+                  "id": "sektor_cyber",
+                  "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "baseName": "Sektor",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                  "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Arena-State Arena",
+              "Cyber Initiative Factory Zone Arena-State Portal Gate",
+              "Cyber Initiative Factory Zone Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "cyber_initiative_factory_zone_monster_2_1",
+            "name": "Cyber Initiative Factory Zone Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_2_2",
+            "name": "Cyber Initiative Factory Zone Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_2_3",
+            "name": "Cyber Initiative Factory Zone Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "cyber_initiative_factory_zone_region_3",
+        "name": "Cyber Initiative Factory Zone — Forbidden Shrine",
+        "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+        "countries": [
+          {
+            "id": "cyber_initiative_factory_zone_country_3_1",
+            "name": "Cyber Initiative Factory Zone Citadel",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Citadel",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Citadel",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_3_1",
+                "name": "Cyber Initiative Factory Zone Citadel Kombat Guard",
+                "leader": {
+                  "id": "sektor_human",
+                  "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "baseName": "Sektor",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Citadel Kombat Guard",
+                  "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Citadel Arena",
+              "Cyber Initiative Factory Zone Citadel Portal Gate",
+              "Cyber Initiative Factory Zone Citadel Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_3_2",
+            "name": "Cyber Initiative Factory Zone Province",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Province",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Province",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_3_2",
+                "name": "Cyber Initiative Factory Zone Province Kombat Guard",
+                "leader": {
+                  "id": "cyrax_cyber",
+                  "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "baseName": "Cyrax",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Province Kombat Guard",
+                  "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Province Arena",
+              "Cyber Initiative Factory Zone Province Portal Gate",
+              "Cyber Initiative Factory Zone Province Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_3_3",
+            "name": "Cyber Initiative Factory Zone Arena-State",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_3_3",
+                "name": "Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                "leader": {
+                  "id": "frost",
+                  "name": "Frost — Cyber Cryomancer Variant",
+                  "baseName": "Frost",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                  "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                  "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Frost Cyberized variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Frost",
+                    "displayName": "Frost — Cyber Cryomancer Variant",
+                    "version": "Cyberized variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Arena-State Arena",
+              "Cyber Initiative Factory Zone Arena-State Portal Gate",
+              "Cyber Initiative Factory Zone Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "cyber_initiative_factory_zone_monster_3_1",
+            "name": "Cyber Initiative Factory Zone Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_3_2",
+            "name": "Cyber Initiative Factory Zone Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_3_3",
+            "name": "Cyber Initiative Factory Zone Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "cyber_initiative_factory_zone_region_4",
+        "name": "Cyber Initiative Factory Zone — War Camp",
+        "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+        "countries": [
+          {
+            "id": "cyber_initiative_factory_zone_country_4_1",
+            "name": "Cyber Initiative Factory Zone Citadel",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_human",
+                "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                "baseName": "Cyrax",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Citadel",
+                "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Citadel",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_4_1",
+                "name": "Cyber Initiative Factory Zone Citadel Kombat Guard",
+                "leader": {
+                  "id": "cyrax_cyber",
+                  "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "baseName": "Cyrax",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Citadel Kombat Guard",
+                  "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Citadel Arena",
+              "Cyber Initiative Factory Zone Citadel Portal Gate",
+              "Cyber Initiative Factory Zone Citadel Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_4_2",
+            "name": "Cyber Initiative Factory Zone Province",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Province",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Province",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_4_2",
+                "name": "Cyber Initiative Factory Zone Province Kombat Guard",
+                "leader": {
+                  "id": "sektor_cyber",
+                  "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "baseName": "Sektor",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Province Kombat Guard",
+                  "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Province Arena",
+              "Cyber Initiative Factory Zone Province Portal Gate",
+              "Cyber Initiative Factory Zone Province Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_4_3",
+            "name": "Cyber Initiative Factory Zone Arena-State",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_4_3",
+                "name": "Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                "leader": {
+                  "id": "cyrax_human",
+                  "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                  "baseName": "Cyrax",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                  "personality": "Cyrax — Human Lin Kuei Engineer (New Era) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                  "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Cyrax — Human Lin Kuei Engineer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Cyrax New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Cyrax",
+                    "displayName": "Cyrax — Human Lin Kuei Engineer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Arena-State Arena",
+              "Cyber Initiative Factory Zone Arena-State Portal Gate",
+              "Cyber Initiative Factory Zone Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "cyber_initiative_factory_zone_monster_4_1",
+            "name": "Cyber Initiative Factory Zone Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_4_2",
+            "name": "Cyber Initiative Factory Zone Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_4_3",
+            "name": "Cyber Initiative Factory Zone Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "cyber_initiative_factory_zone_region_5",
+        "name": "Cyber Initiative Factory Zone — Portal Market",
+        "theme": "assembly halls, processor shrines, neon coolant rivers, conversion theaters",
+        "countries": [
+          {
+            "id": "cyber_initiative_factory_zone_country_5_1",
+            "name": "Cyber Initiative Factory Zone Citadel",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_human",
+                "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                "baseName": "Sektor",
+                "version": "New Era human variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Citadel",
+                "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "ice blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor New Era human variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Citadel",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_5_1",
+                "name": "Cyber Initiative Factory Zone Citadel Kombat Guard",
+                "leader": {
+                  "id": "sektor_cyber",
+                  "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "baseName": "Sektor",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Citadel Kombat Guard",
+                  "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor Original cyber initiative Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                    "version": "Original cyber initiative",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Citadel Arena",
+              "Cyber Initiative Factory Zone Citadel Portal Gate",
+              "Cyber Initiative Factory Zone Citadel Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_5_2",
+            "name": "Cyber Initiative Factory Zone Province",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "cyrax_cyber",
+                "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                "baseName": "Cyrax",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Province",
+                "personality": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline) is treated as a unique identity, not a duplicate of another Cyrax version.",
+                "background": "Version-specific record for Cyrax inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Cyrax Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Cyrax",
+                  "displayName": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Province",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_5_2",
+                "name": "Cyber Initiative Factory Zone Province Kombat Guard",
+                "leader": {
+                  "id": "frost",
+                  "name": "Frost — Cyber Cryomancer Variant",
+                  "baseName": "Frost",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Province Kombat Guard",
+                  "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                  "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Frost Cyberized variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Frost",
+                    "displayName": "Frost — Cyber Cryomancer Variant",
+                    "version": "Cyberized variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Province Arena",
+              "Cyber Initiative Factory Zone Province Portal Gate",
+              "Cyber Initiative Factory Zone Province Armory"
+            ]
+          },
+          {
+            "id": "cyber_initiative_factory_zone_country_5_3",
+            "name": "Cyber Initiative Factory Zone Arena-State",
+            "government": "Earthrealm / Lin Kuei Cyber Grid kombat hierarchy",
+            "rulers": [
+              {
+                "id": "sektor_cyber",
+                "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                "baseName": "Sektor",
+                "version": "Original cyber initiative",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Ruler of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline) is treated as a unique identity, not a duplicate of another Sektor version.",
+                "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline), head marked by Original cyber initiative identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Sektor Original cyber initiative Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Sektor",
+                  "displayName": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+                  "version": "Original cyber initiative",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "frost",
+                "name": "Frost — Cyber Cryomancer Variant",
+                "baseName": "Frost",
+                "version": "Cyberized variant",
+                "realm": "Earthrealm / Lin Kuei",
+                "role": "Champion of Cyber Initiative Factory Zone Arena-State",
+                "personality": "Frost — Cyber Cryomancer Variant is treated as a unique identity, not a duplicate of another Frost version.",
+                "background": "Version-specific record for Frost inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Frost — Cyber Cryomancer Variant, head marked by Cyberized variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Frost Cyberized variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Frost",
+                  "displayName": "Frost — Cyber Cryomancer Variant",
+                  "version": "Cyberized variant",
+                  "realm": "Earthrealm / Lin Kuei"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "cyber_initiative_factory_zone_army_5_3",
+                "name": "Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                "leader": {
+                  "id": "sektor_human",
+                  "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+                  "baseName": "Sektor",
+                  "version": "New Era human variant",
+                  "realm": "Earthrealm / Lin Kuei",
+                  "role": "Army Leader of Cyber Initiative Factory Zone Arena-State Kombat Guard",
+                  "personality": "Sektor — Human Lin Kuei Armorer (New Era) is treated as a unique identity, not a duplicate of another Sektor version.",
+                  "background": "Version-specific record for Sektor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Sektor — Human Lin Kuei Armorer (New Era), head marked by New Era human variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as ice blade, aura drawn from assembly halls, processor shrines, neon coolant rivers, conversion theaters, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "ice blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Sektor New Era human variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Sektor",
+                    "displayName": "Sektor — Human Lin Kuei Armorer (New Era)",
+                    "version": "New Era human variant",
+                    "realm": "Earthrealm / Lin Kuei"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Cyber Initiative Factory Zone Arena-State Arena",
+              "Cyber Initiative Factory Zone Arena-State Portal Gate",
+              "Cyber Initiative Factory Zone Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "cyber_initiative_factory_zone_monster_5_1",
+            "name": "Cyber Initiative Factory Zone Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_5_2",
+            "name": "Cyber Initiative Factory Zone Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "cyber_initiative_factory_zone_monster_5_3",
+            "name": "Cyber Initiative Factory Zone Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by assembly halls, processor shrines, neon coolant rivers, conversion theaters.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Cyber Initiative Factory Zone Grand Arena",
+      "Cyber Initiative Factory Zone Portal Bridge",
+      "Cyber Initiative Factory Zone Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+# World of Solo Leveling — Grand Hunter Monarch
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Human appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Awakened Hunter
+Awakened Hunter, category: Race / Species / Class, visual identity: Awakened Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Awakened Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — E-Rank Hunter
+E-Rank Hunter, category: Race / Species / Class, visual identity: E-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: E-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — D-Rank Hunter
+D-Rank Hunter, category: Race / Species / Class, visual identity: D-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: D-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — C-Rank Hunter
+C-Rank Hunter, category: Race / Species / Class, visual identity: C-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: C-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — B-Rank Hunter
+B-Rank Hunter, category: Race / Species / Class, visual identity: B-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: B-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — A-Rank Hunter
+A-Rank Hunter, category: Race / Species / Class, visual identity: A-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: A-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — S-Rank Hunter
+S-Rank Hunter, category: Race / Species / Class, visual identity: S-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: S-Rank Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — National Level Hunter
+National Level Hunter, category: Race / Species / Class, visual identity: National Level Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: National Level Hunter appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Player
+Player, category: Race / Species / Class, visual identity: Player appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Player appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ruler Vessel
+Ruler Vessel, category: Race / Species / Class, visual identity: Ruler Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Ruler Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Monarch Vessel
+Monarch Vessel, category: Race / Species / Class, visual identity: Monarch Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Monarch Vessel appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Soldier
+Shadow Soldier, category: Race / Species / Class, visual identity: Shadow Soldier appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Shadow Soldier appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Commander
+Shadow Commander, category: Race / Species / Class, visual identity: Shadow Commander appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Shadow Commander appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Beast
+Shadow Beast, category: Race / Species / Class, visual identity: Shadow Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Shadow Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Noble
+Demon Noble, category: Race / Species / Class, visual identity: Demon Noble appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Demon Noble appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon
+Demon, category: Race / Species / Class, visual identity: Demon appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Demon appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — High Orc
+High Orc, category: Race / Species / Class, visual identity: High Orc appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: High Orc appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Orc
+Orc, category: Race / Species / Class, visual identity: Orc appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Orc appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ice Elf
+Ice Elf, category: Race / Species / Class, visual identity: Ice Elf appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Ice Elf appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Beast
+Magic Beast, category: Race / Species / Class, visual identity: Magic Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Magic Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ant Monster
+Ant Monster, category: Race / Species / Class, visual identity: Ant Monster appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Ant Monster appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon
+Dragon, category: Race / Species / Class, visual identity: Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wyvern
+Wyvern, category: Race / Species / Class, visual identity: Wyvern appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Wyvern appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant
+Giant, category: Race / Species / Class, visual identity: Giant appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Giant appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Knight Construct
+Knight Construct, category: Race / Species / Class, visual identity: Knight Construct appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Knight Construct appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Stone Statue
+Stone Statue, category: Race / Species / Class, visual identity: Stone Statue appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Stone Statue appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dungeon Boss
+Dungeon Boss, category: Race / Species / Class, visual identity: Dungeon Boss appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Dungeon Boss appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gate Aberration
+Gate Aberration, category: Race / Species / Class, visual identity: Gate Aberration appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Gate Aberration appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ruler
+Ruler, category: Race / Species / Class, visual identity: Ruler appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Ruler appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Monarch
+Monarch, category: Race / Species / Class, visual identity: Monarch appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Monarch appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Architect Construct
+Architect Construct, category: Race / Species / Class, visual identity: Architect Construct appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Architect Construct appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — System Entity
+System Entity, category: Race / Species / Class, visual identity: System Entity appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: System Entity appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Plague Creature
+Plague Creature, category: Race / Species / Class, visual identity: Plague Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Plague Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Frost Creature
+Frost Creature, category: Race / Species / Class, visual identity: Frost Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Frost Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Flame Creature
+Flame Creature, category: Race / Species / Class, visual identity: Flame Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Flame Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Iron Body Creature
+Iron Body Creature, category: Race / Species / Class, visual identity: Iron Body Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Iron Body Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Beast Monarch Kin
+Beast Monarch Kin, category: Race / Species / Class, visual identity: Beast Monarch Kin appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Beast Monarch Kin appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Transfiguration Creature
+Transfiguration Creature, category: Race / Species / Class, visual identity: Transfiguration Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Transfiguration Creature appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Itarim-Touched
+Itarim-Touched, category: Race / Species / Class, visual identity: Itarim-Touched appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Itarim-Touched appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mana Beast
+Mana Beast, category: Race / Species / Class, visual identity: Mana Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Mana Beast appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raid Healer
+Raid Healer, category: Race / Species / Class, visual identity: Raid Healer appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Raid Healer appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raid Tank
+Raid Tank, category: Race / Species / Class, visual identity: Raid Tank appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Raid Tank appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raid Assassin
+Raid Assassin, category: Race / Species / Class, visual identity: Raid Assassin appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Raid Assassin appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raid Mage
+Raid Mage, category: Race / Species / Class, visual identity: Raid Mage appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Raid Mage appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raid Archer
+Raid Archer, category: Race / Species / Class, visual identity: Raid Archer appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Raid Archer appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dimensional Refugee
+Dimensional Refugee, category: Race / Species / Class, visual identity: Dimensional Refugee appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Dimensional Refugee appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Dragon
+Shadow Dragon, category: Race / Species / Class, visual identity: Shadow Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling., landscape/body/structure: Shadow Dragon appears as a race/species/rank category for Solo Leveling atlas storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hunter
+Hunter, category: Profession, visual identity: Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Monarch
+Shadow Monarch, category: Profession, visual identity: Shadow Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Shadow Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guild Master
+Guild Master, category: Profession, visual identity: Guild Master is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Guild Master is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Raid Leader
+Raid Leader, category: Profession, visual identity: Raid Leader is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Raid Leader is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tank Hunter
+Tank Hunter, category: Profession, visual identity: Tank Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Tank Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mage Hunter
+Mage Hunter, category: Profession, visual identity: Mage Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Mage Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Healer Hunter
+Healer Hunter, category: Profession, visual identity: Healer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Healer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Assassin Hunter
+Assassin Hunter, category: Profession, visual identity: Assassin Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Assassin Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fighter Hunter
+Fighter Hunter, category: Profession, visual identity: Fighter Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Fighter Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Archer Hunter
+Archer Hunter, category: Profession, visual identity: Archer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Archer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner Hunter
+Summoner Hunter, category: Profession, visual identity: Summoner Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Summoner Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Necromancer Hunter
+Necromancer Hunter, category: Profession, visual identity: Necromancer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Necromancer Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Association Chairman
+Association Chairman, category: Profession, visual identity: Association Chairman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Association Chairman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Surveillance Agent
+Surveillance Agent, category: Profession, visual identity: Surveillance Agent is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Surveillance Agent is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dungeon Analyst
+Dungeon Analyst, category: Profession, visual identity: Dungeon Analyst is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Dungeon Analyst is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gate Surveyor
+Gate Surveyor, category: Profession, visual identity: Gate Surveyor is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Gate Surveyor is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mana Engineer
+Mana Engineer, category: Profession, visual identity: Mana Engineer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Mana Engineer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Raid Porter
+Raid Porter, category: Profession, visual identity: Raid Porter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Raid Porter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Relic Appraiser
+Relic Appraiser, category: Profession, visual identity: Relic Appraiser is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Relic Appraiser is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guild Strategist
+Guild Strategist, category: Profession, visual identity: Guild Strategist is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Guild Strategist is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — National Level Hunter
+National Level Hunter, category: Profession, visual identity: National Level Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: National Level Hunter is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ruler Vessel
+Ruler Vessel, category: Profession, visual identity: Ruler Vessel is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Ruler Vessel is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Monarch
+Monarch, category: Profession, visual identity: Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Monarch is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Marshal
+Shadow Marshal, category: Profession, visual identity: Shadow Marshal is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Shadow Marshal is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Knight
+Shadow Knight, category: Profession, visual identity: Shadow Knight is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Shadow Knight is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Mage
+Shadow Mage, category: Profession, visual identity: Shadow Mage is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Shadow Mage is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Beast Rider
+Shadow Beast Rider, category: Profession, visual identity: Shadow Beast Rider is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Shadow Beast Rider is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Noble
+Demon Noble, category: Profession, visual identity: Demon Noble is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Demon Noble is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dungeon Boss
+Dungeon Boss, category: Profession, visual identity: Dungeon Boss is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Dungeon Boss is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Monster Commander
+Monster Commander, category: Profession, visual identity: Monster Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Monster Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ant Commander
+Ant Commander, category: Profession, visual identity: Ant Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Ant Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Lord
+Dragon Lord, category: Profession, visual identity: Dragon Lord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Dragon Lord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Frost Warlord
+Frost Warlord, category: Profession, visual identity: Frost Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Frost Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Flame Warlord
+Flame Warlord, category: Profession, visual identity: Flame Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Flame Warlord is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Plague Sorcerer
+Plague Sorcerer, category: Profession, visual identity: Plague Sorcerer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Plague Sorcerer is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Orc Shaman
+Orc Shaman, category: Profession, visual identity: Orc Shaman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Orc Shaman is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ice Elf Commander
+Ice Elf Commander, category: Profession, visual identity: Ice Elf Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Ice Elf Commander is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — System Administrator
+System Administrator, category: Profession, visual identity: System Administrator is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: System Administrator is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Double Dungeon Priest
+Double Dungeon Priest, category: Profession, visual identity: Double Dungeon Priest is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Double Dungeon Priest is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gate Broker
+Gate Broker, category: Profession, visual identity: Gate Broker is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., landscape/body/structure: Gate Broker is a worldbuilding profession tied to raids, gates, dungeons, monarch war, guild politics, or shadow command., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

@@ -1,0 +1,428 @@
+# World of One Piece — Grand Line
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human Cultural Relic
+Human Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fish-Man
+Fish-Man, category: Race / Species / Class, visual identity: Fish-Man society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Fish-Man society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fish-Man Cultural Relic
+Fish-Man Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Merfolk
+Merfolk, category: Race / Species / Class, visual identity: Merfolk society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Merfolk society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Merfolk Cultural Relic
+Merfolk Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mink Tribe
+Mink Tribe, category: Race / Species / Class, visual identity: Mink Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Mink Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mink Tribe Cultural Relic
+Mink Tribe Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant
+Giant, category: Race / Species / Class, visual identity: Giant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Giant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant Cultural Relic
+Giant Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Giant
+Ancient Giant, category: Race / Species / Class, visual identity: Ancient Giant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Ancient Giant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Giant Cultural Relic
+Ancient Giant Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tontatta Dwarf
+Tontatta Dwarf, category: Race / Species / Class, visual identity: Tontatta Dwarf society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Tontatta Dwarf society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tontatta Dwarf Cultural Relic
+Tontatta Dwarf Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sky Islander
+Sky Islander, category: Race / Species / Class, visual identity: Sky Islander society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Sky Islander society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sky Islander Cultural Relic
+Sky Islander Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shandian
+Shandian, category: Race / Species / Class, visual identity: Shandian society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Shandian society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shandian Cultural Relic
+Shandian Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Birkan
+Birkan, category: Race / Species / Class, visual identity: Birkan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Birkan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Birkan Cultural Relic
+Birkan Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lunarian
+Lunarian, category: Race / Species / Class, visual identity: Lunarian society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Lunarian society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lunarian Cultural Relic
+Lunarian Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oni
+Oni, category: Race / Species / Class, visual identity: Oni society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Oni society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oni Cultural Relic
+Oni Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Three-Eye Tribe
+Three-Eye Tribe, category: Race / Species / Class, visual identity: Three-Eye Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Three-Eye Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Three-Eye Tribe Cultural Relic
+Three-Eye Tribe Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Longarm Tribe
+Longarm Tribe, category: Race / Species / Class, visual identity: Longarm Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Longarm Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Longarm Tribe Cultural Relic
+Longarm Tribe Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Longleg Tribe
+Longleg Tribe, category: Race / Species / Class, visual identity: Longleg Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Longleg Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Longleg Tribe Cultural Relic
+Longleg Tribe Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snakeneck Tribe
+Snakeneck Tribe, category: Race / Species / Class, visual identity: Snakeneck Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Snakeneck Tribe society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snakeneck Tribe Cultural Relic
+Snakeneck Tribe Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg
+Cyborg, category: Race / Species / Class, visual identity: Cyborg society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Cyborg society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Cultural Relic
+Cyborg Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Modified Human
+Modified Human, category: Race / Species / Class, visual identity: Modified Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Modified Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Modified Human Cultural Relic
+Modified Human Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Clone Soldier
+Clone Soldier, category: Race / Species / Class, visual identity: Clone Soldier society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Clone Soldier society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Clone Soldier Cultural Relic
+Clone Soldier Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Homie
+Homie, category: Race / Species / Class, visual identity: Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Homie Cultural Relic
+Homie Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zombie Homie
+Zombie Homie, category: Race / Species / Class, visual identity: Zombie Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Zombie Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zombie Homie Cultural Relic
+Zombie Homie Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Skeleton
+Living Skeleton, category: Race / Species / Class, visual identity: Living Skeleton society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Living Skeleton society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Skeleton Cultural Relic
+Living Skeleton Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Reindeer Zoan
+Reindeer Zoan, category: Race / Species / Class, visual identity: Reindeer Zoan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Reindeer Zoan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Reindeer Zoan Cultural Relic
+Reindeer Zoan Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zoan Shifter
+Zoan Shifter, category: Race / Species / Class, visual identity: Zoan Shifter society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Zoan Shifter society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zoan Shifter Cultural Relic
+Zoan Shifter Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mythical Zoan Vessel
+Mythical Zoan Vessel, category: Race / Species / Class, visual identity: Mythical Zoan Vessel society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Mythical Zoan Vessel society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mythical Zoan Vessel Cultural Relic
+Mythical Zoan Vessel Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Logia Vessel
+Logia Vessel, category: Race / Species / Class, visual identity: Logia Vessel society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Logia Vessel society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Logia Vessel Cultural Relic
+Logia Vessel Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Paramecia Awakened
+Paramecia Awakened, category: Race / Species / Class, visual identity: Paramecia Awakened society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Paramecia Awakened society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Paramecia Awakened Cultural Relic
+Paramecia Awakened Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Haki Prodigy
+Haki Prodigy, category: Race / Species / Class, visual identity: Haki Prodigy society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Haki Prodigy society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Haki Prodigy Cultural Relic
+Haki Prodigy Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Samurai Clanborn
+Samurai Clanborn, category: Race / Species / Class, visual identity: Samurai Clanborn society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Samurai Clanborn society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Samurai Clanborn Cultural Relic
+Samurai Clanborn Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kuja Warrior
+Kuja Warrior, category: Race / Species / Class, visual identity: Kuja Warrior society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Kuja Warrior society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kuja Warrior Cultural Relic
+Kuja Warrior Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial Dragon Bloodline
+Celestial Dragon Bloodline, category: Race / Species / Class, visual identity: Celestial Dragon Bloodline society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Celestial Dragon Bloodline society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial Dragon Bloodline Cultural Relic
+Celestial Dragon Bloodline Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Revolutionary Human
+Revolutionary Human, category: Race / Species / Class, visual identity: Revolutionary Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Revolutionary Human society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Revolutionary Human Cultural Relic
+Revolutionary Human Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Marine Officer Lineage
+Marine Officer Lineage, category: Race / Species / Class, visual identity: Marine Officer Lineage society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Marine Officer Lineage society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Marine Officer Lineage Cultural Relic
+Marine Officer Lineage Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Poneglyph Keeper
+Poneglyph Keeper, category: Race / Species / Class, visual identity: Poneglyph Keeper society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Poneglyph Keeper society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Poneglyph Keeper Cultural Relic
+Poneglyph Keeper Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea King Speaker
+Sea King Speaker, category: Race / Species / Class, visual identity: Sea King Speaker society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Sea King Speaker society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea King Speaker Cultural Relic
+Sea King Speaker Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bubble Diver
+Bubble Diver, category: Race / Species / Class, visual identity: Bubble Diver society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Bubble Diver society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bubble Diver Cultural Relic
+Bubble Diver Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Whale-Priest
+Whale-Priest, category: Race / Species / Class, visual identity: Whale-Priest society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Whale-Priest society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Whale-Priest Cultural Relic
+Whale-Priest Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Germa Gene-Knight
+Germa Gene-Knight, category: Race / Species / Class, visual identity: Germa Gene-Knight society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Germa Gene-Knight society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Germa Gene-Knight Cultural Relic
+Germa Gene-Knight Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cipher Pol Agent
+Cipher Pol Agent, category: Race / Species / Class, visual identity: Cipher Pol Agent society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Cipher Pol Agent society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cipher Pol Agent Cultural Relic
+Cipher Pol Agent Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Weather Witch
+Weather Witch, category: Race / Species / Class, visual identity: Weather Witch society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Weather Witch society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Weather Witch Cultural Relic
+Weather Witch Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Soul-Bound
+Soul-Bound, category: Race / Species / Class, visual identity: Soul-Bound society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Soul-Bound society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Soul-Bound Cultural Relic
+Soul-Bound Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow-Stitched
+Shadow-Stitched, category: Race / Species / Class, visual identity: Shadow-Stitched society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Shadow-Stitched society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow-Stitched Cultural Relic
+Shadow-Stitched Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Candy Homie
+Candy Homie, category: Race / Species / Class, visual identity: Candy Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Candy Homie society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Candy Homie Cultural Relic
+Candy Homie Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragonkin Myth-Zoan
+Dragonkin Myth-Zoan, category: Race / Species / Class, visual identity: Dragonkin Myth-Zoan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Dragonkin Myth-Zoan society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragonkin Myth-Zoan Cultural Relic
+Dragonkin Myth-Zoan Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Leviathan Hybrid
+Leviathan Hybrid, category: Race / Species / Class, visual identity: Leviathan Hybrid society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Leviathan Hybrid society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Leviathan Hybrid Cultural Relic
+Leviathan Hybrid Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dawn-Clan Descendant
+Dawn-Clan Descendant, category: Race / Species / Class, visual identity: Dawn-Clan Descendant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Dawn-Clan Descendant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dawn-Clan Descendant Cultural Relic
+Dawn-Clan Descendant Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon-Folk Remnant
+Moon-Folk Remnant, category: Race / Species / Class, visual identity: Moon-Folk Remnant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Moon-Folk Remnant society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon-Folk Remnant Cultural Relic
+Moon-Folk Remnant Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Robot Kin
+Ancient Robot Kin, category: Race / Species / Class, visual identity: Ancient Robot Kin society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Ancient Robot Kin society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ancient Robot Kin Cultural Relic
+Ancient Robot Kin Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Den-Den Mushi Symbiote
+Den-Den Mushi Symbiote, category: Race / Species / Class, visual identity: Den-Den Mushi Symbiote society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Den-Den Mushi Symbiote society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Den-Den Mushi Symbiote Cultural Relic
+Den-Den Mushi Symbiote Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Fruit Chimera
+Devil-Fruit Chimera, category: Race / Species / Class, visual identity: Devil-Fruit Chimera society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Devil-Fruit Chimera society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil-Fruit Chimera Cultural Relic
+Devil-Fruit Chimera Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea-Prism Touched
+Sea-Prism Touched, category: Race / Species / Class, visual identity: Sea-Prism Touched society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., landscape/body/structure: Sea-Prism Touched society in this atlas is adapted to the One Piece sea-world through islands, ships, inherited dreams, Haki pressure, Devil Fruit consequences, and local history., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea-Prism Touched Cultural Relic
+Sea-Prism Touched Cultural Relic, category: Race / Species / Class, visual identity: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, landscape/body/structure: signature One Piece combat tool, Devil Fruit power, Haki style, sword, rifle, staff, song, surgery field, or body-as-weapon, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pirate Captain
+Pirate Captain, category: Profession, visual identity: A Pirate Captain uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Pirate Captain uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Swordsman
+Swordsman, category: Profession, visual identity: A Swordsman uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Swordsman uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Navigator
+Navigator, category: Profession, visual identity: A Navigator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Navigator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sniper
+Sniper, category: Profession, visual identity: A Sniper uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Sniper uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cook Fighter
+Cook Fighter, category: Profession, visual identity: A Cook Fighter uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Cook Fighter uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Doctor
+Doctor, category: Profession, visual identity: A Doctor uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Doctor uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Archaeologist
+Archaeologist, category: Profession, visual identity: A Archaeologist uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Archaeologist uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shipwright
+Shipwright, category: Profession, visual identity: A Shipwright uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Shipwright uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Musician
+Musician, category: Profession, visual identity: A Musician uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Musician uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Helmsman
+Helmsman, category: Profession, visual identity: A Helmsman uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Helmsman uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Marine Admiral
+Marine Admiral, category: Profession, visual identity: A Marine Admiral uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Marine Admiral uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Marine Vice Admiral
+Marine Vice Admiral, category: Profession, visual identity: A Marine Vice Admiral uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Marine Vice Admiral uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Revolutionary Commander
+Revolutionary Commander, category: Profession, visual identity: A Revolutionary Commander uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Revolutionary Commander uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cipher Pol Assassin
+Cipher Pol Assassin, category: Profession, visual identity: A Cipher Pol Assassin uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Cipher Pol Assassin uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Samurai Retainer
+Samurai Retainer, category: Profession, visual identity: A Samurai Retainer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Samurai Retainer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mink Musketeer
+Mink Musketeer, category: Profession, visual identity: A Mink Musketeer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Mink Musketeer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fish-Man Karate Master
+Fish-Man Karate Master, category: Profession, visual identity: A Fish-Man Karate Master uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Fish-Man Karate Master uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mermaid Oracle
+Mermaid Oracle, category: Profession, visual identity: A Mermaid Oracle uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Mermaid Oracle uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bounty Hunter
+Bounty Hunter, category: Profession, visual identity: A Bounty Hunter uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Bounty Hunter uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Treasure Cartographer
+Treasure Cartographer, category: Profession, visual identity: A Treasure Cartographer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Treasure Cartographer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Poneglyph Scholar
+Poneglyph Scholar, category: Profession, visual identity: A Poneglyph Scholar uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Poneglyph Scholar uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Devil-Fruit Alchemist
+Devil-Fruit Alchemist, category: Profession, visual identity: A Devil-Fruit Alchemist uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Devil-Fruit Alchemist uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Haki Mentor
+Haki Mentor, category: Profession, visual identity: A Haki Mentor uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Haki Mentor uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sea Train Engineer
+Sea Train Engineer, category: Profession, visual identity: A Sea Train Engineer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Sea Train Engineer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cyborg Artillery Expert
+Cyborg Artillery Expert, category: Profession, visual identity: A Cyborg Artillery Expert uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Cyborg Artillery Expert uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Clone Commander
+Clone Commander, category: Profession, visual identity: A Clone Commander uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Clone Commander uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Soul Sorcerer
+Soul Sorcerer, category: Profession, visual identity: A Soul Sorcerer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Soul Sorcerer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Puppeteer
+Shadow Puppeteer, category: Profession, visual identity: A Shadow Puppeteer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Shadow Puppeteer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Weather Priest
+Weather Priest, category: Profession, visual identity: A Weather Priest uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Weather Priest uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: A Beast Tamer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Beast Tamer uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Giant Warrior
+Giant Warrior, category: Profession, visual identity: A Giant Warrior uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Giant Warrior uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dwarf Scout
+Dwarf Scout, category: Profession, visual identity: A Dwarf Scout uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Dwarf Scout uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bubble Artisan
+Bubble Artisan, category: Profession, visual identity: A Bubble Artisan uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Bubble Artisan uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Undersea Knight
+Undersea Knight, category: Profession, visual identity: A Undersea Knight uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Undersea Knight uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Prison Warden
+Prison Warden, category: Profession, visual identity: A Prison Warden uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Prison Warden uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arena Gladiator
+Arena Gladiator, category: Profession, visual identity: A Arena Gladiator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Arena Gladiator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tea-Party Noble
+Tea-Party Noble, category: Profession, visual identity: A Tea-Party Noble uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Tea-Party Noble uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dawn Liberator
+Dawn Liberator, category: Profession, visual identity: A Dawn Liberator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Dawn Liberator uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sky Island Priest
+Sky Island Priest, category: Profession, visual identity: A Sky Island Priest uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Sky Island Priest uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ancient Weapon Guardian
+Ancient Weapon Guardian, category: Profession, visual identity: A Ancient Weapon Guardian uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., landscape/body/structure: A Ancient Weapon Guardian uses dream, discipline, ship-life, Haki, Devil Fruit tactics, and local island culture to survive the Grand Line., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

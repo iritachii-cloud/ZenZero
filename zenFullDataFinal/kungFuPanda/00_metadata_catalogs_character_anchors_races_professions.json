@@ -1,0 +1,374 @@
+{
+  "splitPackage": "Land of Dawn — Kung Fu Panda Grand Jade Realms — Pretty Formatted Split Parts",
+  "sourceFile": "land_of_dawn_kung_fu_panda_grand_jade_realms_atlas.json",
+  "note": "Split into smaller valid JSON files. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_character_anchors_races_professions",
+  "topLevelData": {
+    "id": "land_of_dawn_kung_fu_panda_grand_jade_realms",
+    "name": "Land of Dawn — Kung Fu Panda Grand Jade Realms",
+    "coolTitle": "Dragon Warrior Mandala of Jade, Pearl, and Underforge",
+    "subtitle": "Kung Fu Panda inspired fantasy planet with surface, underwater, and underground continents",
+    "canonStatus": "Transformative fan-world atlas for creative organization and appearance reference.",
+    "safetyAndStyleRule": "All humanoid designs are adult-coded, heroic, attractive, and fantasy-stylized without nudity or explicit sexual content. Dark demon/beast elements are mythic, not graphic.",
+    "sourceGroundingNotes": [
+      "Kung Fu Panda character anchors include Po, Shifu, Oogway, Tigress, Tai Lung, Lord Shen, Kai, Zhen, The Chameleon, and related franchise characters.",
+      "Martial arts inspiration uses kung fu, wuxia, chi, temple, beast-style, and clan fantasy motifs."
+    ],
+    "worldScale": {
+      "surfaceContinents": 10,
+      "underwaterContinents": 5,
+      "undergroundContinents": 3,
+      "regionsPerContinent": 5,
+      "countriesPerRegion": 5,
+      "rulersPerCountry": "2, one male and one female",
+      "heroesPerCountry": "5, one male and four female",
+      "armiesPerCountry": 7,
+      "generalsPerArmy": "7, two male and five female",
+      "settlementsPerCountry": 20,
+      "keyLocationsPerCountry": 30
+    },
+    "uniqueNamePolicy": {
+      "rule": "No repeated display names. Every generated person, god, demon, ruler, hero, general, beast, army, country, settlement, and key location has a unique display name.",
+      "versionRule": "Kung Fu Panda anchors are listed once only; alternate versions must add location, era, or title."
+    },
+    "characterAnchors": [
+      {
+        "id": "po_ping_dragon_warrior",
+        "name": "Po Ping — Dragon Warrior of the Valley of Peace",
+        "baseName": "Po Ping",
+        "gender": "male",
+        "race": "Giant Panda",
+        "role": "Dragon Warrior, noodle-loving hero, chi master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "tai_lung_chorh_gom",
+        "name": "Tai Lung — Snow Leopard Master of Chorh-Gom",
+        "baseName": "Tai Lung",
+        "gender": "male",
+        "race": "Snow Leopard",
+        "role": "fallen prodigy, pressure-point master, prison-break legend",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_shifu_jade_palace",
+        "name": "Master Shifu — Red Panda Mentor of the Jade Palace",
+        "baseName": "Master Shifu",
+        "gender": "male",
+        "race": "Red Panda",
+        "role": "strict grandmaster and kung fu teacher",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_oogway_spirit_sage",
+        "name": "Master Oogway — Ascended Tortoise Sage",
+        "baseName": "Master Oogway",
+        "gender": "male",
+        "race": "Tortoise",
+        "role": "ancient founder, spirit-realm sage, peach-tree prophet",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_tigress_furious_five",
+        "name": "Master Tigress — Tiger Guardian of the Furious Five",
+        "baseName": "Master Tigress",
+        "gender": "female",
+        "race": "South China Tiger",
+        "role": "disciplined claw warrior and leader of the Furious Five",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_monkey_furious_five",
+        "name": "Master Monkey — Staff Trickster of the Furious Five",
+        "baseName": "Master Monkey",
+        "gender": "male",
+        "race": "Golden Monkey",
+        "role": "agile staff warrior",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_viper_furious_five",
+        "name": "Master Viper — Serpent Dancer of the Furious Five",
+        "baseName": "Master Viper",
+        "gender": "female",
+        "race": "Green Tree Viper",
+        "role": "graceful ribbon-strike kung fu master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_crane_furious_five",
+        "name": "Master Crane — Sky Wing of the Furious Five",
+        "baseName": "Master Crane",
+        "gender": "male",
+        "race": "Crane",
+        "role": "aerial kung fu master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_mantis_furious_five",
+        "name": "Master Mantis — Tiny Thunder of the Furious Five",
+        "baseName": "Master Mantis",
+        "gender": "male",
+        "race": "Praying Mantis",
+        "role": "small but overwhelming kung fu master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "lord_shen_gongmen",
+        "name": "Lord Shen — White Peacock Firework Tyrant",
+        "baseName": "Lord Shen",
+        "gender": "male",
+        "race": "White Peacock",
+        "role": "firework warlord and feather-blade strategist",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "kai_spirit_realm",
+        "name": "Kai — Jade Collector of the Spirit Realm",
+        "baseName": "Kai",
+        "gender": "male",
+        "race": "Yak Warrior",
+        "role": "chi-stealing spirit warlord",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "zhen_juniper_city",
+        "name": "Zhen — Corsac Fox Bandit of Juniper City",
+        "baseName": "Zhen",
+        "gender": "female",
+        "race": "Corsac Fox",
+        "role": "clever thief and reluctant hero",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "the_chameleon_juniper_city",
+        "name": "The Chameleon — Sorceress of Juniper City",
+        "baseName": "The Chameleon",
+        "gender": "female",
+        "race": "Chameleon",
+        "role": "shapeshifting sorceress and ambitious ruler",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "mr_ping_noodle_goose",
+        "name": "Mr. Ping — Noodle Goose Father of Peace Valley",
+        "baseName": "Mr. Ping",
+        "gender": "male",
+        "race": "Goose",
+        "role": "noodle master and Po's adoptive father",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "li_shan_panda_father",
+        "name": "Li Shan — Panda Village Father of the Hidden Mountain",
+        "baseName": "Li Shan",
+        "gender": "male",
+        "race": "Giant Panda",
+        "role": "Po's biological father and panda village elder",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "mei_mei_ribbon_dancer",
+        "name": "Mei Mei — Ribbon-Dance Panda Performer",
+        "baseName": "Mei Mei",
+        "gender": "female",
+        "race": "Giant Panda",
+        "role": "dancer and panda village performer",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "soothsayer_gongmen",
+        "name": "Soothsayer — White Goat Oracle of Gongmen",
+        "baseName": "Soothsayer",
+        "gender": "female",
+        "race": "Goat",
+        "role": "oracle, healer, and truth teller",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "commander_vachir_chorh_gom",
+        "name": "Commander Vachir — Rhino Warden of Chorh-Gom",
+        "baseName": "Commander Vachir",
+        "gender": "male",
+        "race": "Rhinoceros",
+        "role": "fortress warden",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_croc",
+        "name": "Master Croc — Riverjaw Master of the Council",
+        "baseName": "Master Croc",
+        "gender": "male",
+        "race": "Crocodile",
+        "role": "kung fu council master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_storming_ox",
+        "name": "Master Storming Ox — Horned Thunder Council Master",
+        "baseName": "Master Storming Ox",
+        "gender": "male",
+        "race": "Ox",
+        "role": "council master and heavy fighter",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "master_thundering_rhino",
+        "name": "Master Thundering Rhino — Cloud Hammer Council Master",
+        "baseName": "Master Thundering Rhino",
+        "gender": "male",
+        "race": "Rhinoceros",
+        "role": "gongmen defender and hammer master",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "han_juniper_city",
+        "name": "Han — Pangolin Crime Lord of Juniper City",
+        "baseName": "Han",
+        "gender": "male",
+        "race": "Pangolin",
+        "role": "underworld leader with armored scales",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      },
+      {
+        "id": "peng_snow_leopard_student",
+        "name": "Peng — Young Snow Leopard Student of the Wandering Path",
+        "baseName": "Peng",
+        "gender": "male",
+        "race": "Snow Leopard",
+        "role": "youthful kung fu prodigy",
+        "uniqueNameRule": "This anchor is listed once only. Any variant must add timeline, realm, clan, or location."
+      }
+    ],
+    "raceCatalog": [
+      "Giant Panda",
+      "Red Panda",
+      "South China Tiger",
+      "Snow Leopard",
+      "Golden Monkey",
+      "Crane",
+      "Green Tree Viper",
+      "Praying Mantis",
+      "White Peacock",
+      "Goose",
+      "Crocodile",
+      "Ox",
+      "Rhinoceros",
+      "Pangolin",
+      "Corsac Fox",
+      "Chameleon",
+      "Goat",
+      "Yak",
+      "Wolf",
+      "Rabbit",
+      "Pig",
+      "Duck",
+      "Turtle",
+      "Carp",
+      "Koi",
+      "Dragon Turtle",
+      "Sea Serpent",
+      "Coral Kirin",
+      "Jade Naga",
+      "Lotus Mermaid",
+      "Abyssal Axolotl Sage",
+      "Terracotta Dwarf",
+      "Bamboo Elf",
+      "Moon Elf",
+      "River Elf",
+      "Mountain Dwarf",
+      "Iron Dwarf",
+      "Cloud Fairy",
+      "Giant Fairy",
+      "Deva",
+      "Yaksha",
+      "Asura",
+      "Rakshasa",
+      "Oni",
+      "Angel",
+      "Devil",
+      "Celestial Qilin",
+      "Kitsune Fox Spirit",
+      "Phoenix Harpy",
+      "Golem",
+      "Wizard Human",
+      "Mage Human",
+      "Summoner Human",
+      "Beast Tamer Human",
+      "Magic Swordsman Human",
+      "Spirit Monk",
+      "Demon Monk",
+      "Chi Scholar",
+      "Jade Automaton",
+      "Crystal Goblin",
+      "Thunder Roc",
+      "Lotus Dryad",
+      "Mushroom Sprite"
+    ],
+    "professionCatalog": [
+      "Kung Fu Master",
+      "Dragon Warrior",
+      "Chi Sage",
+      "Noodle Alchemist",
+      "Jade Paladin",
+      "Bamboo Ranger",
+      "Magic Swordsman",
+      "Summoner",
+      "Tamer",
+      "Spirit Monk",
+      "Wizard",
+      "Mage",
+      "Rune Smith",
+      "Demon Hunter",
+      "Devil Binder",
+      "Angel Knight",
+      "Shadow Assassin",
+      "Crane Archer",
+      "Tiger Duelist",
+      "Viper Dancer",
+      "Mantis Strategist",
+      "Peacock Artillerist",
+      "Panda Guardian",
+      "Rhino Shieldmaster",
+      "Fox Trickster",
+      "Koi Oracle",
+      "Abyssal Priest",
+      "Terracotta Engineer",
+      "Underforge Miner",
+      "Cloud Healer",
+      "Lotus Enchanter",
+      "Beast Whisperer"
+    ],
+    "rankSystem": {
+      "lowToMid": [
+        "F-",
+        "F",
+        "E+",
+        "B-"
+      ],
+      "high": [
+        "A-",
+        "A",
+        "A+",
+        "A",
+        "A+"
+      ],
+      "legendary": [
+        "S-",
+        "SS",
+        "SSS+"
+      ],
+      "supreme": [
+        "X-",
+        "X+"
+      ],
+      "hidden": "X-Transcendent",
+      "monsterHumanFormRule": "Beasts at S- rank and above can unlock adult human-like martial forms."
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "continents": 18,
+    "hiddenTranscendentBeast": 1
+  }
+}

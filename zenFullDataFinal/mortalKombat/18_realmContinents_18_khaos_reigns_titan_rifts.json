@@ -1,0 +1,2697 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 18,
+  "partName": "realmContinents_18_Khaos Reigns Titan Rifts",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 18,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "khaos_reigns_titan_rifts",
+    "name": "Khaos Reigns Titan Rifts",
+    "realm": "Khaos Timeline Rift",
+    "order": 18,
+    "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+    "summary": "Khaos Reigns Titan Rifts is a realm-continent built around storm portals, red-black lightning, shattered citadels, collapsing mirror-realms. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "havik_titan",
+        "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+        "baseName": "Havik",
+        "version": "Titan Khaos variant",
+        "realm": "Khaos timeline",
+        "role": "Titan of Khaos"
+      },
+      {
+        "id": "liu_kang_fire_god",
+        "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+        "baseName": "Liu Kang",
+        "version": "New Era / Fire God",
+        "realm": "Earthrealm / Hourglass",
+        "role": "Keeper of Time"
+      },
+      {
+        "id": "geras",
+        "name": "Geras — Hourglass Guardian (New Era)",
+        "baseName": "Geras",
+        "version": "New Era",
+        "realm": "Hourglass",
+        "role": "Construct guardian"
+      },
+      {
+        "id": "quan_chi",
+        "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+        "baseName": "Quan Chi",
+        "version": "New Era",
+        "realm": "Netherrealm",
+        "role": "Necromancer"
+      },
+      {
+        "id": "noob_bihan",
+        "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+        "baseName": "Noob Saibot",
+        "version": "Shadow wraith / Bi-Han",
+        "realm": "Netherrealm",
+        "role": "Shadow assassin"
+      }
+    ],
+    "regions": [
+      {
+        "id": "khaos_reigns_titan_rifts_region_1",
+        "name": "Khaos Reigns Titan Rifts — Tournament Gate",
+        "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+        "countries": [
+          {
+            "id": "khaos_reigns_titan_rifts_country_1_1",
+            "name": "Khaos Reigns Titan Rifts Citadel",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Ruler of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_1_1",
+                "name": "Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Citadel Arena",
+              "Khaos Reigns Titan Rifts Citadel Portal Gate",
+              "Khaos Reigns Titan Rifts Citadel Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_1_2",
+            "name": "Khaos Reigns Titan Rifts Province",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Province",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_1_2",
+                "name": "Khaos Reigns Titan Rifts Province Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Province Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Province Arena",
+              "Khaos Reigns Titan Rifts Province Portal Gate",
+              "Khaos Reigns Titan Rifts Province Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_1_3",
+            "name": "Khaos Reigns Titan Rifts Arena-State",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_1_3",
+                "name": "Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                "leader": {
+                  "id": "havik_titan",
+                  "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "baseName": "Havik",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                  "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                  "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Havik Titan Khaos variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Havik",
+                    "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                    "version": "Titan Khaos variant",
+                    "realm": "Khaos timeline"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Arena-State Arena",
+              "Khaos Reigns Titan Rifts Arena-State Portal Gate",
+              "Khaos Reigns Titan Rifts Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "khaos_reigns_titan_rifts_monster_1_1",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_1_2",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_1_3",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "khaos_reigns_titan_rifts_region_2",
+        "name": "Khaos Reigns Titan Rifts — Royal Arena",
+        "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+        "countries": [
+          {
+            "id": "khaos_reigns_titan_rifts_country_2_1",
+            "name": "Khaos Reigns Titan Rifts Citadel",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_2_1",
+                "name": "Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Citadel Arena",
+              "Khaos Reigns Titan Rifts Citadel Portal Gate",
+              "Khaos Reigns Titan Rifts Citadel Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_2_2",
+            "name": "Khaos Reigns Titan Rifts Province",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Province",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Province",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_2_2",
+                "name": "Khaos Reigns Titan Rifts Province Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Province Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Province Arena",
+              "Khaos Reigns Titan Rifts Province Portal Gate",
+              "Khaos Reigns Titan Rifts Province Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_2_3",
+            "name": "Khaos Reigns Titan Rifts Arena-State",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_2_3",
+                "name": "Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Arena-State Arena",
+              "Khaos Reigns Titan Rifts Arena-State Portal Gate",
+              "Khaos Reigns Titan Rifts Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "khaos_reigns_titan_rifts_monster_2_1",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_2_2",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_2_3",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "khaos_reigns_titan_rifts_region_3",
+        "name": "Khaos Reigns Titan Rifts — Forbidden Shrine",
+        "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+        "countries": [
+          {
+            "id": "khaos_reigns_titan_rifts_country_3_1",
+            "name": "Khaos Reigns Titan Rifts Citadel",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_3_1",
+                "name": "Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Citadel Arena",
+              "Khaos Reigns Titan Rifts Citadel Portal Gate",
+              "Khaos Reigns Titan Rifts Citadel Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_3_2",
+            "name": "Khaos Reigns Titan Rifts Province",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Province",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Province",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_3_2",
+                "name": "Khaos Reigns Titan Rifts Province Kombat Guard",
+                "leader": {
+                  "id": "havik_titan",
+                  "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "baseName": "Havik",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Province Kombat Guard",
+                  "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                  "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Havik Titan Khaos variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Havik",
+                    "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                    "version": "Titan Khaos variant",
+                    "realm": "Khaos timeline"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Province Arena",
+              "Khaos Reigns Titan Rifts Province Portal Gate",
+              "Khaos Reigns Titan Rifts Province Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_3_3",
+            "name": "Khaos Reigns Titan Rifts Arena-State",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Champion of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_3_3",
+                "name": "Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Arena-State Arena",
+              "Khaos Reigns Titan Rifts Arena-State Portal Gate",
+              "Khaos Reigns Titan Rifts Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "khaos_reigns_titan_rifts_monster_3_1",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_3_2",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_3_3",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "khaos_reigns_titan_rifts_region_4",
+        "name": "Khaos Reigns Titan Rifts — War Camp",
+        "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+        "countries": [
+          {
+            "id": "khaos_reigns_titan_rifts_country_4_1",
+            "name": "Khaos Reigns Titan Rifts Citadel",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "quan_chi",
+                "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                "baseName": "Quan Chi",
+                "version": "New Era",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dragon medallion"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Quan Chi New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Quan Chi",
+                  "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "version": "New Era",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Champion of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_4_1",
+                "name": "Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                "leader": {
+                  "id": "havik_titan",
+                  "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "baseName": "Havik",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                  "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                  "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Havik Titan Khaos variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Havik",
+                    "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                    "version": "Titan Khaos variant",
+                    "realm": "Khaos timeline"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Citadel Arena",
+              "Khaos Reigns Titan Rifts Citadel Portal Gate",
+              "Khaos Reigns Titan Rifts Citadel Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_4_2",
+            "name": "Khaos Reigns Titan Rifts Province",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Province",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Champion of Khaos Reigns Titan Rifts Province",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_4_2",
+                "name": "Khaos Reigns Titan Rifts Province Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Province Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Province Arena",
+              "Khaos Reigns Titan Rifts Province Portal Gate",
+              "Khaos Reigns Titan Rifts Province Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_4_3",
+            "name": "Khaos Reigns Titan Rifts Arena-State",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Ruler of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_4_3",
+                "name": "Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                "leader": {
+                  "id": "quan_chi",
+                  "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+                  "baseName": "Quan Chi",
+                  "version": "New Era",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                  "personality": "Quan Chi — Netherrealm Necromancer (New Era) is treated as a unique identity, not a duplicate of another Quan Chi version.",
+                  "background": "Version-specific record for Quan Chi inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Quan Chi — Netherrealm Necromancer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dragon medallion, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dragon medallion"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Quan Chi New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Quan Chi",
+                    "displayName": "Quan Chi — Netherrealm Necromancer (New Era)",
+                    "version": "New Era",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Arena-State Arena",
+              "Khaos Reigns Titan Rifts Arena-State Portal Gate",
+              "Khaos Reigns Titan Rifts Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "khaos_reigns_titan_rifts_monster_4_1",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_4_2",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_4_3",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "khaos_reigns_titan_rifts_region_5",
+        "name": "Khaos Reigns Titan Rifts — Portal Market",
+        "theme": "storm portals, red-black lightning, shattered citadels, collapsing mirror-realms",
+        "countries": [
+          {
+            "id": "khaos_reigns_titan_rifts_country_5_1",
+            "name": "Khaos Reigns Titan Rifts Citadel",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "noob_bihan",
+                "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                "baseName": "Noob Saibot",
+                "version": "Shadow wraith / Bi-Han",
+                "realm": "Netherrealm",
+                "role": "Ruler of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Noob Saibot",
+                  "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Champion of Khaos Reigns Titan Rifts Citadel",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_5_1",
+                "name": "Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Citadel Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Citadel Arena",
+              "Khaos Reigns Titan Rifts Citadel Portal Gate",
+              "Khaos Reigns Titan Rifts Citadel Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_5_2",
+            "name": "Khaos Reigns Titan Rifts Province",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "havik_titan",
+                "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                "baseName": "Havik",
+                "version": "Titan Khaos variant",
+                "realm": "Khaos timeline",
+                "role": "Ruler of Khaos Reigns Titan Rifts Province",
+                "personality": "Havik — Titan of Khaos (Khaos Reigns Variant) is treated as a unique identity, not a duplicate of another Havik version.",
+                "background": "Version-specific record for Havik inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Havik — Titan of Khaos (Khaos Reigns Variant), head marked by Titan Khaos variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Havik Titan Khaos variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Havik",
+                  "displayName": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+                  "version": "Titan Khaos variant",
+                  "realm": "Khaos timeline"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_5_2",
+                "name": "Khaos Reigns Titan Rifts Province Kombat Guard",
+                "leader": {
+                  "id": "geras",
+                  "name": "Geras — Hourglass Guardian (New Era)",
+                  "baseName": "Geras",
+                  "version": "New Era",
+                  "realm": "Hourglass",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Province Kombat Guard",
+                  "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                  "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Geras New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Geras",
+                    "displayName": "Geras — Hourglass Guardian (New Era)",
+                    "version": "New Era",
+                    "realm": "Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Province Arena",
+              "Khaos Reigns Titan Rifts Province Portal Gate",
+              "Khaos Reigns Titan Rifts Province Armory"
+            ]
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_country_5_3",
+            "name": "Khaos Reigns Titan Rifts Arena-State",
+            "government": "Khaos Timeline Rift kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "geras",
+                "name": "Geras — Hourglass Guardian (New Era)",
+                "baseName": "Geras",
+                "version": "New Era",
+                "realm": "Hourglass",
+                "role": "Champion of Khaos Reigns Titan Rifts Arena-State",
+                "personality": "Geras — Hourglass Guardian (New Era) is treated as a unique identity, not a duplicate of another Geras version.",
+                "background": "Version-specific record for Geras inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Geras — Hourglass Guardian (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Geras New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Geras",
+                  "displayName": "Geras — Hourglass Guardian (New Era)",
+                  "version": "New Era",
+                  "realm": "Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "khaos_reigns_titan_rifts_army_5_3",
+                "name": "Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                "leader": {
+                  "id": "noob_bihan",
+                  "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                  "baseName": "Noob Saibot",
+                  "version": "Shadow wraith / Bi-Han",
+                  "realm": "Netherrealm",
+                  "role": "Army Leader of Khaos Reigns Titan Rifts Arena-State Kombat Guard",
+                  "personality": "Noob Saibot — Bi-Han (Shadow Wraith Variant) is treated as a unique identity, not a duplicate of another Noob Saibot version.",
+                  "background": "Version-specific record for Noob Saibot inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Noob Saibot — Bi-Han (Shadow Wraith Variant), head marked by Shadow wraith / Bi-Han identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from storm portals, red-black lightning, shattered citadels, collapsing mirror-realms, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Noob Saibot Shadow wraith / Bi-Han Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Noob Saibot",
+                    "displayName": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+                    "version": "Shadow wraith / Bi-Han",
+                    "realm": "Netherrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Khaos Reigns Titan Rifts Arena-State Arena",
+              "Khaos Reigns Titan Rifts Arena-State Portal Gate",
+              "Khaos Reigns Titan Rifts Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "khaos_reigns_titan_rifts_monster_5_1",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_5_2",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "khaos_reigns_titan_rifts_monster_5_3",
+            "name": "Khaos Reigns Titan Rifts Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by storm portals, red-black lightning, shattered citadels, collapsing mirror-realms.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Khaos Reigns Titan Rifts Grand Arena",
+      "Khaos Reigns Titan Rifts Portal Bridge",
+      "Khaos Reigns Titan Rifts Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

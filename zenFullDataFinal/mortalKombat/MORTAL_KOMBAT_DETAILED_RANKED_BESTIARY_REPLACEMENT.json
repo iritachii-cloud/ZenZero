@@ -1,0 +1,1336 @@
+{
+  "world": "World of Mortal Kombat Grand Realms",
+  "replacementFor": "Old shallow bestiary / hidden beast section",
+  "formatNote": "Each beast has title, rank, species, realm, background, full head-to-toe appearance, powers, passive, basic skills, special skills, rare ability, ultimate, weakness, drops/blessing, and S-rank-plus human form.",
+  "rankedBestiary": [
+    {
+      "id": "mortal_kombat_broken_arena_gatekeeper_oni_chainback_f",
+      "name": "Broken Arena Gatekeeper — Oni Chainback [F-]",
+      "title": "Broken Arena Gatekeeper",
+      "rank": "F-",
+      "tierGroup": "LowToMid",
+      "species": "Oni Chainback",
+      "realmOrHabitat": "Netherrealm Bonefire Abyss",
+      "elementCore": "Hellfire Iron",
+      "palette": "black, ember red, bone white",
+      "threatClassification": "regional beast",
+      "bodyType": "barrel-chested brute with chain-spine armor",
+      "backgroundStory": "Born from broken arena chains and oath-fire, this beast guards forgotten Netherrealm tournament gates.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Broken Arena Gatekeeper — Oni Chainback [F-], F--rank Oni Chainback, head massive and expressive with horned oni brow, chain beard, furnace eyes, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with barrel-chested brute with chain-spine armor, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of black, ember red, bone white, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, horned oni brow, chain beard, furnace eyes, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "barrel-chested brute with chain-spine armor, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with black, ember red, bone white light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Broken Arena Gatekeeper — Oni Chainback [F-] — Hellfire Iron Rank Pressure",
+          "description": "Passive domain aura that scales with F- rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Hellfire Iron Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Hellfire Iron energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Hellfire Iron Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Broken Arena Gatekeeper — Oni Chainback [F-] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Hellfire Iron Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Broken Arena Gatekeeper — Oni Chainback [F-] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Hellfire Iron output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Broken Arena Gatekeeper — Oni Chainback [F-] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Hellfire Iron symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Hellfire Iron to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_blade_maw_wastes_ravager_tarkatan_ridgebeast_f",
+      "name": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F]",
+      "title": "Blade-Maw Wastes Ravager",
+      "rank": "F",
+      "tierGroup": "LowToMid",
+      "species": "Tarkatan Ridgebeast",
+      "realmOrHabitat": "Tarkatan Wastes",
+      "elementCore": "Bone Fury",
+      "palette": "sand red, bone ivory, burnt bronze",
+      "threatClassification": "regional beast",
+      "bodyType": "long-limbed predator with blade ridges",
+      "backgroundStory": "A non-graphic apex scavenger that learned Tarkatan battle rhythm from colony war drums.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F], F-rank Tarkatan Ridgebeast, head massive and expressive with jaw tusks, forehead blades, red mane, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with long-limbed predator with blade ridges, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of sand red, bone ivory, burnt bronze, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, jaw tusks, forehead blades, red mane, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "long-limbed predator with blade ridges, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with sand red, bone ivory, burnt bronze light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F] — Bone Fury Rank Pressure",
+          "description": "Passive domain aura that scales with F rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Bone Fury Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Bone Fury energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Bone Fury Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Bone Fury Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Bone Fury output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Blade-Maw Wastes Ravager — Tarkatan Ridgebeast [F] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Bone Fury symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Bone Fury to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_frost_circuit_pursuer_cyber_lin_kuei_hound_e",
+      "name": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+]",
+      "title": "Frost Circuit Pursuer",
+      "rank": "E+",
+      "tierGroup": "LowToMid",
+      "species": "Cyber Lin Kuei Hound",
+      "realmOrHabitat": "Cyber Initiative Factory Zone",
+      "elementCore": "Cryo-Tech",
+      "palette": "steel blue, black chrome, white neon",
+      "threatClassification": "regional beast",
+      "bodyType": "mechanical quadruped with ice vents",
+      "backgroundStory": "Built as a tracking unit, later awakened by corrupted cryomancer code.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+], E+-rank Cyber Lin Kuei Hound, head massive and expressive with visor eyes, steel muzzle, frost antennae, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with mechanical quadruped with ice vents, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of steel blue, black chrome, white neon, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, visor eyes, steel muzzle, frost antennae, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "mechanical quadruped with ice vents, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with steel blue, black chrome, white neon light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+] — Cryo-Tech Rank Pressure",
+          "description": "Passive domain aura that scales with E+ rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Cryo-Tech Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Cryo-Tech energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Cryo-Tech Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Cryo-Tech Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Cryo-Tech output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Frost Circuit Pursuer — Cyber Lin Kuei Hound [E+] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Cryo-Tech symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Cryo-Tech to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_four_arm_arena_cub_shokan_stoneback_cub_b",
+      "name": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-]",
+      "title": "Four-Arm Arena Cub",
+      "rank": "B-",
+      "tierGroup": "LowToMid",
+      "species": "Shokan Stoneback Cub",
+      "realmOrHabitat": "Outworld Imperial Wastelands",
+      "elementCore": "Shokan Stone Chi",
+      "palette": "bronze, red, smoky gray",
+      "threatClassification": "regional beast",
+      "bodyType": "young four-armed beast with compact muscle",
+      "backgroundStory": "Raised near old Shokan arenas, strong enough to break iron posts despite its lower rank.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-], B--rank Shokan Stoneback Cub, head massive and expressive with heavy brow, tusk nubs, braided mane, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with young four-armed beast with compact muscle, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of bronze, red, smoky gray, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, heavy brow, tusk nubs, braided mane, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "young four-armed beast with compact muscle, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with bronze, red, smoky gray light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-] — Shokan Stone Chi Rank Pressure",
+          "description": "Passive domain aura that scales with B- rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Shokan Stone Chi Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Shokan Stone Chi energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Shokan Stone Chi Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Shokan Stone Chi Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Shokan Stone Chi output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Four-Arm Arena Cub — Shokan Stoneback Cub [B-] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Shokan Stone Chi symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Shokan Stone Chi to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_hive_needle_dancer_kytinn_glasswing_a",
+      "name": "Hive Needle Dancer — Kytinn Glasswing [A-]",
+      "title": "Hive Needle Dancer",
+      "rank": "A-",
+      "tierGroup": "High",
+      "species": "Kytinn Glasswing",
+      "realmOrHabitat": "Living Forest Soulwood",
+      "elementCore": "Venom Crystal",
+      "palette": "amber, black, green glass",
+      "threatClassification": "regional beast",
+      "bodyType": "insectoid aerial beast with glass wings",
+      "backgroundStory": "A hive-born beast that dances through haunted trees and reflects moonlight like blades.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Hive Needle Dancer — Kytinn Glasswing [A-], A--rank Kytinn Glasswing, head massive and expressive with faceted eyes, crown antennae, needle mandibles, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with insectoid aerial beast with glass wings, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of amber, black, green glass, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, faceted eyes, crown antennae, needle mandibles, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "insectoid aerial beast with glass wings, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with amber, black, green glass light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Hive Needle Dancer — Kytinn Glasswing [A-] — Venom Crystal Rank Pressure",
+          "description": "Passive domain aura that scales with A- rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Venom Crystal Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Venom Crystal energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Venom Crystal Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Hive Needle Dancer — Kytinn Glasswing [A-] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Venom Crystal Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Hive Needle Dancer — Kytinn Glasswing [A-] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Venom Crystal output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Hive Needle Dancer — Kytinn Glasswing [A-] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Venom Crystal symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Venom Crystal to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_syzoth_s_exile_mirage_zaterran_mirage_basilisk_a",
+      "name": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A]",
+      "title": "Syzoth's Exile Mirage",
+      "rank": "A",
+      "tierGroup": "High",
+      "species": "Zaterran Mirage Basilisk",
+      "realmOrHabitat": "Zaterra / Outworld",
+      "elementCore": "Acid Mist Illusion",
+      "palette": "emerald, black, gold",
+      "threatClassification": "regional beast",
+      "bodyType": "serpentine reptile with shifting scales",
+      "backgroundStory": "An illusion predator believed to have evolved near old Zaterran exile caves.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A], A-rank Zaterran Mirage Basilisk, head massive and expressive with crest frills, chameleon eyes, split aura tongue, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with serpentine reptile with shifting scales, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of emerald, black, gold, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, crest frills, chameleon eyes, split aura tongue, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "serpentine reptile with shifting scales, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with emerald, black, gold light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A] — Acid Mist Illusion Rank Pressure",
+          "description": "Passive domain aura that scales with A rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Acid Mist Illusion Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Acid Mist Illusion energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Acid Mist Illusion Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Acid Mist Illusion Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Acid Mist Illusion output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Syzoth's Exile Mirage — Zaterran Mirage Basilisk [A] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Acid Mist Illusion symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Acid Mist Illusion to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_war_plain_stampede_lord_centaurian_ironhoof_a",
+      "name": "War Plain Stampede Lord — Centaurian Ironhoof [A+]",
+      "title": "War Plain Stampede Lord",
+      "rank": "A+",
+      "tierGroup": "High",
+      "species": "Centaurian Ironhoof",
+      "realmOrHabitat": "Ancient Outworld",
+      "elementCore": "Iron Hoof Thunder",
+      "palette": "dark iron, crimson, tan",
+      "threatClassification": "regional beast",
+      "bodyType": "horse-bodied war beast with armored torso",
+      "backgroundStory": "Descended from Centaurian war herds that once challenged Outworld generals.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "War Plain Stampede Lord — Centaurian Ironhoof [A+], A+-rank Centaurian Ironhoof, head massive and expressive with helmet-like skull crest, bronze eyes, iron mane, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with horse-bodied war beast with armored torso, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of dark iron, crimson, tan, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, helmet-like skull crest, bronze eyes, iron mane, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "horse-bodied war beast with armored torso, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with dark iron, crimson, tan light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "War Plain Stampede Lord — Centaurian Ironhoof [A+] — Iron Hoof Thunder Rank Pressure",
+          "description": "Passive domain aura that scales with A+ rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Iron Hoof Thunder Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Iron Hoof Thunder energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Iron Hoof Thunder Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "War Plain Stampede Lord — Centaurian Ironhoof [A+] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Iron Hoof Thunder Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "War Plain Stampede Lord — Centaurian Ironhoof [A+] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Iron Hoof Thunder output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "War Plain Stampede Lord — Centaurian Ironhoof [A+] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Iron Hoof Thunder symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Iron Hoof Thunder to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_shang_tsung_laboratory_wyrm_soul_furnace_drake_a",
+      "name": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A]",
+      "title": "Shang Tsung Laboratory Wyrm",
+      "rank": "A",
+      "tierGroup": "High",
+      "species": "Soul Furnace Drake",
+      "realmOrHabitat": "Shang Tsung Flesh Pits Island",
+      "elementCore": "Green Soul Flame",
+      "palette": "emerald, black, sickly gold",
+      "threatClassification": "regional beast",
+      "bodyType": "lean drake with furnace ribs and long claws",
+      "backgroundStory": "Created from leaked soul-flame residue and abandoned alchemy circles.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A], A-rank Soul Furnace Drake, head massive and expressive with smoke horns, green eyes, soul vents, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with lean drake with furnace ribs and long claws, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of emerald, black, sickly gold, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, smoke horns, green eyes, soul vents, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "lean drake with furnace ribs and long claws, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with emerald, black, sickly gold light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A] — Green Soul Flame Rank Pressure",
+          "description": "Passive domain aura that scales with A rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Green Soul Flame Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Green Soul Flame energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Green Soul Flame Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Green Soul Flame Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Green Soul Flame output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Shang Tsung Laboratory Wyrm — Soul Furnace Drake [A] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Green Soul Flame symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Green Soul Flame to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_geras_forgotten_sand_beast_hourglass_sand_titanling_a",
+      "name": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+]",
+      "title": "Geras' Forgotten Sand Beast",
+      "rank": "A+",
+      "tierGroup": "High",
+      "species": "Hourglass Sand Titanling",
+      "realmOrHabitat": "Hourglass Kronika Void",
+      "elementCore": "Time Sand",
+      "palette": "sand gold, blue, obsidian",
+      "threatClassification": "regional beast",
+      "bodyType": "giant with shifting sand muscles",
+      "backgroundStory": "A small fragment of time-sand given instinct by broken timeline echoes.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+], A+-rank Hourglass Sand Titanling, head massive and expressive with smooth mask face, hourglass eyes, crown ridge, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with giant with shifting sand muscles, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of sand gold, blue, obsidian, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, smooth mask face, hourglass eyes, crown ridge, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "giant with shifting sand muscles, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with sand gold, blue, obsidian light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+] — Time Sand Rank Pressure",
+          "description": "Passive domain aura that scales with A+ rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Time Sand Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Time Sand energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Time Sand Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Time Sand Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Time Sand output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Geras' Forgotten Sand Beast — Hourglass Sand Titanling [A+] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Time Sand symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Time Sand to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "advanced beast tamer required",
+      "humanFormUnlocked": false
+    },
+    {
+      "id": "mortal_kombat_scorpion_s_ashen_ridge_beast_hellfire_dragonback_s",
+      "name": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-]",
+      "title": "Scorpion's Ashen Ridge Beast",
+      "rank": "S-",
+      "tierGroup": "Legendary",
+      "species": "Hellfire Dragonback",
+      "realmOrHabitat": "Netherrealm Bonefire Abyss",
+      "elementCore": "Hellfire",
+      "palette": "yellow, black, ember orange",
+      "threatClassification": "legendary disaster beast",
+      "bodyType": "draconic feline with burning spine",
+      "backgroundStory": "A specter-beast that follows old Shirai Ryu rage through the Netherrealm.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-], S--rank Hellfire Dragonback, head massive and expressive with skull mask ridge, ember mane, spear-tail, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with draconic feline with burning spine, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of yellow, black, ember orange, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, skull mask ridge, ember mane, spear-tail, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "draconic feline with burning spine, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with yellow, black, ember orange light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-] — Hellfire Rank Pressure",
+          "description": "Passive domain aura that scales with S- rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Hellfire Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Hellfire energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Hellfire Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Hellfire Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Hellfire output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Hellfire symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Hellfire to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "legendary sect contract required",
+      "humanFormUnlocked": true,
+      "humanForm": {
+        "unifiedAppearanceParagraph": "Scorpion's Ashen Ridge Beast — Hellfire Dragonback [S-] human form, adult ethereal humanoid manifestation of a S--rank Hellfire Dragonback, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of yellow, black, ember orange, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+        "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+        "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+        "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+        "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+        "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+      },
+      "humanFormRules": "Unlocked at S- rank and above; the form is adult, non-explicit, and used for dialogue, contracts, strategy, and boss transformations."
+    },
+    {
+      "id": "mortal_kombat_onaga_ossuary_serpent_dragon_king_s_tomb_hydra_ss",
+      "name": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS]",
+      "title": "Onaga Ossuary Serpent",
+      "rank": "SS",
+      "tierGroup": "Legendary",
+      "species": "Dragon King's Tomb Hydra",
+      "realmOrHabitat": "Onaga Dragon Tomb",
+      "elementCore": "Ancient Dragon Qi",
+      "palette": "jade black, royal gold, lava red",
+      "threatClassification": "legendary disaster beast",
+      "bodyType": "multi-necked serpent-drake with tomb armor",
+      "backgroundStory": "It sleeps wrapped around basalt tombs and wakes only when dragon kings are named.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS], SS-rank Dragon King's Tomb Hydra, head massive and expressive with dragon crowns, old scale plates, grave-fire eyes, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with multi-necked serpent-drake with tomb armor, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of jade black, royal gold, lava red, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, dragon crowns, old scale plates, grave-fire eyes, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "multi-necked serpent-drake with tomb armor, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with jade black, royal gold, lava red light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS] — Ancient Dragon Qi Rank Pressure",
+          "description": "Passive domain aura that scales with SS rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Ancient Dragon Qi Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Ancient Dragon Qi energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Ancient Dragon Qi Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Ancient Dragon Qi Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Ancient Dragon Qi output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Ancient Dragon Qi symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Ancient Dragon Qi to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "legendary sect contract required",
+      "humanFormUnlocked": true,
+      "humanForm": {
+        "unifiedAppearanceParagraph": "Onaga Ossuary Serpent — Dragon King's Tomb Hydra [SS] human form, adult ethereal humanoid manifestation of a SS-rank Dragon King's Tomb Hydra, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of jade black, royal gold, lava red, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+        "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+        "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+        "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+        "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+        "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+      },
+      "humanFormRules": "Unlocked at S- rank and above; the form is adult, non-explicit, and used for dialogue, contracts, strategy, and boss transformations."
+    },
+    {
+      "id": "mortal_kombat_havik_s_broken_law_beast_khaos_rift_manticore_sss",
+      "name": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+]",
+      "title": "Havik's Broken-Law Beast",
+      "rank": "SSS+",
+      "tierGroup": "Legendary",
+      "species": "Khaos Rift Manticore",
+      "realmOrHabitat": "Khaos Reigns Titan Rifts",
+      "elementCore": "Chaos Rift",
+      "palette": "red-black, violet, bone",
+      "threatClassification": "legendary disaster beast",
+      "bodyType": "lion-scorpion-winged beast with impossible joints",
+      "backgroundStory": "Born from contradictions in a Khaos timeline where gravity and battle law forgot their rules.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+], SSS+-rank Khaos Rift Manticore, head massive and expressive with laughing mask face, crooked horns, storm eyes, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with lion-scorpion-winged beast with impossible joints, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of red-black, violet, bone, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, laughing mask face, crooked horns, storm eyes, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "lion-scorpion-winged beast with impossible joints, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with red-black, violet, bone light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+] — Chaos Rift Rank Pressure",
+          "description": "Passive domain aura that scales with SSS+ rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Chaos Rift Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Chaos Rift energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Chaos Rift Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Chaos Rift Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Chaos Rift output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Chaos Rift symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Chaos Rift to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "legendary sect contract required",
+      "humanFormUnlocked": true,
+      "humanForm": {
+        "unifiedAppearanceParagraph": "Havik's Broken-Law Beast — Khaos Rift Manticore [SSS+] human form, adult ethereal humanoid manifestation of a SSS+-rank Khaos Rift Manticore, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of red-black, violet, bone, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+        "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+        "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+        "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+        "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+        "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+      },
+      "humanFormRules": "Unlocked at S- rank and above; the form is adult, non-explicit, and used for dialogue, contracts, strategy, and boss transformations."
+    },
+    {
+      "id": "mortal_kombat_shinnok_s_seal_bearing_colossus_elder_god_eclipse_tortoise_x",
+      "name": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-]",
+      "title": "Shinnok's Seal-Bearing Colossus",
+      "rank": "X-",
+      "tierGroup": "Supreme",
+      "species": "Elder God Eclipse Tortoise",
+      "realmOrHabitat": "Netherrealm / Heavens Rift",
+      "elementCore": "Eclipse Divinity",
+      "palette": "black, white, violet gold",
+      "threatClassification": "supreme realm beast",
+      "bodyType": "mountain-sized tortoise with temple shell",
+      "backgroundStory": "A supreme beast carrying fallen god seals across its shell like moving temples.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-], X--rank Elder God Eclipse Tortoise, head massive and expressive with ancient beaked face, crown horns, eclipse halo, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with mountain-sized tortoise with temple shell, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of black, white, violet gold, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, ancient beaked face, crown horns, eclipse halo, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "mountain-sized tortoise with temple shell, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with black, white, violet gold light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-] — Eclipse Divinity Rank Pressure",
+          "description": "Passive domain aura that scales with X- rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Eclipse Divinity Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Eclipse Divinity energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Eclipse Divinity Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Eclipse Divinity Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Eclipse Divinity output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Eclipse Divinity symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Eclipse Divinity to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "legendary sect contract required",
+      "humanFormUnlocked": true,
+      "humanForm": {
+        "unifiedAppearanceParagraph": "Shinnok's Seal-Bearing Colossus — Elder God Eclipse Tortoise [X-] human form, adult ethereal humanoid manifestation of a X--rank Elder God Eclipse Tortoise, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of black, white, violet gold, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+        "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+        "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+        "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+        "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+        "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+      },
+      "humanFormRules": "Unlocked at S- rank and above; the form is adult, non-explicit, and used for dialogue, contracts, strategy, and boss transformations."
+    },
+    {
+      "id": "mortal_kombat_kronika_s_last_sea_clock_titan_chrono_leviathan_x",
+      "name": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+]",
+      "title": "Kronika's Last Sea Clock",
+      "rank": "X+",
+      "tierGroup": "Supreme",
+      "species": "Titan Chrono Leviathan",
+      "realmOrHabitat": "Hourglass Kronika Void",
+      "elementCore": "Chronal Ocean",
+      "palette": "silver, blue, sand gold",
+      "threatClassification": "supreme realm beast",
+      "bodyType": "serpentine leviathan made of water and time",
+      "backgroundStory": "A supreme beast that swims through timeline oceans and remembers erased wars.",
+      "appearance": {
+        "unifiedAppearanceParagraph": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+], X+-rank Titan Chrono Leviathan, head massive and expressive with clockwork eyes, crown fins, pearl horns, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with serpentine leviathan made of water and time, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of silver, blue, sand gold, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+        "head": "Glowing eyes, clockwork eyes, crown fins, pearl horns, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+        "upperBody": "serpentine leviathan made of water and time, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+        "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+        "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+        "overallAura": "dark martial tournament realm energy aura with silver, blue, sand gold light, pressure, mist, sparks, chi, soul flame, or dao glow."
+      },
+      "powersAndAbilities": {
+        "passive": {
+          "name": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+] — Chronal Ocean Rank Pressure",
+          "description": "Passive domain aura that scales with X+ rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+        },
+        "basicSkills": [
+          {
+            "name": "Chronal Ocean Claw / Strike",
+            "type": "basic",
+            "description": "A fast physical blow wrapped in Chronal Ocean energy, used to test enemies before the beast releases stronger power."
+          },
+          {
+            "name": "Dark Martial Tournament Realm Energy Guard Shell",
+            "type": "basic",
+            "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+          },
+          {
+            "name": "Chronal Ocean Roar Pulse",
+            "type": "basic",
+            "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+          }
+        ],
+        "specialSkills": [
+          {
+            "name": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+] Territory Step",
+            "type": "mobility",
+            "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+          },
+          {
+            "name": "Chronal Ocean Devouring Spiral",
+            "type": "special",
+            "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+          }
+        ],
+        "rareAbility": {
+          "name": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+] Mythic Core Awakening",
+          "description": "Temporarily reveals the beast's inner core, multiplying its Chronal Ocean output and unlocking a higher-order pattern of movement."
+        },
+        "ultimate": {
+          "name": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+] Cataclysm Mandala",
+          "description": "A non-graphic ultimate domain attack that paints the battlefield with Chronal Ocean symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+        }
+      },
+      "weaknesses": [
+        "ancestral sealing arrays can slow its aura expansion",
+        "rank-matched tamers can negotiate if they understand its oath",
+        "opposite-element domains can weaken its regeneration",
+        "its core becomes vulnerable immediately after ultimate release"
+      ],
+      "lootOrBlessing": {
+        "nonGraphicDrops": [
+          "shed scale",
+          "fallen feather",
+          "spirit whisker",
+          "old horn shard",
+          "rank crystal",
+          "aura pearl"
+        ],
+        "blessing": "Grants a small resonance with Chronal Ocean to worthy tamers, monks, warriors, or cultivators."
+      },
+      "tamingDifficulty": "legendary sect contract required",
+      "humanFormUnlocked": true,
+      "humanForm": {
+        "unifiedAppearanceParagraph": "Kronika's Last Sea Clock — Titan Chrono Leviathan [X+] human form, adult ethereal humanoid manifestation of a X+-rank Titan Chrono Leviathan, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of silver, blue, sand gold, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+        "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+        "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+        "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+        "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+        "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+      },
+      "humanFormRules": "Unlocked at S- rank and above; the form is adult, non-explicit, and used for dialogue, contracts, strategy, and boss transformations."
+    }
+  ],
+  "hiddenTranscendentBeast": {
+    "id": "mortal_kombat_sealed_first_realm_dragon_one_being_shadow_dragon_x_transcendent",
+    "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent]",
+    "title": "Sealed First-Realm Dragon",
+    "rank": "X-Transcendent",
+    "tierGroup": "Hidden Transcendent",
+    "species": "One Being Shadow Dragon",
+    "realmOrHabitat": "Between All Realms",
+    "elementCore": "Primordial Realm Law",
+    "palette": "black, gold, red eclipse, star white",
+    "threatClassification": "hidden world-ending transcendent beast, sealed and not normally encounterable",
+    "bodyType": "cosmic dragon with realm-sized wings",
+    "backgroundStory": "A hidden transcendent dragon-like shadow of the first divided realm, sealed before tournament law could fully exist.",
+    "appearance": {
+      "unifiedAppearanceParagraph": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent], X-Transcendent-rank One Being Shadow Dragon, head massive and expressive with panda-sized pupils inside dragon eyes, crown horns, realm-rune face plates, glowing eyes, crownlike horns, mane, crest, mask, shell, feathers, or scale ridges according to species, facial structure fierce but readable, upper body built with cosmic dragon with realm-sized wings, layered natural armor, rune plates, ritual marks, elemental glow, and realm markings, lower body powerful and balanced with talons, paws, hooves, fins, serpent coil, or armored legs, tail or wing structure shaped by dark martial tournament realm energy, feet or base formed as clawed paws, heavy talons, hoof greaves, abyssal fins, or rooted spirit anchors, color palette of black, gold, red eclipse, star white, aura visible around the whole body, cinematic mythic monster design, non-graphic, detailed, and usable as a boss reference.",
+      "head": "Glowing eyes, panda-sized pupils inside dragon eyes, crown horns, realm-rune face plates, species-specific horns/crest/mane/mask, strong jaw or beak structure, visible aura lines.",
+      "upperBody": "cosmic dragon with realm-sized wings, natural armor plates, rune marks, shoulder spikes, fur/scale/feather layering, glowing core marks.",
+      "lowerBody": "Powerful hips and legs or serpent/fish/draconic lower structure, armored knees, tail ridges, wing anchors, battle-worn markings without gore.",
+      "feet": "Clawed paws, talons, hooves, heavy armored feet, fins, or spirit-root anchors depending on species.",
+      "overallAura": "dark martial tournament realm energy aura with black, gold, red eclipse, star white light, pressure, mist, sparks, chi, soul flame, or dao glow."
+    },
+    "humanFormUnlocked": true,
+    "humanForm": {
+      "unifiedAppearanceParagraph": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] human form, adult ethereal humanoid manifestation of a X-Transcendent-rank One Being Shadow Dragon, head refined with beast marks, glowing eyes, hornlets, feather ornaments, scale brows, spirit tattoos, or aura crown, upper body elegant and battle-ready with non-explicit mythic armor, layered robes, chestplate, bracers, talismans, and visible power core, lower body fitted with armored trousers, robe panels, battle skirt layers, thigh/shin guards, belts, beads, and weapon chains, feet in armored sandals, wrapped boots, clawed greaves, or fin-shaped anklets, color palette of black, gold, red eclipse, star white, aura still showing the original beast silhouette behind them, beautiful/handsome, cinematic, non-nude, non-explicit.",
+      "head": "Adult humanoid face with beast-origin markings, luminous eyes, spirit crown, horns/feathers/scales as tasteful ornaments.",
+      "upperBody": "Layered non-explicit armor, robe, bracers, talismans, chestplate, aura core, and beast-symbol mantle.",
+      "lowerBody": "Battle trousers, robe panels, belt ornaments, shin guards, tail/wing echo, ceremonial fabric.",
+      "feet": "Armored sandals, wrapped boots, claw greaves, or aquatic anklets.",
+      "overallAura": "Human form retains a translucent beast shadow and rank pressure."
+    },
+    "powersAndAbilities": {
+      "passive": {
+        "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] — Primordial Realm Law Rank Pressure",
+        "description": "Passive domain aura that scales with X-Transcendent rank, strengthening defense, intimidation, regeneration, and elemental resistance inside its territory."
+      },
+      "basicSkills": [
+        {
+          "name": "Primordial Realm Law Claw / Strike",
+          "type": "basic",
+          "description": "A fast physical blow wrapped in Primordial Realm Law energy, used to test enemies before the beast releases stronger power."
+        },
+        {
+          "name": "Dark Martial Tournament Realm Energy Guard Shell",
+          "type": "basic",
+          "description": "Raises natural armor, spirit pressure, and counter-force for several breaths."
+        },
+        {
+          "name": "Primordial Realm Law Roar Pulse",
+          "type": "basic",
+          "description": "A shockwave roar that disrupts formations, mounts, and weak summons."
+        }
+      ],
+      "specialSkills": [
+        {
+          "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] Territory Step",
+          "type": "mobility",
+          "description": "Moves through its native terrain as if the ground, water, shadow, or spirit realm opens for it."
+        },
+        {
+          "name": "Primordial Realm Law Devouring Spiral",
+          "type": "special",
+          "description": "Pulls loose energy toward its core, converting hostile qi, chi, soul flame, or elemental residue into stamina."
+        }
+      ],
+      "rareAbility": {
+        "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] Mythic Core Awakening",
+        "description": "Temporarily reveals the beast's inner core, multiplying its Primordial Realm Law output and unlocking a higher-order pattern of movement."
+      },
+      "ultimate": {
+        "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] Cataclysm Mandala",
+        "description": "A non-graphic ultimate domain attack that paints the battlefield with Primordial Realm Law symbols, crushing morale and reshaping terrain with dark martial tournament realm energy power."
+      }
+    },
+    "transcendentAuthority": {
+      "name": "Sealed First-Realm Dragon — One Being Shadow Dragon [X-Transcendent] — Absolute Realm Mandate",
+      "description": "Can bend the laws of its own sealed world-pocket, awaken sleeping beasts, silence demon gods, and rewrite beast-rank pressure for a short time."
+    },
+    "sealConditions": [
+      "requires seven supreme seals",
+      "requires both good-god and demon-god witness",
+      "requires a chosen mortal or warrior to speak its true title",
+      "cannot be controlled by ordinary rulers, armies, or sect masters"
+    ]
+  },
+  "validation": {
+    "rankedBeastCount": 14,
+    "hiddenBeastCount": 1,
+    "lowToMidCount": 4,
+    "highCount": 5,
+    "legendaryCount": 3,
+    "supremeCount": 2,
+    "exactRankCounts": {
+      "F-": 1,
+      "F": 1,
+      "E+": 1,
+      "B-": 1,
+      "A-": 1,
+      "A": 2,
+      "A+": 2,
+      "S-": 1,
+      "SS": 1,
+      "SSS+": 1,
+      "X-": 1,
+      "X+": 1
+    },
+    "humanFormBeasts": 6,
+    "duplicateNames": 0
+  }
+}

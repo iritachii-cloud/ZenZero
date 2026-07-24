@@ -1,0 +1,1656 @@
+# Planet Nepal — Swayambhu Vajra Mandala World List
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+## Master Catalog — nepalMythicWorldsRealmsSacredLands
+Himalaya
+Sagarmatha
+Chomolungma
+Everest
+Machapuchare
+Annapurna
+Dhaulagiri
+Manaslu
+Kanchenjunga
+Langtang
+Gaurishankar
+Api
+Saipal
+Khaptad
+Rara
+Shey Phoksundo
+Mustang
+Lo Manthang
+Dolpo
+Tsum Valley
+Nar Phu
+Karnali
+Gandaki
+Bagmati
+Koshi
+Mithila
+Janakpur
+Lumbini
+Kapilvastu
+Tilaurakot
+Newa Mandala
+Kathmandu Valley
+Patan
+Bhaktapur
+Kirtipur
+Gorkha
+Jumla
+Sinja Valley
+Khas Kingdom
+Kiratdesh
+Limbuwan
+Khambuwan
+Tamang Saling
+Tharuhat
+Magarat
+Gurung Kingdoms
+Lo Kingdom
+Beyul
+Beyul Kyimolung
+Shambhala
+Swayambhu
+Boudhanath
+Pashupatinath
+Guhyeshwari
+Changu Narayan
+Dakshinkali
+Budhanilkantha
+Muktinath
+Gosaikunda
+Badimalika
+Pathibhara
+Halesi Mahadev
+Dolakha Bhimsen
+Barahachhetra
+Manakamana
+Swargadwari
+Devghat
+Ruru Kshetra
+Tengboche
+Namche
+Kagbeni
+Muktikshetra
+Tansen
+Palpa
+Makwanpur
+Vijayapur
+Chaudandi
+Nuwakot
+Sindhuli Gadhi
+Nalapani
+Jaithak
+Malaun
+Kangra
+Kirtipur Fort
+Hanuman Dhoka
+Narayanhiti
+Patan Durbar Square
+Bhaktapur Durbar Square
+Kathmandu Durbar Square
+Chitwan
+Sagarmatha National Park
+Chitwan National Park
+
+## Master Catalog — supremeGreatMajorDeities
+Shiva
+Pashupatinath
+Mahadev
+Rudra
+Bhairav
+Mahakal
+Kaal Bhairav
+Akash Bhairav
+Swet Bhairav
+Bagh Bhairav
+Pachali Bhairav
+Bhairavnath
+Batuk Bhairav
+Unmatta Bhairav
+Krodha Bhairav
+Asitanga Bhairav
+Ruru Bhairav
+Chanda Bhairav
+Kapal Bhairav
+Bhishana Bhairav
+Samhara Bhairav
+Mahakala
+Vishnu
+Narayana
+Budhanilkantha
+Krishna
+Rama
+Narasimha
+Varaha
+Vamana
+Parashurama
+Balarama
+Kalki
+Ganesh
+Ashok Binayak
+Chandra Binayak
+Surya Binayak
+Jal Binayak
+Karya Binayak
+Kamal Binayak
+Maru Ganesh
+Rakta Binayak
+Koyena Ganesh
+Kartikeya
+Kumara
+Skanda
+Indra
+Yama
+Agni
+Vayu
+Varuna
+Kubera
+Surya
+Chandra
+Brahma
+Saraswati
+Lakshmi
+Parvati
+Durga
+Taleju Bhawani
+Bhagwati
+Kali
+Mahakali
+Bhadrakali
+Dakshinkali
+Guhyeshwari
+Manakamana
+Pathibhara Devi
+Badimalika Devi
+Tripura Sundari
+Mahalaxmi
+Chamunda
+Varahi
+Indrayani
+Vaishnavi
+Maheshwari
+Brahmayani
+Kaumari
+Ajima
+Kanga Ajima
+Wata Ajima
+Pasikvah Ajima
+Maitidevi Ajima
+Luti Ajima
+Nardevi Ajima
+Sankata Ajima
+Mahalaxmi Ajima
+Seto Machhindranath
+Rato Machhindranath
+Bungadyo
+Karunamaya
+Matsyendranath
+Min Nath
+Gorakhnath
+Guhyakali
+Nawa Durga
+Nava Durga
+Dashain Durga
+Ashta Matrika
+Sapta Matrika
+Pancha Kumari
+Panchmukhi Hanuman
+Hanuman
+Garuda
+Naga
+Vasuki
+Ananta
+Shesha
+Takshaka
+Karkotaka
+Manasa
+Nag Devata
+Baraha
+Dolakha Bhimsen
+Bhimsen
+Bhume
+Bhumidev
+Ban Devi
+Kul Devata
+Gram Devata
+Sthan Devata
+Masta
+Dewali Devata
+Siddha
+Siddhi Lakshmi
+Siddhi Ganesh
+Bajrayogini
+Vajrayogini
+Sankhu Vajrayogini
+Pharping Vajrayogini
+Bijeshwari
+Khadgayogini
+
+## Master Catalog — kumariAndLivingDeities
+Kumari
+Royal Kumari of Kathmandu
+Patan Kumari
+Bhaktapur Kumari
+Bungamati Kumari
+Taleju Kumari
+Living Ganesh
+Living Bhairav
+Kumari of Hanuman Dhoka
+Kumari of Patan
+Kumari of Bungamati
+Aryatara Shakya
+Trishna Shakya
+Matina Shakya
+Preeti Shakya
+Amita Shakya
+Rashmila Shakya
+Anita Shakya
+Sunina Shakya
+Nihira Bajracharya
+Unika Bajracharya
+Samita Bajracharya
+Chanira Bajracharya
+Dhana Kumari Bajracharya
+
+## Master Catalog — newarProtectorsMaskedDeitiesFestivalBeings
+Majipa Lakhey
+Lakhey
+Lakhe
+Gunla Lakhey
+Royal Lakhey
+Calm Bhairav Lakhey
+Jhyalincha
+Pulu Kisi
+Pulukisi
+Pulu Kishi
+Airavat
+Indra
+Yenya Indra
+Yenya Pulu Kisi
+Halchok Bhairav
+Bhelu
+Sawa Bhakku
+Devi Pyakhan
+Kartik Nach Deities
+Nava Durga Nach
+Mahakali Nach
+Harisiddhi Nach
+Nardevi Nach
+Bhairab Nach
+Devi Nach
+Charya Deities
+Mahakali Mask
+Bhairav Mask
+Swet Bhairav Mask
+Kumari Mask
+Barahi Mask
+Brahmayani Mask
+Maheshwari Mask
+Vaishnavi Mask
+Indrayani Mask
+Mahalaxmi Mask
+Tripura Sundari Mask
+Simha Mask
+Dumha Mask
+Khyah Mask
+Lakhey Mask
+Masked Demons
+Masked Deities
+Masked Protectors
+Masked Dakinis
+Masked Bhairavs
+Masked Ajimas
+Masked Matrikas
+Masked Lakheys
+
+## Master Catalog — buddhistVajrayanaHimalayanProtectors
+Gautama Buddha
+Shakyamuni Buddha
+Amitabha
+Akshobhya
+Ratnasambhava
+Amoghasiddhi
+Vairocana
+Pancha Buddha
+Dipankara Buddha
+Maitreya
+Medicine Buddha
+Bhaisajyaguru
+Amitayus
+Maha Manjushree Bodhisattva
+Manjushri
+Avalokiteshvara
+Chenrezig
+Karunamaya
+Vajrapani
+Samantabhadra
+Kshitigarbha
+Akashagarbha
+Sarvanivarana Vishkambhin
+Tara
+Green Tara
+White Tara
+Red Tara
+Yellow Tara
+Kurukulla
+Prajnaparamita
+Vajrasattva
+Vajradhara
+Vajrakilaya
+Vajrayogini
+Nairatmya
+Vajravarahi
+Hevajra
+Chakrasamvara
+Guhyasamaja
+Yamantaka
+Vajrabhairava
+Mahakala
+Six-Armed Mahakala
+Four-Armed Mahakala
+Bernagchen Mahakala
+Palden Lhamo
+Ekajati
+Rahula
+Dorje Legpa
+Achi Chokyi Drolma
+Jambhala
+Yellow Jambhala
+Black Jambhala
+White Jambhala
+Vaisravana
+Kubera
+Hayagriva
+Padmasambhava
+Guru Rinpoche
+Yeshe Tsogyal
+Milarepa
+Marpa
+Naropa
+Tilopa
+Atisha
+Shantarakshita
+Gesar
+Snow Lion
+Wind Horse
+Garuda
+Makara
+Kirtimukha
+Dharmapala
+Dakini
+Daka
+Lokapala
+Four Heavenly Kings
+Virudhaka
+Dhritarashtra
+Virupaksha
+Vaishravana
+
+## Master Catalog — kiratMundhumRaiLimbuYakthungEasternHimalayanDeities
+Sumnima
+Paruhang
+Tagera Ningwaphuma
+Yuma Sammang
+Theba Sammang
+Nahangma
+Ningwasum
+Mukkumlungma
+Mundhum
+Mundhum Devata
+Sammang
+Mang
+Yahang
+Hangsam
+Budhahang
+Rajdeu
+Chasok Tangnam Spirits
+Sakela Spirits
+Sakewa Spirits
+Ubhauli Spirits
+Udhauli Spirits
+Bijuwa Spirits
+Nakchhong Spirits
+Mangpa Spirits
+Yeba Spirits
+Yema Spirits
+Fedangma Spirits
+Samba Spirits
+Banjhakri
+Banjhakrini
+Lemlemey
+
+## Master Catalog — mythicalCreaturesGhostsDemonsSpirits
+Yeti
+Migoi
+Meh-Teh
+Ban Jhakri
+Banjhakri
+Ban Jhakrini
+Banjhakrini
+Chep
+Cheppu
+Chepu
+Kirtimukha
+Khyah
+Khyaa
+White Khyah
+Black Khyah
+Dhaplan Khyah
+Gurumapa
+Lakhey
+Majipa Lakhey
+Kawa Cha
+Kawanchha
+Chhauda
+Kichkandi
+Boksi
+Churel
+Bhoot
+Pret
+Masan
+Murkatta
+Ranke Bhoot
+Bhakunde Bhoot
+Bir
+Rakshasa
+Danav
+Pisach
+Pishacha
+Vetala
+Daini
+Jhakri Spirit
+Naga
+Nagini
+Garuda
+Makara
+Snow Lion
+Wind Horse
+Dragon
+Tiger Guardian
+Singha
+Hiti Manga
+Mala
+Ma La
+Budhahang
+Forest Spirit
+River Spirit
+Mountain Spirit
+House Spirit
+Ancestor Spirit
+Kul Devata Spirit
+Gram Devata Spirit
+
+## Master Catalog — casteEthnicitySocialOrdersSubcastes
+Khas-Arya
+Bahun
+Brahman-Hill
+Upadhyaya Bahun
+Jaisi Bahun
+Kumai Bahun
+Purbiya Bahun
+Brahman-Terai
+Maithil Brahman
+Rajopadhyaya Brahman
+Kanyakubja Brahman
+Chhetri
+Chettri
+Kshatriya
+Karki
+Thapa
+Basnet
+Bista
+Kunwar
+Khadka
+Bhandari
+Bohara
+Budhathoki
+Mahat
+Raut
+Rawat
+Adhikari
+Khatri
+K.C.
+Pande
+Panta
+Rana Chhetri
+Thakuri
+Shah
+Malla
+Chand
+Singh
+Sen
+Pal
+Bam
+Sijapati
+Hamal
+Sanyasi
+Dasnami
+Giri
+Puri
+Bharati
+Ban
+Aranya
+Parbat
+Sagar
+Tirtha
+Ashram
+Newar
+Newa
+Rajopadhyaya
+Vajracharya
+Bajracharya
+Gubhaju
+Shakya
+Bare
+Buddhacharya
+Gurju
+Joshi
+Vaidya
+Baidhya
+Shrestha
+Pradhan
+Malla
+Amatya
+Rajbhandari
+Karmacharya
+Kayastha Newar
+Panchthariya
+Chathariya
+Uray
+Udas
+Tuladhar
+Tamrakar
+Kansakar
+Sthapit
+Bania
+Banija
+Sindurakar
+Shikhrakar
+Silakar
+Selalik
+Manandhar
+Sayami
+Maharjan
+Jyapu
+Dangol
+Suwal
+Awale
+Prajapati
+Kumha
+Tandukar
+Nakarmi
+Napit
+Chitrakar
+Ranjitkar
+Malakar
+Banmala
+Balami
+Kapali
+Jogi
+Rajak
+Pode
+Chyame
+Kulu
+Kusle
+Bishwakarma
+Kami
+Lohar
+Sunar
+Sonar
+Pariyar
+Damai
+Dholi
+Mijar
+Sarki
+Badi
+Gandharva
+Gaine
+Yadav
+Teli
+Koiri
+Kushwaha
+Kurmi
+Dhanuk
+Dusadh
+Pasawan
+Paswan
+Pasi
+Mallaha
+Kewat
+Kanu
+Kalwar
+Rajbansi
+Tatma
+Khatwe
+Nuniya
+Sundi
+Dhobi
+Bin
+Kumhar
+Haluwai
+Baraee
+Bantar
+Sardar
+Kahar
+Bania
+Rajput
+Kayastha
+Bhumihar
+Rauniyar
+Kori
+Dom
+Mali
+Bangali
+Oraon
+Kudukh
+Chidimar
+Kalar
+Pattharkatta
+Kushwadiya
+Halkhor
+Natuwa
+Kewarat
+Beldar
+Kamar
+Khatik
+Chai
+Khulaut
+Done
+Magar
+Gurung
+Tamu
+Tamang
+Tharu
+Rana Tharu
+Dangaura Tharu
+Kathariya Tharu
+Kochila Tharu
+Chitwania Tharu
+Rai
+Khambu Rai
+Bantawa
+Chamling
+Kulung
+Thulung
+Khaling
+Sampang
+Nachhiring
+Dumi
+Puma
+Athpahariya
+Yamphu
+Lohorung
+Limbu
+Yakthung
+Yakthungba
+Sherpa
+Thakali
+Chepang
+Kusunda
+Raute
+Raji
+Hayu
+Majhi
+Danuwar
+Bhujel
+Kumal
+Bote
+Darai
+Yakkha
+Jirel
+Hyolmo
+Yolmo
+Ghale
+Dura
+Chhantyal
+Manange
+Lhomi
+Loba
+Bhote
+Dolpo
+Mugali
+Mugum
+Karmarong
+Nubri
+Chumba
+Phree
+Bankariya
+Surel
+Dhimal
+Meche
+Santhal
+Tajpuriya
+Thami
+Lepcha
+Koche
+Kisan
+Marwadi
+Musalman
+Sheikh
+Ansari
+Miyan
+Pathan
+Siddiqui
+Punjabi
+Sikh
+
+## Master Catalog — ancientDynastiesKingdomsHouses
+Gopal Dynasty
+Mahisapala Dynasty
+Ahir Dynasty
+Abhira Dynasty
+Kirat Dynasty
+Licchavi Dynasty
+Thakuri Dynasty
+Malla Dynasty
+Karnat Dynasty
+Simraungadh Kingdom
+Khas Malla Kingdom
+Sinja Kingdom
+Doti Kingdom
+Jumla Kingdom
+Baise Rajya
+Chaubise Rajya
+Gorkha Kingdom
+Lamjung Kingdom
+Kaski Kingdom
+Tanahun Kingdom
+Palpa Kingdom
+Makwanpur Kingdom
+Vijayapur Kingdom
+Chaudandi Kingdom
+Limbuwan Kingdoms
+Khambuwan Polities
+Lo Kingdom
+Mustang Kingdom
+Shah Dynasty
+Rana Dynasty
+Pande Family
+Thapa Family
+Basnyat Family
+Kunwar Family
+Chautariya Family
+Malla Houses of Kathmandu
+Malla Houses of Patan
+Malla Houses of Bhaktapur
+Sen Dynasty
+Chand Dynasty
+Bam Dynasty
+Federal Democratic Republic of Nepal
+
+## Master Catalog — rulersKingsQueensRegents
+Yalambar
+Yalung
+Humati
+Jitedasti
+Patuka
+Gasti
+Manadeva
+Vasantadeva
+Shivadeva
+Amsuvarman
+Udayadeva
+Narendradeva
+Jayadeva
+Gunakamadeva
+Raghavadeva
+Nanyadeva
+Ari Malla
+Abhaya Malla
+Jayastithi Malla
+Yaksha Malla
+Ratna Malla
+Mahendra Malla
+Pratap Malla
+Bhupalendra Malla
+Bhaskar Malla
+Jaya Prakash Malla
+Siddhi Narsingh Malla
+Srinivasa Malla
+Yoga Narendra Malla
+Tej Narsingh Malla
+Bhupatindra Malla
+Ranajit Malla
+Dravya Shah
+Purna Shah
+Chhatra Shah
+Ram Shah
+Dambar Shah
+Krishna Shah
+Rudra Shah
+Prithvipati Shah
+Nara Bhupal Shah
+Chandra Prabhavati
+Prithvi Narayan Shah
+Rajendra Laxmi
+Pratap Singh Shah
+Rana Bahadur Shah
+Raj Rajeshwari Devi
+Girvan Yuddha Bikram Shah
+Lalit Tripura Sundari
+Rajendra Bikram Shah
+Surendra Bikram Shah
+Prithvi Bir Bikram Shah
+Tribhuvan Bir Bikram Shah
+Mahendra Bir Bikram Shah
+Birendra Bir Bikram Shah
+Dipendra Bir Bikram Shah
+Gyanendra Bir Bikram Shah
+Jung Bahadur Rana
+Bam Bahadur Kunwar Rana
+Ranodip Singh Kunwar Rana
+Bir Shumsher Jung Bahadur Rana
+Dev Shumsher Jung Bahadur Rana
+Chandra Shumsher Jung Bahadur Rana
+Bhim Shumsher Jung Bahadur Rana
+Juddha Shumsher Jung Bahadur Rana
+Padma Shumsher Jung Bahadur Rana
+Mohan Shumsher Jung Bahadur Rana
+Ram Baran Yadav
+Bidhya Devi Bhandari
+Ramchandra Paudel
+Balendra Shah
+Balen Shah
+
+## Master Catalog — armiesWarriorsRegimentsMilitaryNames
+Gorkhali Army
+Gorkha Army
+Nepali Army
+Royal Nepali Army
+Gurkhas
+Gorkhas
+Ayo Gorkhali
+Nepalese Army
+Nepali Armed Forces
+Gorkha Sainik
+Guruju Paltan
+Kali Bahadur Battalion
+Purano Gorakh Battalion
+Srinath Battalion
+Barda Bahadur Battalion
+Gorkha Rifles
+Gurkha Rifles
+Brigade of Gurkhas
+Royal Gurkha Rifles
+Queen's Gurkha Engineers
+Queen's Gurkha Signals
+Queen's Own Gurkha Logistic Regiment
+Gurkha Staff and Personnel Support
+Gurkha Company
+Gurkha Wing
+Gurkha Contingent Singapore Police Force
+1st Gurkha Rifles
+2nd Gurkha Rifles
+3rd Gurkha Rifles
+4th Gurkha Rifles
+5th Gurkha Rifles
+6th Gurkha Rifles
+7th Gurkha Rifles
+8th Gurkha Rifles
+9th Gurkha Rifles
+10th Gurkha Rifles
+11th Gorkha Rifles
+Kalu Pande
+Bada Kaji Amar Singh Thapa
+Bhakti Thapa
+Balbhadra Kunwar
+Nayan Singh Thapa
+Ranajor Singh Thapa
+Ujir Singh Thapa
+Damodar Pande
+Bam Shah
+Bamsaraj Pande
+Abhiman Singh Basnyat
+Shivaram Singh Basnyat
+Kaji Kehar Singh Basnyat
+Bahadur Shah
+Mathabar Singh Thapa
+Bhimsen Thapa
+Kazi
+Sardar
+Subba
+Mukhtiyar
+Bada Kaji
+Chautariya
+Gorkhali Conquerors
+Anglo-Nepalese War Fighters
+Nalapani Defenders
+Malaun Defenders
+Jaithak Fighters
+Sindhuli Gadhi Fighters
+Kirtipur Campaign Fighters
+Nuwakot Campaign Fighters
+Kangra Campaign Fighters
+
+## Master Catalog — nationalHeroesOfNepal
+Gautam Buddha
+Amshuvarma
+Sita
+Janaka
+Araniko
+Ram Shah
+Amar Singh Thapa
+Prithvi Narayan Shah
+Bhanubhakta Acharya
+Bhimsen Thapa
+Balbhadra Kunwar
+Tribhuvan Bir Bikram Shah
+Motiram Bhatta
+Sankhadhar Sakhwa
+Pasang Lhamu Sherpa
+Phalgunanda
+Bhakti Thapa
+Jaya Prithvi Bahadur Singh
+
+## Master Catalog — historicalReligiousCulturalLiteraryFigures
+Siddhartha Gautama
+Gautama Buddha
+Sita
+Janak
+King Janaka
+Araniko
+Arniko
+Balbahu
+Maha Manjushree Bodhisattva
+Padmasambhava
+Guru Rinpoche
+Milarepa
+Atisha
+Phalgunanda
+Sankhadhar Sakhwa
+Bhanubhakta Acharya
+Motiram Bhatta
+Laxmi Prasad Devkota
+Balkrishna Sama
+Lekhnath Paudyal
+Siddhicharan Shrestha
+Madhav Prasad Ghimire
+Parijat
+Bhupi Sherchan
+Diamond Shumsher Rana
+Krishna Dharabasi
+Amar Neupane
+Sarubhakta
+Dharanidhar Koirala
+Yogmaya Neupane
+Jaya Prithvi Bahadur Singh
+Dharma Bhakta Mathema
+Dashrath Chand
+Gangalal Shrestha
+Shukraraj Shastri
+Ganesh Man Singh
+B.P. Koirala
+Pushpa Lal Shrestha
+Madan Bhandari
+Man Mohan Adhikari
+Girija Prasad Koirala
+Sushil Koirala
+Madan Krishna Shrestha
+Hari Bansha Acharya
+Lain Singh Bangdel
+Chandra Man Singh Maskey
+Uttam Nepali
+Kiran Manandhar
+
+## Master Catalog — modernPublicFiguresCelebritiesAthletes
+Balendra Shah
+Balen Shah
+Ramchandra Paudel
+K.P. Sharma Oli
+Pushpa Kamal Dahal
+Prachanda
+Sher Bahadur Deuba
+Sushila Karki
+Bidhya Devi Bhandari
+Gagan Thapa
+Rabi Lamichhane
+Baburam Bhattarai
+Madhav Kumar Nepal
+Swarnim Wagle
+Manisha Koirala
+Rajesh Hamal
+Bhuwan KC
+Anmol KC
+Shiva Shrestha
+Nikhil Upreti
+Dayahang Rai
+Saugat Malla
+Bipin Karki
+Khagendra Lamichhane
+Najir Husen
+Jharana Thapa
+Karishma Manandhar
+Rekha Thapa
+Priyanka Karki
+Swastima Khadka
+Aanchal Sharma
+Barsha Raut
+Jassita Gurung
+Namrata Shrestha
+Nischal Basnet
+Min Bahadur Bham
+Deepak Raj Giri
+Deepa Shree Niraula
+Madan Krishna Shrestha
+Hari Bansha Acharya
+Narayan Gopal
+Gopal Yonjan
+Amber Gurung
+Nati Kaji
+Arun Thapa
+Tara Devi
+Koili Devi
+Phatteman Rajbhandari
+Prem Dhoj Pradhan
+Ani Choying Drolma
+Amrit Gurung
+Nepathya
+1974 AD
+The Edge Band
+Kutumba
+Sabin Rai
+Sajjan Raj Vaidya
+Sushant KC
+Yabesh Thapa
+VTEN
+Laure
+Yama Buddha
+Uniq Poet
+Nasty
+Sacar
+Paras Khadka
+Sandeep Lamichhane
+Rohit Paudel
+Kushal Bhurtel
+Dipendra Singh Airee
+Gyanendra Malla
+Sompal Kami
+Karan KC
+Sita Rana Magar
+Rubina Chhetry
+Sabitra Bhandari
+Anjan Bista
+Kiran Chemjong
+Hari Khadka
+Gaurika Singh
+Deepak Bista
+Sangina Baidya
+Palesha Goverdhan
+Tenzing Norgay
+Pasang Lhamu Sherpa
+Kami Rita Sherpa
+Lhakpa Sherpa
+Apa Sherpa
+Ang Rita Sherpa
+Nirmal Purja
+Mingma Gyalje Sherpa
+Sanu Sherpa
+Pemba Dorje Sherpa
+Dawa Yangzum Sherpa
+Maya Sherpa
+Purnima Shrestha
+Phurba Tashi Sherpa
+Lakpa Gelu Sherpa
+
+## Master Catalog — famousNepalLinkedFictionalSymbolicGlobalCulturalCharacters
+Yeti
+Kumari
+Lakhey
+Majipa Lakhey
+Pulu Kisi
+Cheppu
+Khyah
+Gurumapa
+Banjhakri
+Kichkandi
+Maha Manjushree
+Sita
+Buddha
+Snow Lion
+Garuda
+Makara
+Naga
+Panchmukhi Hanuman
+Mahakala
+Bhairav
+Kaal Bhairav
+Taleju
+Rato Machhindranath
+Seto Machhindranath
+Pashupatinath
+Gorakhnath
+Shambhala King
+Gesar
+Himalayan Guardian
+Everest Sherpa
+Gurkha Warrior
+Ayo Gorkhali Warrior
+Lakhey Guardian Demon
+Living Goddess
+Living Bhairav
+Living Ganesh
+
+### Race / Species / Class — Newa Mandala Human
+Newa Mandala Human, category: Race / Species / Class, visual identity: Newa Mandala Human is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Newa Mandala Human is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Khas Arya Highlander
+Khas Arya Highlander, category: Race / Species / Class, visual identity: Khas Arya Highlander is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Khas Arya Highlander is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kirat Skyborn
+Kirat Skyborn, category: Race / Species / Class, visual identity: Kirat Skyborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kirat Skyborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rai Mundhum Spiritkin
+Rai Mundhum Spiritkin, category: Race / Species / Class, visual identity: Rai Mundhum Spiritkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Rai Mundhum Spiritkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Limbu Yakthung Starfolk
+Limbu Yakthung Starfolk, category: Race / Species / Class, visual identity: Limbu Yakthung Starfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Limbu Yakthung Starfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamang Mountain Shaman
+Tamang Mountain Shaman, category: Race / Species / Class, visual identity: Tamang Mountain Shaman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Tamang Mountain Shaman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gurung Tamu Cloud-Walker
+Gurung Tamu Cloud-Walker, category: Race / Species / Class, visual identity: Gurung Tamu Cloud-Walker is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Gurung Tamu Cloud-Walker is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magar Ridge Guardian
+Magar Ridge Guardian, category: Race / Species / Class, visual identity: Magar Ridge Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Magar Ridge Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tharu Forestborn
+Tharu Forestborn, category: Race / Species / Class, visual identity: Tharu Forestborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Tharu Forestborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Madhesi Mithila Sunfolk
+Madhesi Mithila Sunfolk, category: Race / Species / Class, visual identity: Madhesi Mithila Sunfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Madhesi Mithila Sunfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sherpa Snow Lion-Blessed
+Sherpa Snow Lion-Blessed, category: Race / Species / Class, visual identity: Sherpa Snow Lion-Blessed is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Sherpa Snow Lion-Blessed is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thakali Wind Trader
+Thakali Wind Trader, category: Race / Species / Class, visual identity: Thakali Wind Trader is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Thakali Wind Trader is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Loba Mustang Mystic
+Loba Mustang Mystic, category: Race / Species / Class, visual identity: Loba Mustang Mystic is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Loba Mustang Mystic is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dolpo Salt-Road Seer
+Dolpo Salt-Road Seer, category: Race / Species / Class, visual identity: Dolpo Salt-Road Seer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Dolpo Salt-Road Seer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chepang Forest Dweller
+Chepang Forest Dweller, category: Race / Species / Class, visual identity: Chepang Forest Dweller is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Chepang Forest Dweller is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kusunda Hidden Hunter
+Kusunda Hidden Hunter, category: Race / Species / Class, visual identity: Kusunda Hidden Hunter is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kusunda Hidden Hunter is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raute Wandering Woodkin
+Raute Wandering Woodkin, category: Race / Species / Class, visual identity: Raute Wandering Woodkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Raute Wandering Woodkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Newar Vajra Artisan
+Newar Vajra Artisan, category: Race / Species / Class, visual identity: Newar Vajra Artisan is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Newar Vajra Artisan is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bajracharya Thunder Priest
+Bajracharya Thunder Priest, category: Race / Species / Class, visual identity: Bajracharya Thunder Priest is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bajracharya Thunder Priest is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shakya Lotus Crafter
+Shakya Lotus Crafter, category: Race / Species / Class, visual identity: Shakya Lotus Crafter is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Shakya Lotus Crafter is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rajopadhyaya Temple Brahmin
+Rajopadhyaya Temple Brahmin, category: Race / Species / Class, visual identity: Rajopadhyaya Temple Brahmin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Rajopadhyaya Temple Brahmin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jyapu Earth-Farmer Spirit
+Jyapu Earth-Farmer Spirit, category: Race / Species / Class, visual identity: Jyapu Earth-Farmer Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Jyapu Earth-Farmer Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gorkhali Human
+Gorkhali Human, category: Race / Species / Class, visual identity: Gorkhali Human is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Gorkhali Human is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gurkha Ironblood
+Gurkha Ironblood, category: Race / Species / Class, visual identity: Gurkha Ironblood is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Gurkha Ironblood is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bahun Vedic Mage
+Bahun Vedic Mage, category: Race / Species / Class, visual identity: Bahun Vedic Mage is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bahun Vedic Mage is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chhetri War-Caste Knight
+Chhetri War-Caste Knight, category: Race / Species / Class, visual identity: Chhetri War-Caste Knight is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Chhetri War-Caste Knight is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thakuri Moon-Royal
+Thakuri Moon-Royal, category: Race / Species / Class, visual identity: Thakuri Moon-Royal is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Thakuri Moon-Royal is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Malla Palaceborn
+Malla Palaceborn, category: Race / Species / Class, visual identity: Malla Palaceborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Malla Palaceborn is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rana Iron-Court Noble
+Rana Iron-Court Noble, category: Race / Species / Class, visual identity: Rana Iron-Court Noble is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Rana Iron-Court Noble is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shah Sun-Crown Noble
+Shah Sun-Crown Noble, category: Race / Species / Class, visual identity: Shah Sun-Crown Noble is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Shah Sun-Crown Noble is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bishwakarma Forge Dwarf
+Bishwakarma Forge Dwarf, category: Race / Species / Class, visual identity: Bishwakarma Forge Dwarf is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bishwakarma Forge Dwarf is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kami Iron Smith
+Kami Iron Smith, category: Race / Species / Class, visual identity: Kami Iron Smith is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kami Iron Smith is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sunar Goldsmith Elf
+Sunar Goldsmith Elf, category: Race / Species / Class, visual identity: Sunar Goldsmith Elf is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Sunar Goldsmith Elf is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pariyar Drum Bard
+Pariyar Drum Bard, category: Race / Species / Class, visual identity: Pariyar Drum Bard is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Pariyar Drum Bard is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Damai War-Drummer
+Damai War-Drummer, category: Race / Species / Class, visual identity: Damai War-Drummer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Damai War-Drummer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gandharva Sky Singer
+Gandharva Sky Singer, category: Race / Species / Class, visual identity: Gandharva Sky Singer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Gandharva Sky Singer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Badi River Performer
+Badi River Performer, category: Race / Species / Class, visual identity: Badi River Performer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Badi River Performer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yadav Cowherd Knight
+Yadav Cowherd Knight, category: Race / Species / Class, visual identity: Yadav Cowherd Knight is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Yadav Cowherd Knight is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Maithil Scholar-Mage
+Maithil Scholar-Mage, category: Race / Species / Class, visual identity: Maithil Scholar-Mage is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Maithil Scholar-Mage is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Musalman Crescent Trader
+Musalman Crescent Trader, category: Race / Species / Class, visual identity: Musalman Crescent Trader is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Musalman Crescent Trader is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sikh Blade Guardian
+Sikh Blade Guardian, category: Race / Species / Class, visual identity: Sikh Blade Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Sikh Blade Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Marwadi Jewel Merchant
+Marwadi Jewel Merchant, category: Race / Species / Class, visual identity: Marwadi Jewel Merchant is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Marwadi Jewel Merchant is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Banjhakri Forest Shaman
+Banjhakri Forest Shaman, category: Race / Species / Class, visual identity: Banjhakri Forest Shaman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Banjhakri Forest Shaman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Banjhakrini Forest Witch
+Banjhakrini Forest Witch, category: Race / Species / Class, visual identity: Banjhakrini Forest Witch is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Banjhakrini Forest Witch is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Khyah Hairy Spirit
+Khyah Hairy Spirit, category: Race / Species / Class, visual identity: Khyah Hairy Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Khyah Hairy Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lakhey Mask Demon
+Lakhey Mask Demon, category: Race / Species / Class, visual identity: Lakhey Mask Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Lakhey Mask Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Majipa Lakhey Guardian
+Majipa Lakhey Guardian, category: Race / Species / Class, visual identity: Majipa Lakhey Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Majipa Lakhey Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pulu Kisi Elephant Spirit
+Pulu Kisi Elephant Spirit, category: Race / Species / Class, visual identity: Pulu Kisi Elephant Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Pulu Kisi Elephant Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cheppu Lake Head Spirit
+Cheppu Lake Head Spirit, category: Race / Species / Class, visual identity: Cheppu Lake Head Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Cheppu Lake Head Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yeti Himalayan Giant
+Yeti Himalayan Giant, category: Race / Species / Class, visual identity: Yeti Himalayan Giant is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Yeti Himalayan Giant is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Migoi Snow Ape
+Migoi Snow Ape, category: Race / Species / Class, visual identity: Migoi Snow Ape is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Migoi Snow Ape is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Naga Serpentfolk
+Naga Serpentfolk, category: Race / Species / Class, visual identity: Naga Serpentfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Naga Serpentfolk is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nagini River Serpent
+Nagini River Serpent, category: Race / Species / Class, visual identity: Nagini River Serpent is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Nagini River Serpent is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Garuda Sky Deva
+Garuda Sky Deva, category: Race / Species / Class, visual identity: Garuda Sky Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Garuda Sky Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Makara Water Beastkin
+Makara Water Beastkin, category: Race / Species / Class, visual identity: Makara Water Beastkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Makara Water Beastkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snow Lion Celestial
+Snow Lion Celestial, category: Race / Species / Class, visual identity: Snow Lion Celestial is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Snow Lion Celestial is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wind Horse Spirit
+Wind Horse Spirit, category: Race / Species / Class, visual identity: Wind Horse Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Wind Horse Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Himalayan Dragonkin
+Himalayan Dragonkin, category: Race / Species / Class, visual identity: Himalayan Dragonkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Himalayan Dragonkin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhairav Flame Deva
+Bhairav Flame Deva, category: Race / Species / Class, visual identity: Bhairav Flame Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bhairav Flame Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhairavi Flame Deva
+Bhairavi Flame Deva, category: Race / Species / Class, visual identity: Bhairavi Flame Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bhairavi Flame Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ajima Mother-Goddess Spirit
+Ajima Mother-Goddess Spirit, category: Race / Species / Class, visual identity: Ajima Mother-Goddess Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Ajima Mother-Goddess Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Matrika Celestial
+Matrika Celestial, category: Race / Species / Class, visual identity: Matrika Celestial is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Matrika Celestial is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dakini Sky Dancer
+Dakini Sky Dancer, category: Race / Species / Class, visual identity: Dakini Sky Dancer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Dakini Sky Dancer is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daka Vajra Warrior
+Daka Vajra Warrior, category: Race / Species / Class, visual identity: Daka Vajra Warrior is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Daka Vajra Warrior is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vajra Deva
+Vajra Deva, category: Race / Species / Class, visual identity: Vajra Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Vajra Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tara Lotus Deva
+Tara Lotus Deva, category: Race / Species / Class, visual identity: Tara Lotus Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Tara Lotus Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mahakala Protector
+Mahakala Protector, category: Race / Species / Class, visual identity: Mahakala Protector is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Mahakala Protector is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vajrayogini Flame Goddess
+Vajrayogini Flame Goddess, category: Race / Species / Class, visual identity: Vajrayogini Flame Goddess is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Vajrayogini Flame Goddess is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yamantaka Wrathful Deva
+Yamantaka Wrathful Deva, category: Race / Species / Class, visual identity: Yamantaka Wrathful Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Yamantaka Wrathful Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dharmapala Guardian
+Dharmapala Guardian, category: Race / Species / Class, visual identity: Dharmapala Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Dharmapala Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kirat Sammang Deva
+Kirat Sammang Deva, category: Race / Species / Class, visual identity: Kirat Sammang Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kirat Sammang Deva is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yuma Sammang Spirit
+Yuma Sammang Spirit, category: Race / Species / Class, visual identity: Yuma Sammang Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Yuma Sammang Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sumnima Earth Mother Kin
+Sumnima Earth Mother Kin, category: Race / Species / Class, visual identity: Sumnima Earth Mother Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Sumnima Earth Mother Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Paruhang Sky Father Kin
+Paruhang Sky Father Kin, category: Race / Species / Class, visual identity: Paruhang Sky Father Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Paruhang Sky Father Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Masta Mountain Deity Kin
+Masta Mountain Deity Kin, category: Race / Species / Class, visual identity: Masta Mountain Deity Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Masta Mountain Deity Kin is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhume Earth Guardian
+Bhume Earth Guardian, category: Race / Species / Class, visual identity: Bhume Earth Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bhume Earth Guardian is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ban Devi Forest Fairy
+Ban Devi Forest Fairy, category: Race / Species / Class, visual identity: Ban Devi Forest Fairy is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Ban Devi Forest Fairy is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gram Devata Village Spirit
+Gram Devata Village Spirit, category: Race / Species / Class, visual identity: Gram Devata Village Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Gram Devata Village Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kul Devata Ancestor Spirit
+Kul Devata Ancestor Spirit, category: Race / Species / Class, visual identity: Kul Devata Ancestor Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kul Devata Ancestor Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pret Ghost
+Pret Ghost, category: Race / Species / Class, visual identity: Pret Ghost is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Pret Ghost is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bhoot Spirit
+Bhoot Spirit, category: Race / Species / Class, visual identity: Bhoot Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Bhoot Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kichkandi Ghost Woman
+Kichkandi Ghost Woman, category: Race / Species / Class, visual identity: Kichkandi Ghost Woman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Kichkandi Ghost Woman is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Churel Wraith
+Churel Wraith, category: Race / Species / Class, visual identity: Churel Wraith is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Churel Wraith is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Masan Demon
+Masan Demon, category: Race / Species / Class, visual identity: Masan Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Masan Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Murkatta Headless Ghost
+Murkatta Headless Ghost, category: Race / Species / Class, visual identity: Murkatta Headless Ghost is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Murkatta Headless Ghost is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rakshasa Demon
+Rakshasa Demon, category: Race / Species / Class, visual identity: Rakshasa Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Rakshasa Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Danav Giant Demon
+Danav Giant Demon, category: Race / Species / Class, visual identity: Danav Giant Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Danav Giant Demon is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pishacha Night Fiend
+Pishacha Night Fiend, category: Race / Species / Class, visual identity: Pishacha Night Fiend is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Pishacha Night Fiend is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vetala Corpse Spirit
+Vetala Corpse Spirit, category: Race / Species / Class, visual identity: Vetala Corpse Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Vetala Corpse Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jhakri Ancestor Spirit
+Jhakri Ancestor Spirit, category: Race / Species / Class, visual identity: Jhakri Ancestor Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Jhakri Ancestor Spirit is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Paubha Painted Homunculus
+Paubha Painted Homunculus, category: Race / Species / Class, visual identity: Paubha Painted Homunculus is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Paubha Painted Homunculus is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hiti Manga Water Gargoyle
+Hiti Manga Water Gargoyle, category: Race / Species / Class, visual identity: Hiti Manga Water Gargoyle is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Hiti Manga Water Gargoyle is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Haniwa-Himal Golem
+Haniwa-Himal Golem, category: Race / Species / Class, visual identity: Haniwa-Himal Golem is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., landscape/body/structure: Haniwa-Himal Golem is a Nepal-inspired fantasy race/species/class category in Planet Nepal: Swayambhu Vajra Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kumari Oracle
+Kumari Oracle, category: Profession, visual identity: Kumari Oracle is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Kumari Oracle is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Living Deity Attendant
+Living Deity Attendant, category: Profession, visual identity: Living Deity Attendant is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Living Deity Attendant is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bhairav Mask Dancer
+Bhairav Mask Dancer, category: Profession, visual identity: Bhairav Mask Dancer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Bhairav Mask Dancer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lakhey Guardian
+Lakhey Guardian, category: Profession, visual identity: Lakhey Guardian is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Lakhey Guardian is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pulu Kisi Keeper
+Pulu Kisi Keeper, category: Profession, visual identity: Pulu Kisi Keeper is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Pulu Kisi Keeper is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Charya Dancer
+Charya Dancer, category: Profession, visual identity: Charya Dancer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Charya Dancer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Paubha Painter-Mage
+Paubha Painter-Mage, category: Profession, visual identity: Paubha Painter-Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Paubha Painter-Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vajra Priest
+Vajra Priest, category: Profession, visual identity: Vajra Priest is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Vajra Priest is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bajracharya Thunder Adept
+Bajracharya Thunder Adept, category: Profession, visual identity: Bajracharya Thunder Adept is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Bajracharya Thunder Adept is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shakya Lotus Artisan
+Shakya Lotus Artisan, category: Profession, visual identity: Shakya Lotus Artisan is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Shakya Lotus Artisan is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rajopadhyaya Ritualist
+Rajopadhyaya Ritualist, category: Profession, visual identity: Rajopadhyaya Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Rajopadhyaya Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Miko-like Newar Shrine Maiden
+Miko-like Newar Shrine Maiden, category: Profession, visual identity: Miko-like Newar Shrine Maiden is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Miko-like Newar Shrine Maiden is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tantric Exorcist
+Tantric Exorcist, category: Profession, visual identity: Tantric Exorcist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tantric Exorcist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dakini Summoner
+Dakini Summoner, category: Profession, visual identity: Dakini Summoner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Dakini Summoner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tara Healer
+Tara Healer, category: Profession, visual identity: Tara Healer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tara Healer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dharmapala War Monk
+Dharmapala War Monk, category: Profession, visual identity: Dharmapala War Monk is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Dharmapala War Monk is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mahakala Protector
+Mahakala Protector, category: Profession, visual identity: Mahakala Protector is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Mahakala Protector is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yamantaka Demon Slayer
+Yamantaka Demon Slayer, category: Profession, visual identity: Yamantaka Demon Slayer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Yamantaka Demon Slayer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vajrayogini Flame Mystic
+Vajrayogini Flame Mystic, category: Profession, visual identity: Vajrayogini Flame Mystic is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Vajrayogini Flame Mystic is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Manjushree Sword Sage
+Manjushree Sword Sage, category: Profession, visual identity: Manjushree Sword Sage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Manjushree Sword Sage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gurkha Commander
+Gurkha Commander, category: Profession, visual identity: Gurkha Commander is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gurkha Commander is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Khukuri Swordsman
+Khukuri Swordsman, category: Profession, visual identity: Khukuri Swordsman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Khukuri Swordsman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gorkhali Shieldbearer
+Gorkhali Shieldbearer, category: Profession, visual identity: Gorkhali Shieldbearer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gorkhali Shieldbearer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nalapani Defender
+Nalapani Defender, category: Profession, visual identity: Nalapani Defender is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Nalapani Defender is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kangra Siege Fighter
+Kangra Siege Fighter, category: Profession, visual identity: Kangra Siege Fighter is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Kangra Siege Fighter is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Malla Palace Guard
+Malla Palace Guard, category: Profession, visual identity: Malla Palace Guard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Malla Palace Guard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shah Crown Marshal
+Shah Crown Marshal, category: Profession, visual identity: Shah Crown Marshal is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Shah Crown Marshal is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rana Court General
+Rana Court General, category: Profession, visual identity: Rana Court General is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Rana Court General is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kirat Archer
+Kirat Archer, category: Profession, visual identity: Kirat Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Kirat Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mundhum Shaman
+Mundhum Shaman, category: Profession, visual identity: Mundhum Shaman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Mundhum Shaman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fedangma Priest
+Fedangma Priest, category: Profession, visual identity: Fedangma Priest is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Fedangma Priest is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bijuwa Seer
+Bijuwa Seer, category: Profession, visual identity: Bijuwa Seer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Bijuwa Seer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nakchhong Spirit Caller
+Nakchhong Spirit Caller, category: Profession, visual identity: Nakchhong Spirit Caller is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Nakchhong Spirit Caller is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yeba Ritualist
+Yeba Ritualist, category: Profession, visual identity: Yeba Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Yeba Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yema Ritualist
+Yema Ritualist, category: Profession, visual identity: Yema Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Yema Ritualist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tamang Bonpo Lama
+Tamang Bonpo Lama, category: Profession, visual identity: Tamang Bonpo Lama is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tamang Bonpo Lama is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sherpa Ice Guide
+Sherpa Ice Guide, category: Profession, visual identity: Sherpa Ice Guide is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Sherpa Ice Guide is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Snow Lion Rider
+Snow Lion Rider, category: Profession, visual identity: Snow Lion Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Snow Lion Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yeti Tamer
+Yeti Tamer, category: Profession, visual identity: Yeti Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Yeti Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Naga Binder
+Naga Binder, category: Profession, visual identity: Naga Binder is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Naga Binder is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Garuda Rider
+Garuda Rider, category: Profession, visual identity: Garuda Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Garuda Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Makara Harpooner
+Makara Harpooner, category: Profession, visual identity: Makara Harpooner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Makara Harpooner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gandaki River Mage
+Gandaki River Mage, category: Profession, visual identity: Gandaki River Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gandaki River Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Karnali Wind Archer
+Karnali Wind Archer, category: Profession, visual identity: Karnali Wind Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Karnali Wind Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bagmati Spirit Medium
+Bagmati Spirit Medium, category: Profession, visual identity: Bagmati Spirit Medium is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Bagmati Spirit Medium is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Koshi Flood Oracle
+Koshi Flood Oracle, category: Profession, visual identity: Koshi Flood Oracle is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Koshi Flood Oracle is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mithila Scholar
+Mithila Scholar, category: Profession, visual identity: Mithila Scholar is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Mithila Scholar is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Janakpur Court Poet
+Janakpur Court Poet, category: Profession, visual identity: Janakpur Court Poet is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Janakpur Court Poet is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lumbini Lotus Monk
+Lumbini Lotus Monk, category: Profession, visual identity: Lumbini Lotus Monk is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Lumbini Lotus Monk is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pashupati Ash-Sage
+Pashupati Ash-Sage, category: Profession, visual identity: Pashupati Ash-Sage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Pashupati Ash-Sage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Swayambhu Flame Keeper
+Swayambhu Flame Keeper, category: Profession, visual identity: Swayambhu Flame Keeper is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Swayambhu Flame Keeper is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Boudha Mandala Guard
+Boudha Mandala Guard, category: Profession, visual identity: Boudha Mandala Guard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Boudha Mandala Guard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guhyeshwari Secret Priestess
+Guhyeshwari Secret Priestess, category: Profession, visual identity: Guhyeshwari Secret Priestess is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Guhyeshwari Secret Priestess is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Manakamana Wish Weaver
+Manakamana Wish Weaver, category: Profession, visual identity: Manakamana Wish Weaver is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Manakamana Wish Weaver is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pathibhara Mountain Guardian
+Pathibhara Mountain Guardian, category: Profession, visual identity: Pathibhara Mountain Guardian is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Pathibhara Mountain Guardian is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Badimalika Thunder Nun
+Badimalika Thunder Nun, category: Profession, visual identity: Badimalika Thunder Nun is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Badimalika Thunder Nun is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gosaikunda Lake Seer
+Gosaikunda Lake Seer, category: Profession, visual identity: Gosaikunda Lake Seer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gosaikunda Lake Seer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Muktinath Flame-Water Mystic
+Muktinath Flame-Water Mystic, category: Profession, visual identity: Muktinath Flame-Water Mystic is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Muktinath Flame-Water Mystic is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mustang Wind Rider
+Mustang Wind Rider, category: Profession, visual identity: Mustang Wind Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Mustang Wind Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dolpo Salt Caravaner
+Dolpo Salt Caravaner, category: Profession, visual identity: Dolpo Salt Caravaner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Dolpo Salt Caravaner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tharu Forest Spearwoman
+Tharu Forest Spearwoman, category: Profession, visual identity: Tharu Forest Spearwoman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tharu Forest Spearwoman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magar Ridge Warrior
+Magar Ridge Warrior, category: Profession, visual identity: Magar Ridge Warrior is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Magar Ridge Warrior is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gurung Cloud Archer
+Gurung Cloud Archer, category: Profession, visual identity: Gurung Cloud Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gurung Cloud Archer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tamang Drum Shaman
+Tamang Drum Shaman, category: Profession, visual identity: Tamang Drum Shaman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tamang Drum Shaman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Newar Guild Merchant
+Newar Guild Merchant, category: Profession, visual identity: Newar Guild Merchant is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Newar Guild Merchant is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jyapu Earth Tamer
+Jyapu Earth Tamer, category: Profession, visual identity: Jyapu Earth Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Jyapu Earth Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bishwakarma Forge Mage
+Bishwakarma Forge Mage, category: Profession, visual identity: Bishwakarma Forge Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Bishwakarma Forge Mage is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sunar Jewel Alchemist
+Sunar Jewel Alchemist, category: Profession, visual identity: Sunar Jewel Alchemist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Sunar Jewel Alchemist is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pariyar War Bard
+Pariyar War Bard, category: Profession, visual identity: Pariyar War Bard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Pariyar War Bard is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gandharva Sky Musician
+Gandharva Sky Musician, category: Profession, visual identity: Gandharva Sky Musician is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Gandharva Sky Musician is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Madhesi Sun Cavalier
+Madhesi Sun Cavalier, category: Profession, visual identity: Madhesi Sun Cavalier is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Madhesi Sun Cavalier is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Maithil Scribe
+Maithil Scribe, category: Profession, visual identity: Maithil Scribe is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Maithil Scribe is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: Summoner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Summoner is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tamer
+Tamer, category: Profession, visual identity: Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Tamer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Swordsman
+Magic Swordsman, category: Profession, visual identity: Magic Swordsman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Magic Swordsman is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Rider
+Beast Rider, category: Profession, visual identity: Beast Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Beast Rider is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Binder
+Demon Binder, category: Profession, visual identity: Demon Binder is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Demon Binder is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Angel-Deva Envoy
+Angel-Deva Envoy, category: Profession, visual identity: Angel-Deva Envoy is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Angel-Deva Envoy is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Devil Hunter
+Devil Hunter, category: Profession, visual identity: Devil Hunter is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Devil Hunter is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fairy Queen
+Fairy Queen, category: Profession, visual identity: Fairy Queen is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Fairy Queen is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Giant Slayer
+Giant Slayer, category: Profession, visual identity: Giant Slayer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., landscape/body/structure: Giant Slayer is a fantasy profession tied to Nepal-inspired mythology, deity worship, masked festivals, Vajrayana, Kirat Mundhum, Gorkhali warfare, Himalayan ecology, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

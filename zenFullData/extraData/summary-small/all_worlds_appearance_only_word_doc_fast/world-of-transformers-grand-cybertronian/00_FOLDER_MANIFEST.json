@@ -1,0 +1,66 @@
+[
+  {
+    "source": "00_INDEX_COUNTS.txt",
+    "files": [
+      "00-index-counts_appearance_only_part_001.doc"
+    ],
+    "counts": {
+      "headings": 1,
+      "paragraphs": 17
+    }
+  },
+  {
+    "source": "01_continents_regions_countries_visual_appearance.txt",
+    "files": [
+      "01-continents-regions-countries-visual-appearance_appearance_only_part_001.doc"
+    ],
+    "counts": {
+      "headings": 559,
+      "paragraphs": 559
+    }
+  },
+  {
+    "source": "02_characters_rulers_heroes_generals_gods_demons_appearance.txt",
+    "files": [
+      "02-characters-rulers-heroes-generals-gods-demons-appearance_appearance_only_part_001.doc",
+      "02-characters-rulers-heroes-generals-gods-demons-appearance_appearance_only_part_002.doc",
+      "02-characters-rulers-heroes-generals-gods-demons-appearance_appearance_only_part_003.doc",
+      "02-characters-rulers-heroes-generals-gods-demons-appearance_appearance_only_part_004.doc"
+    ],
+    "counts": {
+      "headings": 10981,
+      "paragraphs": 10981
+    }
+  },
+  {
+    "source": "03_beasts_monsters_human_forms_appearance.txt",
+    "files": [
+      "03-beasts-monsters-human-forms-appearance_appearance_only_part_001.doc"
+    ],
+    "counts": {
+      "headings": 678,
+      "paragraphs": 678
+    }
+  },
+  {
+    "source": "04_armies_settlements_key_locations_flora_fauna_visuals.txt",
+    "files": [
+      "04-armies-settlements-key-locations-flora-fauna-visuals_appearance_only_part_001.doc",
+      "04-armies-settlements-key-locations-flora-fauna-visuals_appearance_only_part_002.doc"
+    ],
+    "counts": {
+      "headings": 4951,
+      "paragraphs": 3151
+    }
+  },
+  {
+    "source": "05_races_professions_catalogs_visuals.txt",
+    "files": [
+      "05-races-professions-catalogs-visuals_appearance_only_part_001.doc"
+    ],
+    "counts": {
+      "headings": 47,
+      "paragraphs": 47
+    }
+  }
+]

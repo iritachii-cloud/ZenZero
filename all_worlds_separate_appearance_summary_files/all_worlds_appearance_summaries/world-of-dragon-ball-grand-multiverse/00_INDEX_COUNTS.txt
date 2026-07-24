@@ -1,0 +1,19 @@
+# World of Dragon Ball — Grand Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Dragon Ball — Grand Multiverse
+Source: world_of_dragon_ball_grand_multiverse_deep_appearance.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 8320
+- armies: 3150
+- beasts: 109
+- countries: 450
+- fauna: 3600
+- flora: 3600
+- keyLocations: 13500
+- professions: 40
+- races: 80
+- regions: 90
+- settlements: 9000

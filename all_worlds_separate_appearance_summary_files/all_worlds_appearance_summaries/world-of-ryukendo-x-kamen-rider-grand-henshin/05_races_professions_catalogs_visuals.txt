@@ -1,0 +1,317 @@
+# World of Ryukendo × Kamen Rider — Grand Henshin
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Augmented Human
+Augmented Human, category: Race / Species / Class, visual identity: Augmented Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Augmented Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyborg Rider
+Cyborg Rider, category: Race / Species / Class, visual identity: Cyborg Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Cyborg Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kaizo Ningen
+Kaizo Ningen, category: Race / Species / Class, visual identity: Kaizo Ningen appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Kaizo Ningen appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oni Warrior
+Oni Warrior, category: Race / Species / Class, visual identity: Oni Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Oni Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Imagin
+Imagin, category: Race / Species / Class, visual identity: Imagin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Imagin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fangire
+Fangire, category: Race / Species / Class, visual identity: Fangire appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Fangire appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Orphnoch
+Orphnoch, category: Race / Species / Class, visual identity: Orphnoch appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Orphnoch appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Undead
+Undead, category: Race / Species / Class, visual identity: Undead appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Undead appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Worm
+Worm, category: Race / Species / Class, visual identity: Worm appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Worm appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gurongi
+Gurongi, category: Race / Species / Class, visual identity: Gurongi appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Gurongi appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Unknown
+Unknown, category: Race / Species / Class, visual identity: Unknown appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Unknown appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mirror Monster
+Mirror Monster, category: Race / Species / Class, visual identity: Mirror Monster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Mirror Monster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dopant
+Dopant, category: Race / Species / Class, visual identity: Dopant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Dopant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Greeed
+Greeed, category: Race / Species / Class, visual identity: Greeed appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Greeed appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zodiarts
+Zodiarts, category: Race / Species / Class, visual identity: Zodiarts appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Zodiarts appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phantom
+Phantom, category: Race / Species / Class, visual identity: Phantom appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Phantom appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Inves
+Inves, category: Race / Species / Class, visual identity: Inves appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Inves appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Roidmude
+Roidmude, category: Race / Species / Class, visual identity: Roidmude appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Roidmude appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ganma
+Ganma, category: Race / Species / Class, visual identity: Ganma appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Ganma appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bugster
+Bugster, category: Race / Species / Class, visual identity: Bugster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Bugster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Smash
+Smash, category: Race / Species / Class, visual identity: Smash appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Smash appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Another Rider
+Another Rider, category: Race / Species / Class, visual identity: Another Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Another Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Humagear
+Humagear, category: Race / Species / Class, visual identity: Humagear appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Humagear appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Megid
+Megid, category: Race / Species / Class, visual identity: Megid appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Megid appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Host
+Demon Host, category: Race / Species / Class, visual identity: Demon Host appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Demon Host appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jyamato
+Jyamato, category: Race / Species / Class, visual identity: Jyamato appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Jyamato appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chemy
+Chemy, category: Race / Species / Class, visual identity: Chemy appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Chemy appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Granute
+Granute, category: Race / Species / Class, visual identity: Granute appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Granute appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nightmare
+Nightmare, category: Race / Species / Class, visual identity: Nightmare appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Nightmare appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rider System User
+Rider System User, category: Race / Species / Class, visual identity: Rider System User appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Rider System User appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Bullet Warrior
+Magic Bullet Warrior, category: Race / Species / Class, visual identity: Magic Bullet Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Magic Bullet Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Madan Key Bearer
+Madan Key Bearer, category: Race / Species / Class, visual identity: Madan Key Bearer appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Madan Key Bearer appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sentient Weapon
+Sentient Weapon, category: Race / Species / Class, visual identity: Sentient Weapon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Sentient Weapon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Beast King
+Beast King, category: Race / Species / Class, visual identity: Beast King appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Beast King appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jamanga Demon
+Jamanga Demon, category: Race / Species / Class, visual identity: Jamanga Demon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Jamanga Demon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Beast
+Demon Beast, category: Race / Species / Class, visual identity: Demon Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Demon Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — SHOT Operative
+SHOT Operative, category: Race / Species / Class, visual identity: SHOT Operative appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: SHOT Operative appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Police Investigator
+Police Investigator, category: Race / Species / Class, visual identity: Police Investigator appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Police Investigator appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Time Variant
+Time Variant, category: Race / Species / Class, visual identity: Time Variant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Time Variant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dream Agent
+Dream Agent, category: Race / Species / Class, visual identity: Dream Agent appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Dream Agent appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Alchemy Student
+Alchemy Student, category: Race / Species / Class, visual identity: Alchemy Student appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Alchemy Student appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Monster Executive
+Monster Executive, category: Race / Species / Class, visual identity: Monster Executive appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Monster Executive appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kaijin
+Kaijin, category: Race / Species / Class, visual identity: Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shocker Mutant
+Shocker Mutant, category: Race / Species / Class, visual identity: Shocker Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Shocker Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Destron Cyborg
+Destron Cyborg, category: Race / Species / Class, visual identity: Destron Cyborg appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Destron Cyborg appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — G.O.D. Kaijin
+G.O.D. Kaijin, category: Race / Species / Class, visual identity: G.O.D. Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: G.O.D. Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Delza Soldier
+Delza Soldier, category: Race / Species / Class, visual identity: Delza Soldier appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Delza Soldier appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crisis Empire Mutant
+Crisis Empire Mutant, category: Race / Species / Class, visual identity: Crisis Empire Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Crisis Empire Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Army Construct
+Shadow Army Construct, category: Race / Species / Class, visual identity: Shadow Army Construct appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Shadow Army Construct appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ruler-Type Tokusatsu Entity
+Ruler-Type Tokusatsu Entity, category: Race / Species / Class, visual identity: Ruler-Type Tokusatsu Entity appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Ruler-Type Tokusatsu Entity appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rider Spirit
+Rider Spirit, category: Race / Species / Class, visual identity: Rider Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Rider Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Transforming Vehicle
+Transforming Vehicle, category: Race / Species / Class, visual identity: Transforming Vehicle appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Transforming Vehicle appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mecha Beast
+Mecha Beast, category: Race / Species / Class, visual identity: Mecha Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Mecha Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon Spirit
+Dragon Spirit, category: Race / Species / Class, visual identity: Dragon Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Dragon Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lion Beast Spirit
+Lion Beast Spirit, category: Race / Species / Class, visual identity: Lion Beast Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., landscape/body/structure: Lion Beast Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kamen Rider
+Kamen Rider, category: Profession, visual identity: Kamen Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Kamen Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Secondary Rider
+Secondary Rider, category: Profession, visual identity: Secondary Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Secondary Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dark Rider
+Dark Rider, category: Profession, visual identity: Dark Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Dark Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Showa Cyborg Hero
+Showa Cyborg Hero, category: Profession, visual identity: Showa Cyborg Hero is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Showa Cyborg Hero is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Heisei Rider
+Heisei Rider, category: Profession, visual identity: Heisei Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Heisei Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Reiwa Rider
+Reiwa Rider, category: Profession, visual identity: Reiwa Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Reiwa Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Bullet Fencer
+Magic Bullet Fencer, category: Profession, visual identity: Magic Bullet Fencer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Magic Bullet Fencer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Bullet Gunner
+Magic Bullet Gunner, category: Profession, visual identity: Magic Bullet Gunner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Magic Bullet Gunner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Bullet Archer
+Magic Bullet Archer, category: Profession, visual identity: Magic Bullet Archer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Magic Bullet Archer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — SHOT Commander
+SHOT Commander, category: Profession, visual identity: SHOT Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: SHOT Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kaijin Commander
+Kaijin Commander, category: Profession, visual identity: Kaijin Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Kaijin Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Beast General
+Demon Beast General, category: Profession, visual identity: Demon Beast General is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Demon Beast General is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rider Scientist
+Rider Scientist, category: Profession, visual identity: Rider Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Rider Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Police Rider
+Police Rider, category: Profession, visual identity: Police Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Police Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Time Traveler
+Time Traveler, category: Profession, visual identity: Time Traveler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Time Traveler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mirror World Duelist
+Mirror World Duelist, category: Profession, visual identity: Mirror World Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Mirror World Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rider War Participant
+Rider War Participant, category: Profession, visual identity: Rider War Participant is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Rider War Participant is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sentient Weapon Partner
+Sentient Weapon Partner, category: Profession, visual identity: Sentient Weapon Partner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Sentient Weapon Partner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast King Handler
+Beast King Handler, category: Profession, visual identity: Beast King Handler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Beast King Handler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Belt Engineer
+Belt Engineer, category: Profession, visual identity: Belt Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Belt Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Transformation Device Keeper
+Transformation Device Keeper, category: Profession, visual identity: Transformation Device Keeper is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Transformation Device Keeper is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Motorcycle Scout
+Motorcycle Scout, category: Profession, visual identity: Motorcycle Scout is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Motorcycle Scout is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Henshin Duelist
+Henshin Duelist, category: Profession, visual identity: Henshin Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Henshin Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Monster Hunter
+Monster Hunter, category: Profession, visual identity: Monster Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Monster Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Secret Organization Agent
+Secret Organization Agent, category: Profession, visual identity: Secret Organization Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Secret Organization Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Villain Executive
+Villain Executive, category: Profession, visual identity: Villain Executive is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Villain Executive is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rider Mentor
+Rider Mentor, category: Profession, visual identity: Rider Mentor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Rider Mentor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rider Ally
+Rider Ally, category: Profession, visual identity: Rider Ally is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Rider Ally is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magical Engineer
+Magical Engineer, category: Profession, visual identity: Magical Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Magical Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Alchemy Fighter
+Alchemy Fighter, category: Profession, visual identity: Alchemy Fighter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Alchemy Fighter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Agent
+Dream Agent, category: Profession, visual identity: Dream Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Dream Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nightmare Hunter
+Nightmare Hunter, category: Profession, visual identity: Nightmare Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Nightmare Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — AI Rider Technician
+AI Rider Technician, category: Profession, visual identity: AI Rider Technician is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: AI Rider Technician is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Game Doctor
+Game Doctor, category: Profession, visual identity: Game Doctor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Game Doctor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fruit Armor Warrior
+Fruit Armor Warrior, category: Profession, visual identity: Fruit Armor Warrior is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Fruit Armor Warrior is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Space-Time King
+Space-Time King, category: Profession, visual identity: Space-Time King is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Space-Time King is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Rival
+Shadow Rival, category: Profession, visual identity: Shadow Rival is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Shadow Rival is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Host Rider
+Demon Host Rider, category: Profession, visual identity: Demon Host Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Demon Host Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Card Deck User
+Card Deck User, category: Profession, visual identity: Card Deck User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Card Deck User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Memory User
+Memory User, category: Profession, visual identity: Memory User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Memory User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Medal User
+Medal User, category: Profession, visual identity: Medal User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Medal User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ring Mage
+Ring Mage, category: Profession, visual identity: Ring Mage is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Ring Mage is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lockseed Samurai
+Lockseed Samurai, category: Profession, visual identity: Lockseed Samurai is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Lockseed Samurai is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Drive System Officer
+Drive System Officer, category: Profession, visual identity: Drive System Officer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Drive System Officer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ghost Eyecon User
+Ghost Eyecon User, category: Profession, visual identity: Ghost Eyecon User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Ghost Eyecon User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Build Scientist
+Build Scientist, category: Profession, visual identity: Build Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Build Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Book Swordmaster
+Book Swordmaster, category: Profession, visual identity: Book Swordmaster is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Book Swordmaster is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Desire Game Rider
+Desire Game Rider, category: Profession, visual identity: Desire Game Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Desire Game Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chemy Alchemist
+Chemy Alchemist, category: Profession, visual identity: Chemy Alchemist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., landscape/body/structure: Chemy Alchemist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

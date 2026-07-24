@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>world-of-zen-major-continents — 00_INDEX_COUNTS — Part 001</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;line-height:1.25}h1{font-size:20pt;margin-top:18pt}h2{font-size:16pt;margin-top:14pt}h3{font-size:13pt;margin-top:10pt}p{margin:0 0 8pt 0}</style></head><body><h1>world-of-zen-major-continents — 00_INDEX_COUNTS — Part 001</h1><p>Appearance-only version: no levels, no abilities, no stats, no drops. Entries are unified comma-separated paragraphs focusing on head, upper body, lower body, feet, weapon, and visual aura only.</p><h1>World of Zen — Major Continents</h1>
+<p>Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.</p>
+<p>World label: World of Zen — Major Continents</p>
+<p>World name from JSON: Zen Zero</p>
+<p>Source: world_of_zen_complete_with_images.json</p>
+<p>Counts extracted into appearance files:</p>
+<p>appearanceEntities: 144</p>
+<p>beasts: 828</p>
+<p>continents: 6</p>
+<p>countries: 1</p>
+<p>fauna: 301</p>
+<p>flora: 302</p>
+<p>keyLocations: 442</p>
+<p>regions: 6</p>
+<p>settlements: 681</p>
+<p>Files in this folder:</p>
+<p>01_continents_regions_countries_visual_appearance.txt</p>
+<p>02_characters_rulers_heroes_generals_gods_demons_appearance.txt</p>
+<p>03_beasts_monsters_human_forms_appearance.txt</p>
+<p>04_armies_settlements_key_locations_flora_fauna_visuals.txt</p>
+<p>05_races_professions_catalogs_visuals.txt</p>
+</body></html>

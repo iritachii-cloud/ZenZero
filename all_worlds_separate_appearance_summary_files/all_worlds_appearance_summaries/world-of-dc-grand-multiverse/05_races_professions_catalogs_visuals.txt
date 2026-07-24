@@ -1,0 +1,410 @@
+# World of DC — Grand Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Human people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Human's Race Archetype Armament
+Human's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Metahuman
+Metahuman, category: Race / Species / Class, visual identity: Metahuman people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Metahuman people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Metahuman's Race Archetype Armament
+Metahuman's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kryptonian
+Kryptonian, category: Race / Species / Class, visual identity: Kryptonian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Kryptonian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kryptonian's Race Archetype Armament
+Kryptonian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Amazon
+Amazon, category: Race / Species / Class, visual identity: Amazon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Amazon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Amazon's Race Archetype Armament
+Amazon's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean
+Atlantean, category: Race / Species / Class, visual identity: Atlantean people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Atlantean people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean's Race Archetype Armament
+Atlantean's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Xebelian
+Xebelian, category: Race / Species / Class, visual identity: Xebelian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Xebelian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Xebelian's Race Archetype Armament
+Xebelian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Martian
+Martian, category: Race / Species / Class, visual identity: Martian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Martian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Martian's Race Archetype Armament
+Martian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — New God
+New God, category: Race / Species / Class, visual identity: New God people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: New God people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — New God's Race Archetype Armament
+New God's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Old God
+Old God, category: Race / Species / Class, visual identity: Old God people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Old God people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Old God's Race Archetype Armament
+Old God's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lantern-Bonded Mortal
+Lantern-Bonded Mortal, category: Race / Species / Class, visual identity: Lantern-Bonded Mortal people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Lantern-Bonded Mortal people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lantern-Bonded Mortal's Race Archetype Armament
+Lantern-Bonded Mortal's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Speed Force Vessel
+Speed Force Vessel, category: Race / Species / Class, visual identity: Speed Force Vessel people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Speed Force Vessel people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Speed Force Vessel's Race Archetype Armament
+Speed Force Vessel's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Homo Magi
+Homo Magi, category: Race / Species / Class, visual identity: Homo Magi people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Homo Magi people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Homo Magi's Race Archetype Armament
+Homo Magi's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thanagarian
+Thanagarian, category: Race / Species / Class, visual identity: Thanagarian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Thanagarian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thanagarian's Race Archetype Armament
+Thanagarian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Czarnian
+Czarnian, category: Race / Species / Class, visual identity: Czarnian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Czarnian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Czarnian's Race Archetype Armament
+Czarnian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Parademon
+Parademon, category: Race / Species / Class, visual identity: Parademon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Parademon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Parademon's Race Archetype Armament
+Parademon's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon-Blooded
+Demon-Blooded, category: Race / Species / Class, visual identity: Demon-Blooded people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Demon-Blooded people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon-Blooded's Race Archetype Armament
+Demon-Blooded's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Elemental Avatar
+Elemental Avatar, category: Race / Species / Class, visual identity: Elemental Avatar people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Elemental Avatar people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Elemental Avatar's Race Archetype Armament
+Elemental Avatar's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gothamite Shadow-Born
+Gothamite Shadow-Born, category: Race / Species / Class, visual identity: Gothamite Shadow-Born people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Gothamite Shadow-Born people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gothamite Shadow-Born's Race Archetype Armament
+Gothamite Shadow-Born's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kahndaqi Mystic
+Kahndaqi Mystic, category: Race / Species / Class, visual identity: Kahndaqi Mystic people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Kahndaqi Mystic people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kahndaqi Mystic's Race Archetype Armament
+Kahndaqi Mystic's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coluan
+Coluan, category: Race / Species / Class, visual identity: Coluan people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Coluan people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coluan's Race Archetype Armament
+Coluan's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daxamite
+Daxamite, category: Race / Species / Class, visual identity: Daxamite people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Daxamite people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daxamite's Race Archetype Armament
+Daxamite's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamaranian
+Tamaranian, category: Race / Species / Class, visual identity: Tamaranian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Tamaranian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamaranian's Race Archetype Armament
+Tamaranian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Qwardian
+Qwardian, category: Race / Species / Class, visual identity: Qwardian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Qwardian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Qwardian's Race Archetype Armament
+Qwardian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oan Construct
+Oan Construct, category: Race / Species / Class, visual identity: Oan Construct people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Oan Construct people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oan Construct's Race Archetype Armament
+Oan Construct's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nth-Metal Awakened
+Nth-Metal Awakened, category: Race / Species / Class, visual identity: Nth-Metal Awakened people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Nth-Metal Awakened people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nth-Metal Awakened's Race Archetype Armament
+Nth-Metal Awakened's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Leviathan Mutate
+Leviathan Mutate, category: Race / Species / Class, visual identity: Leviathan Mutate people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Leviathan Mutate people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Leviathan Mutate's Race Archetype Armament
+Leviathan Mutate's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Trench-Kin
+Trench-Kin, category: Race / Species / Class, visual identity: Trench-Kin people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Trench-Kin people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Trench-Kin's Race Archetype Armament
+Trench-Kin's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lemurian
+Lemurian, category: Race / Species / Class, visual identity: Lemurian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Lemurian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lemurian's Race Archetype Armament
+Lemurian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Skartarian
+Skartarian, category: Race / Species / Class, visual identity: Skartarian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Skartarian people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Skartarian's Race Archetype Armament
+Skartarian's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gorilla Sapient
+Gorilla Sapient, category: Race / Species / Class, visual identity: Gorilla Sapient people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Gorilla Sapient people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gorilla Sapient's Race Archetype Armament
+Gorilla Sapient's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean Hybrid
+Atlantean Hybrid, category: Race / Species / Class, visual identity: Atlantean Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Atlantean Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean Hybrid's Race Archetype Armament
+Atlantean Hybrid's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Amazon-Atlantean Hybrid
+Amazon-Atlantean Hybrid, category: Race / Species / Class, visual identity: Amazon-Atlantean Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Amazon-Atlantean Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Amazon-Atlantean Hybrid's Race Archetype Armament
+Amazon-Atlantean Hybrid's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kryptonian-Human Hybrid
+Kryptonian-Human Hybrid, category: Race / Species / Class, visual identity: Kryptonian-Human Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Kryptonian-Human Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kryptonian-Human Hybrid's Race Archetype Armament
+Kryptonian-Human Hybrid's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Starheart Fae
+Starheart Fae, category: Race / Species / Class, visual identity: Starheart Fae people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Starheart Fae people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Starheart Fae's Race Archetype Armament
+Starheart Fae's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fifth-Dimensional Imp
+Fifth-Dimensional Imp, category: Race / Species / Class, visual identity: Fifth-Dimensional Imp people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Fifth-Dimensional Imp people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fifth-Dimensional Imp's Race Archetype Armament
+Fifth-Dimensional Imp's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thanagarian-Human Hybrid
+Thanagarian-Human Hybrid, category: Race / Species / Class, visual identity: Thanagarian-Human Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Thanagarian-Human Hybrid people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thanagarian-Human Hybrid's Race Archetype Armament
+Thanagarian-Human Hybrid's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon
+Demon, category: Race / Species / Class, visual identity: Demon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Demon people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon's Race Archetype Armament
+Demon's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel
+Angel, category: Race / Species / Class, visual identity: Angel people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Angel people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel's Race Archetype Armament
+Angel's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spirit
+Spirit, category: Race / Species / Class, visual identity: Spirit people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Spirit people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spirit's Race Archetype Armament
+Spirit's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Machine
+Living Machine, category: Race / Species / Class, visual identity: Living Machine people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Living Machine people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Machine's Race Archetype Armament
+Living Machine's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Plant Elemental
+Plant Elemental, category: Race / Species / Class, visual identity: Plant Elemental people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Plant Elemental people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Plant Elemental's Race Archetype Armament
+Plant Elemental's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Spirit
+Shadow Spirit, category: Race / Species / Class, visual identity: Shadow Spirit people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Shadow Spirit people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Spirit's Race Archetype Armament
+Shadow Spirit's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cosmic Abstract
+Cosmic Abstract, category: Race / Species / Class, visual identity: Cosmic Abstract people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Cosmic Abstract people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cosmic Abstract's Race Archetype Armament
+Cosmic Abstract's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Anti-Matter Entity
+Anti-Matter Entity, category: Race / Species / Class, visual identity: Anti-Matter Entity people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Anti-Matter Entity people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Anti-Matter Entity's Race Archetype Armament
+Anti-Matter Entity's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dreaming Entity
+Dreaming Entity, category: Race / Species / Class, visual identity: Dreaming Entity people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Dreaming Entity people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dreaming Entity's Race Archetype Armament
+Dreaming Entity's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Eternal Champion
+Eternal Champion, category: Race / Species / Class, visual identity: Eternal Champion people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Eternal Champion people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Eternal Champion's Race Archetype Armament
+Eternal Champion's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Construct
+Magic Construct, category: Race / Species / Class, visual identity: Magic Construct people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Magic Construct people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Construct's Race Archetype Armament
+Magic Construct's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Godling
+Godling, category: Race / Species / Class, visual identity: Godling people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., landscape/body/structure: Godling people have a DC-mythic identity shaped by origin, emblem, crisis history, public reputation, and the question of whether power becomes service, fear, conquest, or hope., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Godling's Race Archetype Armament
+Godling's Race Archetype Armament, category: Race / Species / Class, visual identity: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., landscape/body/structure: Signature weapon, tool, relic, power focus, or bare-handed heroic discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — World Guardian
+World Guardian, category: Profession, visual identity: World Guardian is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: World Guardian is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gotham Knight
+Gotham Knight, category: Profession, visual identity: Gotham Knight is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Gotham Knight is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lantern Warden
+Lantern Warden, category: Profession, visual identity: Lantern Warden is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Lantern Warden is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Speedster
+Speedster, category: Profession, visual identity: Speedster is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Speedster is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Amazon Champion
+Amazon Champion, category: Profession, visual identity: Amazon Champion is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Amazon Champion is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Atlantean Tide-Knight
+Atlantean Tide-Knight, category: Profession, visual identity: Atlantean Tide-Knight is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Atlantean Tide-Knight is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mystic Defender
+Mystic Defender, category: Profession, visual identity: Mystic Defender is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Mystic Defender is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Detective
+Shadow Detective, category: Profession, visual identity: Shadow Detective is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Shadow Detective is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cosmic Herald
+Cosmic Herald, category: Profession, visual identity: Cosmic Herald is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Cosmic Herald is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Technomancer
+Technomancer, category: Profession, visual identity: Technomancer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Technomancer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oracle Strategist
+Oracle Strategist, category: Profession, visual identity: Oracle Strategist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Oracle Strategist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arrow Ranger
+Arrow Ranger, category: Profession, visual identity: Arrow Ranger is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Arrow Ranger is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mercenary Saint
+Mercenary Saint, category: Profession, visual identity: Mercenary Saint is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Mercenary Saint is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Binder
+Demon Binder, category: Profession, visual identity: Demon Binder is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Demon Binder is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — New God Vanguard
+New God Vanguard, category: Profession, visual identity: New God Vanguard is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: New God Vanguard is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mother Box Artificer
+Mother Box Artificer, category: Profession, visual identity: Mother Box Artificer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Mother Box Artificer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nth-Metal Duelist
+Nth-Metal Duelist, category: Profession, visual identity: Nth-Metal Duelist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Nth-Metal Duelist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Speaker
+Beast Speaker, category: Profession, visual identity: Beast Speaker is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Beast Speaker is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Psychic Empath
+Psychic Empath, category: Profession, visual identity: Psychic Empath is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Psychic Empath is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Battle Monarch
+Battle Monarch, category: Profession, visual identity: Battle Monarch is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Battle Monarch is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rune Lawyer
+Rune Lawyer, category: Profession, visual identity: Rune Lawyer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Rune Lawyer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Metahuman Medic
+Metahuman Medic, category: Profession, visual identity: Metahuman Medic is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Metahuman Medic is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Soul Cartographer
+Soul Cartographer, category: Profession, visual identity: Soul Cartographer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Soul Cartographer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Undersea Cavalier
+Undersea Cavalier, category: Profession, visual identity: Undersea Cavalier is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Undersea Cavalier is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Walker
+Dream Walker, category: Profession, visual identity: Dream Walker is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Dream Walker is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Anti-Monitor Cult Hunter
+Anti-Monitor Cult Hunter, category: Profession, visual identity: Anti-Monitor Cult Hunter is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Anti-Monitor Cult Hunter is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Phantom Judge
+Phantom Judge, category: Profession, visual identity: Phantom Judge is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Phantom Judge is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Starship Captain
+Starship Captain, category: Profession, visual identity: Starship Captain is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Starship Captain is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Apokoliptian Rebel
+Apokoliptian Rebel, category: Profession, visual identity: Apokoliptian Rebel is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Apokoliptian Rebel is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kryptonian Sun-Sage
+Kryptonian Sun-Sage, category: Profession, visual identity: Kryptonian Sun-Sage is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Kryptonian Sun-Sage is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Martian Memory-Monk
+Martian Memory-Monk, category: Profession, visual identity: Martian Memory-Monk is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Martian Memory-Monk is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gorilla City Savant
+Gorilla City Savant, category: Profession, visual identity: Gorilla City Savant is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Gorilla City Savant is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Clay Shaper
+Clay Shaper, category: Profession, visual identity: Clay Shaper is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Clay Shaper is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Weather Mage
+Weather Mage, category: Profession, visual identity: Weather Mage is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Weather Mage is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Void Engineer
+Void Engineer, category: Profession, visual identity: Void Engineer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Void Engineer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crisis Archivist
+Crisis Archivist, category: Profession, visual identity: Crisis Archivist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Crisis Archivist is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Quantum Archer
+Quantum Archer, category: Profession, visual identity: Quantum Archer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Quantum Archer is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mirror Thief
+Mirror Thief, category: Profession, visual identity: Mirror Thief is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Mirror Thief is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Temporal Sentinel
+Temporal Sentinel, category: Profession, visual identity: Temporal Sentinel is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Temporal Sentinel is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Relic Warden
+Relic Warden, category: Profession, visual identity: Relic Warden is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., landscape/body/structure: Relic Warden is a profession-path shaped by DC-style crisis ethics: the practitioner must turn power, training, or burden into action when ordinary systems fail., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

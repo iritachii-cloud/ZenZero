@@ -1,0 +1,182 @@
+{
+  "folders": [
+    {
+      "folder": "land-of-dawn-grand-world",
+      "index_exists": true,
+      "index_size": 790
+    },
+    {
+      "folder": "planet-china-tianxia-dragon-mandala",
+      "index_exists": true,
+      "index_size": 720
+    },
+    {
+      "folder": "planet-japan-yamato-no-hoshigami-mandala",
+      "index_exists": true,
+      "index_size": 733
+    },
+    {
+      "folder": "planet-nepal-swayambhu-mandala",
+      "index_exists": true,
+      "index_size": 664
+    },
+    {
+      "folder": "planet-nepal-swayambhu-vajra-mandala-world-list",
+      "index_exists": true,
+      "index_size": 757
+    },
+    {
+      "folder": "world-of-avengers-doctor-strange-and-spider-man",
+      "index_exists": true,
+      "index_size": 699
+    },
+    {
+      "folder": "world-of-ben-10-grand-omnitrix",
+      "index_exists": true,
+      "index_size": 678
+    },
+    {
+      "folder": "world-of-dc-grand-multiverse",
+      "index_exists": true,
+      "index_size": 818
+    },
+    {
+      "folder": "world-of-demon-slayer-grand-nightfall",
+      "index_exists": true,
+      "index_size": 667
+    },
+    {
+      "folder": "world-of-disney-grand-storybook",
+      "index_exists": true,
+      "index_size": 681
+    },
+    {
+      "folder": "world-of-dragon-ball-grand-multiverse",
+      "index_exists": true,
+      "index_size": 668
+    },
+    {
+      "folder": "world-of-eon-aetherion-tomorrow",
+      "index_exists": true,
+      "index_size": 694
+    },
+    {
+      "folder": "world-of-guilty-gear-grand-backyard",
+      "index_exists": true,
+      "index_size": 686
+    },
+    {
+      "folder": "world-of-marvel-grand-multiverse-v2",
+      "index_exists": true,
+      "index_size": 864
+    },
+    {
+      "folder": "world-of-naruto-grand-shinobi-multiverse",
+      "index_exists": true,
+      "index_size": 694
+    },
+    {
+      "folder": "world-of-one-piece-grand-line",
+      "index_exists": true,
+      "index_size": 645
+    },
+    {
+      "folder": "world-of-power-rangers-grand-morphin-grid",
+      "index_exists": true,
+      "index_size": 711
+    },
+    {
+      "folder": "world-of-ryukendo-x-kamen-rider-grand-henshin",
+      "index_exists": true,
+      "index_size": 723
+    },
+    {
+      "folder": "world-of-solo-leveling-grand-hunter-monarch",
+      "index_exists": true,
+      "index_size": 717
+    },
+    {
+      "folder": "world-of-street-fighter-grand-world-warrior",
+      "index_exists": true,
+      "index_size": 709
+    },
+    {
+      "folder": "world-of-super-smash-bros-grand-crossover",
+      "index_exists": true,
+      "index_size": 711
+    },
+    {
+      "folder": "world-of-tekken-grand-iron-fist",
+      "index_exists": true,
+      "index_size": 668
+    },
+    {
+      "folder": "world-of-transformers-grand-cybertronian",
+      "index_exists": true,
+      "index_size": 696
+    },
+    {
+      "folder": "world-of-velvet-eclipse-safe-mature-anime-dark-fantasy",
+      "index_exists": true,
+      "index_size": 723
+    },
+    {
+      "folder": "world-of-zen-hidden-continents",
+      "index_exists": true,
+      "index_size": 813
+    },
+    {
+      "folder": "world-of-zen-major-continents",
+      "index_exists": true,
+      "index_size": 766
+    },
+    {
+      "folder": "world-of-zen-swnargah-hidden-continent",
+      "index_exists": true,
+      "index_size": 767
+    }
+  ],
+  "processed_this_run": [
+    {
+      "label": "Planet Nepal — Swayambhu Mandala",
+      "source": "planet_nepal_swayambhu_mandala_package.zip",
+      "folder": "/mnt/data/all_worlds_appearance_summaries/planet-nepal-swayambhu-mandala",
+      "counts": {
+        "races": 76,
+        "professions": 69,
+        "continents": 18,
+        "regions": 90,
+        "countries": 450,
+        "appearanceEntities": 29880,
+        "settlements": 9000,
+        "keyLocations": 13500,
+        "flora": 2250,
+        "fauna": 2250,
+        "beasts": 559,
+        "beastHumanForms": 127
+      }
+    },
+    {
+      "label": "Planet Nepal — Swayambhu Vajra Mandala World List",
+      "source": "planet_nepal_swayambhu_vajra_mandala_world_list_package.zip",
+      "folder": "/mnt/data/all_worlds_appearance_summaries/planet-nepal-swayambhu-vajra-mandala-world-list",
+      "counts": {
+        "masterCatalogItems": 1102,
+        "races": 93,
+        "professions": 81,
+        "continents": 18,
+        "regions": 90,
+        "countries": 450,
+        "appearanceEntities": 30008,
+        "armies": 3150,
+        "settlements": 9000,
+        "keyLocations": 13500,
+        "flora": 2250,
+        "fauna": 2250,
+        "beasts": 557,
+        "beastHumanForms": 128
+      }
+    }
+  ],
+  "errors": []
+}

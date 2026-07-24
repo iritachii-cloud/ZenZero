@@ -1,0 +1,248 @@
+# World of Velvet Eclipse — Safe Mature Anime Dark Fantasy
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — High Elf
+High Elf, category: Race / Species / Class, visual identity: High Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: High Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Elf
+Dark Elf, category: Race / Species / Class, visual identity: Dark Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Dark Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon Elf
+Moon Elf, category: Race / Species / Class, visual identity: Moon Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Moon Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sun Elf
+Sun Elf, category: Race / Species / Class, visual identity: Sun Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Sun Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dwarf
+Dwarf, category: Race / Species / Class, visual identity: Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rune Dwarf
+Rune Dwarf, category: Race / Species / Class, visual identity: Rune Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Rune Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Merfolk
+Merfolk, category: Race / Species / Class, visual identity: Merfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Merfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Siren
+Siren, category: Race / Species / Class, visual identity: Siren communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Siren communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Naga
+Naga, category: Race / Species / Class, visual identity: Naga communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Naga communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angelkin
+Angelkin, category: Race / Species / Class, visual identity: Angelkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Angelkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devilkin
+Devilkin, category: Race / Species / Class, visual identity: Devilkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Devilkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon-Blooded Human
+Demon-Blooded Human, category: Race / Species / Class, visual identity: Demon-Blooded Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Demon-Blooded Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fae
+Fae, category: Race / Species / Class, visual identity: Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant
+Giant, category: Race / Species / Class, visual identity: Giant communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Giant communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oni
+Oni, category: Race / Species / Class, visual identity: Oni communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Oni communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kitsune
+Kitsune, category: Race / Species / Class, visual identity: Kitsune communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Kitsune communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragonkin
+Dragonkin, category: Race / Species / Class, visual identity: Dragonkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Dragonkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vampire
+Vampire, category: Race / Species / Class, visual identity: Vampire communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Vampire communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Werebeast
+Werebeast, category: Race / Species / Class, visual identity: Werebeast communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Werebeast communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Golem-Born
+Golem-Born, category: Race / Species / Class, visual identity: Golem-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Golem-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spiritfolk
+Spiritfolk, category: Race / Species / Class, visual identity: Spiritfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Spiritfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial
+Celestial, category: Race / Species / Class, visual identity: Celestial communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Celestial communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Abyssal
+Abyssal, category: Race / Species / Class, visual identity: Abyssal communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Abyssal communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dryad
+Dryad, category: Race / Species / Class, visual identity: Dryad communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Dryad communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Harpy
+Harpy, category: Race / Species / Class, visual identity: Harpy communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Harpy communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Centaur
+Centaur, category: Race / Species / Class, visual identity: Centaur communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Centaur communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lamia
+Lamia, category: Race / Species / Class, visual identity: Lamia communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Lamia communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phoenix-Born
+Phoenix-Born, category: Race / Species / Class, visual identity: Phoenix-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Phoenix-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadowkin
+Shadowkin, category: Race / Species / Class, visual identity: Shadowkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Shadowkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystalborn
+Crystalborn, category: Race / Species / Class, visual identity: Crystalborn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Crystalborn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Orchid Witch
+Orchid Witch, category: Race / Species / Class, visual identity: Orchid Witch communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Orchid Witch communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rose Knight
+Rose Knight, category: Race / Species / Class, visual identity: Rose Knight communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Rose Knight communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Silk Automaton
+Silk Automaton, category: Race / Species / Class, visual identity: Silk Automaton communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Silk Automaton communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Star Djinn
+Star Djinn, category: Race / Species / Class, visual identity: Star Djinn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Star Djinn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nightmare Noble
+Nightmare Noble, category: Race / Species / Class, visual identity: Nightmare Noble communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Nightmare Noble communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Leviathan-Touched
+Leviathan-Touched, category: Race / Species / Class, visual identity: Leviathan-Touched communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Leviathan-Touched communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pearl Oracle
+Pearl Oracle, category: Race / Species / Class, visual identity: Pearl Oracle communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Pearl Oracle communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moth Fae
+Moth Fae, category: Race / Species / Class, visual identity: Moth Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Moth Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thunder Nymph
+Thunder Nymph, category: Race / Species / Class, visual identity: Thunder Nymph communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Thunder Nymph communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Marble Titan
+Marble Titan, category: Race / Species / Class, visual identity: Marble Titan communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Marble Titan communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Glass Sprite
+Glass Sprite, category: Race / Species / Class, visual identity: Glass Sprite communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., landscape/body/structure: Glass Sprite communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Swordsman
+Magic Swordsman, category: Profession, visual identity: Magic Swordsman is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Magic Swordsman is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: Summoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Summoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: Beast Tamer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Beast Tamer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rune Knight
+Rune Knight, category: Profession, visual identity: Rune Knight is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Rune Knight is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Moon Priest
+Moon Priest, category: Profession, visual identity: Moon Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Moon Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Binder
+Demon Binder, category: Profession, visual identity: Demon Binder is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Demon Binder is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fae Diplomat
+Fae Diplomat, category: Profession, visual identity: Fae Diplomat is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Fae Diplomat is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arcane Duelist
+Arcane Duelist, category: Profession, visual identity: Arcane Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Arcane Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Glamour Weaver
+Glamour Weaver, category: Profession, visual identity: Glamour Weaver is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Glamour Weaver is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Doctor
+Spirit Doctor, category: Profession, visual identity: Spirit Doctor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Spirit Doctor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Dancer
+Shadow Dancer, category: Profession, visual identity: Shadow Dancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Shadow Dancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crystal Archer
+Crystal Archer, category: Profession, visual identity: Crystal Archer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Crystal Archer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Holy Pyromancer
+Holy Pyromancer, category: Profession, visual identity: Holy Pyromancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Holy Pyromancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Abyssal Warden
+Abyssal Warden, category: Profession, visual identity: Abyssal Warden is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Abyssal Warden is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Court Assassin
+Court Assassin, category: Profession, visual identity: Court Assassin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Court Assassin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Cartographer
+Dream Cartographer, category: Profession, visual identity: Dream Cartographer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Dream Cartographer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Storm Rider
+Storm Rider, category: Profession, visual identity: Storm Rider is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Storm Rider is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pearl Sorcerer
+Pearl Sorcerer, category: Profession, visual identity: Pearl Sorcerer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Pearl Sorcerer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bloodless Duelist
+Bloodless Duelist, category: Profession, visual identity: Bloodless Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Bloodless Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oracle General
+Oracle General, category: Profession, visual identity: Oracle General is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Oracle General is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Illusion Bard
+Illusion Bard, category: Profession, visual identity: Illusion Bard is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Illusion Bard is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — War Alchemist
+War Alchemist, category: Profession, visual identity: War Alchemist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: War Alchemist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Silk Monk
+Silk Monk, category: Profession, visual identity: Silk Monk is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Silk Monk is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Herald
+Dragon Herald, category: Profession, visual identity: Dragon Herald is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Dragon Herald is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rose Paladin
+Rose Paladin, category: Profession, visual identity: Rose Paladin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Rose Paladin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Void Harpist
+Void Harpist, category: Profession, visual identity: Void Harpist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Void Harpist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Leviathan Priest
+Leviathan Priest, category: Profession, visual identity: Leviathan Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Leviathan Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lace Inquisitor
+Lace Inquisitor, category: Profession, visual identity: Lace Inquisitor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Lace Inquisitor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Coven Scholar
+Coven Scholar, category: Profession, visual identity: Coven Scholar is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Coven Scholar is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mirror Fencer
+Mirror Fencer, category: Profession, visual identity: Mirror Fencer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Mirror Fencer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oathbreaker Hunter
+Oathbreaker Hunter, category: Profession, visual identity: Oathbreaker Hunter is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Oathbreaker Hunter is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Star Navigator
+Star Navigator, category: Profession, visual identity: Star Navigator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Star Navigator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cathedral Smith
+Cathedral Smith, category: Profession, visual identity: Cathedral Smith is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Cathedral Smith is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Garden Sentinel
+Garden Sentinel, category: Profession, visual identity: Garden Sentinel is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Garden Sentinel is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rift Broker
+Rift Broker, category: Profession, visual identity: Rift Broker is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Rift Broker is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chalice Witch
+Chalice Witch, category: Profession, visual identity: Chalice Witch is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Chalice Witch is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Perfume Poisoner
+Perfume Poisoner, category: Profession, visual identity: Perfume Poisoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Perfume Poisoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bone Archivist
+Bone Archivist, category: Profession, visual identity: Bone Archivist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Bone Archivist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crown Mystic
+Crown Mystic, category: Profession, visual identity: Crown Mystic is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Crown Mystic is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Velvet Gladiator
+Velvet Gladiator, category: Profession, visual identity: Velvet Gladiator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., landscape/body/structure: Velvet Gladiator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

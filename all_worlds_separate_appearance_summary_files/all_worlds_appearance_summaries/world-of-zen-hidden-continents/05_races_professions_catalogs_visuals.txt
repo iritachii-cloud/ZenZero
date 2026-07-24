@@ -1,0 +1,2 @@
+# World of Zen — Hidden Continents
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.

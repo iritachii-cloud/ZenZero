@@ -1,0 +1,299 @@
+# World of Super Smash Bros — Grand Crossover
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cartoon Human
+Cartoon Human, category: Race / Species / Class, visual identity: Cartoon Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Cartoon Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Plumber Hero
+Plumber Hero, category: Race / Species / Class, visual identity: Plumber Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Plumber Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Princess
+Princess, category: Race / Species / Class, visual identity: Princess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Princess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Koopa
+Koopa, category: Race / Species / Class, visual identity: Koopa appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Koopa appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Toadfolk
+Toadfolk, category: Race / Species / Class, visual identity: Toadfolk appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Toadfolk appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kong
+Kong, category: Race / Species / Class, visual identity: Kong appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Kong appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yoshi
+Yoshi, category: Race / Species / Class, visual identity: Yoshi appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Yoshi appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dreamland Star Warrior
+Dreamland Star Warrior, category: Race / Species / Class, visual identity: Dreamland Star Warrior appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Dreamland Star Warrior appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pokemon
+Pokemon, category: Race / Species / Class, visual identity: Pokemon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Pokemon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hylian
+Hylian, category: Race / Species / Class, visual identity: Hylian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Hylian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gerudo
+Gerudo, category: Race / Species / Class, visual identity: Gerudo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Gerudo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sheikah
+Sheikah, category: Race / Species / Class, visual identity: Sheikah appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Sheikah appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chozo-Armored Human
+Chozo-Armored Human, category: Race / Species / Class, visual identity: Chozo-Armored Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Chozo-Armored Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phazon Entity
+Phazon Entity, category: Race / Species / Class, visual identity: Phazon Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Phazon Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lylatian
+Lylatian, category: Race / Species / Class, visual identity: Lylatian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Lylatian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Psychic Child
+Psychic Child, category: Race / Species / Class, visual identity: Psychic Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Psychic Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — F-Zero Racer
+F-Zero Racer, category: Race / Species / Class, visual identity: F-Zero Racer appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: F-Zero Racer appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fire Emblem Noble
+Fire Emblem Noble, category: Race / Species / Class, visual identity: Fire Emblem Noble appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Fire Emblem Noble appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Flat Legacy Being
+Flat Legacy Being, category: Race / Species / Class, visual identity: Flat Legacy Being appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Flat Legacy Being appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel
+Angel, category: Race / Species / Class, visual identity: Angel appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Angel appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Goddess
+Goddess, category: Race / Species / Class, visual identity: Goddess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Goddess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Witch
+Witch, category: Race / Species / Class, visual identity: Witch appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Witch appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vampire Hunter
+Vampire Hunter, category: Race / Species / Class, visual identity: Vampire Hunter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Vampire Hunter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Robot
+Robot, category: Race / Species / Class, visual identity: Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Toy Robot
+Toy Robot, category: Race / Species / Class, visual identity: Toy Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Toy Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Animal Villager
+Animal Villager, category: Race / Species / Class, visual identity: Animal Villager appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Animal Villager appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Inkling
+Inkling, category: Race / Species / Class, visual identity: Inkling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Inkling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Octoling
+Octoling, category: Race / Species / Class, visual identity: Octoling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Octoling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pikmin Commander
+Pikmin Commander, category: Race / Species / Class, visual identity: Pikmin Commander appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Pikmin Commander appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Luma Star Child
+Luma Star Child, category: Race / Species / Class, visual identity: Luma Star Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Luma Star Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kremling
+Kremling, category: Race / Species / Class, visual identity: Kremling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Kremling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Persona User
+Persona User, category: Race / Species / Class, visual identity: Persona User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Persona User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon Quest Hero
+Dragon Quest Hero, category: Race / Species / Class, visual identity: Dragon Quest Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Dragon Quest Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Block World Human
+Block World Human, category: Race / Species / Class, visual identity: Block World Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Block World Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Block World Monster
+Block World Monster, category: Race / Species / Class, visual identity: Block World Monster appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Block World Monster appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Aegis Blade
+Aegis Blade, category: Race / Species / Class, visual identity: Aegis Blade appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Aegis Blade appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mishima Fighter
+Mishima Fighter, category: Race / Species / Class, visual identity: Mishima Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Mishima Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Keyblade Wielder
+Keyblade Wielder, category: Race / Species / Class, visual identity: Keyblade Wielder appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Keyblade Wielder appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mii Fighter
+Mii Fighter, category: Race / Species / Class, visual identity: Mii Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Mii Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Arcade Icon
+Arcade Icon, category: Race / Species / Class, visual identity: Arcade Icon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Arcade Icon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bear-Bird Duo
+Bear-Bird Duo, category: Race / Species / Class, visual identity: Bear-Bird Duo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Bear-Bird Duo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hedgehog
+Hedgehog, category: Race / Species / Class, visual identity: Hedgehog appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Hedgehog appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Belmont
+Belmont, category: Race / Species / Class, visual identity: Belmont appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Belmont appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Final Fantasy Soldier
+Final Fantasy Soldier, category: Race / Species / Class, visual identity: Final Fantasy Soldier appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Final Fantasy Soldier appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tekken Demon Gene User
+Tekken Demon Gene User, category: Race / Species / Class, visual identity: Tekken Demon Gene User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Tekken Demon Gene User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Subspace Entity
+Subspace Entity, category: Race / Species / Class, visual identity: Subspace Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Subspace Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Light Entity
+Light Entity, category: Race / Species / Class, visual identity: Light Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Light Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Entity
+Dark Entity, category: Race / Species / Class, visual identity: Dark Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Dark Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hand Deity
+Hand Deity, category: Race / Species / Class, visual identity: Hand Deity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Hand Deity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Assist Trophy Spirit
+Assist Trophy Spirit, category: Race / Species / Class, visual identity: Assist Trophy Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Assist Trophy Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Smash Spirit
+Smash Spirit, category: Race / Species / Class, visual identity: Smash Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Smash Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Stage Hazard Beast
+Stage Hazard Beast, category: Race / Species / Class, visual identity: Stage Hazard Beast appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Stage Hazard Beast appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Trophy Construct
+Trophy Construct, category: Race / Species / Class, visual identity: Trophy Construct appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., landscape/body/structure: Trophy Construct appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Smash Fighter
+Smash Fighter, category: Profession, visual identity: Smash Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Smash Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — All-Rounder Brawler
+All-Rounder Brawler, category: Profession, visual identity: All-Rounder Brawler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: All-Rounder Brawler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sword Hero
+Sword Hero, category: Profession, visual identity: Sword Hero is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Sword Hero is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Princess Heroine
+Princess Heroine, category: Profession, visual identity: Princess Heroine is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Princess Heroine is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Heavyweight Villain
+Heavyweight Villain, category: Profession, visual identity: Heavyweight Villain is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Heavyweight Villain is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Speed Fighter
+Speed Fighter, category: Profession, visual identity: Speed Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Speed Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Projectile Specialist
+Projectile Specialist, category: Profession, visual identity: Projectile Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Projectile Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mage Tactician
+Mage Tactician, category: Profession, visual identity: Mage Tactician is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Mage Tactician is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pokemon Trainer
+Pokemon Trainer, category: Profession, visual identity: Pokemon Trainer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Pokemon Trainer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pokemon Battler
+Pokemon Battler, category: Profession, visual identity: Pokemon Battler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Pokemon Battler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pilot
+Pilot, category: Profession, visual identity: Pilot is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Pilot is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bounty Hunter
+Bounty Hunter, category: Profession, visual identity: Bounty Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Bounty Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Star Warrior
+Star Warrior, category: Profession, visual identity: Star Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Star Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Boxer
+Boxer, category: Profession, visual identity: Boxer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Boxer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Martial Artist
+Martial Artist, category: Profession, visual identity: Martial Artist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Martial Artist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street Fighter
+Street Fighter, category: Profession, visual identity: Street Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Street Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Treasure Hunter
+Treasure Hunter, category: Profession, visual identity: Treasure Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Treasure Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arcade Legend
+Arcade Legend, category: Profession, visual identity: Arcade Legend is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Arcade Legend is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Turf Warrior
+Turf Warrior, category: Profession, visual identity: Turf Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Turf Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Goddess Guardian
+Goddess Guardian, category: Profession, visual identity: Goddess Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Goddess Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Witch
+Witch, category: Profession, visual identity: Witch is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Witch is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vampire Hunter
+Vampire Hunter, category: Profession, visual identity: Vampire Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Vampire Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Robot Warrior
+Robot Warrior, category: Profession, visual identity: Robot Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Robot Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Villager Toolfighter
+Villager Toolfighter, category: Profession, visual identity: Villager Toolfighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Villager Toolfighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fitness Fighter
+Fitness Fighter, category: Profession, visual identity: Fitness Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Fitness Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon-Blooded Royal
+Dragon-Blooded Royal, category: Profession, visual identity: Dragon-Blooded Royal is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Dragon-Blooded Royal is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mercenary Swordsman
+Mercenary Swordsman, category: Profession, visual identity: Mercenary Swordsman is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Mercenary Swordsman is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Phantom Thief
+Phantom Thief, category: Profession, visual identity: Phantom Thief is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Phantom Thief is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Keyblade Wielder
+Keyblade Wielder, category: Profession, visual identity: Keyblade Wielder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Keyblade Wielder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Block Builder
+Block Builder, category: Profession, visual identity: Block Builder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Block Builder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mii Custom Fighter
+Mii Custom Fighter, category: Profession, visual identity: Mii Custom Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Mii Custom Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Boss Entity
+Boss Entity, category: Profession, visual identity: Boss Entity is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Boss Entity is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Assist Spirit
+Assist Spirit, category: Profession, visual identity: Assist Spirit is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Assist Spirit is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Stage Guardian
+Stage Guardian, category: Profession, visual identity: Stage Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Stage Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crossover Referee
+Crossover Referee, category: Profession, visual identity: Crossover Referee is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Crossover Referee is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Item Master
+Item Master, category: Profession, visual identity: Item Master is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Item Master is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Collector
+Spirit Collector, category: Profession, visual identity: Spirit Collector is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Spirit Collector is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Arena Architect
+Arena Architect, category: Profession, visual identity: Arena Architect is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Arena Architect is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tournament Announcer
+Tournament Announcer, category: Profession, visual identity: Tournament Announcer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Tournament Announcer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Trophy Archivist
+Trophy Archivist, category: Profession, visual identity: Trophy Archivist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Trophy Archivist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Subspace Commander
+Subspace Commander, category: Profession, visual identity: Subspace Commander is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Subspace Commander is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Light Realm Soldier
+Light Realm Soldier, category: Profession, visual identity: Light Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Light Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dark Realm Soldier
+Dark Realm Soldier, category: Profession, visual identity: Dark Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Dark Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — World of Light Survivor
+World of Light Survivor, category: Profession, visual identity: World of Light Survivor is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: World of Light Survivor is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Final Smash Specialist
+Final Smash Specialist, category: Profession, visual identity: Final Smash Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., landscape/body/structure: Final Smash Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

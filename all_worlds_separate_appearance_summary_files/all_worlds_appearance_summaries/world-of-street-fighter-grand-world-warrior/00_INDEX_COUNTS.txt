@@ -1,0 +1,20 @@
+# World of Street Fighter — Grand World Warrior
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Street Fighter — Grand World Warrior
+Source: world_of_street_fighter_grand_world_warrior_atlas_deep_appearance.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 3200
+- armies: 3150
+- beasts: 559
+- continents: 18
+- countries: 451
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- professions: 40
+- races: 50
+- regions: 90
+- settlements: 9000

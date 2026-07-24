@@ -1,0 +1,287 @@
+# World of Marvel — Grand Multiverse V2
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Enhanced Human
+Enhanced Human, category: Race / Species / Class, visual identity: Enhanced Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Enhanced Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Super-Soldier
+Super-Soldier, category: Race / Species / Class, visual identity: Super-Soldier appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Super-Soldier appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mutant
+Mutant, category: Race / Species / Class, visual identity: Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mutate
+Mutate, category: Race / Species / Class, visual identity: Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Inhuman
+Inhuman, category: Race / Species / Class, visual identity: Inhuman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Inhuman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Eternal
+Eternal, category: Race / Species / Class, visual identity: Eternal appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Eternal appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Deviant
+Deviant, category: Race / Species / Class, visual identity: Deviant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Deviant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Asgardian
+Asgardian, category: Race / Species / Class, visual identity: Asgardian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Asgardian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Frost Giant
+Frost Giant, category: Race / Species / Class, visual identity: Frost Giant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Frost Giant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Olympian
+Olympian, category: Race / Species / Class, visual identity: Olympian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Olympian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean
+Atlantean, category: Race / Species / Class, visual identity: Atlantean appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Atlantean appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wakandan Human
+Wakandan Human, category: Race / Species / Class, visual identity: Wakandan Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Wakandan Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kree
+Kree, category: Race / Species / Class, visual identity: Kree appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Kree appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Skrull
+Skrull, category: Race / Species / Class, visual identity: Skrull appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Skrull appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shi'ar
+Shi'ar, category: Race / Species / Class, visual identity: Shi'ar appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Shi'ar appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Synthezoid
+Synthezoid, category: Race / Species / Class, visual identity: Synthezoid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Synthezoid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — AI Construct
+AI Construct, category: Race / Species / Class, visual identity: AI Construct appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: AI Construct appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Symbiote Host
+Symbiote Host, category: Race / Species / Class, visual identity: Symbiote Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Symbiote Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gamma Mutate
+Gamma Mutate, category: Race / Species / Class, visual identity: Gamma Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Gamma Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spider-Totem Bearer
+Spider-Totem Bearer, category: Race / Species / Class, visual identity: Spider-Totem Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Spider-Totem Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sorcerer
+Sorcerer, category: Race / Species / Class, visual identity: Sorcerer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Sorcerer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Dimension Noble
+Dark Dimension Noble, category: Race / Species / Class, visual identity: Dark Dimension Noble appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Dark Dimension Noble appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon-Bound Human
+Demon-Bound Human, category: Race / Species / Class, visual identity: Demon-Bound Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Demon-Bound Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vampire
+Vampire, category: Race / Species / Class, visual identity: Vampire appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Vampire appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ghost Rider Host
+Ghost Rider Host, category: Race / Species / Class, visual identity: Ghost Rider Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Ghost Rider Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cosmic Herald
+Cosmic Herald, category: Race / Species / Class, visual identity: Cosmic Herald appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Cosmic Herald appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial Shard
+Celestial Shard, category: Race / Species / Class, visual identity: Celestial Shard appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Celestial Shard appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Quantum-Touched Human
+Quantum-Touched Human, category: Race / Species / Class, visual identity: Quantum-Touched Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Quantum-Touched Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street-Level Human
+Street-Level Human, category: Race / Species / Class, visual identity: Street-Level Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Street-Level Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nova Corpsman
+Nova Corpsman, category: Race / Species / Class, visual identity: Nova Corpsman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Nova Corpsman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Flora Colossus
+Flora Colossus, category: Race / Species / Class, visual identity: Flora Colossus appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Flora Colossus appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Animal Mutate
+Animal Mutate, category: Race / Species / Class, visual identity: Animal Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Animal Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Time Variant
+Time Variant, category: Race / Species / Class, visual identity: Time Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Time Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hydra Augment
+Hydra Augment, category: Race / Species / Class, visual identity: Hydra Augment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Hydra Augment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Doomforged Human
+Doomforged Human, category: Race / Species / Class, visual identity: Doomforged Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Doomforged Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mystic Spirit
+Mystic Spirit, category: Race / Species / Class, visual identity: Mystic Spirit appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Mystic Spirit appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Alien Hybrid
+Alien Hybrid, category: Race / Species / Class, visual identity: Alien Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Alien Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Panther-Blessed
+Panther-Blessed, category: Race / Species / Class, visual identity: Panther-Blessed appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Panther-Blessed appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vibranium-Touched
+Vibranium-Touched, category: Race / Species / Class, visual identity: Vibranium-Touched appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Vibranium-Touched appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Realm Entity
+Shadow Realm Entity, category: Race / Species / Class, visual identity: Shadow Realm Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Shadow Realm Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Astral Projection Being
+Astral Projection Being, category: Race / Species / Class, visual identity: Astral Projection Being appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Astral Projection Being appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dream Entity
+Dream Entity, category: Race / Species / Class, visual identity: Dream Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Dream Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Machine Hybrid
+Machine Hybrid, category: Race / Species / Class, visual identity: Machine Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Machine Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Phoenix-Touched Mutant
+Phoenix-Touched Mutant, category: Race / Species / Class, visual identity: Phoenix-Touched Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Phoenix-Touched Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Armor Bearer
+Magic Armor Bearer, category: Race / Species / Class, visual identity: Magic Armor Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Magic Armor Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dimensional Refugee
+Dimensional Refugee, category: Race / Species / Class, visual identity: Dimensional Refugee appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Dimensional Refugee appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Multiversal Variant
+Multiversal Variant, category: Race / Species / Class, visual identity: Multiversal Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Multiversal Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Living Planet Fragment
+Living Planet Fragment, category: Race / Species / Class, visual identity: Living Planet Fragment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., landscape/body/structure: Living Planet Fragment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Avenger
+Avenger, category: Profession, visual identity: Avenger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Avenger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — X-Man
+X-Man, category: Profession, visual identity: X-Man is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: X-Man is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fantastic Explorer
+Fantastic Explorer, category: Profession, visual identity: Fantastic Explorer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Fantastic Explorer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guardian of the Galaxy
+Guardian of the Galaxy, category: Profession, visual identity: Guardian of the Galaxy is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Guardian of the Galaxy is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — S.H.I.E.L.D. Agent
+S.H.I.E.L.D. Agent, category: Profession, visual identity: S.H.I.E.L.D. Agent is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: S.H.I.E.L.D. Agent is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hydra Operative
+Hydra Operative, category: Profession, visual identity: Hydra Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Hydra Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sorcerer Supreme
+Sorcerer Supreme, category: Profession, visual identity: Sorcerer Supreme is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Sorcerer Supreme is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Master of the Mystic Arts
+Master of the Mystic Arts, category: Profession, visual identity: Master of the Mystic Arts is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Master of the Mystic Arts is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Web-Slinger
+Web-Slinger, category: Profession, visual identity: Web-Slinger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Web-Slinger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Symbiote Guardian
+Symbiote Guardian, category: Profession, visual identity: Symbiote Guardian is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Symbiote Guardian is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Armored Inventor
+Armored Inventor, category: Profession, visual identity: Armored Inventor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Armored Inventor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gamma Scientist
+Gamma Scientist, category: Profession, visual identity: Gamma Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Gamma Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Super-Soldier Commander
+Super-Soldier Commander, category: Profession, visual identity: Super-Soldier Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Super-Soldier Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Panther Champion
+Panther Champion, category: Profession, visual identity: Panther Champion is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Panther Champion is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dora Milaje Commander
+Dora Milaje Commander, category: Profession, visual identity: Dora Milaje Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Dora Milaje Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mutant Professor
+Mutant Professor, category: Profession, visual identity: Mutant Professor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Mutant Professor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mutant Revolutionary
+Mutant Revolutionary, category: Profession, visual identity: Mutant Revolutionary is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Mutant Revolutionary is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cosmic Herald
+Cosmic Herald, category: Profession, visual identity: Cosmic Herald is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Cosmic Herald is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nova Corpsman
+Nova Corpsman, category: Profession, visual identity: Nova Corpsman is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Nova Corpsman is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Atlantean Warlord
+Atlantean Warlord, category: Profession, visual identity: Atlantean Warlord is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Atlantean Warlord is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Asgardian Valkyrie
+Asgardian Valkyrie, category: Profession, visual identity: Asgardian Valkyrie is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Asgardian Valkyrie is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street Vigilante
+Street Vigilante, category: Profession, visual identity: Street Vigilante is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Street Vigilante is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crime-Lord Strategist
+Crime-Lord Strategist, category: Profession, visual identity: Crime-Lord Strategist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Crime-Lord Strategist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Machine Tyrant
+Machine Tyrant, category: Profession, visual identity: Machine Tyrant is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Machine Tyrant is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chronal Conqueror
+Chronal Conqueror, category: Profession, visual identity: Chronal Conqueror is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Chronal Conqueror is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Latverian Doom-Knight
+Latverian Doom-Knight, category: Profession, visual identity: Latverian Doom-Knight is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Latverian Doom-Knight is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Quantum Operative
+Quantum Operative, category: Profession, visual identity: Quantum Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Quantum Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Vampire Hunter
+Vampire Hunter, category: Profession, visual identity: Vampire Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Vampire Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit of Vengeance
+Spirit of Vengeance, category: Profession, visual identity: Spirit of Vengeance is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Spirit of Vengeance is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Telepath
+Telepath, category: Profession, visual identity: Telepath is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Telepath is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Telekinetic
+Telekinetic, category: Profession, visual identity: Telekinetic is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Telekinetic is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Weather Sovereign
+Weather Sovereign, category: Profession, visual identity: Weather Sovereign is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Weather Sovereign is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Elastic Scientist
+Elastic Scientist, category: Profession, visual identity: Elastic Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Elastic Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Invisible Shieldmaster
+Invisible Shieldmaster, category: Profession, visual identity: Invisible Shieldmaster is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Invisible Shieldmaster is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Flame Flyer
+Flame Flyer, category: Profession, visual identity: Flame Flyer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Flame Flyer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rock Colossus
+Rock Colossus, category: Profession, visual identity: Rock Colossus is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Rock Colossus is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kinetic Duelist
+Kinetic Duelist, category: Profession, visual identity: Kinetic Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Kinetic Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Stealth Assassin
+Stealth Assassin, category: Profession, visual identity: Stealth Assassin is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Stealth Assassin is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Trickster God
+Trickster God, category: Profession, visual identity: Trickster God is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Trickster God is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cosmic Pirate
+Cosmic Pirate, category: Profession, visual identity: Cosmic Pirate is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Cosmic Pirate is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Relic Binder
+Relic Binder, category: Profession, visual identity: Relic Binder is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Relic Binder is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mirror-Dimension Duelist
+Mirror-Dimension Duelist, category: Profession, visual identity: Mirror-Dimension Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Mirror-Dimension Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Hunter
+Dream Hunter, category: Profession, visual identity: Dream Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Dream Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demonologist
+Demonologist, category: Profession, visual identity: Demonologist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Demonologist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Reporter
+Reporter, category: Profession, visual identity: Reporter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Reporter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Civilian Ally
+Civilian Ally, category: Profession, visual identity: Civilian Ally is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., landscape/body/structure: Civilian Ally is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

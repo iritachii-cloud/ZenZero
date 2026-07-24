@@ -1,0 +1,2689 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 16,
+  "partName": "realmContinents_16_Onaga Dragon Tomb",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 16,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "onaga_dragon_tomb",
+    "name": "Onaga Dragon Tomb",
+    "realm": "Ancient Outworld",
+    "order": 16,
+    "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+    "summary": "Onaga Dragon Tomb is a realm-continent built around dragon tombs, basalt scales, royal ruins, lava-lit ossuaries. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "onaga",
+        "name": "Onaga — Dragon King (Ancient Outworld)",
+        "baseName": "Onaga",
+        "version": "Ancient Outworld",
+        "realm": "Outworld",
+        "role": "Dragon King"
+      },
+      {
+        "id": "shao_kahn",
+        "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+        "baseName": "Shao Kahn",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Conqueror emperor"
+      },
+      {
+        "id": "reiko",
+        "name": "Reiko — General Shao's War Captain (New Era)",
+        "baseName": "Reiko",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "War captain"
+      },
+      {
+        "id": "general_shao",
+        "name": "General Shao — Outworld War General (New Era)",
+        "baseName": "Shao",
+        "version": "New Era / General Shao",
+        "realm": "Outworld",
+        "role": "War general"
+      }
+    ],
+    "regions": [
+      {
+        "id": "onaga_dragon_tomb_region_1",
+        "name": "Onaga Dragon Tomb — Tournament Gate",
+        "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+        "countries": [
+          {
+            "id": "onaga_dragon_tomb_country_1_1",
+            "name": "Onaga Dragon Tomb Citadel",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Citadel",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Citadel",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_1_1",
+                "name": "Onaga Dragon Tomb Citadel Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Citadel Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Citadel Arena",
+              "Onaga Dragon Tomb Citadel Portal Gate",
+              "Onaga Dragon Tomb Citadel Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_1_2",
+            "name": "Onaga Dragon Tomb Province",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Province",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Province",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_1_2",
+                "name": "Onaga Dragon Tomb Province Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Province Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Province Arena",
+              "Onaga Dragon Tomb Province Portal Gate",
+              "Onaga Dragon Tomb Province Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_1_3",
+            "name": "Onaga Dragon Tomb Arena-State",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Arena-State",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Arena-State",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_1_3",
+                "name": "Onaga Dragon Tomb Arena-State Kombat Guard",
+                "leader": {
+                  "id": "onaga",
+                  "name": "Onaga — Dragon King (Ancient Outworld)",
+                  "baseName": "Onaga",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Arena-State Kombat Guard",
+                  "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                  "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Onaga Ancient Outworld Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Onaga",
+                    "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                    "version": "Ancient Outworld",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Arena-State Arena",
+              "Onaga Dragon Tomb Arena-State Portal Gate",
+              "Onaga Dragon Tomb Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "onaga_dragon_tomb_monster_1_1",
+            "name": "Onaga Dragon Tomb Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_1_2",
+            "name": "Onaga Dragon Tomb Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_1_3",
+            "name": "Onaga Dragon Tomb Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "onaga_dragon_tomb_region_2",
+        "name": "Onaga Dragon Tomb — Royal Arena",
+        "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+        "countries": [
+          {
+            "id": "onaga_dragon_tomb_country_2_1",
+            "name": "Onaga Dragon Tomb Citadel",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Citadel",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Citadel",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_2_1",
+                "name": "Onaga Dragon Tomb Citadel Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Citadel Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Citadel Arena",
+              "Onaga Dragon Tomb Citadel Portal Gate",
+              "Onaga Dragon Tomb Citadel Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_2_2",
+            "name": "Onaga Dragon Tomb Province",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Province",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Province",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_2_2",
+                "name": "Onaga Dragon Tomb Province Kombat Guard",
+                "leader": {
+                  "id": "onaga",
+                  "name": "Onaga — Dragon King (Ancient Outworld)",
+                  "baseName": "Onaga",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Province Kombat Guard",
+                  "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                  "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Onaga Ancient Outworld Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Onaga",
+                    "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                    "version": "Ancient Outworld",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Province Arena",
+              "Onaga Dragon Tomb Province Portal Gate",
+              "Onaga Dragon Tomb Province Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_2_3",
+            "name": "Onaga Dragon Tomb Arena-State",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Arena-State",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Arena-State",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_2_3",
+                "name": "Onaga Dragon Tomb Arena-State Kombat Guard",
+                "leader": {
+                  "id": "shao_kahn",
+                  "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "baseName": "Shao Kahn",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Arena-State Kombat Guard",
+                  "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                  "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao Kahn Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao Kahn",
+                    "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Arena-State Arena",
+              "Onaga Dragon Tomb Arena-State Portal Gate",
+              "Onaga Dragon Tomb Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "onaga_dragon_tomb_monster_2_1",
+            "name": "Onaga Dragon Tomb Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_2_2",
+            "name": "Onaga Dragon Tomb Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_2_3",
+            "name": "Onaga Dragon Tomb Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "onaga_dragon_tomb_region_3",
+        "name": "Onaga Dragon Tomb — Forbidden Shrine",
+        "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+        "countries": [
+          {
+            "id": "onaga_dragon_tomb_country_3_1",
+            "name": "Onaga Dragon Tomb Citadel",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Citadel",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Citadel",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_3_1",
+                "name": "Onaga Dragon Tomb Citadel Kombat Guard",
+                "leader": {
+                  "id": "onaga",
+                  "name": "Onaga — Dragon King (Ancient Outworld)",
+                  "baseName": "Onaga",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Citadel Kombat Guard",
+                  "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                  "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Onaga Ancient Outworld Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Onaga",
+                    "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                    "version": "Ancient Outworld",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Citadel Arena",
+              "Onaga Dragon Tomb Citadel Portal Gate",
+              "Onaga Dragon Tomb Citadel Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_3_2",
+            "name": "Onaga Dragon Tomb Province",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Province",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Province",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_3_2",
+                "name": "Onaga Dragon Tomb Province Kombat Guard",
+                "leader": {
+                  "id": "shao_kahn",
+                  "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "baseName": "Shao Kahn",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Province Kombat Guard",
+                  "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                  "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao Kahn Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao Kahn",
+                    "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Province Arena",
+              "Onaga Dragon Tomb Province Portal Gate",
+              "Onaga Dragon Tomb Province Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_3_3",
+            "name": "Onaga Dragon Tomb Arena-State",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Arena-State",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Arena-State",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_3_3",
+                "name": "Onaga Dragon Tomb Arena-State Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Arena-State Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Arena-State Arena",
+              "Onaga Dragon Tomb Arena-State Portal Gate",
+              "Onaga Dragon Tomb Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "onaga_dragon_tomb_monster_3_1",
+            "name": "Onaga Dragon Tomb Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_3_2",
+            "name": "Onaga Dragon Tomb Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_3_3",
+            "name": "Onaga Dragon Tomb Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "onaga_dragon_tomb_region_4",
+        "name": "Onaga Dragon Tomb — War Camp",
+        "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+        "countries": [
+          {
+            "id": "onaga_dragon_tomb_country_4_1",
+            "name": "Onaga Dragon Tomb Citadel",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Citadel",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Citadel",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_4_1",
+                "name": "Onaga Dragon Tomb Citadel Kombat Guard",
+                "leader": {
+                  "id": "shao_kahn",
+                  "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "baseName": "Shao Kahn",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Citadel Kombat Guard",
+                  "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                  "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao Kahn Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao Kahn",
+                    "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Citadel Arena",
+              "Onaga Dragon Tomb Citadel Portal Gate",
+              "Onaga Dragon Tomb Citadel Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_4_2",
+            "name": "Onaga Dragon Tomb Province",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Province",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Province",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_4_2",
+                "name": "Onaga Dragon Tomb Province Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Province Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Province Arena",
+              "Onaga Dragon Tomb Province Portal Gate",
+              "Onaga Dragon Tomb Province Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_4_3",
+            "name": "Onaga Dragon Tomb Arena-State",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Arena-State",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Arena-State",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_4_3",
+                "name": "Onaga Dragon Tomb Arena-State Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Arena-State Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Arena-State Arena",
+              "Onaga Dragon Tomb Arena-State Portal Gate",
+              "Onaga Dragon Tomb Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "onaga_dragon_tomb_monster_4_1",
+            "name": "Onaga Dragon Tomb Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_4_2",
+            "name": "Onaga Dragon Tomb Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_4_3",
+            "name": "Onaga Dragon Tomb Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "onaga_dragon_tomb_region_5",
+        "name": "Onaga Dragon Tomb — Portal Market",
+        "theme": "dragon tombs, basalt scales, royal ruins, lava-lit ossuaries",
+        "countries": [
+          {
+            "id": "onaga_dragon_tomb_country_5_1",
+            "name": "Onaga Dragon Tomb Citadel",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "onaga",
+                "name": "Onaga — Dragon King (Ancient Outworld)",
+                "baseName": "Onaga",
+                "version": "Ancient Outworld",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Citadel",
+                "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Onaga Ancient Outworld Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Onaga",
+                  "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Citadel",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_5_1",
+                "name": "Onaga Dragon Tomb Citadel Kombat Guard",
+                "leader": {
+                  "id": "reiko",
+                  "name": "Reiko — General Shao's War Captain (New Era)",
+                  "baseName": "Reiko",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Citadel Kombat Guard",
+                  "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                  "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "razor hat"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Reiko New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Reiko",
+                    "displayName": "Reiko — General Shao's War Captain (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Citadel Arena",
+              "Onaga Dragon Tomb Citadel Portal Gate",
+              "Onaga Dragon Tomb Citadel Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_5_2",
+            "name": "Onaga Dragon Tomb Province",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shao_kahn",
+                "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                "baseName": "Shao Kahn",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Province",
+                "personality": "Shao Kahn — Outworld Emperor (Original Timeline) is treated as a unique identity, not a duplicate of another Shao Kahn version.",
+                "background": "Version-specific record for Shao Kahn inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shao Kahn — Outworld Emperor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao Kahn Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao Kahn",
+                  "displayName": "Shao Kahn — Outworld Emperor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Province",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_5_2",
+                "name": "Onaga Dragon Tomb Province Kombat Guard",
+                "leader": {
+                  "id": "general_shao",
+                  "name": "General Shao — Outworld War General (New Era)",
+                  "baseName": "Shao",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Province Kombat Guard",
+                  "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                  "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war hammer"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shao New Era / General Shao Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shao",
+                    "displayName": "General Shao — Outworld War General (New Era)",
+                    "version": "New Era / General Shao",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Province Arena",
+              "Onaga Dragon Tomb Province Portal Gate",
+              "Onaga Dragon Tomb Province Armory"
+            ]
+          },
+          {
+            "id": "onaga_dragon_tomb_country_5_3",
+            "name": "Onaga Dragon Tomb Arena-State",
+            "government": "Ancient Outworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "reiko",
+                "name": "Reiko — General Shao's War Captain (New Era)",
+                "baseName": "Reiko",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Onaga Dragon Tomb Arena-State",
+                "personality": "Reiko — General Shao's War Captain (New Era) is treated as a unique identity, not a duplicate of another Reiko version.",
+                "background": "Version-specific record for Reiko inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Reiko — General Shao's War Captain (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as razor hat, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "razor hat"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Reiko New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Reiko",
+                  "displayName": "Reiko — General Shao's War Captain (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "general_shao",
+                "name": "General Shao — Outworld War General (New Era)",
+                "baseName": "Shao",
+                "version": "New Era / General Shao",
+                "realm": "Outworld",
+                "role": "Champion of Onaga Dragon Tomb Arena-State",
+                "personality": "General Shao — Outworld War General (New Era) is treated as a unique identity, not a duplicate of another Shao version.",
+                "background": "Version-specific record for Shao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "General Shao — Outworld War General (New Era), head marked by New Era / General Shao identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war hammer, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war hammer"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shao New Era / General Shao Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shao",
+                  "displayName": "General Shao — Outworld War General (New Era)",
+                  "version": "New Era / General Shao",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "onaga_dragon_tomb_army_5_3",
+                "name": "Onaga Dragon Tomb Arena-State Kombat Guard",
+                "leader": {
+                  "id": "onaga",
+                  "name": "Onaga — Dragon King (Ancient Outworld)",
+                  "baseName": "Onaga",
+                  "version": "Ancient Outworld",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Onaga Dragon Tomb Arena-State Kombat Guard",
+                  "personality": "Onaga — Dragon King (Ancient Outworld) is treated as a unique identity, not a duplicate of another Onaga version.",
+                  "background": "Version-specific record for Onaga inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Onaga — Dragon King (Ancient Outworld), head marked by Ancient Outworld identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from dragon tombs, basalt scales, royal ruins, lava-lit ossuaries, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Onaga Ancient Outworld Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Onaga",
+                    "displayName": "Onaga — Dragon King (Ancient Outworld)",
+                    "version": "Ancient Outworld",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Onaga Dragon Tomb Arena-State Arena",
+              "Onaga Dragon Tomb Arena-State Portal Gate",
+              "Onaga Dragon Tomb Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "onaga_dragon_tomb_monster_5_1",
+            "name": "Onaga Dragon Tomb Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_5_2",
+            "name": "Onaga Dragon Tomb Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "onaga_dragon_tomb_monster_5_3",
+            "name": "Onaga Dragon Tomb Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by dragon tombs, basalt scales, royal ruins, lava-lit ossuaries.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Onaga Dragon Tomb Grand Arena",
+      "Onaga Dragon Tomb Portal Bridge",
+      "Onaga Dragon Tomb Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

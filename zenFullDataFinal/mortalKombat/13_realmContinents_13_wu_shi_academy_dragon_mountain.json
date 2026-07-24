@@ -1,0 +1,2689 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 13,
+  "partName": "realmContinents_13_Wu Shi Academy Dragon Mountain",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 13,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "wu_shi_academy_dragon_mountain",
+    "name": "Wu Shi Academy Dragon Mountain",
+    "realm": "Earthrealm / Shaolin Highlands",
+    "order": 13,
+    "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+    "summary": "Wu Shi Academy Dragon Mountain is a realm-continent built around stone steps, dragon statues, waterfall courtyards, orange-roof shrines. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "liu_kang_fire_god",
+        "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+        "baseName": "Liu Kang",
+        "version": "New Era / Fire God",
+        "realm": "Earthrealm / Hourglass",
+        "role": "Keeper of Time"
+      },
+      {
+        "id": "kung_lao",
+        "name": "Kung Lao — Shaolin Prodigy (New Era)",
+        "baseName": "Kung Lao",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Shaolin warrior"
+      },
+      {
+        "id": "bo_rai_cho",
+        "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+        "baseName": "Bo' Rai Cho",
+        "version": "Original timeline",
+        "realm": "Outworld / Earthrealm",
+        "role": "Mentor"
+      },
+      {
+        "id": "raiden_mortal",
+        "name": "Raiden — Mortal Champion (New Era)",
+        "baseName": "Raiden",
+        "version": "New Era mortal champion",
+        "realm": "Earthrealm",
+        "role": "Thunder champion"
+      }
+    ],
+    "regions": [
+      {
+        "id": "wu_shi_academy_dragon_mountain_region_1",
+        "name": "Wu Shi Academy Dragon Mountain — Tournament Gate",
+        "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+        "countries": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_1_1",
+            "name": "Wu Shi Academy Dragon Mountain Citadel",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_1_1",
+                "name": "Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                "leader": {
+                  "id": "bo_rai_cho",
+                  "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "baseName": "Bo' Rai Cho",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                  "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                  "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Bo' Rai Cho Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Bo' Rai Cho",
+                    "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld / Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Citadel Arena",
+              "Wu Shi Academy Dragon Mountain Citadel Portal Gate",
+              "Wu Shi Academy Dragon Mountain Citadel Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_1_2",
+            "name": "Wu Shi Academy Dragon Mountain Province",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_1_2",
+                "name": "Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                "leader": {
+                  "id": "raiden_mortal",
+                  "name": "Raiden — Mortal Champion (New Era)",
+                  "baseName": "Raiden",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                  "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                  "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Raiden New Era mortal champion Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Raiden",
+                    "displayName": "Raiden — Mortal Champion (New Era)",
+                    "version": "New Era mortal champion",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Province Arena",
+              "Wu Shi Academy Dragon Mountain Province Portal Gate",
+              "Wu Shi Academy Dragon Mountain Province Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_1_3",
+            "name": "Wu Shi Academy Dragon Mountain Arena-State",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_1_3",
+                "name": "Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Arena-State Arena",
+              "Wu Shi Academy Dragon Mountain Arena-State Portal Gate",
+              "Wu Shi Academy Dragon Mountain Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_1_1",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_1_2",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_1_3",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "wu_shi_academy_dragon_mountain_region_2",
+        "name": "Wu Shi Academy Dragon Mountain — Royal Arena",
+        "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+        "countries": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_2_1",
+            "name": "Wu Shi Academy Dragon Mountain Citadel",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_2_1",
+                "name": "Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                "leader": {
+                  "id": "raiden_mortal",
+                  "name": "Raiden — Mortal Champion (New Era)",
+                  "baseName": "Raiden",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                  "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                  "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Raiden New Era mortal champion Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Raiden",
+                    "displayName": "Raiden — Mortal Champion (New Era)",
+                    "version": "New Era mortal champion",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Citadel Arena",
+              "Wu Shi Academy Dragon Mountain Citadel Portal Gate",
+              "Wu Shi Academy Dragon Mountain Citadel Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_2_2",
+            "name": "Wu Shi Academy Dragon Mountain Province",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_2_2",
+                "name": "Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Province Arena",
+              "Wu Shi Academy Dragon Mountain Province Portal Gate",
+              "Wu Shi Academy Dragon Mountain Province Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_2_3",
+            "name": "Wu Shi Academy Dragon Mountain Arena-State",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_2_3",
+                "name": "Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kung_lao",
+                  "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "baseName": "Kung Lao",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                  "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                  "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kung Lao New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kung Lao",
+                    "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Arena-State Arena",
+              "Wu Shi Academy Dragon Mountain Arena-State Portal Gate",
+              "Wu Shi Academy Dragon Mountain Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_2_1",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_2_2",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_2_3",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "wu_shi_academy_dragon_mountain_region_3",
+        "name": "Wu Shi Academy Dragon Mountain — Forbidden Shrine",
+        "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+        "countries": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_3_1",
+            "name": "Wu Shi Academy Dragon Mountain Citadel",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_3_1",
+                "name": "Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Citadel Arena",
+              "Wu Shi Academy Dragon Mountain Citadel Portal Gate",
+              "Wu Shi Academy Dragon Mountain Citadel Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_3_2",
+            "name": "Wu Shi Academy Dragon Mountain Province",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_3_2",
+                "name": "Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                "leader": {
+                  "id": "kung_lao",
+                  "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "baseName": "Kung Lao",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                  "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                  "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kung Lao New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kung Lao",
+                    "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Province Arena",
+              "Wu Shi Academy Dragon Mountain Province Portal Gate",
+              "Wu Shi Academy Dragon Mountain Province Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_3_3",
+            "name": "Wu Shi Academy Dragon Mountain Arena-State",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_3_3",
+                "name": "Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                "leader": {
+                  "id": "bo_rai_cho",
+                  "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "baseName": "Bo' Rai Cho",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                  "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                  "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Bo' Rai Cho Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Bo' Rai Cho",
+                    "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld / Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Arena-State Arena",
+              "Wu Shi Academy Dragon Mountain Arena-State Portal Gate",
+              "Wu Shi Academy Dragon Mountain Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_3_1",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_3_2",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_3_3",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "wu_shi_academy_dragon_mountain_region_4",
+        "name": "Wu Shi Academy Dragon Mountain — War Camp",
+        "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+        "countries": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_4_1",
+            "name": "Wu Shi Academy Dragon Mountain Citadel",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_4_1",
+                "name": "Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                "leader": {
+                  "id": "kung_lao",
+                  "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "baseName": "Kung Lao",
+                  "version": "New Era",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                  "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                  "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "kunai spear"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kung Lao New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kung Lao",
+                    "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                    "version": "New Era",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Citadel Arena",
+              "Wu Shi Academy Dragon Mountain Citadel Portal Gate",
+              "Wu Shi Academy Dragon Mountain Citadel Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_4_2",
+            "name": "Wu Shi Academy Dragon Mountain Province",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_4_2",
+                "name": "Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                "leader": {
+                  "id": "bo_rai_cho",
+                  "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "baseName": "Bo' Rai Cho",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                  "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                  "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Bo' Rai Cho Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Bo' Rai Cho",
+                    "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld / Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Province Arena",
+              "Wu Shi Academy Dragon Mountain Province Portal Gate",
+              "Wu Shi Academy Dragon Mountain Province Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_4_3",
+            "name": "Wu Shi Academy Dragon Mountain Arena-State",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_4_3",
+                "name": "Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                "leader": {
+                  "id": "raiden_mortal",
+                  "name": "Raiden — Mortal Champion (New Era)",
+                  "baseName": "Raiden",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                  "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                  "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Raiden New Era mortal champion Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Raiden",
+                    "displayName": "Raiden — Mortal Champion (New Era)",
+                    "version": "New Era mortal champion",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Arena-State Arena",
+              "Wu Shi Academy Dragon Mountain Arena-State Portal Gate",
+              "Wu Shi Academy Dragon Mountain Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_4_1",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_4_2",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_4_3",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "wu_shi_academy_dragon_mountain_region_5",
+        "name": "Wu Shi Academy Dragon Mountain — Portal Market",
+        "theme": "stone steps, dragon statues, waterfall courtyards, orange-roof shrines",
+        "countries": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_5_1",
+            "name": "Wu Shi Academy Dragon Mountain Citadel",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "liu_kang_fire_god",
+                "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                "baseName": "Liu Kang",
+                "version": "New Era / Fire God",
+                "realm": "Earthrealm / Hourglass",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Liu Kang New Era / Fire God Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Liu Kang",
+                  "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Citadel",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_5_1",
+                "name": "Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                "leader": {
+                  "id": "bo_rai_cho",
+                  "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "baseName": "Bo' Rai Cho",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Citadel Kombat Guard",
+                  "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                  "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Bo' Rai Cho Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Bo' Rai Cho",
+                    "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld / Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Citadel Arena",
+              "Wu Shi Academy Dragon Mountain Citadel Portal Gate",
+              "Wu Shi Academy Dragon Mountain Citadel Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_5_2",
+            "name": "Wu Shi Academy Dragon Mountain Province",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kung_lao",
+                "name": "Kung Lao — Shaolin Prodigy (New Era)",
+                "baseName": "Kung Lao",
+                "version": "New Era",
+                "realm": "Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Kung Lao — Shaolin Prodigy (New Era) is treated as a unique identity, not a duplicate of another Kung Lao version.",
+                "background": "Version-specific record for Kung Lao inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kung Lao — Shaolin Prodigy (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as kunai spear, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "kunai spear"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kung Lao New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kung Lao",
+                  "displayName": "Kung Lao — Shaolin Prodigy (New Era)",
+                  "version": "New Era",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Province",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_5_2",
+                "name": "Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                "leader": {
+                  "id": "raiden_mortal",
+                  "name": "Raiden — Mortal Champion (New Era)",
+                  "baseName": "Raiden",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Province Kombat Guard",
+                  "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                  "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Raiden New Era mortal champion Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Raiden",
+                    "displayName": "Raiden — Mortal Champion (New Era)",
+                    "version": "New Era mortal champion",
+                    "realm": "Earthrealm"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Province Arena",
+              "Wu Shi Academy Dragon Mountain Province Portal Gate",
+              "Wu Shi Academy Dragon Mountain Province Armory"
+            ]
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_country_5_3",
+            "name": "Wu Shi Academy Dragon Mountain Arena-State",
+            "government": "Earthrealm / Shaolin Highlands kombat hierarchy",
+            "rulers": [
+              {
+                "id": "bo_rai_cho",
+                "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                "baseName": "Bo' Rai Cho",
+                "version": "Original timeline",
+                "realm": "Outworld / Earthrealm",
+                "role": "Ruler of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline) is treated as a unique identity, not a duplicate of another Bo' Rai Cho version.",
+                "background": "Version-specific record for Bo' Rai Cho inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Bo' Rai Cho Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Bo' Rai Cho",
+                  "displayName": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld / Earthrealm"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "raiden_mortal",
+                "name": "Raiden — Mortal Champion (New Era)",
+                "baseName": "Raiden",
+                "version": "New Era mortal champion",
+                "realm": "Earthrealm",
+                "role": "Champion of Wu Shi Academy Dragon Mountain Arena-State",
+                "personality": "Raiden — Mortal Champion (New Era) is treated as a unique identity, not a duplicate of another Raiden version.",
+                "background": "Version-specific record for Raiden inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Raiden — Mortal Champion (New Era), head marked by New Era mortal champion identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Raiden New Era mortal champion Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Raiden",
+                  "displayName": "Raiden — Mortal Champion (New Era)",
+                  "version": "New Era mortal champion",
+                  "realm": "Earthrealm"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "wu_shi_academy_dragon_mountain_army_5_3",
+                "name": "Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                "leader": {
+                  "id": "liu_kang_fire_god",
+                  "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+                  "baseName": "Liu Kang",
+                  "version": "New Era / Fire God",
+                  "realm": "Earthrealm / Hourglass",
+                  "role": "Army Leader of Wu Shi Academy Dragon Mountain Arena-State Kombat Guard",
+                  "personality": "Liu Kang — Fire God (New Era Keeper of Time) is treated as a unique identity, not a duplicate of another Liu Kang version.",
+                  "background": "Version-specific record for Liu Kang inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Liu Kang — Fire God (New Era Keeper of Time), head marked by New Era / Fire God identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from stone steps, dragon statues, waterfall courtyards, orange-roof shrines, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Liu Kang New Era / Fire God Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Liu Kang",
+                    "displayName": "Liu Kang — Fire God (New Era Keeper of Time)",
+                    "version": "New Era / Fire God",
+                    "realm": "Earthrealm / Hourglass"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Wu Shi Academy Dragon Mountain Arena-State Arena",
+              "Wu Shi Academy Dragon Mountain Arena-State Portal Gate",
+              "Wu Shi Academy Dragon Mountain Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_5_1",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_5_2",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "wu_shi_academy_dragon_mountain_monster_5_3",
+            "name": "Wu Shi Academy Dragon Mountain Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by stone steps, dragon statues, waterfall courtyards, orange-roof shrines.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Wu Shi Academy Dragon Mountain Grand Arena",
+      "Wu Shi Academy Dragon Mountain Portal Bridge",
+      "Wu Shi Academy Dragon Mountain Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

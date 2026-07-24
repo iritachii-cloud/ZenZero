@@ -1,0 +1,63 @@
+{
+  "splitPackage": "Land of Dawn — King of Fighters Grand Tournament Realms — Pretty Formatted Split Parts",
+  "sourceFile": "land_of_dawn_king_of_fighters_grand_tournament_realms_atlas.json",
+  "note": "Split into smaller valid JSON files. Every file is formatted with indentation and line breaks.",
+  "partNumber": 19,
+  "partName": "hidden_world_transcendent_beast_and_validation",
+  "hiddenWorldTranscendentBeast": {
+    "id": "kof_x_transcendent_world_bracket_beast",
+    "name": "The Grand Final Crown Beast of All Fighters [X-Transcendent]",
+    "rank": "X-Transcendent",
+    "species": "World Bracket Dragon-Chimera",
+    "attributes": [
+      "Martial",
+      "Fire",
+      "Purple Flame",
+      "Orochi",
+      "NESTS",
+      "Psycho Power",
+      "Mirror",
+      "Energy"
+    ],
+    "appearance": "A cosmic tournament dragon-chimera with a flaming bracket crown, amethyst moon eyes, cybernetic NESTS ribs, Orochi serpent tail, mirror wings, power-wave mane, and an arena halo that displays every world champion silhouette.",
+    "humanForm": {
+      "formName": "Grand Final Human Champion Form",
+      "head": "adult beautiful/handsome androgynous champion face, purple-gold eyes, flame crown, calm final-boss expression",
+      "upperBody": "non-explicit black-gold champion armor, open martial mantle, sacred treasure marks, NESTS circuits, mirror pauldrons",
+      "lowerBody": "battle trousers, armored boots, champion belt, floating bracket ribbons",
+      "combatUse": "final world boss, hidden divine referee, tournament reset judge"
+    }
+  },
+  "validation": {
+    "totalUniqueNames": 195889,
+    "duplicateDisplayNames": 0,
+    "totalContinents": 18,
+    "surfaceContinents": 10,
+    "underwaterContinents": 5,
+    "undergroundContinents": 3,
+    "totalRegions": 90,
+    "totalCountries": 450,
+    "totalArmies": 3150,
+    "totalGenerals": 22050,
+    "totalSettlements": 9000,
+    "totalKeyLocations": 13500,
+    "continentRankedBeasts": 270,
+    "countrySpecialBeasts": 450,
+    "beastRankCounts": {
+      "F-": 18,
+      "F": 18,
+      "E+": 18,
+      "B-": 18,
+      "A-": 18,
+      "A": 36,
+      "A+": 36,
+      "S-": 18,
+      "SS": 18,
+      "SSS+": 18,
+      "X-": 18,
+      "X+": 18,
+      "X-Transcendent": 18
+    },
+    "allSMinusAndAboveBeastsHaveHumanForms": true
+  }
+}

@@ -1,0 +1,1722 @@
+{
+  "splitPackage": "World of Demon Slayer Grand Nightfall — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_demon_slayer_kimetsu_grand_nightfall_atlas_deep_appearance.json",
+  "note": "The original pretty JSON was too large to reliably download/open as one file, so it is split into smaller valid JSON files. Each part is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_top_level_overview",
+  "topLevelData": {
+    "id": "world-of-demon-slayer-kimetsu-no-yaiba-grand-atlas",
+    "name": "World of Demon Slayer: Kimetsu no Yaiba Grand Nightfall Atlas",
+    "canonStatus": "Unofficial fan-made expansion database inspired by Demon Slayer: Kimetsu no Yaiba. It is not official canon and does not replace the anime or manga.",
+    "createdAt": "2026-07-01",
+    "referenceBasis": [
+      {
+        "source": "Demon Slayer Anime Official English Website",
+        "use": "series arcs and production grounding"
+      },
+      {
+        "source": "Infinity Castle official character page",
+        "use": "core character anchors, Hashira, demons, and Twelve Kizuki references"
+      },
+      {
+        "source": "Tanjiro Kamado Unwavering Resolve official character page",
+        "use": "early main cast and supporting cast grounding"
+      }
+    ],
+    "worldPrinciple": "Human resolve against demon hunger, breathing as spiritual technique, wisteria as mercy and poison, Nichirin steel as captured dawn, and the tragic boundary between family love and monstrous survival.",
+    "powerSystems": {
+      "breathingStyles": [
+        "Water Breathing",
+        "Sun Breathing",
+        "Hinokami Kagura",
+        "Thunder Breathing",
+        "Beast Breathing",
+        "Flower Breathing",
+        "Insect Breathing",
+        "Flame Breathing",
+        "Sound Breathing",
+        "Love Breathing",
+        "Mist Breathing",
+        "Stone Breathing",
+        "Serpent Breathing",
+        "Wind Breathing",
+        "Moon Breathing",
+        "Total Concentration Breathing"
+      ],
+      "bloodDemonArts": [
+        "Blood Mist Art",
+        "Thread Blood Art",
+        "Drum Mansion Art",
+        "Sash Labyrinth Art",
+        "Frozen Lotus Art",
+        "Destructive Death Art",
+        "Biwa Castle Art",
+        "Pot Blood Art",
+        "Emotion Split Art",
+        "Dream Rail Art",
+        "Six-Eyed Moon Art",
+        "Poison Needle Art"
+      ],
+      "ranks": [
+        "F-",
+        "F",
+        "F+",
+        "E-",
+        "E",
+        "E+",
+        "D-",
+        "D",
+        "D+",
+        "C-",
+        "C",
+        "C+",
+        "B-",
+        "B",
+        "B+",
+        "A-",
+        "A",
+        "A+",
+        "S-",
+        "S",
+        "S+",
+        "SS-",
+        "SS",
+        "SS+",
+        "SSS-",
+        "SSS",
+        "SSS+",
+        "X-",
+        "X",
+        "X+",
+        "X-Transcendent"
+      ],
+      "professions": [
+        "Demon Slayer",
+        "Hashira",
+        "Tsuguko",
+        "Kasugai Messenger",
+        "Nichirin Swordsmith",
+        "Wisteria Herbalist",
+        "Kakushi Medic",
+        "Breathing Instructor",
+        "Demon Moon Agent",
+        "Blood Art Sculptor",
+        "Infinity Castle Architect",
+        "Sun-Breath Archivist",
+        "Water-Form Swordsman",
+        "Thunder-Form Duelist",
+        "Beast-Form Tracker",
+        "Flower-Form Adept",
+        "Insect-Poison Doctor",
+        "Sound Shinobi",
+        "Flame Guardian",
+        "Stone Monk",
+        "Serpent Hunter",
+        "Wind Exorcist",
+        "Mist Scout",
+        "Love Blade Dancer",
+        "Demon Doctor",
+        "Railway Exorcist",
+        "Mountain Pilgrim",
+        "Estate Steward",
+        "Temple Watchman",
+        "Sword Polisher",
+        "Demon Hunter General",
+        "Tamer of Kasugai",
+        "Wisteria Farmer",
+        "Blue-Lily Seeker",
+        "Shadow Monk",
+        "Moon-Breath Ronin",
+        "Oni Binder",
+        "Festival Guard",
+        "Bathhouse Spy",
+        "Corps Quartermaster"
+      ],
+      "races": [
+        {
+          "id": "human",
+          "name": "Human",
+          "category": "Messenger species",
+          "description": "Human communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Temple Watchman",
+            "Estate Steward",
+            "Mountain Pilgrim",
+            "Wisteria Farmer",
+            "Hashira",
+            "Serpent Hunter"
+          ],
+          "appearanceProfile": {
+            "summary": "Human is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Human while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "messy flame-shaped hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "chestnut brown",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "no full headwear, only a battle ribbon",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Thread Blood Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "split-toe tabi boots with reinforced soles",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Wisteria Fang Katana",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for heavy finishing arcs",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/human/real.png",
+            "anime": "assets/images/demonSlayer/races/human/anime.png",
+            "nineties": "assets/images/demonSlayer/races/human/90s.png",
+            "pixel": "assets/images/demonSlayer/races/human/pixel.png",
+            "icon": "assets/images/demonSlayer/races/human/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/human/gallery/01.png",
+              "assets/images/demonSlayer/races/human/gallery/02.png",
+              "assets/images/demonSlayer/races/human/gallery/03.png",
+              "assets/images/demonSlayer/races/human/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "demon",
+          "name": "Demon",
+          "category": "Human lineage",
+          "description": "Demon communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Demon Doctor",
+            "Hashira",
+            "Wisteria Farmer",
+            "Festival Guard",
+            "Infinity Castle Architect",
+            "Oni Binder"
+          ],
+          "appearanceProfile": {
+            "summary": "Demon is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Demon while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "wind-swept layered hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "mist grey",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "demon-red with glowing rings",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "fox-mask charm worn to one side",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Thunder Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Moon-Cut Odachi",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for heavy finishing arcs",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/demon/real.png",
+            "anime": "assets/images/demonSlayer/races/demon/anime.png",
+            "nineties": "assets/images/demonSlayer/races/demon/90s.png",
+            "pixel": "assets/images/demonSlayer/races/demon/pixel.png",
+            "icon": "assets/images/demonSlayer/races/demon/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/demon/gallery/01.png",
+              "assets/images/demonSlayer/races/demon/gallery/02.png",
+              "assets/images/demonSlayer/races/demon/gallery/03.png",
+              "assets/images/demonSlayer/races/demon/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "demon-human-hybrid",
+          "name": "Demon-Human Hybrid",
+          "category": "Messenger species",
+          "description": "Demon-Human Hybrid communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Sound Shinobi",
+            "Oni Binder",
+            "Sword Polisher",
+            "Demon Moon Agent",
+            "Nichirin Swordsmith",
+            "Wind Exorcist"
+          ],
+          "appearanceProfile": {
+            "summary": "Demon-Human Hybrid is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Demon-Human Hybrid while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "braided side locks, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "ash blond",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "moon-silver",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Stone Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of thunder sparks gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Poison Needle Sword",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/demon-human-hybrid/real.png",
+            "anime": "assets/images/demonSlayer/races/demon-human-hybrid/anime.png",
+            "nineties": "assets/images/demonSlayer/races/demon-human-hybrid/90s.png",
+            "pixel": "assets/images/demonSlayer/races/demon-human-hybrid/pixel.png",
+            "icon": "assets/images/demonSlayer/races/demon-human-hybrid/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/demon-human-hybrid/gallery/01.png",
+              "assets/images/demonSlayer/races/demon-human-hybrid/gallery/02.png",
+              "assets/images/demonSlayer/races/demon-human-hybrid/gallery/03.png",
+              "assets/images/demonSlayer/races/demon-human-hybrid/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "tsuguko-adept",
+          "name": "Tsuguko Adept",
+          "category": "Craft caste",
+          "description": "Tsuguko Adept communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Railway Exorcist",
+            "Beast-Form Tracker",
+            "Railway Exorcist",
+            "Love Blade Dancer",
+            "Mountain Pilgrim",
+            "Serpent Hunter"
+          ],
+          "appearanceProfile": {
+            "summary": "Tsuguko Adept is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Tsuguko Adept while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "wind-swept layered hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "silver-white",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "storm grey",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "wisteria hairpin",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Thread Blood Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of water ripples gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "split-toe tabi boots with reinforced soles",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Wisteria Fang Katana",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for wide circular forms",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/tsuguko-adept/real.png",
+            "anime": "assets/images/demonSlayer/races/tsuguko-adept/anime.png",
+            "nineties": "assets/images/demonSlayer/races/tsuguko-adept/90s.png",
+            "pixel": "assets/images/demonSlayer/races/tsuguko-adept/pixel.png",
+            "icon": "assets/images/demonSlayer/races/tsuguko-adept/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/tsuguko-adept/gallery/01.png",
+              "assets/images/demonSlayer/races/tsuguko-adept/gallery/02.png",
+              "assets/images/demonSlayer/races/tsuguko-adept/gallery/03.png",
+              "assets/images/demonSlayer/races/tsuguko-adept/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "hashira-bloodline",
+          "name": "Hashira Bloodline",
+          "category": "Hybrid lineage",
+          "description": "Hashira Bloodline communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Tsuguko",
+            "Stone Monk",
+            "Flame Guardian",
+            "Corps Quartermaster",
+            "Wind Exorcist",
+            "Festival Guard"
+          ],
+          "appearanceProfile": {
+            "summary": "Hashira Bloodline is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Hashira Bloodline while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "messy flame-shaped hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "chestnut brown",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "clear water-blue",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "corps forehead cloth",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Sash Labyrinth Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Poison Needle Sword",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for heavy finishing arcs",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/hashira-bloodline/real.png",
+            "anime": "assets/images/demonSlayer/races/hashira-bloodline/anime.png",
+            "nineties": "assets/images/demonSlayer/races/hashira-bloodline/90s.png",
+            "pixel": "assets/images/demonSlayer/races/hashira-bloodline/pixel.png",
+            "icon": "assets/images/demonSlayer/races/hashira-bloodline/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/hashira-bloodline/gallery/01.png",
+              "assets/images/demonSlayer/races/hashira-bloodline/gallery/02.png",
+              "assets/images/demonSlayer/races/hashira-bloodline/gallery/03.png",
+              "assets/images/demonSlayer/races/hashira-bloodline/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "nichirin-smith-clan",
+          "name": "Nichirin Smith Clan",
+          "category": "Messenger species",
+          "description": "Nichirin Smith Clan communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Estate Steward",
+            "Blue-Lily Seeker",
+            "Oni Binder",
+            "Railway Exorcist",
+            "Railway Exorcist",
+            "Oni Binder"
+          ],
+          "appearanceProfile": {
+            "summary": "Nichirin Smith Clan is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Nichirin Smith Clan while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "braided side locks, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "ash blond",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "no full headwear, only a battle ribbon",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Poison Needle Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of sun embers gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Nichirin Blade",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for explosive rushes",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/nichirin-smith-clan/real.png",
+            "anime": "assets/images/demonSlayer/races/nichirin-smith-clan/anime.png",
+            "nineties": "assets/images/demonSlayer/races/nichirin-smith-clan/90s.png",
+            "pixel": "assets/images/demonSlayer/races/nichirin-smith-clan/pixel.png",
+            "icon": "assets/images/demonSlayer/races/nichirin-smith-clan/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/nichirin-smith-clan/gallery/01.png",
+              "assets/images/demonSlayer/races/nichirin-smith-clan/gallery/02.png",
+              "assets/images/demonSlayer/races/nichirin-smith-clan/gallery/03.png",
+              "assets/images/demonSlayer/races/nichirin-smith-clan/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "kasugai-crow-spirit",
+          "name": "Kasugai Crow Spirit",
+          "category": "Human lineage",
+          "description": "Kasugai Crow Spirit communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Wind Exorcist",
+            "Demon Hunter General",
+            "Wisteria Farmer",
+            "Sun-Breath Archivist",
+            "Thunder-Form Duelist",
+            "Flame Guardian"
+          ],
+          "appearanceProfile": {
+            "summary": "Kasugai Crow Spirit is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Kasugai Crow Spirit while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "sleek moonlit hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "clear water-blue",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Poison Needle Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of sun embers gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Sun-Edge Saber",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for tandem defense",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/kasugai-crow-spirit/real.png",
+            "anime": "assets/images/demonSlayer/races/kasugai-crow-spirit/anime.png",
+            "nineties": "assets/images/demonSlayer/races/kasugai-crow-spirit/90s.png",
+            "pixel": "assets/images/demonSlayer/races/kasugai-crow-spirit/pixel.png",
+            "icon": "assets/images/demonSlayer/races/kasugai-crow-spirit/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/kasugai-crow-spirit/gallery/01.png",
+              "assets/images/demonSlayer/races/kasugai-crow-spirit/gallery/02.png",
+              "assets/images/demonSlayer/races/kasugai-crow-spirit/gallery/03.png",
+              "assets/images/demonSlayer/races/kasugai-crow-spirit/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "wisteria-touched-human",
+          "name": "Wisteria-Touched Human",
+          "category": "Hybrid lineage",
+          "description": "Wisteria-Touched Human communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Thunder-Form Duelist",
+            "Thunder-Form Duelist",
+            "Tamer of Kasugai",
+            "Sound Shinobi",
+            "Bathhouse Spy",
+            "Tsuguko"
+          ],
+          "appearanceProfile": {
+            "summary": "Wisteria-Touched Human is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Wisteria-Touched Human while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "long tied-back hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Wind Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of thunder sparks gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Moon-Cut Odachi",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for heavy finishing arcs",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/wisteria-touched-human/real.png",
+            "anime": "assets/images/demonSlayer/races/wisteria-touched-human/anime.png",
+            "nineties": "assets/images/demonSlayer/races/wisteria-touched-human/90s.png",
+            "pixel": "assets/images/demonSlayer/races/wisteria-touched-human/pixel.png",
+            "icon": "assets/images/demonSlayer/races/wisteria-touched-human/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/wisteria-touched-human/gallery/01.png",
+              "assets/images/demonSlayer/races/wisteria-touched-human/gallery/02.png",
+              "assets/images/demonSlayer/races/wisteria-touched-human/gallery/03.png",
+              "assets/images/demonSlayer/races/wisteria-touched-human/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "sun-scar-bearer",
+          "name": "Sun-Scar Bearer",
+          "category": "Hybrid lineage",
+          "description": "Sun-Scar Bearer communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Flower-Form Adept",
+            "Kasugai Messenger",
+            "Moon-Breath Ronin",
+            "Moon-Breath Ronin",
+            "Oni Binder",
+            "Insect-Poison Doctor"
+          ],
+          "appearanceProfile": {
+            "summary": "Sun-Scar Bearer is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Sun-Scar Bearer while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "soft shoulder-length hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "mist grey",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "wisteria violet",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "no full headwear, only a battle ribbon",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Dream Rail Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of serpent curves gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Wisteria Fang Katana",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for explosive rushes",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/sun-scar-bearer/real.png",
+            "anime": "assets/images/demonSlayer/races/sun-scar-bearer/anime.png",
+            "nineties": "assets/images/demonSlayer/races/sun-scar-bearer/90s.png",
+            "pixel": "assets/images/demonSlayer/races/sun-scar-bearer/pixel.png",
+            "icon": "assets/images/demonSlayer/races/sun-scar-bearer/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/sun-scar-bearer/gallery/01.png",
+              "assets/images/demonSlayer/races/sun-scar-bearer/gallery/02.png",
+              "assets/images/demonSlayer/races/sun-scar-bearer/gallery/03.png",
+              "assets/images/demonSlayer/races/sun-scar-bearer/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "oni-blood-alchemist",
+          "name": "Oni-Blood Alchemist",
+          "category": "Spirit-touched lineage",
+          "description": "Oni-Blood Alchemist communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Demon Doctor",
+            "Mountain Pilgrim",
+            "Wind Exorcist",
+            "Flame Guardian",
+            "Demon Moon Agent",
+            "Shadow Monk"
+          ],
+          "appearanceProfile": {
+            "summary": "Oni-Blood Alchemist is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Oni-Blood Alchemist while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "short jagged battle hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "demon-red with glowing rings",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "fox-mask charm worn to one side",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Beast Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of flower petals gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Moon-Cut Odachi",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for anti-demon sealing",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/oni-blood-alchemist/real.png",
+            "anime": "assets/images/demonSlayer/races/oni-blood-alchemist/anime.png",
+            "nineties": "assets/images/demonSlayer/races/oni-blood-alchemist/90s.png",
+            "pixel": "assets/images/demonSlayer/races/oni-blood-alchemist/pixel.png",
+            "icon": "assets/images/demonSlayer/races/oni-blood-alchemist/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/oni-blood-alchemist/gallery/01.png",
+              "assets/images/demonSlayer/races/oni-blood-alchemist/gallery/02.png",
+              "assets/images/demonSlayer/races/oni-blood-alchemist/gallery/03.png",
+              "assets/images/demonSlayer/races/oni-blood-alchemist/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "mountain-beast-raised-human",
+          "name": "Mountain Beast-Raised Human",
+          "category": "Messenger species",
+          "description": "Mountain Beast-Raised Human communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Wisteria Farmer",
+            "Demon Moon Agent",
+            "Shadow Monk",
+            "Infinity Castle Architect",
+            "Temple Watchman",
+            "Mist Scout"
+          ],
+          "appearanceProfile": {
+            "summary": "Mountain Beast-Raised Human is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Mountain Beast-Raised Human while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "messy flame-shaped hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "wisteria purple",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "wisteria violet",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "no full headwear, only a battle ribbon",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Serpent Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Poison Needle Sword",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/mountain-beast-raised-human/real.png",
+            "anime": "assets/images/demonSlayer/races/mountain-beast-raised-human/anime.png",
+            "nineties": "assets/images/demonSlayer/races/mountain-beast-raised-human/90s.png",
+            "pixel": "assets/images/demonSlayer/races/mountain-beast-raised-human/pixel.png",
+            "icon": "assets/images/demonSlayer/races/mountain-beast-raised-human/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/mountain-beast-raised-human/gallery/01.png",
+              "assets/images/demonSlayer/races/mountain-beast-raised-human/gallery/02.png",
+              "assets/images/demonSlayer/races/mountain-beast-raised-human/gallery/03.png",
+              "assets/images/demonSlayer/races/mountain-beast-raised-human/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "spider-blood-demon",
+          "name": "Spider-Blood Demon",
+          "category": "Messenger species",
+          "description": "Spider-Blood Demon communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Serpent Hunter",
+            "Blood Art Sculptor",
+            "Estate Steward",
+            "Nichirin Swordsmith",
+            "Demon Slayer",
+            "Sword Polisher"
+          ],
+          "appearanceProfile": {
+            "summary": "Spider-Blood Demon is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Spider-Blood Demon while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "short jagged battle hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "sunlit copper",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Thread Blood Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of stone pressure gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Nichirin Blade",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/spider-blood-demon/real.png",
+            "anime": "assets/images/demonSlayer/races/spider-blood-demon/anime.png",
+            "nineties": "assets/images/demonSlayer/races/spider-blood-demon/90s.png",
+            "pixel": "assets/images/demonSlayer/races/spider-blood-demon/pixel.png",
+            "icon": "assets/images/demonSlayer/races/spider-blood-demon/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/spider-blood-demon/gallery/01.png",
+              "assets/images/demonSlayer/races/spider-blood-demon/gallery/02.png",
+              "assets/images/demonSlayer/races/spider-blood-demon/gallery/03.png",
+              "assets/images/demonSlayer/races/spider-blood-demon/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "infinity-castle-echo",
+          "name": "Infinity Castle Echo",
+          "category": "Human lineage",
+          "description": "Infinity Castle Echo communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Breathing Instructor",
+            "Temple Watchman",
+            "Thunder-Form Duelist",
+            "Tsuguko",
+            "Bathhouse Spy",
+            "Mist Scout"
+          ],
+          "appearanceProfile": {
+            "summary": "Infinity Castle Echo is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Infinity Castle Echo while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "short jagged battle hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "wisteria purple",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "demon-red with glowing rings",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Drum Mansion Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of sun embers gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "silent cloth boots for roof travel",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Sun-Edge Saber",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for poison thrusts",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/infinity-castle-echo/real.png",
+            "anime": "assets/images/demonSlayer/races/infinity-castle-echo/anime.png",
+            "nineties": "assets/images/demonSlayer/races/infinity-castle-echo/90s.png",
+            "pixel": "assets/images/demonSlayer/races/infinity-castle-echo/pixel.png",
+            "icon": "assets/images/demonSlayer/races/infinity-castle-echo/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/infinity-castle-echo/gallery/01.png",
+              "assets/images/demonSlayer/races/infinity-castle-echo/gallery/02.png",
+              "assets/images/demonSlayer/races/infinity-castle-echo/gallery/03.png",
+              "assets/images/demonSlayer/races/infinity-castle-echo/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "blue-spider-lily-mutant",
+          "name": "Blue Spider Lily Mutant",
+          "category": "Spirit-touched lineage",
+          "description": "Blue Spider Lily Mutant communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Thunder-Form Duelist",
+            "Estate Steward",
+            "Demon Slayer",
+            "Infinity Castle Architect",
+            "Thunder-Form Duelist",
+            "Sound Shinobi"
+          ],
+          "appearanceProfile": {
+            "summary": "Blue Spider Lily Mutant is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Blue Spider Lily Mutant while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "soft shoulder-length hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "moon-silver",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "corps forehead cloth",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Emotion Split Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of moon arcs gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Thunder Sheath Blade",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/blue-spider-lily-mutant/real.png",
+            "anime": "assets/images/demonSlayer/races/blue-spider-lily-mutant/anime.png",
+            "nineties": "assets/images/demonSlayer/races/blue-spider-lily-mutant/90s.png",
+            "pixel": "assets/images/demonSlayer/races/blue-spider-lily-mutant/pixel.png",
+            "icon": "assets/images/demonSlayer/races/blue-spider-lily-mutant/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/blue-spider-lily-mutant/gallery/01.png",
+              "assets/images/demonSlayer/races/blue-spider-lily-mutant/gallery/02.png",
+              "assets/images/demonSlayer/races/blue-spider-lily-mutant/gallery/03.png",
+              "assets/images/demonSlayer/races/blue-spider-lily-mutant/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "taisho-mystic",
+          "name": "Taisho Mystic",
+          "category": "Human lineage",
+          "description": "Taisho Mystic communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Wisteria Herbalist",
+            "Infinity Castle Architect",
+            "Wind Exorcist",
+            "Hashira",
+            "Blood Art Sculptor",
+            "Thunder-Form Duelist"
+          ],
+          "appearanceProfile": {
+            "summary": "Taisho Mystic is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Taisho Mystic while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "messy flame-shaped hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "sunlit copper",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "clear water-blue",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "wisteria hairpin",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Wind Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of sun embers gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Stone Prayer Axe",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for poison thrusts",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/taisho-mystic/real.png",
+            "anime": "assets/images/demonSlayer/races/taisho-mystic/anime.png",
+            "nineties": "assets/images/demonSlayer/races/taisho-mystic/90s.png",
+            "pixel": "assets/images/demonSlayer/races/taisho-mystic/pixel.png",
+            "icon": "assets/images/demonSlayer/races/taisho-mystic/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/taisho-mystic/gallery/01.png",
+              "assets/images/demonSlayer/races/taisho-mystic/gallery/02.png",
+              "assets/images/demonSlayer/races/taisho-mystic/gallery/03.png",
+              "assets/images/demonSlayer/races/taisho-mystic/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "sea-breath-diver",
+          "name": "Sea-Breath Diver",
+          "category": "Demon lineage",
+          "description": "Sea-Breath Diver communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Thunder-Form Duelist",
+            "Shadow Monk",
+            "Sword Polisher",
+            "Demon Hunter General",
+            "Sound Shinobi",
+            "Wind Exorcist"
+          ],
+          "appearanceProfile": {
+            "summary": "Sea-Breath Diver is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Sea-Breath Diver while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "short jagged battle hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "clear water-blue",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Emotion Split Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of sun embers gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Sun-Edge Saber",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for poison thrusts",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/sea-breath-diver/real.png",
+            "anime": "assets/images/demonSlayer/races/sea-breath-diver/anime.png",
+            "nineties": "assets/images/demonSlayer/races/sea-breath-diver/90s.png",
+            "pixel": "assets/images/demonSlayer/races/sea-breath-diver/pixel.png",
+            "icon": "assets/images/demonSlayer/races/sea-breath-diver/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/sea-breath-diver/gallery/01.png",
+              "assets/images/demonSlayer/races/sea-breath-diver/gallery/02.png",
+              "assets/images/demonSlayer/races/sea-breath-diver/gallery/03.png",
+              "assets/images/demonSlayer/races/sea-breath-diver/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "underground-nichirin-dwarf",
+          "name": "Underground Nichirin Dwarf",
+          "category": "Messenger species",
+          "description": "Underground Nichirin Dwarf communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Demon Slayer",
+            "Water-Form Swordsman",
+            "Demon Hunter General",
+            "Nichirin Swordsmith",
+            "Hashira",
+            "Flame Guardian"
+          ],
+          "appearanceProfile": {
+            "summary": "Underground Nichirin Dwarf is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Underground Nichirin Dwarf while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "braided side locks, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "deep raven black",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "moon-silver",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Hinokami Kagura"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "lacquered war sandals with ankle wraps",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Poison Needle Sword",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/underground-nichirin-dwarf/real.png",
+            "anime": "assets/images/demonSlayer/races/underground-nichirin-dwarf/anime.png",
+            "nineties": "assets/images/demonSlayer/races/underground-nichirin-dwarf/90s.png",
+            "pixel": "assets/images/demonSlayer/races/underground-nichirin-dwarf/pixel.png",
+            "icon": "assets/images/demonSlayer/races/underground-nichirin-dwarf/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/underground-nichirin-dwarf/gallery/01.png",
+              "assets/images/demonSlayer/races/underground-nichirin-dwarf/gallery/02.png",
+              "assets/images/demonSlayer/races/underground-nichirin-dwarf/gallery/03.png",
+              "assets/images/demonSlayer/races/underground-nichirin-dwarf/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "fox-masked-warden",
+          "name": "Fox-Masked Warden",
+          "category": "Demon lineage",
+          "description": "Fox-Masked Warden communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Estate Steward",
+            "Festival Guard",
+            "Serpent Hunter",
+            "Stone Monk",
+            "Temple Watchman",
+            "Kakushi Medic"
+          ],
+          "appearanceProfile": {
+            "summary": "Fox-Masked Warden is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Fox-Masked Warden while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "braided side locks, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "wisteria purple",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Insect Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Sun-Edge Saber",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for heavy finishing arcs",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/fox-masked-warden/real.png",
+            "anime": "assets/images/demonSlayer/races/fox-masked-warden/anime.png",
+            "nineties": "assets/images/demonSlayer/races/fox-masked-warden/90s.png",
+            "pixel": "assets/images/demonSlayer/races/fox-masked-warden/pixel.png",
+            "icon": "assets/images/demonSlayer/races/fox-masked-warden/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/fox-masked-warden/gallery/01.png",
+              "assets/images/demonSlayer/races/fox-masked-warden/gallery/02.png",
+              "assets/images/demonSlayer/races/fox-masked-warden/gallery/03.png",
+              "assets/images/demonSlayer/races/fox-masked-warden/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-estate-healer",
+          "name": "Butterfly Estate Healer",
+          "category": "Spirit-touched lineage",
+          "description": "Butterfly Estate Healer communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Moon-Breath Ronin",
+            "Sound Shinobi",
+            "Demon Slayer",
+            "Blood Art Sculptor",
+            "Sound Shinobi",
+            "Festival Guard"
+          ],
+          "appearanceProfile": {
+            "summary": "Butterfly Estate Healer is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Butterfly Estate Healer while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "long tied-back hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "sunlit copper",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "clear water-blue",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Destructive Death Art"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of flower petals gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Nichirin Blade",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for explosive rushes",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/butterfly-estate-healer/real.png",
+            "anime": "assets/images/demonSlayer/races/butterfly-estate-healer/anime.png",
+            "nineties": "assets/images/demonSlayer/races/butterfly-estate-healer/90s.png",
+            "pixel": "assets/images/demonSlayer/races/butterfly-estate-healer/pixel.png",
+            "icon": "assets/images/demonSlayer/races/butterfly-estate-healer/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/butterfly-estate-healer/gallery/01.png",
+              "assets/images/demonSlayer/races/butterfly-estate-healer/gallery/02.png",
+              "assets/images/demonSlayer/races/butterfly-estate-healer/gallery/03.png",
+              "assets/images/demonSlayer/races/butterfly-estate-healer/gallery/04.png"
+            ]
+          }
+        },
+        {
+          "id": "corpse-sleeping-demon",
+          "name": "Corpse-Sleeping Demon",
+          "category": "Human lineage",
+          "description": "Corpse-Sleeping Demon communities are a distinct fan-made Land-of-Night population shaped by Demon Slayer-style breathing disciplines, wisteria medicines, night patrol customs, and fear of Muzan-line demon corruption. Their culture is defined by who may walk safely at dawn, who must hide from wisteria, and who keeps the names of the dead.",
+          "commonProfessions": [
+            "Sword Polisher",
+            "Serpent Hunter",
+            "Hashira",
+            "Blue-Lily Seeker",
+            "Demon Slayer",
+            "Kasugai Messenger"
+          ],
+          "appearanceProfile": {
+            "summary": "Corpse-Sleeping Demon is designed as a race silhouette shaped by ancestral breath and moonlit survival, visually echoing Corpse-Sleeping Demon while remaining a fan-made atlas figure with a distinct mythic role.",
+            "head": {
+              "hairstyle": "sleek moonlit hair, arranged so the silhouette is readable even in fast anime motion and dramatic night wind",
+              "hairColor": "mist grey",
+              "eyes": "focused, luminous, emotionally intense eyes with breath-energy highlights",
+              "eyeColor": "warm crimson-brown",
+              "facialStructure": "clean anime facial structure with sharp cheek lines, expressive brows, balanced jaw, and a look that can shift from gentle humanity to lethal resolve",
+              "headwear": "small prayer beads near the temple",
+              "specialFeatures": "subtle breath-mark patterns appear near the temples when using Moon Breathing"
+            },
+            "upperBody": {
+              "physique": "tall, muscular, broad-shouldered, and visibly conditioned, with defined arms, chest strength, disciplined breathing posture, and a heroic fighter silhouette",
+              "clothingArmor": "open-collared corps armor, layered haori panels, reinforced chest wraps, shoulder guards, wrist bracers, and battle cords that reveal the power of the torso while staying practical for sword forms",
+              "specialAttire": "the upper garments carry ancestral breath and moonlit survival motifs, stitched as haori lining, collar symbols, sleeve crests, and breathing-form glyphs",
+              "accessories": "prayer beads, wisteria sachets, medicine cords, sheath charms, and small family tokens tied near the heart",
+              "aura": "a visible combat aura of mist ribbons gathers around the shoulders during techniques"
+            },
+            "lowerBody": {
+              "attire": "durable hakama trousers, armored hip plates, knee wraps, talisman belts, and utility cords for climbing mountains, crossing rooftops, and fighting at night",
+              "armor": "light shinobi-inspired guard plates and flexible demon-slayer leg protection built for lunging, kneeling, rooftop sprinting, and forest pursuit",
+              "accessories": "blade oil vial, demon-tracking talisman, spare bandages, messenger tag, and regional crest cloth",
+              "movementSilhouette": "the lower silhouette emphasizes speed, sudden directional cuts, and the flowing afterimage of breathing forms"
+            },
+            "feet": {
+              "footwear": "forge-leather boots with Nichirin studs",
+              "movementDetail": "each step leaves a brief stylized trace of breath energy, dust, petals, sparks, or moonlight depending on technique"
+            },
+            "weapon": {
+              "name": "Nichirin Blade",
+              "type": "Breathing-style weapon or Blood Demon Art focus",
+              "visualDesign": "a polished weapon with engraved hamon lines, a guard shaped by ancestral breath and moonlit survival, and a sheath decorated with corps knots or demon seals",
+              "combatIdentity": "built for precise counters",
+              "idlePose": "kept close to the body until the first breath is drawn, then released in a clean cinematic flash"
+            }
+          },
+          "images": {
+            "real": "assets/images/demonSlayer/races/corpse-sleeping-demon/real.png",
+            "anime": "assets/images/demonSlayer/races/corpse-sleeping-demon/anime.png",
+            "nineties": "assets/images/demonSlayer/races/corpse-sleeping-demon/90s.png",
+            "pixel": "assets/images/demonSlayer/races/corpse-sleeping-demon/pixel.png",
+            "icon": "assets/images/demonSlayer/races/corpse-sleeping-demon/icon.png",
+            "gallery": [
+              "assets/images/demonSlayer/races/corpse-sleeping-demon/gallery/01.png",
+              "assets/images/demonSlayer/races/corpse-sleeping-demon/gallery/02.png",
+              "assets/images/demonSlayer/races/corpse-sleeping-demon/gallery/03.png",
+              "assets/images/demonSlayer/races/corpse-sleeping-demon/gallery/04.png"
+            ]
+          }
+        }
+      ]
+    },
+    "characterAnchors": [
+      {
+        "id": "tanjiro-kamado",
+        "name": "Tanjiro Kamado",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "nezuko-kamado",
+        "name": "Nezuko Kamado",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "zenitsu-agatsuma",
+        "name": "Zenitsu Agatsuma",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "inosuke-hashibira",
+        "name": "Inosuke Hashibira",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kanao-tsuyuri",
+        "name": "Kanao Tsuyuri",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "genya-shinazugawa",
+        "name": "Genya Shinazugawa",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "giyu-tomioka",
+        "name": "Giyu Tomioka",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "shinobu-kocho",
+        "name": "Shinobu Kocho",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kyojuro-rengoku",
+        "name": "Kyojuro Rengoku",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "tengen-uzui",
+        "name": "Tengen Uzui",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "mitsuri-kanroji",
+        "name": "Mitsuri Kanroji",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "muichiro-tokito",
+        "name": "Muichiro Tokito",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "gyomei-himejima",
+        "name": "Gyomei Himejima",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "obanai-iguro",
+        "name": "Obanai Iguro",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "sanemi-shinazugawa",
+        "name": "Sanemi Shinazugawa",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kagaya-ubuyashiki",
+        "name": "Kagaya Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "sakonji-urokodaki",
+        "name": "Sakonji Urokodaki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "sabito",
+        "name": "Sabito",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "makomo",
+        "name": "Makomo",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "hotaru-haganezuka",
+        "name": "Hotaru Haganezuka",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "tamayo",
+        "name": "Tamayo",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "yushiro",
+        "name": "Yushiro",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "aoi-kanzaki",
+        "name": "Aoi Kanzaki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kanae-kocho",
+        "name": "Kanae Kocho",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "murata",
+        "name": "Murata",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "goto",
+        "name": "Goto",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "senjuro-rengoku",
+        "name": "Senjuro Rengoku",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "shinjuro-rengoku",
+        "name": "Shinjuro Rengoku",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "muzan-kibutsuji",
+        "name": "Muzan Kibutsuji",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kokushibo",
+        "name": "Kokushibo",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "doma",
+        "name": "Doma",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "akaza",
+        "name": "Akaza",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "nakime",
+        "name": "Nakime",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kaigaku",
+        "name": "Kaigaku",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "hantengu",
+        "name": "Hantengu",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "gyokko",
+        "name": "Gyokko",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "gyutaro",
+        "name": "Gyutaro",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "daki",
+        "name": "Daki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "rui",
+        "name": "Rui",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "enmu",
+        "name": "Enmu",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kyogai",
+        "name": "Kyogai",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "yahaba",
+        "name": "Yahaba",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "susamaru",
+        "name": "Susamaru",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "hand-demon",
+        "name": "Hand Demon",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "yoriichi-tsugikuni",
+        "name": "Yoriichi Tsugikuni",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "michikatsu-tsugikuni",
+        "name": "Michikatsu Tsugikuni",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "tanjuro-kamado",
+        "name": "Tanjuro Kamado",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kie-kamado",
+        "name": "Kie Kamado",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kotoha-hashibira",
+        "name": "Kotoha Hashibira",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "jigoro-kuwajima",
+        "name": "Jigoro Kuwajima",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "makio",
+        "name": "Makio",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "suma",
+        "name": "Suma",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "hinatsuru",
+        "name": "Hinatsuru",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "uta",
+        "name": "Uta",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "hinaki-ubuyashiki",
+        "name": "Hinaki Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "nichika-ubuyashiki",
+        "name": "Nichika Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kiriya-ubuyashiki",
+        "name": "Kiriya Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kanata-ubuyashiki",
+        "name": "Kanata Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      },
+      {
+        "id": "kuina-ubuyashiki",
+        "name": "Kuina Ubuyashiki",
+        "usage": "Original Demon Slayer character anchor used to ground fan-made rulers, heroes, generals, or factions without claiming official canon."
+      }
+    ],
+    "validationSummary": {
+      "continentCount": 18,
+      "surfaceContinents": 10,
+      "underwaterContinents": 5,
+      "undergroundContinents": 3,
+      "regionCount": 90,
+      "countryCount": 450,
+      "rulerCount": 900,
+      "heroCount": 2250,
+      "armyCount": 3150,
+      "armyGeneralCount": 22050,
+      "settlementCount": 9000,
+      "keyLocationCount": 13500,
+      "raceCount": 20,
+      "professionCount": 40,
+      "characterAnchorCount": 59,
+      "regionDivineFigureCount": 1530,
+      "countrySpecialBeastCount": 450,
+      "globalBestiaryCreatureCount": 109,
+      "imageAssetPathCount": 410914,
+      "validJsonParseConfirmed": true
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "globalBestiary": 109,
+    "continents": 18
+  }
+}

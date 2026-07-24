@@ -1,0 +1,26 @@
+# World of DC — Grand Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details, generated from the existing atlas data.
+
+World label: World of DC — Grand Multiverse
+World name from JSON: World of DC
+Source: world_of_dc_grand_multiverse_deep_appearance.json
+
+Counts extracted into appearance files:
+- appearanceEntities: 7830
+- beasts: 559
+- continents: 18
+- countries: 450
+- fauna: 2700
+- flora: 2700
+- keyLocations: 13500
+- professions: 40
+- races: 96
+- regions: 90
+- settlements: 9000
+
+Files in this folder:
+- 01_continents_regions_countries_visual_appearance.txt
+- 02_characters_rulers_heroes_generals_gods_demons_appearance.txt
+- 03_beasts_monsters_human_forms_appearance.txt
+- 04_armies_settlements_key_locations_flora_fauna_visuals.txt
+- 05_races_professions_catalogs_visuals.txt

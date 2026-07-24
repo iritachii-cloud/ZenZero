@@ -1,0 +1,19 @@
+{
+  "created": "2026-07-02T07:39:36.450988Z",
+  "package": "deep_appearance_800_word_expansion",
+  "style": "appearance_only_800_to_1500_words_per_entry",
+  "delivered_files": [
+    "VOLUME_01_ALL_WORLDS_REPRESENTATIVE_800_WORD_ENTRIES.doc",
+    "VOLUME_02_PLANET_NEPAL_CORE_800_WORD_ENTRIES.doc",
+    "VOLUME_03_CATEGORY_EXAMPLES_800_WORD_ENTRIES.doc",
+    "README_DEEP_APPEARANCE_800_WORD_PACKAGE.txt",
+    "ALL_WORLDS_DEEP_APPEARANCE_800_WORD_INDEX.txt",
+    "generate_deep_appearance_docs_800_to_1500_words.py"
+  ],
+  "entries_in_volumes": {
+    "volume_01_all_worlds_representative": 27,
+    "volume_02_nepal_core": 16,
+    "volume_03_category_examples": 12
+  },
+  "note": "Full exhaustive all-world 800+ word expansion would be hundreds of millions of words; this package provides the corrected deep format and continuation generator."
+}

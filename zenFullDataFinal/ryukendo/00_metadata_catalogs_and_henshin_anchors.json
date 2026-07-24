@@ -1,0 +1,2706 @@
+{
+  "splitPackage": "World of Ryukendo × Kamen Rider Grand Henshin — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_ryukendo_kamen_rider_grand_henshin_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_henshin_anchors",
+  "topLevelData": {
+    "id": "world-of-ryukendo-kamen-rider-grand-henshin-atlas",
+    "name": "World of Magic Bullet Chronicles Ryukendo × Kamen Rider",
+    "subtitle": "Grand Henshin Tokusatsu Atlas",
+    "canonStatus": "Unofficial fan-made world database inspired by Magic Bullet Chronicles Ryukendo and the Kamen Rider franchise; not official canon.",
+    "referenceGrounding": {
+      "kamenRiderOfficial": "The official Kamen Rider website is used for current-era grounding, including Kamen Rider Zeztz character and broadcast/streaming information.",
+      "kamenRiderFranchise": "The Kamen Rider franchise began in 1971 and is built around transformed motorcycle-riding superheroes fighting kaijin and villain organizations.",
+      "ryukendoGrounding": "Magic Bullet Chronicles Ryukendo is a 2006 tokusatsu series about SHOT and the Madan Warriors fighting the Jamanga demon army in Akebono."
+    },
+    "corePillars": [
+      "Showa cyborg Rider legacy",
+      "Heisei Rider world bridges",
+      "Reiwa Rider systems and current Zeztz dream missions",
+      "Magic Bullet Chronicles Ryukendo, SHOT, Madan Keys, Beast Kings, and Jamanga",
+      "Transformation belts, drivers, cards, medals, memories, switches, rings, locks, cars, eyecons, game devices, bottles, ridewatches, books, stamps, buckles, chemies, Gochizo, and dream devices",
+      "Kaijin, demon beasts, monster-of-the-week threats, villain executives, and final-boss beings"
+    ],
+    "kamenRiderSeriesIndexed": [
+      {
+        "name": "Kamen Rider",
+        "year": 1971,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider V3",
+        "year": 1973,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider X",
+        "year": 1974,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider Amazon",
+        "year": 1974,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider Stronger",
+        "year": 1975,
+        "era": "Showa"
+      },
+      {
+        "name": "Skyrider",
+        "year": 1979,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider Super-1",
+        "year": 1980,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider Black",
+        "year": 1987,
+        "era": "Showa"
+      },
+      {
+        "name": "Kamen Rider Black RX",
+        "year": 1988,
+        "era": "Showa"
+      },
+      {
+        "name": "Shin Kamen Rider: Prologue",
+        "year": 1992,
+        "era": "Showa Film"
+      },
+      {
+        "name": "Kamen Rider ZO",
+        "year": 1993,
+        "era": "Showa Film"
+      },
+      {
+        "name": "Kamen Rider J",
+        "year": 1994,
+        "era": "Showa Film"
+      },
+      {
+        "name": "Kamen Rider Kuuga",
+        "year": 2000,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Agito",
+        "year": 2001,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Ryuki",
+        "year": 2002,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider 555/Faiz",
+        "year": 2003,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Blade",
+        "year": 2004,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Hibiki",
+        "year": 2005,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Kabuto",
+        "year": 2006,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Den-O",
+        "year": 2007,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Kiva",
+        "year": 2008,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider Decade",
+        "year": 2009,
+        "era": "Heisei Phase 1"
+      },
+      {
+        "name": "Kamen Rider W",
+        "year": 2009,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider OOO",
+        "year": 2010,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Fourze",
+        "year": 2011,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Wizard",
+        "year": 2012,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Gaim",
+        "year": 2013,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Drive",
+        "year": 2014,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Ghost",
+        "year": 2015,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Ex-Aid",
+        "year": 2016,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Build",
+        "year": 2017,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Zi-O",
+        "year": 2018,
+        "era": "Heisei Phase 2"
+      },
+      {
+        "name": "Kamen Rider Zero-One",
+        "year": 2019,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Saber",
+        "year": 2020,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Revice",
+        "year": 2021,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Geats",
+        "year": 2022,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Gotchard",
+        "year": 2023,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Gavv",
+        "year": 2024,
+        "era": "Reiwa"
+      },
+      {
+        "name": "Kamen Rider Zeztz",
+        "year": 2025,
+        "era": "Reiwa Current"
+      }
+    ],
+    "characterAnchors": [
+      {
+        "id": "takeshi-hongo-kamen-rider-1",
+        "name": "Takeshi Hongo / Kamen Rider 1",
+        "series": "Kamen Rider",
+        "role": "Showa grasshopper cyborg hero",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "hayato-ichimonji-kamen-rider-2",
+        "name": "Hayato Ichimonji / Kamen Rider 2",
+        "series": "Kamen Rider",
+        "role": "second cyborg hero and ally of Rider 1",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "shiro-kazami-kamen-rider-v3",
+        "name": "Shiro Kazami / Kamen Rider V3",
+        "series": "Kamen Rider V3",
+        "role": "V3 cyborg warrior against Destron",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "joji-yuki-riderman",
+        "name": "Joji Yuki / Riderman",
+        "series": "Kamen Rider V3",
+        "role": "vengeful arm-mounted cyborg ally",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "keisuke-jin-kamen-rider-x",
+        "name": "Keisuke Jin / Kamen Rider X",
+        "series": "Kamen Rider X",
+        "role": "undersea cyborg warrior with Ridol weapon",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "daisuke-yamamoto-kamen-rider-amazon",
+        "name": "Daisuke Yamamoto / Kamen Rider Amazon",
+        "series": "Kamen Rider Amazon",
+        "role": "wild jungle Rider with beastlike combat",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "shigeru-jo-kamen-rider-stronger",
+        "name": "Shigeru Jo / Kamen Rider Stronger",
+        "series": "Kamen Rider Stronger",
+        "role": "electric cyborg Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "yuriko-misaki-electro-wave-human-tackle",
+        "name": "Yuriko Misaki / Electro-Wave Human Tackle",
+        "series": "Kamen Rider Stronger",
+        "role": "heroic partner warrior",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "hiroshi-tsukuba-skyrider",
+        "name": "Hiroshi Tsukuba / Skyrider",
+        "series": "Skyrider",
+        "role": "sky-powered cyborg Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kazuya-oki-kamen-rider-super-1",
+        "name": "Kazuya Oki / Kamen Rider Super-1",
+        "series": "Kamen Rider Super-1",
+        "role": "space-tech martial artist Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kotaro-minami-kamen-rider-black",
+        "name": "Kotaro Minami / Kamen Rider Black",
+        "series": "Kamen Rider Black",
+        "role": "Century King candidate and tragic hero",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "kotaro-minami-kamen-rider-black-rx",
+        "name": "Kotaro Minami / Kamen Rider Black RX",
+        "series": "Kamen Rider Black RX",
+        "role": "solar-powered evolved hero",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "shin-kazamatsuri-shin-kamen-rider",
+        "name": "Shin Kazamatsuri / Shin Kamen Rider",
+        "series": "Shin Kamen Rider: Prologue",
+        "role": "biological mutant grasshopper hero",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "masaru-aso-kamen-rider-zo",
+        "name": "Masaru Aso / Kamen Rider ZO",
+        "series": "Kamen Rider ZO",
+        "role": "organic grasshopper warrior",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kouji-segawa-kamen-rider-j",
+        "name": "Kouji Segawa / Kamen Rider J",
+        "series": "Kamen Rider J",
+        "role": "giant-form nature Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "yusuke-godai-kamen-rider-kuuga",
+        "name": "Yusuke Godai / Kamen Rider Kuuga",
+        "series": "Kamen Rider Kuuga",
+        "role": "ancient power wielder and smiling protector",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "shoichi-tsugami-kamen-rider-agito",
+        "name": "Shoichi Tsugami / Kamen Rider Agito",
+        "series": "Kamen Rider Agito",
+        "role": "evolving human light warrior",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "makoto-hikawa-kamen-rider-g3",
+        "name": "Makoto Hikawa / Kamen Rider G3",
+        "series": "Kamen Rider Agito",
+        "role": "police armor Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "shinji-kido-kamen-rider-ryuki",
+        "name": "Shinji Kido / Kamen Rider Ryuki",
+        "series": "Kamen Rider Ryuki",
+        "role": "mirror-world dragon-contract Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ren-akiyama-kamen-rider-knight",
+        "name": "Ren Akiyama / Kamen Rider Knight",
+        "series": "Kamen Rider Ryuki",
+        "role": "dark-wing mirror Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "takumi-inui-kamen-rider-faiz",
+        "name": "Takumi Inui / Kamen Rider Faiz",
+        "series": "Kamen Rider 555/Faiz",
+        "role": "Orphnoch-linked tech Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "masato-kusaka-kamen-rider-kaixa",
+        "name": "Masato Kusaka / Kamen Rider Kaixa",
+        "series": "Kamen Rider 555/Faiz",
+        "role": "dangerous secondary gear wielder",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "kazuma-kenzaki-kamen-rider-blade",
+        "name": "Kazuma Kenzaki / Kamen Rider Blade",
+        "series": "Kamen Rider Blade",
+        "role": "Undead-sealing card Rider",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "hajime-aikawa-kamen-rider-chalice",
+        "name": "Hajime Aikawa / Kamen Rider Chalice",
+        "series": "Kamen Rider Blade",
+        "role": "Joker Undead and conflicted Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "hitoshi-hidaka-kamen-rider-hibiki",
+        "name": "Hitoshi Hidaka / Kamen Rider Hibiki",
+        "series": "Kamen Rider Hibiki",
+        "role": "oni drum warrior",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "asumu-adachi",
+        "name": "Asumu Adachi",
+        "series": "Kamen Rider Hibiki",
+        "role": "young witness and apprentice figure",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "souji-tendou-kamen-rider-kabuto",
+        "name": "Souji Tendou / Kamen Rider Kabuto",
+        "series": "Kamen Rider Kabuto",
+        "role": "clock-up beetle Rider",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "arata-kagami-kamen-rider-gatack",
+        "name": "Arata Kagami / Kamen Rider Gatack",
+        "series": "Kamen Rider Kabuto",
+        "role": "stag-beetle secondary Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ryotaro-nogami-kamen-rider-den-o",
+        "name": "Ryotaro Nogami / Kamen Rider Den-O",
+        "series": "Kamen Rider Den-O",
+        "role": "time-train Rider bonded with Imagin",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "momotaros",
+        "name": "Momotaros",
+        "series": "Kamen Rider Den-O",
+        "role": "red oni Imagin partner",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "wataru-kurenai-kamen-rider-kiva",
+        "name": "Wataru Kurenai / Kamen Rider Kiva",
+        "series": "Kamen Rider Kiva",
+        "role": "Fangire-blooded vampire violin Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "otoya-kurenai",
+        "name": "Otoya Kurenai",
+        "series": "Kamen Rider Kiva",
+        "role": "charismatic violinist and past-era hero",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "tsukasa-kadoya-kamen-rider-decade",
+        "name": "Tsukasa Kadoya / Kamen Rider Decade",
+        "series": "Kamen Rider Decade",
+        "role": "dimension-traveling destroyer/savior of worlds",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "natsumi-hikari",
+        "name": "Natsumi Hikari",
+        "series": "Kamen Rider Decade",
+        "role": "journey companion and world witness",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "shotaro-hidari-kamen-rider-w",
+        "name": "Shotaro Hidari / Kamen Rider W",
+        "series": "Kamen Rider W",
+        "role": "hardboiled detective half of Double",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "philip-kamen-rider-w",
+        "name": "Philip / Kamen Rider W",
+        "series": "Kamen Rider W",
+        "role": "data-child partner half of Double",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "eiji-hino-kamen-rider-ooo",
+        "name": "Eiji Hino / Kamen Rider OOO",
+        "series": "Kamen Rider OOO",
+        "role": "medal-combo wandering hero",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ankh",
+        "name": "Ankh",
+        "series": "Kamen Rider OOO",
+        "role": "Greeed partner and medal being",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "gentaro-kisaragi-kamen-rider-fourze",
+        "name": "Gentaro Kisaragi / Kamen Rider Fourze",
+        "series": "Kamen Rider Fourze",
+        "role": "space-school friendship Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kengo-utahoshi",
+        "name": "Kengo Utahoshi",
+        "series": "Kamen Rider Fourze",
+        "role": "cosmic switch strategist",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "haruto-soma-kamen-rider-wizard",
+        "name": "Haruto Soma / Kamen Rider Wizard",
+        "series": "Kamen Rider Wizard",
+        "role": "ring mage of hope",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "koyomi",
+        "name": "Koyomi",
+        "series": "Kamen Rider Wizard",
+        "role": "mystic heroine linked to magic stones",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "kouta-kazuraba-kamen-rider-gaim",
+        "name": "Kouta Kazuraba / Kamen Rider Gaim",
+        "series": "Kamen Rider Gaim",
+        "role": "fruit-armored godlike warrior",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "kaito-kumon-kamen-rider-baron",
+        "name": "Kaito Kumon / Kamen Rider Baron",
+        "series": "Kamen Rider Gaim",
+        "role": "rival armored Rider seeking strength",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "shinnosuke-tomari-kamen-rider-drive",
+        "name": "Shinnosuke Tomari / Kamen Rider Drive",
+        "series": "Kamen Rider Drive",
+        "role": "police car Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "chase-kamen-rider-chaser",
+        "name": "Chase / Kamen Rider Chaser",
+        "series": "Kamen Rider Drive",
+        "role": "Roidmude guardian and Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "takeru-tenkuji-kamen-rider-ghost",
+        "name": "Takeru Tenkuji / Kamen Rider Ghost",
+        "series": "Kamen Rider Ghost",
+        "role": "soul-linked ghostly Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "makoto-fukami-kamen-rider-specter",
+        "name": "Makoto Fukami / Kamen Rider Specter",
+        "series": "Kamen Rider Ghost",
+        "role": "spectral secondary Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "emu-hojo-kamen-rider-ex-aid",
+        "name": "Emu Hojo / Kamen Rider Ex-Aid",
+        "series": "Kamen Rider Ex-Aid",
+        "role": "doctor gamer Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "hiiro-kagami-kamen-rider-brave",
+        "name": "Hiiro Kagami / Kamen Rider Brave",
+        "series": "Kamen Rider Ex-Aid",
+        "role": "surgeon knight Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "sento-kiryu-kamen-rider-build",
+        "name": "Sento Kiryu / Kamen Rider Build",
+        "series": "Kamen Rider Build",
+        "role": "genius scientist combo Rider",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "ryuga-banjo-kamen-rider-cross-z",
+        "name": "Ryuga Banjo / Kamen Rider Cross-Z",
+        "series": "Kamen Rider Build",
+        "role": "dragon-powered fighter Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "sougo-tokiwa-kamen-rider-zi-o",
+        "name": "Sougo Tokiwa / Kamen Rider Zi-O",
+        "series": "Kamen Rider Zi-O",
+        "role": "time king Rider",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "geiz-myokoin-kamen-rider-geiz",
+        "name": "Geiz Myokoin / Kamen Rider Geiz",
+        "series": "Kamen Rider Zi-O",
+        "role": "future resistance Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "aruto-hiden-kamen-rider-zero-one",
+        "name": "Aruto Hiden / Kamen Rider Zero-One",
+        "series": "Kamen Rider Zero-One",
+        "role": "AI-company president and grasshopper Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "isamu-fuwa-kamen-rider-vulcan",
+        "name": "Isamu Fuwa / Kamen Rider Vulcan",
+        "series": "Kamen Rider Zero-One",
+        "role": "wolf-themed A.I.M.S. Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "touma-kamiyama-kamen-rider-saber",
+        "name": "Touma Kamiyama / Kamen Rider Saber",
+        "series": "Kamen Rider Saber",
+        "role": "storytelling holy-sword Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "rintaro-shindo-kamen-rider-blades",
+        "name": "Rintaro Shindo / Kamen Rider Blades",
+        "series": "Kamen Rider Saber",
+        "role": "water sword Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "ikki-igarashi-kamen-rider-revi",
+        "name": "Ikki Igarashi / Kamen Rider Revi",
+        "series": "Kamen Rider Revice",
+        "role": "family hero bonded with inner demon Vice",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "vice-kamen-rider-vice",
+        "name": "Vice / Kamen Rider Vice",
+        "series": "Kamen Rider Revice",
+        "role": "demon partner hero",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ace-ukiyo-kamen-rider-geats",
+        "name": "Ace Ukiyo / Kamen Rider Geats",
+        "series": "Kamen Rider Geats",
+        "role": "fox-themed desire-game champion",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "keiwa-sakurai-kamen-rider-tycoon",
+        "name": "Keiwa Sakurai / Kamen Rider Tycoon",
+        "series": "Kamen Rider Geats",
+        "role": "ninja raccoon Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "houtaro-ichinose-kamen-rider-gotchard",
+        "name": "Houtaro Ichinose / Kamen Rider Gotchard",
+        "series": "Kamen Rider Gotchard",
+        "role": "alchemy student and Chemy-bond Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "rinne-kudo-kamen-rider-majade",
+        "name": "Rinne Kudo / Kamen Rider Majade",
+        "series": "Kamen Rider Gotchard",
+        "role": "alchemy heroine Rider",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "shoma-stomach-kamen-rider-gavv",
+        "name": "Shoma Stomach / Kamen Rider Gavv",
+        "series": "Kamen Rider Gavv",
+        "role": "snack-powered Granute-linked Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "hanto-karakida-kamen-rider-valen",
+        "name": "Hanto Karakida / Kamen Rider Valen",
+        "series": "Kamen Rider Gavv",
+        "role": "secondary snack-hunter Rider",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "baku-yorozu-kamen-rider-zeztz",
+        "name": "Baku Yorozu / Kamen Rider Zeztz",
+        "series": "Kamen Rider Zeztz",
+        "role": "lucid-dream agent Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "nemu",
+        "name": "Nemu",
+        "series": "Kamen Rider Zeztz",
+        "role": "dream-side ally figure",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "tetsuya-fujimi",
+        "name": "Tetsuya Fujimi",
+        "series": "Kamen Rider Zeztz",
+        "role": "police occult-case investigator",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "kenji-narukami-ryukendo",
+        "name": "Kenji Narukami / Ryukendo",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Magic Bullet Fencer chosen by GekiRyuken",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "jushiro-fudo-ryuguno",
+        "name": "Jushiro Fudo / Ryuguno",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Magic Bullet Gunner and SHOT warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "koichi-shiranami-ryujino",
+        "name": "Koichi Shiranami / Ryujino",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Magic Bullet Archer/Fencer with Zandryujin",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "gekiryuken",
+        "name": "GekiRyuken",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "sentient dragon sword partner",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "gouryugun",
+        "name": "Gouryugun",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "sentient gun partner of Ryuguno",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "zandryujin",
+        "name": "Zandryujin",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "sentient halberd/bow partner of Ryujino",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "master-ryukendo",
+        "name": "Master Ryukendo",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "ancient Magic Bullet warrior",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "yuuya-amachi",
+        "name": "Yuuya Amachi",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "SHOT support member",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "rin-sakyo",
+        "name": "Rin Sakyo",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "SHOT operator and support heroine",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "kichi-setoyama",
+        "name": "Kichi Setoyama",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Akebono police/support figure",
+        "gender": "male",
+        "rank": "B+"
+      },
+      {
+        "id": "kaori-nose",
+        "name": "Kaori Nose",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "local Akebono ally",
+        "gender": "female",
+        "rank": "B"
+      },
+      {
+        "id": "sen-komachi",
+        "name": "Sen Komachi",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "local Akebono ally",
+        "gender": "female",
+        "rank": "B"
+      },
+      {
+        "id": "grenghost-daimaou",
+        "name": "GrenGhost / DaiMaOu",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "King of Demons and Jamanga ruler",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "dr-worm",
+        "name": "Dr. Worm",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Jamanga strategist and scientist",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "jackomoon",
+        "name": "Jackomoon",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Jamanga moon-themed commander",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "lady-gold",
+        "name": "Lady Gold",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Jamanga golden villainess",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "rock-crimson",
+        "name": "Rock Crimson",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Jamanga rock-themed warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "baron-bloody",
+        "name": "Baron Bloody",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "Jamanga aristocratic monster lord",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "jark-moon",
+        "name": "Jark Moon",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "demon commander variation",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "ultimate-ryukendo",
+        "name": "Ultimate Ryukendo",
+        "series": "Magic Bullet Chronicles Ryukendo",
+        "role": "final golden dragon-powered Ryukendo form",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "shocker-great-leader",
+        "name": "Shocker Great Leader",
+        "series": "Kamen Rider",
+        "role": "world-conquering secret organization head",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "colonel-zol",
+        "name": "Colonel Zol",
+        "series": "Kamen Rider",
+        "role": "Shocker executive",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "doctor-death",
+        "name": "Doctor Death",
+        "series": "Kamen Rider",
+        "role": "Shocker scientist-executive",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "apollo-geist",
+        "name": "Apollo Geist",
+        "series": "Kamen Rider X",
+        "role": "G.O.D. chief villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "general-shadow",
+        "name": "General Shadow",
+        "series": "Kamen Rider Stronger",
+        "role": "Delza Army commander",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "shadow-moon",
+        "name": "Shadow Moon",
+        "series": "Kamen Rider Black",
+        "role": "tragic rival and Century King candidate",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "gurongi-lord-n-daguva-zeba",
+        "name": "Gurongi Lord N-Daguva-Zeba",
+        "series": "Kamen Rider Kuuga",
+        "role": "ultimate Gurongi threat",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "overlord-of-darkness",
+        "name": "Overlord of Darkness",
+        "series": "Kamen Rider Agito",
+        "role": "creator-like Agito antagonist",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "odin",
+        "name": "Odin",
+        "series": "Kamen Rider Ryuki",
+        "role": "administrator of Rider War",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "smart-brain-president",
+        "name": "Smart Brain President",
+        "series": "Kamen Rider 555/Faiz",
+        "role": "corporate Orphnoch manipulator",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "king-undead",
+        "name": "King Undead",
+        "series": "Kamen Rider Blade",
+        "role": "high-ranking Undead threat",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "orochi",
+        "name": "Orochi",
+        "series": "Kamen Rider Hibiki",
+        "role": "massive Makamou calamity",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "dark-kabuto",
+        "name": "Dark Kabuto",
+        "series": "Kamen Rider Kabuto",
+        "role": "dark counterpart Rider",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "kai",
+        "name": "Kai",
+        "series": "Kamen Rider Den-O",
+        "role": "time-disrupting antagonist",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "king-fangire",
+        "name": "King Fangire",
+        "series": "Kamen Rider Kiva",
+        "role": "Fangire ruler",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "dai-shocker-leader",
+        "name": "Dai-Shocker Leader",
+        "series": "Kamen Rider Decade",
+        "role": "multiversal villain force leader",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "terror-dopant-ryubee-sonozaki",
+        "name": "Terror Dopant / Ryubee Sonozaki",
+        "series": "Kamen Rider W",
+        "role": "museum patriarch villain",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "dr-maki-kyouryu-greeed",
+        "name": "Dr. Maki / Kyouryu Greeed",
+        "series": "Kamen Rider OOO",
+        "role": "nihilistic Greeed-aligned villain",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "sagittarius-zodiarts-mitsuaki-gamou",
+        "name": "Sagittarius Zodiarts / Mitsuaki Gamou",
+        "series": "Kamen Rider Fourze",
+        "role": "Zodiarts mastermind",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "fueki-white-wizard",
+        "name": "Fueki / White Wizard",
+        "series": "Kamen Rider Wizard",
+        "role": "ancient magician antagonist",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "lord-baron",
+        "name": "Lord Baron",
+        "series": "Kamen Rider Gaim",
+        "role": "evolved rival ruler",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "heart-roidmude",
+        "name": "Heart Roidmude",
+        "series": "Kamen Rider Drive",
+        "role": "Roidmude leader and rival",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "adel",
+        "name": "Adel",
+        "series": "Kamen Rider Ghost",
+        "role": "Ganma-world ruler",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "masamune-dan-cronus",
+        "name": "Masamune Dan / Cronus",
+        "series": "Kamen Rider Ex-Aid",
+        "role": "game-controller villain Rider",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "evolto-kamen-rider-evol",
+        "name": "Evolto / Kamen Rider Evol",
+        "series": "Kamen Rider Build",
+        "role": "alien destroyer and serpent genius",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "oma-zi-o",
+        "name": "Oma Zi-O",
+        "series": "Kamen Rider Zi-O",
+        "role": "future overlord king of time",
+        "gender": "male",
+        "rank": "X-"
+      },
+      {
+        "id": "ark",
+        "name": "Ark",
+        "series": "Kamen Rider Zero-One",
+        "role": "malicious AI satellite will",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "storious",
+        "name": "Storious",
+        "series": "Kamen Rider Saber",
+        "role": "dark story manipulator",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "giff",
+        "name": "Giff",
+        "series": "Kamen Rider Revice",
+        "role": "ancient demon progenitor",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "suuel",
+        "name": "Suuel",
+        "series": "Kamen Rider Geats",
+        "role": "Desire Grand Prix administrator villain",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "glion",
+        "name": "Glion",
+        "series": "Kamen Rider Gotchard",
+        "role": "gold-alchemy antagonist",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "bocca-stomach",
+        "name": "Bocca Stomach",
+        "series": "Kamen Rider Gavv",
+        "role": "Granute-world president antagonist",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "nox",
+        "name": "Nox",
+        "series": "Kamen Rider Zeztz",
+        "role": "dream/nightmare antagonist figure",
+        "gender": "male",
+        "rank": "SS"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/human/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/human/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/human/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/human/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/human/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/human/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/human/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/human/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/human/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/human/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "augmented-human",
+        "name": "Augmented Human",
+        "description": "Augmented Human appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/augmented-human/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/augmented-human/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/augmented-human/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/augmented-human/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/augmented-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cyborg-rider",
+        "name": "Cyborg Rider",
+        "description": "Cyborg Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/cyborg-rider/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kaizo-ningen",
+        "name": "Kaizo Ningen",
+        "description": "Kaizo Ningen appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaizo-ningen/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "oni-warrior",
+        "name": "Oni Warrior",
+        "description": "Oni Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/oni-warrior/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "imagin",
+        "name": "Imagin",
+        "description": "Imagin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/imagin/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/imagin/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/imagin/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/imagin/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/imagin/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/imagin/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/imagin/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/imagin/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/imagin/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/imagin/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/imagin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fangire",
+        "name": "Fangire",
+        "description": "Fangire appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/fangire/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/fangire/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/fangire/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/fangire/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/fangire/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/fangire/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/fangire/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/fangire/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/fangire/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/fangire/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/fangire/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "orphnoch",
+        "name": "Orphnoch",
+        "description": "Orphnoch appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/orphnoch/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/orphnoch/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/orphnoch/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/orphnoch/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/orphnoch/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "undead",
+        "name": "Undead",
+        "description": "Undead appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/undead/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/undead/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/undead/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/undead/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/undead/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/undead/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/undead/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/undead/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/undead/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/undead/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/undead/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "worm",
+        "name": "Worm",
+        "description": "Worm appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/worm/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/worm/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/worm/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/worm/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/worm/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/worm/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/worm/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/worm/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/worm/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/worm/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/worm/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gurongi",
+        "name": "Gurongi",
+        "description": "Gurongi appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/gurongi/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/gurongi/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/gurongi/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/gurongi/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/gurongi/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/gurongi/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/gurongi/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/gurongi/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/gurongi/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/gurongi/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/gurongi/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Unknown appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/unknown/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/unknown/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/unknown/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/unknown/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/unknown/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/unknown/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/unknown/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/unknown/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/unknown/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/unknown/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/unknown/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mirror-monster",
+        "name": "Mirror Monster",
+        "description": "Mirror Monster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mirror-monster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dopant",
+        "name": "Dopant",
+        "description": "Dopant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/dopant/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/dopant/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/dopant/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/dopant/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/dopant/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/dopant/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/dopant/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/dopant/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dopant/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dopant/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dopant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "greeed",
+        "name": "Greeed",
+        "description": "Greeed appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/greeed/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/greeed/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/greeed/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/greeed/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/greeed/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/greeed/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/greeed/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/greeed/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/greeed/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/greeed/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/greeed/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "zodiarts",
+        "name": "Zodiarts",
+        "description": "Zodiarts appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/zodiarts/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/zodiarts/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/zodiarts/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/zodiarts/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/zodiarts/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "phantom",
+        "name": "Phantom",
+        "description": "Phantom appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/phantom/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/phantom/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/phantom/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/phantom/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/phantom/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/phantom/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/phantom/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/phantom/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/phantom/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/phantom/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/phantom/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "inves",
+        "name": "Inves",
+        "description": "Inves appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/inves/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/inves/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/inves/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/inves/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/inves/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/inves/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/inves/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/inves/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/inves/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/inves/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/inves/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "roidmude",
+        "name": "Roidmude",
+        "description": "Roidmude appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/roidmude/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/roidmude/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/roidmude/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/roidmude/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/roidmude/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/roidmude/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/roidmude/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/roidmude/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/roidmude/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/roidmude/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/roidmude/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ganma",
+        "name": "Ganma",
+        "description": "Ganma appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/ganma/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/ganma/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/ganma/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/ganma/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/ganma/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/ganma/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/ganma/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/ganma/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ganma/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ganma/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ganma/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "bugster",
+        "name": "Bugster",
+        "description": "Bugster appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/bugster/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/bugster/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/bugster/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/bugster/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/bugster/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/bugster/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/bugster/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/bugster/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/bugster/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/bugster/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/bugster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "smash",
+        "name": "Smash",
+        "description": "Smash appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/smash/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/smash/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/smash/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/smash/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/smash/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/smash/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/smash/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/smash/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/smash/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/smash/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/smash/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "another-rider",
+        "name": "Another Rider",
+        "description": "Another Rider appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/another-rider/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/another-rider/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/another-rider/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/another-rider/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/another-rider/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/another-rider/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/another-rider/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/another-rider/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/another-rider/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/another-rider/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/another-rider/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "humagear",
+        "name": "Humagear",
+        "description": "Humagear appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/humagear/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/humagear/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/humagear/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/humagear/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/humagear/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/humagear/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/humagear/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/humagear/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/humagear/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/humagear/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/humagear/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "megid",
+        "name": "Megid",
+        "description": "Megid appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/megid/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/megid/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/megid/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/megid/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/megid/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/megid/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/megid/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/megid/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/megid/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/megid/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/megid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-host",
+        "name": "Demon Host",
+        "description": "Demon Host appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/demon-host/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/demon-host/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/demon-host/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/demon-host/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/demon-host/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/demon-host/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/demon-host/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/demon-host/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-host/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-host/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-host/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "jyamato",
+        "name": "Jyamato",
+        "description": "Jyamato appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/jyamato/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/jyamato/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/jyamato/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/jyamato/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/jyamato/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/jyamato/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/jyamato/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/jyamato/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jyamato/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jyamato/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jyamato/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "chemy",
+        "name": "Chemy",
+        "description": "Chemy appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/chemy/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/chemy/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/chemy/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/chemy/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/chemy/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/chemy/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/chemy/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/chemy/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/chemy/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/chemy/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/chemy/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "granute",
+        "name": "Granute",
+        "description": "Granute appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/granute/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/granute/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/granute/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/granute/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/granute/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/granute/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/granute/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/granute/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/granute/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/granute/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/granute/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "nightmare",
+        "name": "Nightmare",
+        "description": "Nightmare appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/nightmare/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/nightmare/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/nightmare/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/nightmare/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/nightmare/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/nightmare/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/nightmare/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/nightmare/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/nightmare/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/nightmare/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/nightmare/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rider-system-user",
+        "name": "Rider System User",
+        "description": "Rider System User appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-system-user/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "magic-bullet-warrior",
+        "name": "Magic Bullet Warrior",
+        "description": "Magic Bullet Warrior appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/magic-bullet-warrior/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "madan-key-bearer",
+        "name": "Madan Key Bearer",
+        "description": "Madan Key Bearer appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/madan-key-bearer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sentient-weapon",
+        "name": "Sentient Weapon",
+        "description": "Sentient Weapon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/sentient-weapon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "beast-king",
+        "name": "Beast King",
+        "description": "Beast King appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/beast-king/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/beast-king/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/beast-king/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/beast-king/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/beast-king/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/beast-king/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/beast-king/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/beast-king/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/beast-king/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/beast-king/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/beast-king/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "jamanga-demon",
+        "name": "Jamanga Demon",
+        "description": "Jamanga Demon appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/jamanga-demon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-beast",
+        "name": "Demon Beast",
+        "description": "Demon Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/demon-beast/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/demon-beast/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-beast/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-beast/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/demon-beast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shot-operative",
+        "name": "SHOT Operative",
+        "description": "SHOT Operative appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/shot-operative/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/shot-operative/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shot-operative/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shot-operative/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shot-operative/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "police-investigator",
+        "name": "Police Investigator",
+        "description": "Police Investigator appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/police-investigator/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/police-investigator/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/police-investigator/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/police-investigator/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/police-investigator/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "time-variant",
+        "name": "Time Variant",
+        "description": "Time Variant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/time-variant/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/time-variant/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/time-variant/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/time-variant/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/time-variant/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/time-variant/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/time-variant/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/time-variant/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/time-variant/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/time-variant/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/time-variant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dream-agent",
+        "name": "Dream Agent",
+        "description": "Dream Agent appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/dream-agent/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/dream-agent/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dream-agent/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dream-agent/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dream-agent/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "alchemy-student",
+        "name": "Alchemy Student",
+        "description": "Alchemy Student appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/alchemy-student/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "monster-executive",
+        "name": "Monster Executive",
+        "description": "Monster Executive appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/monster-executive/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/monster-executive/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/monster-executive/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/monster-executive/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/monster-executive/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kaijin",
+        "name": "Kaijin",
+        "description": "Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/kaijin/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/kaijin/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/kaijin/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/kaijin/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/kaijin/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/kaijin/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/kaijin/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/kaijin/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaijin/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaijin/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/kaijin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shocker-mutant",
+        "name": "Shocker Mutant",
+        "description": "Shocker Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shocker-mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "destron-cyborg",
+        "name": "Destron Cyborg",
+        "description": "Destron Cyborg appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/destron-cyborg/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "g-o-d-kaijin",
+        "name": "G.O.D. Kaijin",
+        "description": "G.O.D. Kaijin appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/g-o-d-kaijin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "delza-soldier",
+        "name": "Delza Soldier",
+        "description": "Delza Soldier appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/delza-soldier/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "crisis-empire-mutant",
+        "name": "Crisis Empire Mutant",
+        "description": "Crisis Empire Mutant appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/crisis-empire-mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-army-construct",
+        "name": "Shadow Army Construct",
+        "description": "Shadow Army Construct appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/shadow-army-construct/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ruler-type-tokusatsu-entity",
+        "name": "Ruler-Type Tokusatsu Entity",
+        "description": "Ruler-Type Tokusatsu Entity appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/ruler-type-tokusatsu-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rider-spirit",
+        "name": "Rider Spirit",
+        "description": "Rider Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/rider-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "transforming-vehicle",
+        "name": "Transforming Vehicle",
+        "description": "Transforming Vehicle appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/transforming-vehicle/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mecha-beast",
+        "name": "Mecha Beast",
+        "description": "Mecha Beast appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/mecha-beast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dragon-spirit",
+        "name": "Dragon Spirit",
+        "description": "Dragon Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/dragon-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "lion-beast-spirit",
+        "name": "Lion Beast Spirit",
+        "description": "Lion Beast Spirit appears in this fan-made tokusatsu atlas as a species, transformation state, monster class, or heroic category.",
+        "images": {
+          "realistic": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/realistic.png",
+          "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/tokusatsu-suit.png",
+          "henshinPose": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/henshin-pose.png",
+          "anime": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/anime.png",
+          "nineties": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/90s.png",
+          "pixel": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/pixel.png",
+          "icon": "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/icon.png",
+          "gallery": [
+            "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/gallery/01.png",
+            "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/gallery/02.png",
+            "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/gallery/03.png",
+            "assets/images/ryukendoKamenRiderWorld/races/lion-beast-spirit/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "kamen-rider",
+        "name": "Kamen Rider",
+        "description": "Kamen Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "secondary-rider",
+        "name": "Secondary Rider",
+        "description": "Secondary Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "dark-rider",
+        "name": "Dark Rider",
+        "description": "Dark Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "showa-cyborg-hero",
+        "name": "Showa Cyborg Hero",
+        "description": "Showa Cyborg Hero is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "heisei-rider",
+        "name": "Heisei Rider",
+        "description": "Heisei Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "reiwa-rider",
+        "name": "Reiwa Rider",
+        "description": "Reiwa Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "magic-bullet-fencer",
+        "name": "Magic Bullet Fencer",
+        "description": "Magic Bullet Fencer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "magic-bullet-gunner",
+        "name": "Magic Bullet Gunner",
+        "description": "Magic Bullet Gunner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "magic-bullet-archer",
+        "name": "Magic Bullet Archer",
+        "description": "Magic Bullet Archer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "shot-commander",
+        "name": "SHOT Commander",
+        "description": "SHOT Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "kaijin-commander",
+        "name": "Kaijin Commander",
+        "description": "Kaijin Commander is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "demon-beast-general",
+        "name": "Demon Beast General",
+        "description": "Demon Beast General is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "rider-scientist",
+        "name": "Rider Scientist",
+        "description": "Rider Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "police-rider",
+        "name": "Police Rider",
+        "description": "Police Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "time-traveler",
+        "name": "Time Traveler",
+        "description": "Time Traveler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "mirror-world-duelist",
+        "name": "Mirror World Duelist",
+        "description": "Mirror World Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "rider-war-participant",
+        "name": "Rider War Participant",
+        "description": "Rider War Participant is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "sentient-weapon-partner",
+        "name": "Sentient Weapon Partner",
+        "description": "Sentient Weapon Partner is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "beast-king-handler",
+        "name": "Beast King Handler",
+        "description": "Beast King Handler is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "belt-engineer",
+        "name": "Belt Engineer",
+        "description": "Belt Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "transformation-device-keeper",
+        "name": "Transformation Device Keeper",
+        "description": "Transformation Device Keeper is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "motorcycle-scout",
+        "name": "Motorcycle Scout",
+        "description": "Motorcycle Scout is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "henshin-duelist",
+        "name": "Henshin Duelist",
+        "description": "Henshin Duelist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "monster-hunter",
+        "name": "Monster Hunter",
+        "description": "Monster Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "secret-organization-agent",
+        "name": "Secret Organization Agent",
+        "description": "Secret Organization Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "villain-executive",
+        "name": "Villain Executive",
+        "description": "Villain Executive is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "rider-mentor",
+        "name": "Rider Mentor",
+        "description": "Rider Mentor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "rider-ally",
+        "name": "Rider Ally",
+        "description": "Rider Ally is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "magical-engineer",
+        "name": "Magical Engineer",
+        "description": "Magical Engineer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "alchemy-fighter",
+        "name": "Alchemy Fighter",
+        "description": "Alchemy Fighter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "dream-agent",
+        "name": "Dream Agent",
+        "description": "Dream Agent is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "nightmare-hunter",
+        "name": "Nightmare Hunter",
+        "description": "Nightmare Hunter is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "ai-rider-technician",
+        "name": "AI Rider Technician",
+        "description": "AI Rider Technician is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "game-doctor",
+        "name": "Game Doctor",
+        "description": "Game Doctor is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "fruit-armor-warrior",
+        "name": "Fruit Armor Warrior",
+        "description": "Fruit Armor Warrior is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "space-time-king",
+        "name": "Space-Time King",
+        "description": "Space-Time King is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "shadow-rival",
+        "name": "Shadow Rival",
+        "description": "Shadow Rival is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "demon-host-rider",
+        "name": "Demon Host Rider",
+        "description": "Demon Host Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "card-deck-user",
+        "name": "Card Deck User",
+        "description": "Card Deck User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "memory-user",
+        "name": "Memory User",
+        "description": "Memory User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "medal-user",
+        "name": "Medal User",
+        "description": "Medal User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "ring-mage",
+        "name": "Ring Mage",
+        "description": "Ring Mage is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "lockseed-samurai",
+        "name": "Lockseed Samurai",
+        "description": "Lockseed Samurai is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "drive-system-officer",
+        "name": "Drive System Officer",
+        "description": "Drive System Officer is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "ghost-eyecon-user",
+        "name": "Ghost Eyecon User",
+        "description": "Ghost Eyecon User is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "build-scientist",
+        "name": "Build Scientist",
+        "description": "Build Scientist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "book-swordmaster",
+        "name": "Book Swordmaster",
+        "description": "Book Swordmaster is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "desire-game-rider",
+        "name": "Desire Game Rider",
+        "description": "Desire Game Rider is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      },
+      {
+        "id": "chemy-alchemist",
+        "name": "Chemy Alchemist",
+        "description": "Chemy Alchemist is a playable/worldbuilding profession tied to Rider systems, Madan magic, tokusatsu combat, support agencies, or villain organizations."
+      }
+    ],
+    "hiddenTranscendentMonster": {
+      "id": "x-transcendent-hidden-monster-the-final-henshin-eater",
+      "name": "X Transcendent Hidden Monster The Final Henshin Eater",
+      "rank": "X-Transcendent",
+      "level": 1500,
+      "classification": "Madan Beast",
+      "elementalAffinity": "collapse of every transformation system",
+      "temperament": "wild and rampaging",
+      "diet": "cyborg fuel",
+      "habitat": "Appears in Beyond The Morphing Grid Of Riders when collapse of every transformation system destabilizes ordinary life.",
+      "physicalDescription": {
+        "overview": "A tokusatsu-style monster shaped by collapse of every transformation system, designed for suit-action combat, colorful silhouette, and explosive defeat scenes.",
+        "head": {
+          "shape": "helmet-like monster head with insect jaws, demon horns, mechanical lenses, mask ridges, or beast crest",
+          "eyes": "large glowing monster eyes or compound lenses",
+          "mouth": "fangs, metal grille, oni teeth, or kaijin beak",
+          "specialFeatures": "theme-specific horns, pipes, keyholes, cards, gears, clocks, dream marks, or demon sigils"
+        },
+        "body": {
+          "height": "human-suit scale unless enlarged by story power",
+          "build": "rubber-suit monster silhouette with armor chunks, fabric textures, sculpted muscles, fins, spikes, or machine parts",
+          "skinOrFur": "latex-like armor, scales, fur, demon hide, metal plates, plant growth, or shadow fabric",
+          "limbs": "clawed hands, weapon arms, tentacles, wings, wheel limbs, or oversized gloves",
+          "tail": "optional tail, cable, scorpion stinger, dragon tail, or exhaust plume"
+        },
+        "movement": "Fights with exaggerated suit motion, stunt falls, energy beams, weapon props, grapples, and explosion-backed retreats."
+      },
+      "abilities": {
+        "passive": {
+          "name": "Collapse Of Every Transformation System Henshin Core",
+          "description": "X Transcendent Hidden Monster The Final Henshin Eater carries a transformation identity that channels collapse of every transformation system into defense, power, courage, or villain authority."
+        },
+        "basicMoves": [
+          {
+            "name": "Suit-Action Combo",
+            "description": "A sequence of punches, kicks, weapon swings, and stunt flips framed like a tokusatsu fight scene."
+          },
+          {
+            "name": "Driver Flash",
+            "description": "Activates a belt, key, card, medal, memory, book, stamp, buckle, or dream device for a quick power burst."
+          }
+        ],
+        "rareAbility": {
+          "name": "Form Change",
+          "description": "Changes into a specialized form, armor, elemental mode, monster contract, or weapon mode when the battle demands it."
+        },
+        "specialMove": {
+          "name": "Explosion Backstep",
+          "description": "A cinematic counterattack timed with a dramatic background explosion and pose reset."
+        },
+        "ultimate": {
+          "name": "Collapse Of Every Transformation System Final Rider Break",
+          "description": "A finishing attack combining Rider Kick energy, weapon finisher, Madan Key power, or team-roll-call force shaped by collapse of every transformation system."
+        }
+      },
+      "stats": {
+        "HP": 14053,
+        "MP": 9020,
+        "STR": 907,
+        "INT": 643,
+        "AGI": 762,
+        "END": 967,
+        "HENSHIN": 1136,
+        "TOKU": 1197
+      },
+      "drops": [
+        {
+          "name": "monster core",
+          "rarity": "Rare",
+          "use": "Rider research, Madan Key refinement, driver calibration, and monster encyclopedia files."
+        },
+        {
+          "name": "suit fragment",
+          "rarity": "Mythic",
+          "use": "Armor crafting, prop archive, kaijin antidote, or villain-tech study."
+        }
+      ],
+      "humanFormAfterSRank": {
+        "safetyNote": "Family-friendly tokusatsu action design; teen/youth-coded, mascot, monster, and sentient weapon entries are not sexualized.",
+        "overall": "Human Avatar of X Transcendent Hidden Monster The Final Henshin Eater is visualized as a S-rank kaijin human-avatar form in a grand tokusatsu atlas, shaped by collapse of every transformation system, with a live-action suit silhouette, strong transformation identity, and cinematic hero/villain presence.",
+        "head": {
+          "helmetOrHairstyle": "monster crown",
+          "mainColors": [
+            "silver",
+            "emerald",
+            "orange"
+          ],
+          "eyes": "Large glowing compound lenses, visor slits, monster eyes, or dramatic human eyes depending on transformed state.",
+          "facialStructure": "When unmasked, the face is heroic and expressive; when suited, the helmet carries the character's identity through silhouette.",
+          "headwear": "Helmet, crest, antennae, horns, visor, mask, or tactical headset based on era and transformation system.",
+          "specialFeatures": "Transformation marks connected to collapse of every transformation system: belt light, Madan Key glow, driver rotation, card flash, medal shimmer, book sigil, dream static, or kaijin aura."
+        },
+        "upperBody": {
+          "physique": "heroic action-adventure silhouette with athletic posture, strong stance, and suit design focused on agility, identity, and combat readability",
+          "attire": "Her upper body uses tokusatsu armor, ranger-like chest plating, rider undersuit texture, tactical jacket layers, magic-bullet harnesses, or villain regalia shaped by collapse of every transformation system. The design emphasizes helmet silhouette, color blocking, shoulder armor, chest emblem, and transformation identity.",
+          "armorAndAccessories": "Transformation belt, driver, Madan weapon dock, card holder, key rack, shoulder armor, chest crest, wrist devices, scarf, cape, or monster mantle.",
+          "aura": "The aura manifests through collapse of every transformation system: henshin rings, engine sparks, magic seals, mirror shards, shadow smoke, dream particles, or explosion-backed pose framing."
+        },
+        "lowerBody": {
+          "attire": "Her lower body uses armored leggings, skirt-armor only when appropriate, combat belts, knee guards, holsters, greaves, or boots designed for stunts, kicks, leaps, and henshin poses.",
+          "armorAndAccessories": "Utility belt parts, holsters, card decks, Ridewatches, keys, medals, switches, bottles, books, stamps, buckles, chemies, Gochizo, or Madan Keys.",
+          "movementSilhouette": "Built for tokusatsu motion: high kicks, motorcycle starts, sword clashes, gun poses, monster grapples, finishing-rider-kick windups, or team roll calls."
+        },
+        "feet": {
+          "footwear": "monster talons",
+          "movementDetail": "Footwork leaves sparks, dust bursts, magic circles, tire-skid lines, mirror ripples, key sigils, or explosive finisher trails."
+        },
+        "weapon": {
+          "name": "staff",
+          "type": "driver",
+          "visualDesign": "A tokusatsu prop-like weapon tied to collapse of every transformation system, with bright toyetic detail, readable silhouette, and finisher glow.",
+          "combatIdentity": "Designed for suit-action combat, dramatic posing, collectible transformation gimmicks, and explosive finishing attacks.",
+          "idlePose": "Held close to the belt or raised toward the camera before the henshin or final attack call."
+        }
+      },
+      "images": {
+        "realistic": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/realistic.png",
+        "tokusatsuSuit": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/tokusatsu-suit.png",
+        "henshinPose": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/henshin-pose.png",
+        "anime": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/anime.png",
+        "nineties": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/90s.png",
+        "pixel": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/pixel.png",
+        "icon": "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/icon.png",
+        "gallery": [
+          "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/gallery/01.png",
+          "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/gallery/02.png",
+          "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/gallery/03.png",
+          "assets/images/ryukendoKamenRiderWorld/beyond-the-morphing-grid-of-riders/monsters/x-transcendent-hidden-monster-the-final-henshin-eater/gallery/04.png"
+        ]
+      },
+      "backstory": "A fan-made hidden monster sealed beyond every Rider World and Madan Power Spot because it devours transformation calls, drivers, Madan Keys, memories, medals, books, buckles, and the courage needed to henshin."
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

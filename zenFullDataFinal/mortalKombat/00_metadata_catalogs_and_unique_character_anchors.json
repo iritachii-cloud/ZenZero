@@ -1,0 +1,632 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_unique_character_anchors",
+  "topLevelData": {
+    "id": "world_of_mortal_kombat_grand_realms_atlas",
+    "name": "World of Mortal Kombat Grand Realms",
+    "coolTitle": "Dragon Realm Mandala",
+    "subtitle": "Safe structured Mortal Kombat realm atlas with unique character versions",
+    "canonStatus": "Transformative fan-world atlas for creative organization and appearance reference.",
+    "referenceGroundingNotes": [
+      "Official Mortal Kombat pages frame current rosters around selectable Kombatants and Kameo Kombatants.",
+      "Timeline and version labels are used for repeated mantles."
+    ],
+    "safetyAndStyleRule": "Dark martial tournament atmosphere without graphic gore in written descriptions.",
+    "uniqueNamePolicy": {
+      "rule": "No repeated display names. Same mantle must include real identity, timeline, realm, or variant title.",
+      "examples": [
+        "Scorpion — Hanzo Hasashi (Original Timeline)",
+        "Scorpion — Kuai Liang (New Era)",
+        "Sub-Zero — Bi-Han (New Era Lin Kuei)",
+        "Sub-Zero — Kuai Liang (Original Timeline)"
+      ]
+    },
+    "corePillars": [
+      "realms",
+      "tournament",
+      "timeline clarity",
+      "unique names",
+      "appearance-ready descriptions",
+      "safe dark fantasy"
+    ],
+    "characterAnchors": [
+      {
+        "id": "liu_kang_fire_god",
+        "name": "Liu Kang — Fire God (New Era Keeper of Time)",
+        "baseName": "Liu Kang",
+        "version": "New Era / Fire God",
+        "realm": "Earthrealm / Hourglass",
+        "role": "Keeper of Time"
+      },
+      {
+        "id": "raiden_mortal",
+        "name": "Raiden — Mortal Champion (New Era)",
+        "baseName": "Raiden",
+        "version": "New Era mortal champion",
+        "realm": "Earthrealm",
+        "role": "Thunder champion"
+      },
+      {
+        "id": "raiden_god",
+        "name": "Raiden — Thunder God (Original Timeline)",
+        "baseName": "Raiden",
+        "version": "Original timeline thunder god",
+        "realm": "Earthrealm / Heavens",
+        "role": "Protector god"
+      },
+      {
+        "id": "kung_lao",
+        "name": "Kung Lao — Shaolin Prodigy (New Era)",
+        "baseName": "Kung Lao",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Shaolin warrior"
+      },
+      {
+        "id": "johnny_cage",
+        "name": "Johnny Cage — Hollywood Champion (New Era)",
+        "baseName": "Johnny Cage",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Actor kombatant"
+      },
+      {
+        "id": "kenshi",
+        "name": "Kenshi Takahashi — Sento Heir (New Era)",
+        "baseName": "Kenshi Takahashi",
+        "version": "New Era",
+        "realm": "Earthrealm",
+        "role": "Blind swordsman"
+      },
+      {
+        "id": "sonya",
+        "name": "Sonya Blade — Special Forces Commander (Original Timeline)",
+        "baseName": "Sonya Blade",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Special Forces commander"
+      },
+      {
+        "id": "jax",
+        "name": "Jax Briggs — Cyber-Armed Major (Original Timeline)",
+        "baseName": "Jax Briggs",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Special Forces major"
+      },
+      {
+        "id": "cassie",
+        "name": "Cassie Cage — Kombat Kid Commander (Future Timeline)",
+        "baseName": "Cassie Cage",
+        "version": "Future timeline",
+        "realm": "Earthrealm",
+        "role": "Special Forces heir"
+      },
+      {
+        "id": "jacqui",
+        "name": "Jacqui Briggs — Tech Gauntlet Specialist (Future Timeline)",
+        "baseName": "Jacqui Briggs",
+        "version": "Future timeline",
+        "realm": "Earthrealm",
+        "role": "Tech gauntlet fighter"
+      },
+      {
+        "id": "scorpion_hanzo",
+        "name": "Scorpion — Hanzo Hasashi (Original Timeline)",
+        "baseName": "Scorpion",
+        "version": "Original timeline / Hanzo Hasashi",
+        "realm": "Netherrealm / Shirai Ryu",
+        "role": "Hellfire specter"
+      },
+      {
+        "id": "scorpion_kuai",
+        "name": "Scorpion — Kuai Liang (New Era)",
+        "baseName": "Scorpion",
+        "version": "New Era / Kuai Liang",
+        "realm": "Earthrealm / Shirai Ryu",
+        "role": "Fire ninja grandmaster"
+      },
+      {
+        "id": "subzero_bihan",
+        "name": "Sub-Zero — Bi-Han (New Era Lin Kuei)",
+        "baseName": "Sub-Zero",
+        "version": "New Era / Bi-Han",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cryomancer grandmaster"
+      },
+      {
+        "id": "subzero_kuai",
+        "name": "Sub-Zero — Kuai Liang (Original Timeline)",
+        "baseName": "Sub-Zero",
+        "version": "Original timeline / Kuai Liang",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Redeemed cryomancer"
+      },
+      {
+        "id": "noob_bihan",
+        "name": "Noob Saibot — Bi-Han (Shadow Wraith Variant)",
+        "baseName": "Noob Saibot",
+        "version": "Shadow wraith / Bi-Han",
+        "realm": "Netherrealm",
+        "role": "Shadow assassin"
+      },
+      {
+        "id": "smoke",
+        "name": "Smoke — Tomas Vrbada (New Era Lin Kuei)",
+        "baseName": "Smoke",
+        "version": "New Era / Tomas Vrbada",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Smoke ninja"
+      },
+      {
+        "id": "cyrax_human",
+        "name": "Cyrax — Human Lin Kuei Engineer (New Era)",
+        "baseName": "Cyrax",
+        "version": "New Era human variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Tech ninja"
+      },
+      {
+        "id": "cyrax_cyber",
+        "name": "Cyrax — Cyber Initiative Unit LK-4D4 (Original Timeline)",
+        "baseName": "Cyrax",
+        "version": "Original cyber initiative",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cyber ninja"
+      },
+      {
+        "id": "sektor_human",
+        "name": "Sektor — Human Lin Kuei Armorer (New Era)",
+        "baseName": "Sektor",
+        "version": "New Era human variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "War-tech ninja"
+      },
+      {
+        "id": "sektor_cyber",
+        "name": "Sektor — Cyber Initiative Unit LK-9T9 (Original Timeline)",
+        "baseName": "Sektor",
+        "version": "Original cyber initiative",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cyber commander"
+      },
+      {
+        "id": "frost",
+        "name": "Frost — Cyber Cryomancer Variant",
+        "baseName": "Frost",
+        "version": "Cyberized variant",
+        "realm": "Earthrealm / Lin Kuei",
+        "role": "Cryomancer rebel"
+      },
+      {
+        "id": "kitana",
+        "name": "Kitana — Edenian Princess (New Era Outworld Court)",
+        "baseName": "Kitana",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Royal fan warrior"
+      },
+      {
+        "id": "mileena_empress",
+        "name": "Mileena — Outworld Empress (New Era)",
+        "baseName": "Mileena",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Empress"
+      },
+      {
+        "id": "mileena_clone",
+        "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+        "baseName": "Mileena",
+        "version": "Original timeline clone",
+        "realm": "Outworld / Flesh Pits",
+        "role": "Clone assassin"
+      },
+      {
+        "id": "sindel",
+        "name": "Sindel — Outworld Queen Mother (New Era)",
+        "baseName": "Sindel",
+        "version": "New Era",
+        "realm": "Outworld / Edenia",
+        "role": "Banshee queen"
+      },
+      {
+        "id": "jade",
+        "name": "Jade — Edenian Royal Guard (Original Timeline)",
+        "baseName": "Jade",
+        "version": "Original timeline",
+        "realm": "Edenia / Outworld",
+        "role": "Royal guard"
+      },
+      {
+        "id": "tanya",
+        "name": "Tanya — Umgadi Priestess-Guard (New Era)",
+        "baseName": "Tanya",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Priestess guard"
+      },
+      {
+        "id": "li_mei",
+        "name": "Li Mei — Sun Do Constable (New Era)",
+        "baseName": "Li Mei",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Constable"
+      },
+      {
+        "id": "rain",
+        "name": "Rain — High Mage of Outworld (New Era)",
+        "baseName": "Rain",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Hydromancer"
+      },
+      {
+        "id": "reiko",
+        "name": "Reiko — General Shao's War Captain (New Era)",
+        "baseName": "Reiko",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "War captain"
+      },
+      {
+        "id": "general_shao",
+        "name": "General Shao — Outworld War General (New Era)",
+        "baseName": "Shao",
+        "version": "New Era / General Shao",
+        "realm": "Outworld",
+        "role": "War general"
+      },
+      {
+        "id": "shao_kahn",
+        "name": "Shao Kahn — Outworld Emperor (Original Timeline)",
+        "baseName": "Shao Kahn",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Conqueror emperor"
+      },
+      {
+        "id": "shang_new",
+        "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+        "baseName": "Shang Tsung",
+        "version": "New Era",
+        "realm": "Outworld / Flesh Pits",
+        "role": "Soul sorcerer"
+      },
+      {
+        "id": "shang_titan",
+        "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+        "baseName": "Shang Tsung",
+        "version": "Titan / Aftermath variant",
+        "realm": "Hourglass / Outworld",
+        "role": "Timeline sorcerer"
+      },
+      {
+        "id": "quan_chi",
+        "name": "Quan Chi — Netherrealm Necromancer (New Era)",
+        "baseName": "Quan Chi",
+        "version": "New Era",
+        "realm": "Netherrealm",
+        "role": "Necromancer"
+      },
+      {
+        "id": "shinnok",
+        "name": "Shinnok — Fallen Elder God (Original Timeline)",
+        "baseName": "Shinnok",
+        "version": "Original timeline",
+        "realm": "Netherrealm",
+        "role": "Fallen Elder God"
+      },
+      {
+        "id": "kronika",
+        "name": "Kronika — Titan of Time (Original Timeline)",
+        "baseName": "Kronika",
+        "version": "Original timeline",
+        "realm": "Hourglass",
+        "role": "Titan of Time"
+      },
+      {
+        "id": "geras",
+        "name": "Geras — Hourglass Guardian (New Era)",
+        "baseName": "Geras",
+        "version": "New Era",
+        "realm": "Hourglass",
+        "role": "Construct guardian"
+      },
+      {
+        "id": "havik",
+        "name": "Havik — Cleric of Chaos (Chaosrealm)",
+        "baseName": "Havik",
+        "version": "Chaosrealm original",
+        "realm": "Chaosrealm",
+        "role": "Chaos cleric"
+      },
+      {
+        "id": "havik_titan",
+        "name": "Havik — Titan of Khaos (Khaos Reigns Variant)",
+        "baseName": "Havik",
+        "version": "Titan Khaos variant",
+        "realm": "Khaos timeline",
+        "role": "Titan of Khaos"
+      },
+      {
+        "id": "hotaru",
+        "name": "Hotaru — Seidan Law Marshal (Orderrealm)",
+        "baseName": "Hotaru",
+        "version": "Orderrealm",
+        "realm": "Orderrealm / Seido",
+        "role": "Law marshal"
+      },
+      {
+        "id": "ashrah",
+        "name": "Ashrah — Redeemed Netherrealm Demon (New Era)",
+        "baseName": "Ashrah",
+        "version": "New Era",
+        "realm": "Netherrealm",
+        "role": "Redeemed demon"
+      },
+      {
+        "id": "nitara",
+        "name": "Nitara — Vaeternian Blood Huntress (New Era)",
+        "baseName": "Nitara",
+        "version": "New Era",
+        "realm": "Vaeternus",
+        "role": "Vampire warrior"
+      },
+      {
+        "id": "baraka",
+        "name": "Baraka — Tarkat Colony Defender (New Era)",
+        "baseName": "Baraka",
+        "version": "New Era",
+        "realm": "Outworld / Tarkatan Wastes",
+        "role": "Tarkat warrior"
+      },
+      {
+        "id": "reptile",
+        "name": "Reptile — Syzoth Zaterran Exile (New Era)",
+        "baseName": "Reptile",
+        "version": "New Era / Syzoth",
+        "realm": "Zaterra / Outworld",
+        "role": "Zaterran shapeshifter"
+      },
+      {
+        "id": "ermac",
+        "name": "Ermac — Royal Soul Collective (New Era)",
+        "baseName": "Ermac",
+        "version": "New Era soul collective",
+        "realm": "Outworld",
+        "role": "Soul collective"
+      },
+      {
+        "id": "goro",
+        "name": "Goro — Shokan Champion (Original Tournament)",
+        "baseName": "Goro",
+        "version": "Original tournament",
+        "realm": "Outworld / Shokan",
+        "role": "Shokan champion"
+      },
+      {
+        "id": "kintaro",
+        "name": "Kintaro — Tigrar Shokan Warbeast (Original Timeline)",
+        "baseName": "Kintaro",
+        "version": "Original timeline",
+        "realm": "Outworld / Shokan",
+        "role": "Shokan warrior"
+      },
+      {
+        "id": "sheeva",
+        "name": "Sheeva — Shokan Queen Guard (Original Timeline)",
+        "baseName": "Sheeva",
+        "version": "Original timeline",
+        "realm": "Outworld / Shokan",
+        "role": "Shokan guard"
+      },
+      {
+        "id": "motaro",
+        "name": "Motaro — Centaurian Vanguard (Original Timeline)",
+        "baseName": "Motaro",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Centaurian warlord"
+      },
+      {
+        "id": "kotal",
+        "name": "Kotal Kahn — Osh-Tekk Sun Emperor (Original Timeline)",
+        "baseName": "Kotal Kahn",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Sun emperor"
+      },
+      {
+        "id": "dvorah",
+        "name": "D'Vorah — Kytinn Hive Agent (Original Timeline)",
+        "baseName": "D'Vorah",
+        "version": "Original timeline",
+        "realm": "Outworld / Kytinn Hive",
+        "role": "Kytinn agent"
+      },
+      {
+        "id": "erron",
+        "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+        "baseName": "Erron Black",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Gunslinger"
+      },
+      {
+        "id": "kano",
+        "name": "Kano — Black Dragon Boss (Original Timeline)",
+        "baseName": "Kano",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Crime lord"
+      },
+      {
+        "id": "kabal",
+        "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+        "baseName": "Kabal",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Speedster mercenary"
+      },
+      {
+        "id": "tremor",
+        "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+        "baseName": "Tremor",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Geomancer"
+      },
+      {
+        "id": "skarlet",
+        "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+        "baseName": "Skarlet",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Blood mage assassin"
+      },
+      {
+        "id": "onaga",
+        "name": "Onaga — Dragon King (Ancient Outworld)",
+        "baseName": "Onaga",
+        "version": "Ancient Outworld",
+        "realm": "Outworld",
+        "role": "Dragon King"
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze — Armageddon Fire Elemental",
+        "baseName": "Blaze",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Fire elemental"
+      },
+      {
+        "id": "taven",
+        "name": "Taven — Son of Argus (Armageddon Timeline)",
+        "baseName": "Taven",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Demigod champion"
+      },
+      {
+        "id": "daegon",
+        "name": "Daegon — Red Dragon Founder (Armageddon Timeline)",
+        "baseName": "Daegon",
+        "version": "Armageddon timeline",
+        "realm": "Edenia",
+        "role": "Demigod conspirator"
+      },
+      {
+        "id": "shujinko",
+        "name": "Shujinko — Deception Wanderer (Original Timeline)",
+        "baseName": "Shujinko",
+        "version": "Deception era",
+        "realm": "Multiple realms",
+        "role": "Realm pilgrim"
+      },
+      {
+        "id": "bo_rai_cho",
+        "name": "Bo' Rai Cho — Drunken Master Mentor (Original Timeline)",
+        "baseName": "Bo' Rai Cho",
+        "version": "Original timeline",
+        "realm": "Outworld / Earthrealm",
+        "role": "Mentor"
+      },
+      {
+        "id": "nightwolf",
+        "name": "Nightwolf — Matoka Spirit Warrior (Original Timeline)",
+        "baseName": "Nightwolf",
+        "version": "Original timeline",
+        "realm": "Earthrealm",
+        "role": "Spirit warrior"
+      },
+      {
+        "id": "fujin",
+        "name": "Fujin — Wind God (Original Timeline)",
+        "baseName": "Fujin",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Heavens",
+        "role": "Wind god"
+      },
+      {
+        "id": "cetrion",
+        "name": "Cetrion — Elder Goddess of Virtue (Original Timeline)",
+        "baseName": "Cetrion",
+        "version": "Original timeline",
+        "realm": "Heavens",
+        "role": "Elder goddess"
+      },
+      {
+        "id": "kollector",
+        "name": "Kollector — Naknadan Tribute Master (Original Timeline)",
+        "baseName": "Kollector",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Tribute master"
+      },
+      {
+        "id": "ferra_torr",
+        "name": "Ferra/Torr — Symbiotic Brute Pair (Original Timeline)",
+        "baseName": "Ferra/Torr",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Rider and brute pair"
+      }
+    ],
+    "races": [
+      "Earthrealm Human",
+      "Edenian",
+      "Outworlder",
+      "Tarkatan",
+      "Shokan",
+      "Zaterran",
+      "Netherrealm Demon",
+      "Wraith",
+      "Specter",
+      "Cryomancer",
+      "Cyber Lin Kuei",
+      "Chaosrealmer",
+      "Seidan",
+      "Titan Construct",
+      "Elder God",
+      "Fallen Elder God",
+      "Soul Collective",
+      "Vaeternian Vampire",
+      "Kytinn",
+      "Osh-Tekk",
+      "Naknadan",
+      "Centaurian"
+    ],
+    "professions": [
+      "Kombatant",
+      "Realm Champion",
+      "Grandmaster",
+      "Sorcerer",
+      "Necromancer",
+      "Emperor",
+      "Empress",
+      "War General",
+      "Constable",
+      "Royal Guard",
+      "Assassin",
+      "Monk",
+      "Special Forces Operator",
+      "Crime Lord",
+      "Cyber Engineer",
+      "Bounty Hunter",
+      "Spirit Warrior",
+      "Titan Guardian",
+      "Law Marshal"
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "realmContinents": 18,
+    "globalBestiary": 108,
+    "hiddenTranscendentBeast": 1
+  }
+}

@@ -1,0 +1,30 @@
+# All Worlds Appearance Summary Package
+One folder per world, with category files. Some first-pass worlds include full settlement/key-location/flora/fauna visual summaries; remaining fast-pass worlds include compact environment counts but complete appearance extraction for appearance-bearing entities.
+
+- land-of-dawn-grand-world: index_size=790
+- planet-china-tianxia-dragon-mandala: index_size=720
+- planet-japan-yamato-no-hoshigami-mandala: index_size=733
+- planet-nepal-swayambhu-mandala: index_size=664
+- planet-nepal-swayambhu-vajra-mandala-world-list: index_size=757
+- world-of-avengers-doctor-strange-and-spider-man: index_size=699
+- world-of-ben-10-grand-omnitrix: index_size=678
+- world-of-dc-grand-multiverse: index_size=818
+- world-of-demon-slayer-grand-nightfall: index_size=667
+- world-of-disney-grand-storybook: index_size=681
+- world-of-dragon-ball-grand-multiverse: index_size=668
+- world-of-eon-aetherion-tomorrow: index_size=694
+- world-of-guilty-gear-grand-backyard: index_size=686
+- world-of-marvel-grand-multiverse-v2: index_size=864
+- world-of-naruto-grand-shinobi-multiverse: index_size=694
+- world-of-one-piece-grand-line: index_size=645
+- world-of-power-rangers-grand-morphin-grid: index_size=711
+- world-of-ryukendo-x-kamen-rider-grand-henshin: index_size=723
+- world-of-solo-leveling-grand-hunter-monarch: index_size=717
+- world-of-street-fighter-grand-world-warrior: index_size=709
+- world-of-super-smash-bros-grand-crossover: index_size=711
+- world-of-tekken-grand-iron-fist: index_size=668
+- world-of-transformers-grand-cybertronian: index_size=696
+- world-of-velvet-eclipse-safe-mature-anime-dark-fantasy: index_size=723
+- world-of-zen-hidden-continents: index_size=813
+- world-of-zen-major-continents: index_size=766
+- world-of-zen-swnargah-hidden-continent: index_size=767

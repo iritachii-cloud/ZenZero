@@ -1,0 +1,1268 @@
+# Planet China — Tianxia Dragon Mandala
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+## Master Catalog — primordialCosmicDaoistFolkBuddhistBeings
+Tao
+Wuji
+Taiji
+Chaos Egg
+Pangu
+Hundun
+Tian
+Shangdi
+Taiyi
+Jade Emperor
+Yuanshi Tianzun
+Lingbao Tianzun
+Daode Tianzun
+Queen Mother of the West
+King Father of the East
+Doumu
+Ziwei Dadi
+Gouchen Dadi
+Houtu
+Taiyi Jiuku Tianzun
+Changsheng Dadi
+Xuanwu
+Zhenwu
+Wufang Shangdi
+Five Directional Emperors
+Sanguan Dadi
+Heavenly Official
+Earthly Official
+Water Official
+Three Stars
+Fu Xing
+Lu Xing
+Shou Xing
+Three Sovereigns
+Five Emperors
+Huaxu
+Fuxi
+Nuwa
+Shennong
+Suiren
+Youchao
+Cangjie
+Yellow Emperor
+Yan Emperor
+Shaohao
+Zhuanxu
+Emperor Ku
+Emperor Yao
+Emperor Shun
+Yu the Great
+Hou Ji
+Chiyou
+Xingtian
+Kuafu
+Gonggong
+Zhurong
+Chang'e
+Hou Yi
+Xihe
+Wangshu
+Nuba
+Jiutian Xuannu
+Leigong
+Dianmu
+Fengbo
+Yushi
+Yunzhongzi
+Hebo
+Luoshen
+Dragon King of the East Sea
+Dragon King of the South Sea
+Dragon King of the West Sea
+Dragon King of the North Sea
+Ao Guang
+Ao Qin
+Ao Run
+Ao Shun
+Zao Jun
+Tudigong
+Chenghuang
+Wenchang Wang
+Kui Xing
+Caishen
+Zhao Gongming
+Bi Gan
+Fan Li
+Guan Yu
+Mazu
+Lu Ban
+Yue Lao
+Can Nü
+Baosheng Dadi
+Chen Jinggu
+Wong Tai Sin
+Zhong Kui
+Ji Gong
+Sun Wukong
+Nezha
+Erlang Shen
+Xiaotian Quan
+Shentu
+Yulü
+Qin Qiong
+Yuchi Gong
+Wei Tuo
+Skanda
+Sangharama
+Four Heavenly Kings
+Dhritarashtra
+Virudhaka
+Virupaksha
+Vaisravana
+Shakyamuni Buddha
+Amitabha Buddha
+Amitayus Buddha
+Vairocana Buddha
+Medicine Buddha
+Maitreya Buddha
+Guanyin
+Thousand-Armed Guanyin
+Manjushri
+Samantabhadra
+Ksitigarbha
+Acala
+Ucchusma
+Bodhidharma
+Xuanzang
+Huineng
+Budai
+
+## Master Catalog — eightImmortalsAndDaoistImmortals
+Lü Dongbin
+Li Tieguai
+Han Xiangzi
+He Xiangu
+Lan Caihe
+Zhang Guolao
+Cao Guojiu
+Zhongli Quan
+Peng Zu
+Anqi Sheng
+Wei Boyang
+Ge Hong
+Zhang Daoling
+Xu Xun
+Chen Tuan
+Wang Chongyang
+Qiu Chuji
+Magu
+Liu Haichan
+
+## Master Catalog — divineProtectorsAndHeroicProtectors
+Sun Wukong
+Nezha
+Erlang Shen
+Zhong Kui
+Guan Yu
+Wei Tuo
+Skanda
+Sangharama
+Qin Qiong
+Yuchi Gong
+Shentu
+Yulü
+Four Heavenly Kings
+Dragon Kings
+Zhenwu
+Xuanwu
+Jiutian Xuannu
+Mazu
+Chen Jinggu
+Baosheng Dadi
+Wong Tai Sin
+Marshal Ma
+Marshal Zhao
+Marshal Wen
+Marshal Guan
+Tianpeng Yuanshuai
+Xiaotian Quan
+Menshen
+Lu Dongbin
+Ji Gong
+Guanyin
+Ksitigarbha
+Acala
+Ucchusma
+
+## Master Catalog — journeyInvestitureThreeKingdomsWaterMarginFigures
+Sun Wukong
+Tang Sanzang
+Zhu Bajie
+Sha Wujing
+White Dragon Horse
+Red Boy
+Princess Iron Fan
+Bull Demon King
+White Bone Demon
+Six-Eared Macaque
+Yellow Wind Demon
+King Golden Horn
+King Silver Horn
+Spider Demons
+Scorpion Demoness
+Nine-Headed Beast
+Dapeng
+Jiang Ziya
+Daji
+King Zhou of Shang
+King Wen of Zhou
+King Wu of Zhou
+Boyi Kao
+Wen Zhong
+Shen Gongbao
+Lei Zhenzi
+Yang Jian
+Huang Feihu
+Tu Xingsun
+Deng Chanyu
+Yunxiao
+Qiongxiao
+Bixiao
+Liu Bei
+Guan Yu
+Zhang Fei
+Zhuge Liang
+Cao Cao
+Sun Quan
+Zhao Yun
+Ma Chao
+Huang Zhong
+Lü Bu
+Diao Chan
+Sima Yi
+Zhou Yu
+Lu Xun
+Dong Zhuo
+Yuan Shao
+Sun Jian
+Sun Ce
+Pang Tong
+Song Jiang
+Lu Junyi
+Wu Yong
+Gongsun Sheng
+Guan Sheng
+Lin Chong
+Qin Ming
+Huyan Zhuo
+Hua Rong
+Chai Jin
+Li Ying
+Zhu Tong
+Lu Zhishen
+Wu Song
+Dong Ping
+Zhang Qing
+Yang Zhi
+Xu Ning
+Suo Chao
+Dai Zong
+Li Kui
+Shi Jin
+Yan Qing
+
+## Master Catalog — monstersBeastsSpiritsDemons
+Dragon
+Azure Dragon
+White Tiger
+Vermilion Bird
+Black Tortoise
+Yellow Dragon
+Qilin
+Fenghuang
+Pixiu
+Bi'an
+Chiwen
+Pulao
+Suanni
+Baxia
+Yazi
+Chaofeng
+Qiuniu
+Longma
+Feilong
+Yinglong
+Jiaolong
+Shenlong
+Tianlong
+Dilong
+Fucanglong
+Taotie
+Hundun
+Qiongqi
+Taowu
+Nian
+Jiangshi
+Huli Jing
+Nine-Tailed Fox
+Tiangou
+Baigujing
+Aoyin
+Ba Jiao Gui
+Chimei
+Wangliang
+Wangxiang
+Yaoguai
+Yaomo
+Mogwai
+Gui
+Yaojing
+Luocha
+Yaksha
+Rakshasa
+Dijiang
+Kaiming Beast
+Zhulong
+Xiangliu
+Bashe
+Tengshe
+Bai Ze
+Kui
+Kui Niu
+Xiezhi
+Luduan
+Bifang
+Chongming Bird
+Jingwei
+Peng
+Kun
+Yuqiang
+Zouwu
+Zhenniao
+Guhuo Niao
+Shangyang
+Jinwu
+Sanzuwu
+Three-Legged Crow
+Yayu
+Feilian
+Tianma
+White Snake
+Green Snake
+Lady White Snake
+Xiao Qing
+Banana Tree Ghost
+Banyan Tree Spirit
+Hungry Ghost
+Water Ghost
+Drowned Ghost
+Mountain Spirit
+River Spirit
+Tree Spirit
+Stone Spirit
+
+## Master Catalog — dynastiesKingdomsStatesRegimesEras
+Three Sovereigns
+Five Emperors
+Xia
+Shang
+Western Zhou
+Eastern Zhou
+Spring and Autumn
+Warring States
+Qin
+Western Han
+Xin
+Eastern Han
+Three Kingdoms
+Cao Wei
+Shu Han
+Eastern Wu
+Western Jin
+Eastern Jin
+Sixteen Kingdoms
+Northern Wei
+Eastern Wei
+Western Wei
+Northern Qi
+Northern Zhou
+Liu Song
+Southern Qi
+Liang
+Chen
+Sui
+Tang
+Wu Zhou
+Five Dynasties
+Later Liang
+Later Tang
+Later Jin
+Later Han
+Later Zhou
+Ten Kingdoms
+Northern Song
+Southern Song
+Liao
+Western Xia
+Jin
+Yuan
+Ming
+Southern Ming
+Later Jin
+Qing
+Taiping Heavenly Kingdom
+Republic of China
+Beiyang Government
+Nanjing Nationalist Government
+People's Republic of China
+Hong Kong SAR
+Macao SAR
+Taiwan / Republic of China
+
+## Master Catalog — rulersEmperorsKingsFoundersPoliticalLeaders
+Yellow Emperor
+Yan Emperor
+Emperor Yao
+Emperor Shun
+Yu the Great
+Tang of Shang
+King Wen of Zhou
+King Wu of Zhou
+Duke of Zhou
+King You of Zhou
+Duke Huan of Qi
+Duke Wen of Jin
+King Goujian of Yue
+King Fuchai of Wu
+Qin Shi Huang
+Qin Er Shi
+Liu Bang
+Emperor Wen of Han
+Emperor Wu of Han
+Wang Mang
+Emperor Guangwu of Han
+Cao Cao
+Cao Pi
+Liu Bei
+Sun Quan
+Sima Yan
+Emperor Wen of Sui
+Emperor Yang of Sui
+Emperor Gaozu of Tang
+Emperor Taizong of Tang
+Wu Zetian
+Emperor Xuanzong of Tang
+Zhao Kuangyin
+Kublai Khan
+Hongwu Emperor
+Yongle Emperor
+Wanli Emperor
+Chongzhen Emperor
+Nurhaci
+Hong Taiji
+Shunzhi Emperor
+Kangxi Emperor
+Yongzheng Emperor
+Qianlong Emperor
+Jiaqing Emperor
+Daoguang Emperor
+Xianfeng Emperor
+Tongzhi Emperor
+Guangxu Emperor
+Xuantong Emperor
+Empress Dowager Cixi
+Sun Yat-sen
+Yuan Shikai
+Chiang Kai-shek
+Mao Zedong
+Zhou Enlai
+Liu Shaoqi
+Deng Xiaoping
+Jiang Zemin
+Hu Jintao
+Xi Jinping
+Li Qiang
+Zhao Leji
+Wang Huning
+Cai Qi
+Ding Xuexiang
+Li Xi
+Han Zheng
+
+## Master Catalog — socialHierarchyCasteEquivalentRanksSubgroups
+Emperor
+Empress Dowager
+Empress
+Imperial Consort
+Crown Prince
+Imperial Prince
+Princess
+Imperial Clan
+Wang
+Gong
+Hou
+Bo
+Zi
+Nan
+Zhuhou
+Qing
+Dafu
+Shi
+Shumin
+Scholar-Official
+Gentry
+Literati
+Mandarin
+Eunuch
+Court Lady
+Banner Noble
+Bannerman
+Eight Banner Household
+Soldier Household
+Artisan Household
+Merchant Household
+Peasant Household
+Tenant Farmer
+Landlord
+Clan Elder
+Lineage Head
+Village Headman
+Yamen Runner
+Clerk
+Monk
+Daoist Priest
+Nun
+Merchant Guild
+Salt Merchant
+Scholar
+Farmer
+Artisan
+Merchant
+Soldier
+Servant
+Bondservant
+Jianmin
+Tanka
+Danjia
+Tongsheng
+Shengyuan
+Xiucai
+Gongsheng
+Juren
+Jieyuan
+Gongshi
+Huiyuan
+Jinshi
+Zhuangyuan
+Bangyan
+Tanhua
+
+## Master Catalog — officialEthnicGroupsOfChina
+Han
+Zhuang
+Hui
+Manchu
+Uyghur
+Miao
+Yi
+Tujia
+Tibetan
+Mongol
+Dong
+Bouyei
+Yao
+Bai
+Korean
+Hani
+Li
+Kazakh
+Dai
+She
+Lisu
+Gelao
+Dongxiang
+Gaoshan
+Lahu
+Shui
+Va
+Naxi
+Qiang
+Tu
+Mulao
+Xibe
+Kirgiz
+Daur
+Jingpo
+Salar
+Blang
+Maonan
+Tajik
+Pumi
+Achang
+Nu
+Ewenki
+Jing
+Jino
+Deang
+Uzbek
+Russian
+Yugur
+Bonan
+Monba
+Oroqen
+Derung
+Tatar
+Hezhe
+Lhoba
+
+## Master Catalog — armiesMilitaryOrdersUnitsForces
+Terracotta Army
+Qin Army
+Han Army
+Northern Army
+Southern Army
+Imperial Guards
+Tiger and Leopard Cavalry
+Xiliang Cavalry
+Shu Han Army
+Wei Army
+Wu Army
+Tang Imperial Army
+Fubing System
+Shence Army
+Song Imperial Army
+Yue Family Army
+Mongol Yuan Army
+Ming Army
+Jinyiwei
+Shenjiying
+Qi Jiguang's Army
+Qing Eight Banners
+Manchu Eight Banners
+Mongol Eight Banners
+Han Eight Banners
+Plain Yellow Banner
+Bordered Yellow Banner
+Plain White Banner
+Bordered White Banner
+Plain Red Banner
+Bordered Red Banner
+Plain Blue Banner
+Bordered Blue Banner
+Green Standard Army
+Xiang Army
+Huai Army
+Beiyang Army
+New Army
+National Revolutionary Army
+Eighth Route Army
+New Fourth Army
+Chinese Red Army
+People's Liberation Army
+PLA Ground Force
+PLA Navy
+PLA Air Force
+PLA Rocket Force
+PLA Aerospace Force
+PLA Cyberspace Force
+PLA Information Support Force
+People's Armed Police
+Militia of China
+
+## Master Catalog — philosophersSagesStrategistsScholarsInventorsWritersArtists
+Confucius
+Laozi
+Zhuangzi
+Mencius
+Xunzi
+Mozi
+Han Feizi
+Li Si
+Sun Tzu
+Wu Qi
+Guan Zhong
+Shang Yang
+Dong Zhongshu
+Zhu Xi
+Wang Yangming
+Sima Qian
+Ban Zhao
+Ban Gu
+Cai Lun
+Zhang Heng
+Hua Tuo
+Zhang Zhongjing
+Zu Chongzhi
+Xuanzang
+Yijing
+Du Fu
+Li Bai
+Wang Wei
+Bai Juyi
+Han Yu
+Liu Zongyuan
+Su Shi
+Sima Guang
+Shen Kuo
+Su Song
+Yue Fei
+Wen Tianxiang
+Zheng He
+Li Shizhen
+Xu Guangqi
+Song Yingxing
+Cao Xueqin
+Luo Guanzhong
+Shi Nai'an
+Wu Cheng'en
+Pu Songling
+Tang Xianzu
+Guan Hanqing
+Wang Xizhi
+Gu Kaizhi
+Wu Daozi
+Zhao Mengfu
+Huang Gongwang
+Shen Zhou
+Tang Yin
+Dong Qichang
+Qi Baishi
+Zhang Daqian
+Xu Beihong
+Lu Xun
+Lao She
+Ba Jin
+Qian Zhongshu
+Eileen Chang
+Jin Yong
+Mo Yan
+Yu Hua
+Liu Cixin
+Bei Dao
+Ai Qing
+Ai Weiwei
+
+## Master Catalog — modernPublicFiguresCelebritiesBusinessScientistsAthletes
+Xi Jinping
+Peng Liyuan
+Li Qiang
+Zhao Leji
+Wang Huning
+Cai Qi
+Ding Xuexiang
+Li Xi
+Han Zheng
+Hu Jintao
+Jiang Zemin
+Deng Xiaoping
+Mao Zedong
+Zhou Enlai
+Sun Yat-sen
+Chiang Kai-shek
+Soong Ching-ling
+Soong Mei-ling
+Qian Xuesen
+Tu Youyou
+Yuan Longping
+Yang Chen-Ning
+Tsung-Dao Lee
+Charles Kao
+Steven Chu
+Shiing-Shen Chern
+Zhang Yitang
+Shing-Tung Yau
+Kai-Fu Lee
+Jack Ma
+Pony Ma
+Robin Li
+Ren Zhengfei
+Lei Jun
+Zhang Yiming
+Wang Chuanfu
+Liang Wenfeng
+Jensen Huang
+Lisa Su
+Bruce Lee
+Jackie Chan
+Jet Li
+Donnie Yen
+Chow Yun-fat
+Tony Leung
+Stephen Chow
+Andy Lau
+Leslie Cheung
+Anita Mui
+Teresa Teng
+Faye Wong
+Jay Chou
+Eason Chan
+G.E.M.
+Jackson Wang
+Lay Zhang
+Gong Li
+Zhang Ziyi
+Fan Bingbing
+Liu Yifei
+Zhao Liying
+Yang Mi
+Dilraba Dilmurat
+Michelle Yeoh
+Simu Liu
+Yao Ming
+Liu Xiang
+Li Na
+Gu Ailing
+Ma Long
+Fan Zhendong
+Sun Yingsha
+Deng Yaping
+Lang Ping
+Fu Mingxia
+Wu Minxia
+Sun Yang
+Ning Zetao
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Human is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Huaxia Human
+Huaxia Human, category: Race / Species / Class, visual identity: Huaxia Human is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Huaxia Human is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Han Celestial
+Han Celestial, category: Race / Species / Class, visual identity: Han Celestial is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Han Celestial is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zhuang Riverborn
+Zhuang Riverborn, category: Race / Species / Class, visual identity: Zhuang Riverborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Zhuang Riverborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hui Moon-Merchant
+Hui Moon-Merchant, category: Race / Species / Class, visual identity: Hui Moon-Merchant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Hui Moon-Merchant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Manchu Bannerborn
+Manchu Bannerborn, category: Race / Species / Class, visual identity: Manchu Bannerborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Manchu Bannerborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Uyghur Silk-Star Nomad
+Uyghur Silk-Star Nomad, category: Race / Species / Class, visual identity: Uyghur Silk-Star Nomad is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Uyghur Silk-Star Nomad is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Miao Silver-Horn Elf
+Miao Silver-Horn Elf, category: Race / Species / Class, visual identity: Miao Silver-Horn Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Miao Silver-Horn Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yi Flame-Mountain Folk
+Yi Flame-Mountain Folk, category: Race / Species / Class, visual identity: Yi Flame-Mountain Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Yi Flame-Mountain Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tujia Earth-Tower Folk
+Tujia Earth-Tower Folk, category: Race / Species / Class, visual identity: Tujia Earth-Tower Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Tujia Earth-Tower Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tibetan Snow-Lotus Mystic
+Tibetan Snow-Lotus Mystic, category: Race / Species / Class, visual identity: Tibetan Snow-Lotus Mystic is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Tibetan Snow-Lotus Mystic is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mongol Sky-Steppe Rider
+Mongol Sky-Steppe Rider, category: Race / Species / Class, visual identity: Mongol Sky-Steppe Rider is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Mongol Sky-Steppe Rider is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dong Wind-Bridge Artisan
+Dong Wind-Bridge Artisan, category: Race / Species / Class, visual identity: Dong Wind-Bridge Artisan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Dong Wind-Bridge Artisan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yao Forest Shaman
+Yao Forest Shaman, category: Race / Species / Class, visual identity: Yao Forest Shaman is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Yao Forest Shaman is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bai Lake-Spirit Clan
+Bai Lake-Spirit Clan, category: Race / Species / Class, visual identity: Bai Lake-Spirit Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Bai Lake-Spirit Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hani Terrace Elf
+Hani Terrace Elf, category: Race / Species / Class, visual identity: Hani Terrace Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Hani Terrace Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dai Water-Lotus Folk
+Dai Water-Lotus Folk, category: Race / Species / Class, visual identity: Dai Water-Lotus Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Dai Water-Lotus Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Naxi Star-Script Keeper
+Naxi Star-Script Keeper, category: Race / Species / Class, visual identity: Naxi Star-Script Keeper is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Naxi Star-Script Keeper is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Qiang Watchtower Dwarf
+Qiang Watchtower Dwarf, category: Race / Species / Class, visual identity: Qiang Watchtower Dwarf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Qiang Watchtower Dwarf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jing Sea-Pearl Folk
+Jing Sea-Pearl Folk, category: Race / Species / Class, visual identity: Jing Sea-Pearl Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Jing Sea-Pearl Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lhoba Cloud-Hunter
+Lhoba Cloud-Hunter, category: Race / Species / Class, visual identity: Lhoba Cloud-Hunter is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Lhoba Cloud-Hunter is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragonkin
+Dragonkin, category: Race / Species / Class, visual identity: Dragonkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Dragonkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — True Dragon
+True Dragon, category: Race / Species / Class, visual identity: True Dragon is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: True Dragon is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Azure Dragonborn
+Azure Dragonborn, category: Race / Species / Class, visual identity: Azure Dragonborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Azure Dragonborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — White Tigerkin
+White Tigerkin, category: Race / Species / Class, visual identity: White Tigerkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: White Tigerkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vermilion Phoenixkin
+Vermilion Phoenixkin, category: Race / Species / Class, visual identity: Vermilion Phoenixkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Vermilion Phoenixkin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Black Tortoisekin
+Black Tortoisekin, category: Race / Species / Class, visual identity: Black Tortoisekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Black Tortoisekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Qilin Noble
+Qilin Noble, category: Race / Species / Class, visual identity: Qilin Noble is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Qilin Noble is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fenghuang Celestial
+Fenghuang Celestial, category: Race / Species / Class, visual identity: Fenghuang Celestial is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Fenghuang Celestial is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Pixiu Guardian
+Pixiu Guardian, category: Race / Species / Class, visual identity: Pixiu Guardian is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Pixiu Guardian is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Huli Jing Fox Spirit
+Huli Jing Fox Spirit, category: Race / Species / Class, visual identity: Huli Jing Fox Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Huli Jing Fox Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nine-Tailed Fox Spirit
+Nine-Tailed Fox Spirit, category: Race / Species / Class, visual identity: Nine-Tailed Fox Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Nine-Tailed Fox Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Snake Spirit
+Snake Spirit, category: Race / Species / Class, visual identity: Snake Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Snake Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — White Serpent Clan
+White Serpent Clan, category: Race / Species / Class, visual identity: White Serpent Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: White Serpent Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Green Serpent Clan
+Green Serpent Clan, category: Race / Species / Class, visual identity: Green Serpent Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Green Serpent Clan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jiangshi Revenant
+Jiangshi Revenant, category: Race / Species / Class, visual identity: Jiangshi Revenant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Jiangshi Revenant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yaoguai
+Yaoguai, category: Race / Species / Class, visual identity: Yaoguai is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Yaoguai is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yaojing
+Yaojing, category: Race / Species / Class, visual identity: Yaojing is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Yaojing is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demonborn
+Demonborn, category: Race / Species / Class, visual identity: Demonborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Demonborn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Luocha Devil
+Luocha Devil, category: Race / Species / Class, visual identity: Luocha Devil is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Luocha Devil is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rakshasa Warrior
+Rakshasa Warrior, category: Race / Species / Class, visual identity: Rakshasa Warrior is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Rakshasa Warrior is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yaksha Guardian
+Yaksha Guardian, category: Race / Species / Class, visual identity: Yaksha Guardian is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Yaksha Guardian is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shan Hai Beastfolk
+Shan Hai Beastfolk, category: Race / Species / Class, visual identity: Shan Hai Beastfolk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Shan Hai Beastfolk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kun-Peng Giant
+Kun-Peng Giant, category: Race / Species / Class, visual identity: Kun-Peng Giant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Kun-Peng Giant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Peng Sky Titan
+Peng Sky Titan, category: Race / Species / Class, visual identity: Peng Sky Titan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Peng Sky Titan is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — River Spirit
+River Spirit, category: Race / Species / Class, visual identity: River Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: River Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mountain Spirit
+Mountain Spirit, category: Race / Species / Class, visual identity: Mountain Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Mountain Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tree Spirit
+Tree Spirit, category: Race / Species / Class, visual identity: Tree Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Tree Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Stone Spirit
+Stone Spirit, category: Race / Species / Class, visual identity: Stone Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Stone Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lake Maiden
+Lake Maiden, category: Race / Species / Class, visual identity: Lake Maiden is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Lake Maiden is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon Rabbit Folk
+Moon Rabbit Folk, category: Race / Species / Class, visual identity: Moon Rabbit Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Moon Rabbit Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sun Crow Folk
+Sun Crow Folk, category: Race / Species / Class, visual identity: Sun Crow Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Sun Crow Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Star Immortal
+Star Immortal, category: Race / Species / Class, visual identity: Star Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Star Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daoist Immortal
+Daoist Immortal, category: Race / Species / Class, visual identity: Daoist Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Daoist Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Buddhist Deva
+Buddhist Deva, category: Race / Species / Class, visual identity: Buddhist Deva is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Buddhist Deva is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial Angel
+Celestial Angel, category: Race / Species / Class, visual identity: Celestial Angel is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Celestial Angel is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Thunder Spirit
+Thunder Spirit, category: Race / Species / Class, visual identity: Thunder Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Thunder Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Storm Djinn
+Storm Djinn, category: Race / Species / Class, visual identity: Storm Djinn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Storm Djinn is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underworld Judgekin
+Underworld Judgekin, category: Race / Species / Class, visual identity: Underworld Judgekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Underworld Judgekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ghost Envoy
+Ghost Envoy, category: Race / Species / Class, visual identity: Ghost Envoy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Ghost Envoy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Banner Spirit
+Banner Spirit, category: Race / Species / Class, visual identity: Banner Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Banner Spirit is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Terracotta Golem
+Terracotta Golem, category: Race / Species / Class, visual identity: Terracotta Golem is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Terracotta Golem is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bronze Automaton
+Bronze Automaton, category: Race / Species / Class, visual identity: Bronze Automaton is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Bronze Automaton is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jade Construct
+Jade Construct, category: Race / Species / Class, visual identity: Jade Construct is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Jade Construct is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ink-Painting Homunculus
+Ink-Painting Homunculus, category: Race / Species / Class, visual identity: Ink-Painting Homunculus is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Ink-Painting Homunculus is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Silk-Wing Fairy
+Silk-Wing Fairy, category: Race / Species / Class, visual identity: Silk-Wing Fairy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Silk-Wing Fairy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lotus Fairy
+Lotus Fairy, category: Race / Species / Class, visual identity: Lotus Fairy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Lotus Fairy is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bamboo Elf
+Bamboo Elf, category: Race / Species / Class, visual identity: Bamboo Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Bamboo Elf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Peach Immortal
+Peach Immortal, category: Race / Species / Class, visual identity: Peach Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Peach Immortal is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dwarf Smith of Kunlun
+Dwarf Smith of Kunlun, category: Race / Species / Class, visual identity: Dwarf Smith of Kunlun is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Dwarf Smith of Kunlun is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cloud Giant
+Cloud Giant, category: Race / Species / Class, visual identity: Cloud Giant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Cloud Giant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea Dragon Court Noble
+Sea Dragon Court Noble, category: Race / Species / Class, visual identity: Sea Dragon Court Noble is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Sea Dragon Court Noble is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Black-Water Naga
+Black-Water Naga, category: Race / Species / Class, visual identity: Black-Water Naga is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Black-Water Naga is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Coral Mermaid
+Coral Mermaid, category: Race / Species / Class, visual identity: Coral Mermaid is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Coral Mermaid is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Abyssal Tortoise Sage
+Abyssal Tortoise Sage, category: Race / Species / Class, visual identity: Abyssal Tortoise Sage is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Abyssal Tortoise Sage is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Earthforge Molekin
+Earthforge Molekin, category: Race / Species / Class, visual identity: Earthforge Molekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Earthforge Molekin is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Cave Dwarf
+Crystal Cave Dwarf, category: Race / Species / Class, visual identity: Crystal Cave Dwarf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Crystal Cave Dwarf is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Eunuch Wraith
+Shadow Eunuch Wraith, category: Race / Species / Class, visual identity: Shadow Eunuch Wraith is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Shadow Eunuch Wraith is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mandarin Cranefolk
+Mandarin Cranefolk, category: Race / Species / Class, visual identity: Mandarin Cranefolk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Mandarin Cranefolk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Carp Ascendant
+Carp Ascendant, category: Race / Species / Class, visual identity: Carp Ascendant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Carp Ascendant is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Golden Monkey Folk
+Golden Monkey Folk, category: Race / Species / Class, visual identity: Golden Monkey Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Golden Monkey Folk is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tianma Centaur
+Tianma Centaur, category: Race / Species / Class, visual identity: Tianma Centaur is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., landscape/body/structure: Tianma Centaur is a China-inspired fantasy race/species/class category in Planet China: Tianxia Dragon Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sage Emperor
+Sage Emperor, category: Profession, visual identity: Sage Emperor is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Sage Emperor is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Empress Oracle
+Empress Oracle, category: Profession, visual identity: Empress Oracle is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Empress Oracle is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Celestial Minister
+Celestial Minister, category: Profession, visual identity: Celestial Minister is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Celestial Minister is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mandarin Mage
+Mandarin Mage, category: Profession, visual identity: Mandarin Mage is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Mandarin Mage is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Daoist Priest
+Daoist Priest, category: Profession, visual identity: Daoist Priest is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Daoist Priest is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Buddhist Monk
+Buddhist Monk, category: Profession, visual identity: Buddhist Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Buddhist Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nun of Mercy
+Nun of Mercy, category: Profession, visual identity: Nun of Mercy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Nun of Mercy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Slayer
+Demon Slayer, category: Profession, visual identity: Demon Slayer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Demon Slayer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Tamer
+Dragon Tamer, category: Profession, visual identity: Dragon Tamer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Dragon Tamer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Qilin Rider
+Qilin Rider, category: Profession, visual identity: Qilin Rider is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Qilin Rider is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Phoenix Summoner
+Phoenix Summoner, category: Profession, visual identity: Phoenix Summoner is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Phoenix Summoner is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Swordsman
+Magic Swordsman, category: Profession, visual identity: Magic Swordsman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Magic Swordsman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jade Alchemist
+Jade Alchemist, category: Profession, visual identity: Jade Alchemist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Jade Alchemist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ink Sorcerer
+Ink Sorcerer, category: Profession, visual identity: Ink Sorcerer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Ink Sorcerer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Seal Master
+Seal Master, category: Profession, visual identity: Seal Master is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Seal Master is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Talisman Wizard
+Talisman Wizard, category: Profession, visual identity: Talisman Wizard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Talisman Wizard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Thunder General
+Thunder General, category: Profession, visual identity: Thunder General is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Thunder General is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — River Priestess
+River Priestess, category: Profession, visual identity: River Priestess is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: River Priestess is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mountain Shaman
+Mountain Shaman, category: Profession, visual identity: Mountain Shaman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Mountain Shaman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fox Spirit Dancer
+Fox Spirit Dancer, category: Profession, visual identity: Fox Spirit Dancer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Fox Spirit Dancer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Serpent Witch
+Serpent Witch, category: Profession, visual identity: Serpent Witch is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Serpent Witch is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Banner Cavalry Captain
+Banner Cavalry Captain, category: Profession, visual identity: Banner Cavalry Captain is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Banner Cavalry Captain is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Terracotta Commander
+Terracotta Commander, category: Profession, visual identity: Terracotta Commander is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Terracotta Commander is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Silk Road Merchant Prince
+Silk Road Merchant Prince, category: Profession, visual identity: Silk Road Merchant Prince is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Silk Road Merchant Prince is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tea Mystic
+Tea Mystic, category: Profession, visual identity: Tea Mystic is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Tea Mystic is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Peach Garden Healer
+Peach Garden Healer, category: Profession, visual identity: Peach Garden Healer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Peach Garden Healer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lotus Exorcist
+Lotus Exorcist, category: Profession, visual identity: Lotus Exorcist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Lotus Exorcist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Feng Shui Architect
+Feng Shui Architect, category: Profession, visual identity: Feng Shui Architect is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Feng Shui Architect is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Palace Astrologer
+Palace Astrologer, category: Profession, visual identity: Palace Astrologer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Palace Astrologer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chronicle Scribe
+Chronicle Scribe, category: Profession, visual identity: Chronicle Scribe is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Chronicle Scribe is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oracle Bone Reader
+Oracle Bone Reader, category: Profession, visual identity: Oracle Bone Reader is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Oracle Bone Reader is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bronze Ritualist
+Bronze Ritualist, category: Profession, visual identity: Bronze Ritualist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Bronze Ritualist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Guqin Bard
+Guqin Bard, category: Profession, visual identity: Guqin Bard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Guqin Bard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Opera Mask Warrior
+Opera Mask Warrior, category: Profession, visual identity: Opera Mask Warrior is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Opera Mask Warrior is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shadow Assassin
+Shadow Assassin, category: Profession, visual identity: Shadow Assassin is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Shadow Assassin is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Imperial Guard
+Imperial Guard, category: Profession, visual identity: Imperial Guard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Imperial Guard is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jinyiwei Spy
+Jinyiwei Spy, category: Profession, visual identity: Jinyiwei Spy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Jinyiwei Spy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Great Wall Warden
+Great Wall Warden, category: Profession, visual identity: Great Wall Warden is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Great Wall Warden is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Navy Dragon Admiral
+Navy Dragon Admiral, category: Profession, visual identity: Navy Dragon Admiral is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Navy Dragon Admiral is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Pearl Diver Mage
+Pearl Diver Mage, category: Profession, visual identity: Pearl Diver Mage is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Pearl Diver Mage is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Carp Ascension Monk
+Carp Ascension Monk, category: Profession, visual identity: Carp Ascension Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Carp Ascension Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cloud Step Archer
+Cloud Step Archer, category: Profession, visual identity: Cloud Step Archer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Cloud Step Archer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Moon Palace Adept
+Moon Palace Adept, category: Profession, visual identity: Moon Palace Adept is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Moon Palace Adept is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sun Crow Archer
+Sun Crow Archer, category: Profession, visual identity: Sun Crow Archer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Sun Crow Archer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mogao Fresco Monk
+Mogao Fresco Monk, category: Profession, visual identity: Mogao Fresco Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Mogao Fresco Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dunhuang Star Dancer
+Dunhuang Star Dancer, category: Profession, visual identity: Dunhuang Star Dancer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Dunhuang Star Dancer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Martial Monk
+Martial Monk, category: Profession, visual identity: Martial Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Martial Monk is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Qi Cultivator
+Qi Cultivator, category: Profession, visual identity: Qi Cultivator is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Qi Cultivator is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wuxia Hero
+Wuxia Hero, category: Profession, visual identity: Wuxia Hero is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Wuxia Hero is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Xianxia Immortal
+Xianxia Immortal, category: Profession, visual identity: Xianxia Immortal is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Xianxia Immortal is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Empress
+Demon Empress, category: Profession, visual identity: Demon Empress is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Demon Empress is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Underworld Judge
+Underworld Judge, category: Profession, visual identity: Underworld Judge is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Underworld Judge is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ghost Envoy
+Ghost Envoy, category: Profession, visual identity: Ghost Envoy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Ghost Envoy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jiangshi Hunter
+Jiangshi Hunter, category: Profession, visual identity: Jiangshi Hunter is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Jiangshi Hunter is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: Beast Tamer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Beast Tamer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: Summoner is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Summoner is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Contract Binder
+Spirit Contract Binder, category: Profession, visual identity: Spirit Contract Binder is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Spirit Contract Binder is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mecha-Bronze Artificer
+Mecha-Bronze Artificer, category: Profession, visual identity: Mecha-Bronze Artificer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Mecha-Bronze Artificer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Jade Golem Engineer
+Jade Golem Engineer, category: Profession, visual identity: Jade Golem Engineer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Jade Golem Engineer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Court Lady Strategist
+Court Lady Strategist, category: Profession, visual identity: Court Lady Strategist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Court Lady Strategist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Empress General
+Empress General, category: Profession, visual identity: Empress General is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Empress General is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Scholar-Official Strategist
+Scholar-Official Strategist, category: Profession, visual identity: Scholar-Official Strategist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Scholar-Official Strategist is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Village Head Mystic
+Village Head Mystic, category: Profession, visual identity: Village Head Mystic is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Village Head Mystic is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Clan Elder Seer
+Clan Elder Seer, category: Profession, visual identity: Clan Elder Seer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Clan Elder Seer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tianxia Cartographer
+Tianxia Cartographer, category: Profession, visual identity: Tianxia Cartographer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Tianxia Cartographer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Palace Envoy
+Dragon Palace Envoy, category: Profession, visual identity: Dragon Palace Envoy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Dragon Palace Envoy is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yellow Springs Ferryman
+Yellow Springs Ferryman, category: Profession, visual identity: Yellow Springs Ferryman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Yellow Springs Ferryman is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Black Tortoise Shieldbearer
+Black Tortoise Shieldbearer, category: Profession, visual identity: Black Tortoise Shieldbearer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., landscape/body/structure: Black Tortoise Shieldbearer is a fantasy profession tied to Chinese-inspired mythology, dynastic courts, martial sects, spirit contracts, demon wars, scholarship, craft, or ritual., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

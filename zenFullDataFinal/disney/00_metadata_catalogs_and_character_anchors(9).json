@@ -1,0 +1,2374 @@
+{
+  "splitPackage": "World of Disney Grand Storybook — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_disney_grand_storybook_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_character_anchors",
+  "topLevelData": {
+    "id": "world-of-disney-grand-storybook-atlas",
+    "name": "World of Disney",
+    "subtitle": "Grand Storybook Atlas with Disney Character Anchors",
+    "canonStatus": "Unofficial fan-made world database inspired by Disney Animation, classic Disney characters, princess stories, animal heroes, villains, musical realms, and storybook magic; not official Disney canon.",
+    "safetyPolicy": "All child, youth-coded, animal, tiny fairy, mascot, and non-human characters are described in family-friendly, non-sexualized visual terms only.",
+    "referenceGrounding": {
+      "officialDisneyHome": "Disney.com is the official home for Disney content and characters.",
+      "officialDisneyPrincessSite": "Disney Princess official site spotlights Moana, Rapunzel, Tiana, Ariel, Cinderella, Jasmine, Belle, Snow White, and other princess films.",
+      "officialTangledPage": "Disney's Tangled page describes Rapunzel living in a tower with Pascal and adventuring with Flynn Rider.",
+      "officialSnowWhitePage": "Disney's Snow White page describes Snow White, the Evil Queen, and the Seven Dwarfs."
+    },
+    "corePillars": [
+      "Disney Princess and royal kingdoms",
+      "Tangled and Corona lantern magic",
+      "Snow White forest and dwarf mines",
+      "Classic Mickey and Toonverse",
+      "Animal kingdoms and jungle adventures",
+      "Ocean, mermaid, and wayfinder realms",
+      "Frozen and Encanto family magic",
+      "Villains, dark fairies, witches, sea contracts, and underworld spirits",
+      "Adventure/future realms like Atlantis, Big Hero 6, Treasure Planet, Zootopia, and Lilo & Stitch"
+    ],
+    "characterAnchors": [
+      {
+        "id": "snow-white",
+        "name": "Snow White",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "gentle forest princess and heroine",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "youth-coded or classic fairy-tale heroine; strictly non-sexualized"
+      },
+      {
+        "id": "prince-florian",
+        "name": "Prince Florian",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "storybook prince",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "classic heroic prince"
+      },
+      {
+        "id": "evil-queen-grimhilde",
+        "name": "Evil Queen Grimhilde",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "jealous sorceress queen",
+        "gender": "female",
+        "rank": "S",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "doc",
+        "name": "Doc",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "dwarf leader",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "grumpy",
+        "name": "Grumpy",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "stubborn dwarf defender",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "happy",
+        "name": "Happy",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "joyful dwarf companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "sleepy",
+        "name": "Sleepy",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "sleepy dwarf companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "bashful",
+        "name": "Bashful",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "shy dwarf companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "sneezy",
+        "name": "Sneezy",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "sneezy dwarf companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic elder dwarf"
+      },
+      {
+        "id": "dopey",
+        "name": "Dopey",
+        "sourceStory": "Snow White and the Seven Dwarfs",
+        "role": "silent dwarf companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic dwarf"
+      },
+      {
+        "id": "cinderella",
+        "name": "Cinderella",
+        "sourceStory": "Cinderella",
+        "role": "kind dreamer and glass-slipper heroine",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "young adult fairy-tale heroine"
+      },
+      {
+        "id": "prince-charming",
+        "name": "Prince Charming",
+        "sourceStory": "Cinderella",
+        "role": "royal dance prince",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "young adult prince"
+      },
+      {
+        "id": "fairy-godmother",
+        "name": "Fairy Godmother",
+        "sourceStory": "Cinderella",
+        "role": "benevolent transformation fairy",
+        "gender": "female",
+        "rank": "S",
+        "ageSafetyNote": "elder magical mentor"
+      },
+      {
+        "id": "lady-tremaine",
+        "name": "Lady Tremaine",
+        "sourceStory": "Cinderella",
+        "role": "cold stepmother antagonist",
+        "gender": "female",
+        "rank": "A-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "anastasia-tremaine",
+        "name": "Anastasia Tremaine",
+        "sourceStory": "Cinderella",
+        "role": "stepsister with later redemption path",
+        "gender": "female",
+        "rank": "B",
+        "ageSafetyNote": "young adult comic noble"
+      },
+      {
+        "id": "drizella-tremaine",
+        "name": "Drizella Tremaine",
+        "sourceStory": "Cinderella",
+        "role": "vain stepsister",
+        "gender": "female",
+        "rank": "B",
+        "ageSafetyNote": "young adult comic noble"
+      },
+      {
+        "id": "aurora",
+        "name": "Aurora / Briar Rose",
+        "sourceStory": "Sleeping Beauty",
+        "role": "dreaming forest princess",
+        "gender": "female",
+        "rank": "A-",
+        "ageSafetyNote": "youth-coded or young fairy-tale heroine; strictly non-sexualized"
+      },
+      {
+        "id": "prince-phillip",
+        "name": "Prince Phillip",
+        "sourceStory": "Sleeping Beauty",
+        "role": "dragon-slaying prince",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "young adult prince"
+      },
+      {
+        "id": "maleficent",
+        "name": "Maleficent",
+        "sourceStory": "Sleeping Beauty",
+        "role": "dark fairy and dragon sorceress",
+        "gender": "female",
+        "rank": "SS",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "flora",
+        "name": "Flora",
+        "sourceStory": "Sleeping Beauty",
+        "role": "good fairy of leadership",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "elder fairy"
+      },
+      {
+        "id": "fauna",
+        "name": "Fauna",
+        "sourceStory": "Sleeping Beauty",
+        "role": "good fairy of kindness",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "elder fairy"
+      },
+      {
+        "id": "merryweather",
+        "name": "Merryweather",
+        "sourceStory": "Sleeping Beauty",
+        "role": "good fairy of courage",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "elder fairy"
+      },
+      {
+        "id": "ariel",
+        "name": "Ariel",
+        "sourceStory": "The Little Mermaid",
+        "role": "curious mermaid princess",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult mermaid heroine"
+      },
+      {
+        "id": "prince-eric",
+        "name": "Prince Eric",
+        "sourceStory": "The Little Mermaid",
+        "role": "sailor prince",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "young adult prince"
+      },
+      {
+        "id": "ursula",
+        "name": "Ursula",
+        "sourceStory": "The Little Mermaid",
+        "role": "sea witch contract-maker",
+        "gender": "female",
+        "rank": "SS-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "triton",
+        "name": "King Triton",
+        "sourceStory": "The Little Mermaid",
+        "role": "sea king and father",
+        "gender": "male",
+        "rank": "S+",
+        "ageSafetyNote": "elder sea king"
+      },
+      {
+        "id": "sebastian",
+        "name": "Sebastian",
+        "sourceStory": "The Little Mermaid",
+        "role": "crab court composer",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic animal companion"
+      },
+      {
+        "id": "flounder",
+        "name": "Flounder",
+        "sourceStory": "The Little Mermaid",
+        "role": "loyal fish companion",
+        "gender": "male",
+        "rank": "D",
+        "ageSafetyNote": "youth-coded animal companion; non-sexualized"
+      },
+      {
+        "id": "belle",
+        "name": "Belle",
+        "sourceStory": "Beauty and the Beast",
+        "role": "book-loving heroine",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "beast-prince-adam",
+        "name": "Beast / Prince Adam",
+        "sourceStory": "Beauty and the Beast",
+        "role": "cursed prince and redeemed beast",
+        "gender": "male",
+        "rank": "S-",
+        "ageSafetyNote": "young adult/monster-form prince"
+      },
+      {
+        "id": "gaston",
+        "name": "Gaston",
+        "sourceStory": "Beauty and the Beast",
+        "role": "boastful hunter antagonist",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "lumiere",
+        "name": "Lumiere",
+        "sourceStory": "Beauty and the Beast",
+        "role": "enchanted candelabra host",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "enchanted object"
+      },
+      {
+        "id": "cogsworth",
+        "name": "Cogsworth",
+        "sourceStory": "Beauty and the Beast",
+        "role": "enchanted clock steward",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "enchanted object"
+      },
+      {
+        "id": "mrs-potts",
+        "name": "Mrs. Potts",
+        "sourceStory": "Beauty and the Beast",
+        "role": "enchanted teapot caretaker",
+        "gender": "female",
+        "rank": "C+",
+        "ageSafetyNote": "elder enchanted object"
+      },
+      {
+        "id": "jasmine",
+        "name": "Jasmine",
+        "sourceStory": "Aladdin",
+        "role": "free-spirited Agrabah princess",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "aladdin",
+        "name": "Aladdin",
+        "sourceStory": "Aladdin",
+        "role": "street-smart diamond in the rough",
+        "gender": "male",
+        "rank": "A+",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "genie",
+        "name": "Genie",
+        "sourceStory": "Aladdin",
+        "role": "wish-granting cosmic trickster",
+        "gender": "male",
+        "rank": "SS+",
+        "ageSafetyNote": "magical being"
+      },
+      {
+        "id": "jafar",
+        "name": "Jafar",
+        "sourceStory": "Aladdin",
+        "role": "royal vizier sorcerer",
+        "gender": "male",
+        "rank": "SS-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "abu",
+        "name": "Abu",
+        "sourceStory": "Aladdin",
+        "role": "monkey companion",
+        "gender": "male",
+        "rank": "D+",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "raja",
+        "name": "Rajah",
+        "sourceStory": "Aladdin",
+        "role": "tiger guardian",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "animal guardian"
+      },
+      {
+        "id": "simba",
+        "name": "Simba",
+        "sourceStory": "The Lion King",
+        "role": "lion king and chosen heir",
+        "gender": "male",
+        "rank": "S",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "nala",
+        "name": "Nala",
+        "sourceStory": "The Lion King",
+        "role": "lioness heroine and queen",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "animal heroine"
+      },
+      {
+        "id": "mufasa",
+        "name": "Mufasa",
+        "sourceStory": "The Lion King",
+        "role": "wise lion king",
+        "gender": "male",
+        "rank": "S+",
+        "ageSafetyNote": "animal king"
+      },
+      {
+        "id": "scar",
+        "name": "Scar",
+        "sourceStory": "The Lion King",
+        "role": "scheming lion usurper",
+        "gender": "male",
+        "rank": "S",
+        "ageSafetyNote": "animal villain"
+      },
+      {
+        "id": "timon",
+        "name": "Timon",
+        "sourceStory": "The Lion King",
+        "role": "meerkat trickster companion",
+        "gender": "male",
+        "rank": "D+",
+        "ageSafetyNote": "comic animal companion"
+      },
+      {
+        "id": "pumbaa",
+        "name": "Pumbaa",
+        "sourceStory": "The Lion King",
+        "role": "warthog companion",
+        "gender": "male",
+        "rank": "D+",
+        "ageSafetyNote": "comic animal companion"
+      },
+      {
+        "id": "pocahontas",
+        "name": "Pocahontas",
+        "sourceStory": "Pocahontas",
+        "role": "nature-connected leader and bridge-builder",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "john-smith",
+        "name": "John Smith",
+        "sourceStory": "Pocahontas",
+        "role": "adventurer soldier",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "adult human adventurer"
+      },
+      {
+        "id": "grandmother-willow",
+        "name": "Grandmother Willow",
+        "sourceStory": "Pocahontas",
+        "role": "wise tree spirit",
+        "gender": "female",
+        "rank": "S",
+        "ageSafetyNote": "elder nature spirit"
+      },
+      {
+        "id": "mulan",
+        "name": "Mulan",
+        "sourceStory": "Mulan",
+        "role": "warrior who saves China",
+        "gender": "female",
+        "rank": "S",
+        "ageSafetyNote": "young adult warrior heroine"
+      },
+      {
+        "id": "li-shang",
+        "name": "Li Shang",
+        "sourceStory": "Mulan",
+        "role": "disciplined army captain",
+        "gender": "male",
+        "rank": "A+",
+        "ageSafetyNote": "young adult commander"
+      },
+      {
+        "id": "mushu",
+        "name": "Mushu",
+        "sourceStory": "Mulan",
+        "role": "small guardian dragon",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "comic dragon guardian"
+      },
+      {
+        "id": "shan-yu",
+        "name": "Shan Yu",
+        "sourceStory": "Mulan",
+        "role": "ruthless invader warlord",
+        "gender": "male",
+        "rank": "S-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "tiana",
+        "name": "Tiana",
+        "sourceStory": "The Princess and the Frog",
+        "role": "hard-working dreamer and princess",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "prince-naveen",
+        "name": "Prince Naveen",
+        "sourceStory": "The Princess and the Frog",
+        "role": "charming transformed prince",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "young adult prince"
+      },
+      {
+        "id": "dr-facilier",
+        "name": "Dr. Facilier",
+        "sourceStory": "The Princess and the Frog",
+        "role": "shadow-dealing voodoo villain",
+        "gender": "male",
+        "rank": "SS-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "mama-odie",
+        "name": "Mama Odie",
+        "sourceStory": "The Princess and the Frog",
+        "role": "blind bayou magic mentor",
+        "gender": "female",
+        "rank": "S",
+        "ageSafetyNote": "elder magic mentor"
+      },
+      {
+        "id": "rapunzel",
+        "name": "Rapunzel",
+        "sourceStory": "Tangled",
+        "role": "sun-drop princess with magical hair",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "flynn-rider-eugene-fitzherbert",
+        "name": "Flynn Rider / Eugene Fitzherbert",
+        "sourceStory": "Tangled",
+        "role": "charming thief turned hero",
+        "gender": "male",
+        "rank": "A+",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "mother-gothel",
+        "name": "Mother Gothel",
+        "sourceStory": "Tangled",
+        "role": "false mother and vanity villain",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "pascal",
+        "name": "Pascal",
+        "sourceStory": "Tangled",
+        "role": "chameleon companion",
+        "gender": "male",
+        "rank": "D",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "maximus",
+        "name": "Maximus",
+        "sourceStory": "Tangled",
+        "role": "royal guard horse",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "animal guardian"
+      },
+      {
+        "id": "merida",
+        "name": "Merida",
+        "sourceStory": "Brave",
+        "role": "archer princess of DunBroch",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "youth-coded or young heroine; strictly non-sexualized"
+      },
+      {
+        "id": "queen-elinor",
+        "name": "Queen Elinor",
+        "sourceStory": "Brave",
+        "role": "regal mother and bear-cursed queen",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "adult queen"
+      },
+      {
+        "id": "king-fergus",
+        "name": "King Fergus",
+        "sourceStory": "Brave",
+        "role": "boisterous warrior king",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "adult king"
+      },
+      {
+        "id": "moana",
+        "name": "Moana",
+        "sourceStory": "Moana",
+        "role": "wayfinder heroine of Motunui",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young heroine; strictly non-sexualized"
+      },
+      {
+        "id": "maui",
+        "name": "Maui",
+        "sourceStory": "Moana",
+        "role": "demigod trickster and shapeshifter",
+        "gender": "male",
+        "rank": "SS-",
+        "ageSafetyNote": "demigod"
+      },
+      {
+        "id": "te-fiti",
+        "name": "Te Fiti",
+        "sourceStory": "Moana",
+        "role": "island goddess of life",
+        "gender": "female",
+        "rank": "SS+",
+        "ageSafetyNote": "divine being"
+      },
+      {
+        "id": "tamatoa",
+        "name": "Tamatoa",
+        "sourceStory": "Moana",
+        "role": "giant treasure crab",
+        "gender": "male",
+        "rank": "S",
+        "ageSafetyNote": "monster villain"
+      },
+      {
+        "id": "raya",
+        "name": "Raya",
+        "sourceStory": "Raya and the Last Dragon",
+        "role": "independent warrior of Kumandra",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "young adult warrior heroine"
+      },
+      {
+        "id": "sisu",
+        "name": "Sisu",
+        "sourceStory": "Raya and the Last Dragon",
+        "role": "last dragon of water and trust",
+        "gender": "female",
+        "rank": "SS",
+        "ageSafetyNote": "dragon heroine"
+      },
+      {
+        "id": "namaari",
+        "name": "Namaari",
+        "sourceStory": "Raya and the Last Dragon",
+        "role": "Fang warrior rival",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult warrior"
+      },
+      {
+        "id": "elsa",
+        "name": "Elsa",
+        "sourceStory": "Frozen",
+        "role": "ice queen with magical power",
+        "gender": "female",
+        "rank": "S+",
+        "ageSafetyNote": "young adult queen"
+      },
+      {
+        "id": "anna",
+        "name": "Anna",
+        "sourceStory": "Frozen",
+        "role": "brave queen and sister heroine",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "kristoff",
+        "name": "Kristoff",
+        "sourceStory": "Frozen",
+        "role": "ice harvester hero",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "olaf",
+        "name": "Olaf",
+        "sourceStory": "Frozen",
+        "role": "living snowman companion",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "comic magical companion"
+      },
+      {
+        "id": "sven",
+        "name": "Sven",
+        "sourceStory": "Frozen",
+        "role": "reindeer companion",
+        "gender": "male",
+        "rank": "D+",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "hans",
+        "name": "Prince Hans",
+        "sourceStory": "Frozen",
+        "role": "deceptive prince antagonist",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "young adult villain"
+      },
+      {
+        "id": "mirabel-madrigal",
+        "name": "Mirabel Madrigal",
+        "sourceStory": "Encanto",
+        "role": "ordinary heroine of a magical family",
+        "gender": "female",
+        "rank": "A-",
+        "ageSafetyNote": "teen/young heroine; strictly non-sexualized"
+      },
+      {
+        "id": "isabela-madrigal",
+        "name": "Isabela Madrigal",
+        "sourceStory": "Encanto",
+        "role": "flower-gifted Madrigal sister",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "luisa-madrigal",
+        "name": "Luisa Madrigal",
+        "sourceStory": "Encanto",
+        "role": "super-strong Madrigal sister",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "bruno-madrigal",
+        "name": "Bruno Madrigal",
+        "sourceStory": "Encanto",
+        "role": "vision-gifted hidden uncle",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "adult magic-user"
+      },
+      {
+        "id": "asha",
+        "name": "Asha",
+        "sourceStory": "Wish",
+        "role": "wish-guided heroine",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young heroine; strictly non-sexualized"
+      },
+      {
+        "id": "star",
+        "name": "Star",
+        "sourceStory": "Wish",
+        "role": "living wish-star",
+        "gender": "neutral",
+        "rank": "S",
+        "ageSafetyNote": "magical companion"
+      },
+      {
+        "id": "mickey-mouse",
+        "name": "Mickey Mouse",
+        "sourceStory": "Mickey and Friends",
+        "role": "optimistic classic hero",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "classic mascot hero"
+      },
+      {
+        "id": "minnie-mouse",
+        "name": "Minnie Mouse",
+        "sourceStory": "Mickey and Friends",
+        "role": "graceful classic heroine",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "classic mascot heroine"
+      },
+      {
+        "id": "donald-duck",
+        "name": "Donald Duck",
+        "sourceStory": "Mickey and Friends",
+        "role": "temperamental comic hero",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "classic comic hero"
+      },
+      {
+        "id": "daisy-duck",
+        "name": "Daisy Duck",
+        "sourceStory": "Mickey and Friends",
+        "role": "confident classic heroine",
+        "gender": "female",
+        "rank": "B",
+        "ageSafetyNote": "classic comic heroine"
+      },
+      {
+        "id": "goofy",
+        "name": "Goofy",
+        "sourceStory": "Mickey and Friends",
+        "role": "good-hearted comic hero",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "classic comic hero"
+      },
+      {
+        "id": "pluto",
+        "name": "Pluto",
+        "sourceStory": "Mickey and Friends",
+        "role": "loyal dog companion",
+        "gender": "male",
+        "rank": "D+",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "pinocchio",
+        "name": "Pinocchio",
+        "sourceStory": "Pinocchio",
+        "role": "living puppet boy hero",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "childlike puppet; non-sexualized"
+      },
+      {
+        "id": "jiminy-cricket",
+        "name": "Jiminy Cricket",
+        "sourceStory": "Pinocchio",
+        "role": "conscience guide",
+        "gender": "male",
+        "rank": "C",
+        "ageSafetyNote": "small magical guide"
+      },
+      {
+        "id": "bambi",
+        "name": "Bambi",
+        "sourceStory": "Bambi",
+        "role": "young deer prince of the forest",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "thumper",
+        "name": "Thumper",
+        "sourceStory": "Bambi",
+        "role": "rabbit companion",
+        "gender": "male",
+        "rank": "D",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "dumbo",
+        "name": "Dumbo",
+        "sourceStory": "Dumbo",
+        "role": "flying elephant hero",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "peter-pan",
+        "name": "Peter Pan",
+        "sourceStory": "Peter Pan",
+        "role": "boy who never grows up",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "childlike hero; non-sexualized"
+      },
+      {
+        "id": "tinker-bell",
+        "name": "Tinker Bell",
+        "sourceStory": "Peter Pan",
+        "role": "pixie fairy companion",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "tiny fairy; non-explicit"
+      },
+      {
+        "id": "wendy-darling",
+        "name": "Wendy Darling",
+        "sourceStory": "Peter Pan",
+        "role": "storytelling girl adventurer",
+        "gender": "female",
+        "rank": "C+",
+        "ageSafetyNote": "youth-coded heroine; non-sexualized"
+      },
+      {
+        "id": "captain-hook",
+        "name": "Captain Hook",
+        "sourceStory": "Peter Pan",
+        "role": "pirate captain villain",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "alice",
+        "name": "Alice",
+        "sourceStory": "Alice in Wonderland",
+        "role": "curious girl traveler",
+        "gender": "female",
+        "rank": "C+",
+        "ageSafetyNote": "child heroine; non-sexualized"
+      },
+      {
+        "id": "mad-hatter",
+        "name": "Mad Hatter",
+        "sourceStory": "Alice in Wonderland",
+        "role": "wonderland tea eccentric",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "fantasy eccentric"
+      },
+      {
+        "id": "queen-of-hearts",
+        "name": "Queen of Hearts",
+        "sourceStory": "Alice in Wonderland",
+        "role": "temperamental card queen",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "robin-hood",
+        "name": "Robin Hood",
+        "sourceStory": "Robin Hood",
+        "role": "fox outlaw hero",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "maid-marian",
+        "name": "Maid Marian",
+        "sourceStory": "Robin Hood",
+        "role": "fox noble heroine",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "animal heroine"
+      },
+      {
+        "id": "mowgli",
+        "name": "Mowgli",
+        "sourceStory": "The Jungle Book",
+        "role": "jungle child hero",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "child hero; non-sexualized"
+      },
+      {
+        "id": "baloo",
+        "name": "Baloo",
+        "sourceStory": "The Jungle Book",
+        "role": "bear companion",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "animal companion"
+      },
+      {
+        "id": "bagheera",
+        "name": "Bagheera",
+        "sourceStory": "The Jungle Book",
+        "role": "panther guardian",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "animal guardian"
+      },
+      {
+        "id": "shere-khan",
+        "name": "Shere Khan",
+        "sourceStory": "The Jungle Book",
+        "role": "tiger villain",
+        "gender": "male",
+        "rank": "A+",
+        "ageSafetyNote": "animal villain"
+      },
+      {
+        "id": "hercules",
+        "name": "Hercules",
+        "sourceStory": "Hercules",
+        "role": "demigod hero",
+        "gender": "male",
+        "rank": "S+",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "megara",
+        "name": "Megara",
+        "sourceStory": "Hercules",
+        "role": "witty heroine",
+        "gender": "female",
+        "rank": "A+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "hades",
+        "name": "Hades",
+        "sourceStory": "Hercules",
+        "role": "underworld god villain",
+        "gender": "male",
+        "rank": "SS",
+        "ageSafetyNote": "divine villain"
+      },
+      {
+        "id": "tarzan",
+        "name": "Tarzan",
+        "sourceStory": "Tarzan",
+        "role": "jungle-raised hero",
+        "gender": "male",
+        "rank": "A+",
+        "ageSafetyNote": "adult hero"
+      },
+      {
+        "id": "jane-porter",
+        "name": "Jane Porter",
+        "sourceStory": "Tarzan",
+        "role": "curious explorer heroine",
+        "gender": "female",
+        "rank": "A-",
+        "ageSafetyNote": "adult heroine"
+      },
+      {
+        "id": "kuzco",
+        "name": "Kuzco",
+        "sourceStory": "The Emperor's New Groove",
+        "role": "selfish emperor turned learner",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "young adult comic ruler"
+      },
+      {
+        "id": "pacha",
+        "name": "Pacha",
+        "sourceStory": "The Emperor's New Groove",
+        "role": "kind village leader",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "adult hero"
+      },
+      {
+        "id": "yzma",
+        "name": "Yzma",
+        "sourceStory": "The Emperor's New Groove",
+        "role": "scheming royal advisor",
+        "gender": "female",
+        "rank": "A",
+        "ageSafetyNote": "adult villain"
+      },
+      {
+        "id": "stitch",
+        "name": "Stitch",
+        "sourceStory": "Lilo & Stitch",
+        "role": "alien experiment seeking family",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "alien hero"
+      },
+      {
+        "id": "lilo",
+        "name": "Lilo Pelekai",
+        "sourceStory": "Lilo & Stitch",
+        "role": "lonely Hawaiian girl heroine",
+        "gender": "female",
+        "rank": "C+",
+        "ageSafetyNote": "child heroine; non-sexualized"
+      },
+      {
+        "id": "nani",
+        "name": "Nani Pelekai",
+        "sourceStory": "Lilo & Stitch",
+        "role": "protective older sister",
+        "gender": "female",
+        "rank": "A-",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "jim-hawkins",
+        "name": "Jim Hawkins",
+        "sourceStory": "Treasure Planet",
+        "role": "solar-surfer adventurer",
+        "gender": "male",
+        "rank": "A-",
+        "ageSafetyNote": "teen hero; non-sexualized"
+      },
+      {
+        "id": "kida",
+        "name": "Kida Nedakh",
+        "sourceStory": "Atlantis: The Lost Empire",
+        "role": "Atlantean princess warrior",
+        "gender": "female",
+        "rank": "S-",
+        "ageSafetyNote": "adult heroine"
+      },
+      {
+        "id": "milo-thatch",
+        "name": "Milo Thatch",
+        "sourceStory": "Atlantis: The Lost Empire",
+        "role": "linguist explorer hero",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "adult hero"
+      },
+      {
+        "id": "robinson-wilbur",
+        "name": "Wilbur Robinson",
+        "sourceStory": "Meet the Robinsons",
+        "role": "future boy inventor",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "child/teen character; non-sexualized"
+      },
+      {
+        "id": "bolt",
+        "name": "Bolt",
+        "sourceStory": "Bolt",
+        "role": "hero dog actor",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "vanellope",
+        "name": "Vanellope von Schweetz",
+        "sourceStory": "Wreck-It Ralph",
+        "role": "glitch racer heroine",
+        "gender": "female",
+        "rank": "C+",
+        "ageSafetyNote": "childlike game heroine; non-sexualized"
+      },
+      {
+        "id": "ralph",
+        "name": "Wreck-It Ralph",
+        "sourceStory": "Wreck-It Ralph",
+        "role": "arcade strongman hero",
+        "gender": "male",
+        "rank": "A",
+        "ageSafetyNote": "comic hero"
+      },
+      {
+        "id": "nick-wilde",
+        "name": "Nick Wilde",
+        "sourceStory": "Zootopia",
+        "role": "fox con artist turned officer",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "animal hero"
+      },
+      {
+        "id": "judy-hopps",
+        "name": "Judy Hopps",
+        "sourceStory": "Zootopia",
+        "role": "rabbit police heroine",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "animal heroine"
+      },
+      {
+        "id": "baymax",
+        "name": "Baymax",
+        "sourceStory": "Big Hero 6",
+        "role": "healthcare robot hero",
+        "gender": "neutral",
+        "rank": "A+",
+        "ageSafetyNote": "robot hero"
+      },
+      {
+        "id": "hiro-hamada",
+        "name": "Hiro Hamada",
+        "sourceStory": "Big Hero 6",
+        "role": "young robotics genius",
+        "gender": "male",
+        "rank": "C+",
+        "ageSafetyNote": "youth-coded hero; non-sexualized"
+      },
+      {
+        "id": "wasabi",
+        "name": "Wasabi",
+        "sourceStory": "Big Hero 6",
+        "role": "plasma-blade hero",
+        "gender": "male",
+        "rank": "B+",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "honey-lemon",
+        "name": "Honey Lemon",
+        "sourceStory": "Big Hero 6",
+        "role": "chemistry heroine",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "go-go-tomago",
+        "name": "Go Go Tomago",
+        "sourceStory": "Big Hero 6",
+        "role": "speed-disc heroine",
+        "gender": "female",
+        "rank": "B+",
+        "ageSafetyNote": "young adult heroine"
+      },
+      {
+        "id": "fred-big-hero-6",
+        "name": "Fred",
+        "sourceStory": "Big Hero 6",
+        "role": "monster-suit hero",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "young adult hero"
+      },
+      {
+        "id": "oswald",
+        "name": "Oswald the Lucky Rabbit",
+        "sourceStory": "Disney Classics",
+        "role": "lucky rabbit adventurer",
+        "gender": "male",
+        "rank": "B",
+        "ageSafetyNote": "classic mascot hero"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/human/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/human/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/human/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/human/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/human/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/human/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/human/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/human/gallery/01.png",
+            "assets/images/disneyStorybook/races/human/gallery/02.png",
+            "assets/images/disneyStorybook/races/human/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "princess",
+        "name": "Princess",
+        "description": "Princess appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/princess/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/princess/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/princess/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/princess/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/princess/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/princess/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/princess/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/princess/gallery/01.png",
+            "assets/images/disneyStorybook/races/princess/gallery/02.png",
+            "assets/images/disneyStorybook/races/princess/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "prince",
+        "name": "Prince",
+        "description": "Prince appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/prince/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/prince/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/prince/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/prince/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/prince/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/prince/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/prince/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/prince/gallery/01.png",
+            "assets/images/disneyStorybook/races/prince/gallery/02.png",
+            "assets/images/disneyStorybook/races/prince/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "queen",
+        "name": "Queen",
+        "description": "Queen appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/queen/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/queen/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/queen/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/queen/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/queen/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/queen/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/queen/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/queen/gallery/01.png",
+            "assets/images/disneyStorybook/races/queen/gallery/02.png",
+            "assets/images/disneyStorybook/races/queen/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "king",
+        "name": "King",
+        "description": "King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/king/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/king/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/king/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/king/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/king/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/king/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/king/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/king/gallery/01.png",
+            "assets/images/disneyStorybook/races/king/gallery/02.png",
+            "assets/images/disneyStorybook/races/king/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "fairy",
+        "name": "Fairy",
+        "description": "Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/fairy/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/fairy/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/fairy/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/fairy/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/fairy/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/fairy/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/fairy/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/fairy/gallery/01.png",
+            "assets/images/disneyStorybook/races/fairy/gallery/02.png",
+            "assets/images/disneyStorybook/races/fairy/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "good-fairy",
+        "name": "Good Fairy",
+        "description": "Good Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/good-fairy/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/good-fairy/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/good-fairy/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/good-fairy/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/good-fairy/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/good-fairy/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/good-fairy/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/good-fairy/gallery/01.png",
+            "assets/images/disneyStorybook/races/good-fairy/gallery/02.png",
+            "assets/images/disneyStorybook/races/good-fairy/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-fairy",
+        "name": "Dark Fairy",
+        "description": "Dark Fairy appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/dark-fairy/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/dark-fairy/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/dark-fairy/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/dark-fairy/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/dark-fairy/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/dark-fairy/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/dark-fairy/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/dark-fairy/gallery/01.png",
+            "assets/images/disneyStorybook/races/dark-fairy/gallery/02.png",
+            "assets/images/disneyStorybook/races/dark-fairy/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "mermaid",
+        "name": "Mermaid",
+        "description": "Mermaid appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/mermaid/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/mermaid/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/mermaid/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/mermaid/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/mermaid/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/mermaid/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/mermaid/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/mermaid/gallery/01.png",
+            "assets/images/disneyStorybook/races/mermaid/gallery/02.png",
+            "assets/images/disneyStorybook/races/mermaid/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "sea-king",
+        "name": "Sea King",
+        "description": "Sea King appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/sea-king/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/sea-king/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/sea-king/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/sea-king/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/sea-king/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/sea-king/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/sea-king/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/sea-king/gallery/01.png",
+            "assets/images/disneyStorybook/races/sea-king/gallery/02.png",
+            "assets/images/disneyStorybook/races/sea-king/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "sea-witch",
+        "name": "Sea Witch",
+        "description": "Sea Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/sea-witch/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/sea-witch/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/sea-witch/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/sea-witch/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/sea-witch/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/sea-witch/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/sea-witch/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/sea-witch/gallery/01.png",
+            "assets/images/disneyStorybook/races/sea-witch/gallery/02.png",
+            "assets/images/disneyStorybook/races/sea-witch/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "talking-animal",
+        "name": "Talking Animal",
+        "description": "Talking Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/talking-animal/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/talking-animal/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/talking-animal/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/talking-animal/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/talking-animal/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/talking-animal/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/talking-animal/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/talking-animal/gallery/01.png",
+            "assets/images/disneyStorybook/races/talking-animal/gallery/02.png",
+            "assets/images/disneyStorybook/races/talking-animal/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "royal-animal",
+        "name": "Royal Animal",
+        "description": "Royal Animal appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/royal-animal/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/royal-animal/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/royal-animal/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/royal-animal/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/royal-animal/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/royal-animal/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/royal-animal/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/royal-animal/gallery/01.png",
+            "assets/images/disneyStorybook/races/royal-animal/gallery/02.png",
+            "assets/images/disneyStorybook/races/royal-animal/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "dragon",
+        "name": "Dragon",
+        "description": "Dragon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/dragon/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/dragon/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/dragon/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/dragon/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/dragon/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/dragon/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/dragon/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/dragon/gallery/01.png",
+            "assets/images/disneyStorybook/races/dragon/gallery/02.png",
+            "assets/images/disneyStorybook/races/dragon/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "demigod",
+        "name": "Demigod",
+        "description": "Demigod appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/demigod/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/demigod/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/demigod/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/demigod/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/demigod/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/demigod/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/demigod/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/demigod/gallery/01.png",
+            "assets/images/disneyStorybook/races/demigod/gallery/02.png",
+            "assets/images/disneyStorybook/races/demigod/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "god",
+        "name": "God",
+        "description": "God appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/god/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/god/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/god/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/god/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/god/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/god/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/god/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/god/gallery/01.png",
+            "assets/images/disneyStorybook/races/god/gallery/02.png",
+            "assets/images/disneyStorybook/races/god/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "spirit",
+        "name": "Spirit",
+        "description": "Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/spirit/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/spirit/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/spirit/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/spirit/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/spirit/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/spirit/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/spirit/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/spirit/gallery/01.png",
+            "assets/images/disneyStorybook/races/spirit/gallery/02.png",
+            "assets/images/disneyStorybook/races/spirit/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "living-snowman",
+        "name": "Living Snowman",
+        "description": "Living Snowman appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/living-snowman/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/living-snowman/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/living-snowman/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/living-snowman/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/living-snowman/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/living-snowman/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/living-snowman/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/living-snowman/gallery/01.png",
+            "assets/images/disneyStorybook/races/living-snowman/gallery/02.png",
+            "assets/images/disneyStorybook/races/living-snowman/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "living-star",
+        "name": "Living Star",
+        "description": "Living Star appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/living-star/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/living-star/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/living-star/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/living-star/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/living-star/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/living-star/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/living-star/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/living-star/gallery/01.png",
+            "assets/images/disneyStorybook/races/living-star/gallery/02.png",
+            "assets/images/disneyStorybook/races/living-star/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "enchanted-object",
+        "name": "Enchanted Object",
+        "description": "Enchanted Object appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/enchanted-object/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/enchanted-object/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/enchanted-object/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/enchanted-object/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/enchanted-object/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/enchanted-object/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/enchanted-object/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/enchanted-object/gallery/01.png",
+            "assets/images/disneyStorybook/races/enchanted-object/gallery/02.png",
+            "assets/images/disneyStorybook/races/enchanted-object/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "living-puppet",
+        "name": "Living Puppet",
+        "description": "Living Puppet appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/living-puppet/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/living-puppet/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/living-puppet/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/living-puppet/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/living-puppet/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/living-puppet/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/living-puppet/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/living-puppet/gallery/01.png",
+            "assets/images/disneyStorybook/races/living-puppet/gallery/02.png",
+            "assets/images/disneyStorybook/races/living-puppet/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "pixie",
+        "name": "Pixie",
+        "description": "Pixie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/pixie/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/pixie/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/pixie/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/pixie/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/pixie/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/pixie/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/pixie/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/pixie/gallery/01.png",
+            "assets/images/disneyStorybook/races/pixie/gallery/02.png",
+            "assets/images/disneyStorybook/races/pixie/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "genie",
+        "name": "Genie",
+        "description": "Genie appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/genie/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/genie/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/genie/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/genie/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/genie/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/genie/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/genie/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/genie/gallery/01.png",
+            "assets/images/disneyStorybook/races/genie/gallery/02.png",
+            "assets/images/disneyStorybook/races/genie/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "demon",
+        "name": "Demon",
+        "description": "Demon appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/demon/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/demon/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/demon/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/demon/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/demon/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/demon/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/demon/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/demon/gallery/01.png",
+            "assets/images/disneyStorybook/races/demon/gallery/02.png",
+            "assets/images/disneyStorybook/races/demon/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "atlantean",
+        "name": "Atlantean",
+        "description": "Atlantean appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/atlantean/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/atlantean/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/atlantean/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/atlantean/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/atlantean/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/atlantean/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/atlantean/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/atlantean/gallery/01.png",
+            "assets/images/disneyStorybook/races/atlantean/gallery/02.png",
+            "assets/images/disneyStorybook/races/atlantean/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "robot",
+        "name": "Robot",
+        "description": "Robot appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/robot/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/robot/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/robot/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/robot/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/robot/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/robot/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/robot/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/robot/gallery/01.png",
+            "assets/images/disneyStorybook/races/robot/gallery/02.png",
+            "assets/images/disneyStorybook/races/robot/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "alien-experiment",
+        "name": "Alien Experiment",
+        "description": "Alien Experiment appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/alien-experiment/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/alien-experiment/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/alien-experiment/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/alien-experiment/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/alien-experiment/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/alien-experiment/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/alien-experiment/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/alien-experiment/gallery/01.png",
+            "assets/images/disneyStorybook/races/alien-experiment/gallery/02.png",
+            "assets/images/disneyStorybook/races/alien-experiment/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "game-character",
+        "name": "Game Character",
+        "description": "Game Character appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/game-character/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/game-character/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/game-character/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/game-character/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/game-character/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/game-character/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/game-character/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/game-character/gallery/01.png",
+            "assets/images/disneyStorybook/races/game-character/gallery/02.png",
+            "assets/images/disneyStorybook/races/game-character/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "toy-like-being",
+        "name": "Toy-Like Being",
+        "description": "Toy-Like Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/toy-like-being/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/toy-like-being/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/toy-like-being/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/toy-like-being/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/toy-like-being/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/toy-like-being/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/toy-like-being/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/toy-like-being/gallery/01.png",
+            "assets/images/disneyStorybook/races/toy-like-being/gallery/02.png",
+            "assets/images/disneyStorybook/races/toy-like-being/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "forest-spirit",
+        "name": "Forest Spirit",
+        "description": "Forest Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/forest-spirit/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/forest-spirit/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/forest-spirit/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/forest-spirit/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/forest-spirit/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/forest-spirit/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/forest-spirit/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/forest-spirit/gallery/01.png",
+            "assets/images/disneyStorybook/races/forest-spirit/gallery/02.png",
+            "assets/images/disneyStorybook/races/forest-spirit/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "dwarf",
+        "name": "Dwarf",
+        "description": "Dwarf appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/dwarf/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/dwarf/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/dwarf/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/dwarf/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/dwarf/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/dwarf/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/dwarf/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/dwarf/gallery/01.png",
+            "assets/images/disneyStorybook/races/dwarf/gallery/02.png",
+            "assets/images/disneyStorybook/races/dwarf/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "giant",
+        "name": "Giant",
+        "description": "Giant appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/giant/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/giant/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/giant/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/giant/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/giant/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/giant/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/giant/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/giant/gallery/01.png",
+            "assets/images/disneyStorybook/races/giant/gallery/02.png",
+            "assets/images/disneyStorybook/races/giant/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "ogre",
+        "name": "Ogre",
+        "description": "Ogre appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/ogre/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/ogre/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/ogre/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/ogre/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/ogre/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/ogre/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/ogre/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/ogre/gallery/01.png",
+            "assets/images/disneyStorybook/races/ogre/gallery/02.png",
+            "assets/images/disneyStorybook/races/ogre/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "sorcerer",
+        "name": "Sorcerer",
+        "description": "Sorcerer appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/sorcerer/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/sorcerer/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/sorcerer/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/sorcerer/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/sorcerer/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/sorcerer/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/sorcerer/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/sorcerer/gallery/01.png",
+            "assets/images/disneyStorybook/races/sorcerer/gallery/02.png",
+            "assets/images/disneyStorybook/races/sorcerer/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "witch",
+        "name": "Witch",
+        "description": "Witch appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/witch/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/witch/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/witch/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/witch/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/witch/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/witch/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/witch/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/witch/gallery/01.png",
+            "assets/images/disneyStorybook/races/witch/gallery/02.png",
+            "assets/images/disneyStorybook/races/witch/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "warrior",
+        "name": "Warrior",
+        "description": "Warrior appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/warrior/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/warrior/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/warrior/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/warrior/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/warrior/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/warrior/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/warrior/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/warrior/gallery/01.png",
+            "assets/images/disneyStorybook/races/warrior/gallery/02.png",
+            "assets/images/disneyStorybook/races/warrior/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "wayfinder",
+        "name": "Wayfinder",
+        "description": "Wayfinder appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/wayfinder/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/wayfinder/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/wayfinder/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/wayfinder/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/wayfinder/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/wayfinder/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/wayfinder/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/wayfinder/gallery/01.png",
+            "assets/images/disneyStorybook/races/wayfinder/gallery/02.png",
+            "assets/images/disneyStorybook/races/wayfinder/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "villager",
+        "name": "Villager",
+        "description": "Villager appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/villager/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/villager/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/villager/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/villager/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/villager/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/villager/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/villager/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/villager/gallery/01.png",
+            "assets/images/disneyStorybook/races/villager/gallery/02.png",
+            "assets/images/disneyStorybook/races/villager/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "pirate",
+        "name": "Pirate",
+        "description": "Pirate appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/pirate/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/pirate/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/pirate/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/pirate/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/pirate/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/pirate/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/pirate/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/pirate/gallery/01.png",
+            "assets/images/disneyStorybook/races/pirate/gallery/02.png",
+            "assets/images/disneyStorybook/races/pirate/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "animal-kingdom-noble",
+        "name": "Animal Kingdom Noble",
+        "description": "Animal Kingdom Noble appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/animal-kingdom-noble/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/animal-kingdom-noble/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/animal-kingdom-noble/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/animal-kingdom-noble/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/animal-kingdom-noble/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/animal-kingdom-noble/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/animal-kingdom-noble/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/animal-kingdom-noble/gallery/01.png",
+            "assets/images/disneyStorybook/races/animal-kingdom-noble/gallery/02.png",
+            "assets/images/disneyStorybook/races/animal-kingdom-noble/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "monster",
+        "name": "Monster",
+        "description": "Monster appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/monster/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/monster/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/monster/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/monster/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/monster/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/monster/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/monster/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/monster/gallery/01.png",
+            "assets/images/disneyStorybook/races/monster/gallery/02.png",
+            "assets/images/disneyStorybook/races/monster/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "living-shadow",
+        "name": "Living Shadow",
+        "description": "Living Shadow appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/living-shadow/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/living-shadow/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/living-shadow/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/living-shadow/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/living-shadow/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/living-shadow/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/living-shadow/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/living-shadow/gallery/01.png",
+            "assets/images/disneyStorybook/races/living-shadow/gallery/02.png",
+            "assets/images/disneyStorybook/races/living-shadow/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "wish-magic-being",
+        "name": "Wish-Magic Being",
+        "description": "Wish-Magic Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/wish-magic-being/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/wish-magic-being/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/wish-magic-being/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/wish-magic-being/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/wish-magic-being/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/wish-magic-being/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/wish-magic-being/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/wish-magic-being/gallery/01.png",
+            "assets/images/disneyStorybook/races/wish-magic-being/gallery/02.png",
+            "assets/images/disneyStorybook/races/wish-magic-being/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "arcade-avatar",
+        "name": "Arcade Avatar",
+        "description": "Arcade Avatar appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/arcade-avatar/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/arcade-avatar/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/arcade-avatar/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/arcade-avatar/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/arcade-avatar/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/arcade-avatar/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/arcade-avatar/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/arcade-avatar/gallery/01.png",
+            "assets/images/disneyStorybook/races/arcade-avatar/gallery/02.png",
+            "assets/images/disneyStorybook/races/arcade-avatar/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "magical-family-member",
+        "name": "Magical Family Member",
+        "description": "Magical Family Member appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/magical-family-member/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/magical-family-member/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/magical-family-member/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/magical-family-member/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/magical-family-member/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/magical-family-member/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/magical-family-member/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/magical-family-member/gallery/01.png",
+            "assets/images/disneyStorybook/races/magical-family-member/gallery/02.png",
+            "assets/images/disneyStorybook/races/magical-family-member/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "elemental-being",
+        "name": "Elemental Being",
+        "description": "Elemental Being appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/elemental-being/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/elemental-being/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/elemental-being/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/elemental-being/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/elemental-being/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/elemental-being/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/elemental-being/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/elemental-being/gallery/01.png",
+            "assets/images/disneyStorybook/races/elemental-being/gallery/02.png",
+            "assets/images/disneyStorybook/races/elemental-being/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "underworld-spirit",
+        "name": "Underworld Spirit",
+        "description": "Underworld Spirit appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/underworld-spirit/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/underworld-spirit/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/underworld-spirit/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/underworld-spirit/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/underworld-spirit/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/underworld-spirit/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/underworld-spirit/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/underworld-spirit/gallery/01.png",
+            "assets/images/disneyStorybook/races/underworld-spirit/gallery/02.png",
+            "assets/images/disneyStorybook/races/underworld-spirit/gallery/03.png"
+          ]
+        }
+      },
+      {
+        "id": "jungle-guardian",
+        "name": "Jungle Guardian",
+        "description": "Jungle Guardian appears in this fan-made Disney atlas as a storybook species or social role for kingdoms, forests, oceans, dream realms, and toon worlds.",
+        "images": {
+          "storybook": "assets/images/disneyStorybook/races/jungle-guardian/storybook.png",
+          "classicAnimation": "assets/images/disneyStorybook/races/jungle-guardian/classic-animation.png",
+          "modernAnimation": "assets/images/disneyStorybook/races/jungle-guardian/modern-animation.png",
+          "liveActionInspired": "assets/images/disneyStorybook/races/jungle-guardian/live-action-inspired.png",
+          "nineties": "assets/images/disneyStorybook/races/jungle-guardian/90s.png",
+          "pixel": "assets/images/disneyStorybook/races/jungle-guardian/pixel.png",
+          "icon": "assets/images/disneyStorybook/races/jungle-guardian/icon.png",
+          "gallery": [
+            "assets/images/disneyStorybook/races/jungle-guardian/gallery/01.png",
+            "assets/images/disneyStorybook/races/jungle-guardian/gallery/02.png",
+            "assets/images/disneyStorybook/races/jungle-guardian/gallery/03.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "princess-heroine",
+        "name": "Princess Heroine",
+        "description": "Princess Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "prince-hero",
+        "name": "Prince Hero",
+        "description": "Prince Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "fairy-godmother",
+        "name": "Fairy Godmother",
+        "description": "Fairy Godmother is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "sorceress",
+        "name": "Sorceress",
+        "description": "Sorceress is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "witch-queen",
+        "name": "Witch Queen",
+        "description": "Witch Queen is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "knight",
+        "name": "Knight",
+        "description": "Knight is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "archer-princess",
+        "name": "Archer Princess",
+        "description": "Archer Princess is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "wayfinder",
+        "name": "Wayfinder",
+        "description": "Wayfinder is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "warrior-heroine",
+        "name": "Warrior Heroine",
+        "description": "Warrior Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "demigod-trickster",
+        "name": "Demigod Trickster",
+        "description": "Demigod Trickster is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "sea-king",
+        "name": "Sea King",
+        "description": "Sea King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "mermaid-singer",
+        "name": "Mermaid Singer",
+        "description": "Mermaid Singer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "street-thief-hero",
+        "name": "Street Thief Hero",
+        "description": "Street Thief Hero is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "genie",
+        "name": "Genie",
+        "description": "Genie is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "lion-king",
+        "name": "Lion King",
+        "description": "Lion King is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "animal-guardian",
+        "name": "Animal Guardian",
+        "description": "Animal Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "pirate-captain",
+        "name": "Pirate Captain",
+        "description": "Pirate Captain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "forest-guide",
+        "name": "Forest Guide",
+        "description": "Forest Guide is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "book-loving-heroine",
+        "name": "Book-Loving Heroine",
+        "description": "Book-Loving Heroine is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "inventor",
+        "name": "Inventor",
+        "description": "Inventor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "explorer",
+        "name": "Explorer",
+        "description": "Explorer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "guardian-robot",
+        "name": "Guardian Robot",
+        "description": "Guardian Robot is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "guild-artisan",
+        "name": "Guild Artisan",
+        "description": "Guild Artisan is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "royal-advisor",
+        "name": "Royal Advisor",
+        "description": "Royal Advisor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "dwarf-miner",
+        "name": "Dwarf Miner",
+        "description": "Dwarf Miner is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "court-composer",
+        "name": "Court Composer",
+        "description": "Court Composer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "shadow-sorcerer",
+        "name": "Shadow Sorcerer",
+        "description": "Shadow Sorcerer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "dragon-guardian",
+        "name": "Dragon Guardian",
+        "description": "Dragon Guardian is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "bayou-mystic",
+        "name": "Bayou Mystic",
+        "description": "Bayou Mystic is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "hunter-villain",
+        "name": "Hunter Villain",
+        "description": "Hunter Villain is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "healer",
+        "name": "Healer",
+        "description": "Healer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "messenger-bird",
+        "name": "Messenger Bird",
+        "description": "Messenger Bird is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "royal-guard",
+        "name": "Royal Guard",
+        "description": "Royal Guard is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "sailor",
+        "name": "Sailor",
+        "description": "Sailor is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "dream-keeper",
+        "name": "Dream Keeper",
+        "description": "Dream Keeper is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "wish-bearer",
+        "name": "Wish Bearer",
+        "description": "Wish Bearer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "castle-steward",
+        "name": "Castle Steward",
+        "description": "Castle Steward is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "village-leader",
+        "name": "Village Leader",
+        "description": "Village Leader is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "outlaw-archer",
+        "name": "Outlaw Archer",
+        "description": "Outlaw Archer is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "magic-mirror-oracle",
+        "name": "Magic Mirror Oracle",
+        "description": "Magic Mirror Oracle is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      },
+      {
+        "id": "underworld-ruler",
+        "name": "Underworld Ruler",
+        "description": "Underworld Ruler is a playable/worldbuilding profession tied to Disney-style adventure, songs, royal quests, animal friendships, magic, or villain conflict."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "hiddenTranscendentBeast": 16,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

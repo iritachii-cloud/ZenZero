@@ -1,0 +1,455 @@
+{
+  "splitPackage": "Land of Dawn — King of Fighters Grand Tournament Realms — Pretty Formatted Split Parts",
+  "sourceFile": "land_of_dawn_king_of_fighters_grand_tournament_realms_atlas.json",
+  "note": "Split into smaller valid JSON files. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_kof_character_anchors_races_professions_attributes",
+  "topLevelData": {
+    "id": "land_of_dawn_king_of_fighters_grand_tournament_realms",
+    "name": "Land of Dawn — King of Fighters Grand Tournament Realms",
+    "coolTitle": "Grand Final Mandala of Flame, Orochi, NESTS, and Sacred Treasure",
+    "subtitle": "A Land of Dawn-style King of Fighters inspired fantasy world with tournament continents, gods, demons, rulers, armies, races, and deep ranked beasts",
+    "canonStatus": "Transformative fan-world atlas for creative organization and appearance reference.",
+    "safetyAndStyleRule": "All humanoid designs are adult-coded, attractive, fantasy-stylized, non-explicit, non-nude, and non-graphic.",
+    "sourceGroundingNotes": [
+      "Kyo Kusanagi, Iori Yagami, K', Mai Shiranui, Terry Bogard, Kula Diamond, and other KOF characters are used as unique reference anchors only.",
+      "Generated continents, rulers, heroes, armies, gods, demons, beasts, races, settlements, and countries are original generated fantasy atlas entities with unique display names."
+    ],
+    "worldScale": {
+      "surfaceContinents": 10,
+      "underwaterContinents": 5,
+      "undergroundContinents": 3,
+      "regionsPerContinent": 5,
+      "countriesPerRegion": 5,
+      "rulersPerCountry": "2, one male and one female",
+      "heroesPerCountry": "5, one male and four female",
+      "armiesPerCountry": 7,
+      "generalsPerArmy": "7, two male and five female",
+      "settlementsPerCountry": 20,
+      "keyLocationsPerCountry": 30,
+      "continentBestiary": "15 ranked beasts per continent from F- to X-Transcendent",
+      "countrySpecialBeasts": "1 special beast per country"
+    },
+    "uniqueNamePolicy": {
+      "rule": "No repeated display names. KOF anchor characters appear once only. All generated names are unique.",
+      "anchorExamples": [
+        "Iori Yagami",
+        "K'",
+        "Kyo Kusanagi",
+        "Mai Shiranui",
+        "Terry Bogard",
+        "Kula Diamond"
+      ]
+    },
+    "attributeCatalog": [
+      "Normal",
+      "Magic",
+      "Fire",
+      "Purple Flame",
+      "Green Flame",
+      "Wind",
+      "Light",
+      "Shadow",
+      "Orochi",
+      "NESTS",
+      "Lightning",
+      "Water",
+      "Nature",
+      "Earth",
+      "Ice",
+      "Metal",
+      "Blood",
+      "Spirit",
+      "Fairy",
+      "Raw Force",
+      "Martial",
+      "Energy",
+      "Psycho Power",
+      "Mirror",
+      "Sound",
+      "Poison",
+      "Space",
+      "Time",
+      "Gravity",
+      "Void",
+      "Angel",
+      "Demon",
+      "Five-Element"
+    ],
+    "professionCatalog": [
+      "Tournament Fighter",
+      "Martial Artist",
+      "Flame Heir",
+      "Rival Duelist",
+      "Kunoichi",
+      "Secret Agent",
+      "Mercenary",
+      "Cyborg Fighter",
+      "Psycho Soldier",
+      "Mirror Priest",
+      "Orochi Vessel",
+      "NESTS Operative",
+      "South Town Enforcer",
+      "Taekwondo Master",
+      "Karate Dragon",
+      "Muay Thai Rose",
+      "Boxer",
+      "Wrestler",
+      "Grappler",
+      "Fan Dancer",
+      "Lightning Kick Noble",
+      "Shadow Assassin",
+      "Spirit Monk",
+      "Magic Swordsman",
+      "Summoner",
+      "Monster Tamer",
+      "Necromancer",
+      "Beast Evolutionist",
+      "Pet Evolutionist",
+      "Rune Wizard",
+      "Angel Knight",
+      "Demon Hunter",
+      "Devil Contractor",
+      "Fairy Engineer",
+      "Dragon Spear Master",
+      "Tournament Referee Mage",
+      "Arena Medic",
+      "Power Wave Scholar",
+      "Flame Seal Priest",
+      "Dimensional Bracket Keeper"
+    ],
+    "raceCatalog": [
+      "Human",
+      "Ascended Human",
+      "Tournament Human",
+      "Flame-Blood Human",
+      "Psycho Human",
+      "NESTS Modified Human",
+      "Cyborg Human",
+      "Elf",
+      "Moon Elf",
+      "Sun Elf",
+      "Shadow Elf",
+      "Blood Elf",
+      "Dwarf",
+      "Iron Dwarf",
+      "Rune Dwarf",
+      "Crystal Dwarf",
+      "Fairy",
+      "Giant Fairy",
+      "Dark Fairy",
+      "Angel",
+      "Fallen Angel",
+      "Devil",
+      "Demon",
+      "High Demon",
+      "Oni",
+      "Rakshasa",
+      "Asura",
+      "Deva",
+      "Dragonkin",
+      "Azure Dragonkin",
+      "Black Dragonkin",
+      "Golden Dragonkin",
+      "Beastkin",
+      "Wolf Beastkin",
+      "Tiger Beastkin",
+      "Fox Beastkin",
+      "Catkin",
+      "Birdfolk",
+      "Roc Harpy",
+      "Naga",
+      "Merfolk",
+      "Leviathan Noble",
+      "Vampire",
+      "Dhampir",
+      "Lichborn",
+      "Wraith",
+      "Shade",
+      "Skeleton Knight",
+      "Golem",
+      "Jade Automaton",
+      "Mana Android",
+      "Spirit Construct",
+      "Goblin Sage",
+      "Orc Champion",
+      "Ogre Mage",
+      "Giant",
+      "Titan",
+      "Qilin Kin",
+      "Phoenix-Blooded",
+      "Elemental",
+      "Nature Dryad",
+      "Mushroom Sprite",
+      "Cosmic Visitor",
+      "Dimension Walker"
+    ],
+    "characterAnchors": [
+      {
+        "id": "kyo_kusanagi",
+        "name": "Kyo Kusanagi — Sacred Flame Heir",
+        "gender": "male",
+        "fightingStyleReference": "Kusanagi flame / martial arts",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "iori_yagami",
+        "name": "Iori Yagami — Amethyst Flame Rival",
+        "gender": "male",
+        "fightingStyleReference": "Yagami flame / Orochi bloodline",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "k_dash",
+        "name": "K' — NESTS Fire Glove Operative",
+        "gender": "male",
+        "fightingStyleReference": "NESTS fire manipulation",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "mai_shiranui",
+        "name": "Mai Shiranui — Fan-Blade Kunoichi",
+        "gender": "female",
+        "fightingStyleReference": "Shiranui ninja arts / fan weapons",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "terry_bogard",
+        "name": "Terry Bogard — Hungry Wolf Champion",
+        "gender": "male",
+        "fightingStyleReference": "martial arts / power wave",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "kula_diamond",
+        "name": "Kula Diamond — NESTS Ice Counterpart",
+        "gender": "female",
+        "fightingStyleReference": "ice manipulation / NESTS enhancement",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "chizuru_kagura",
+        "name": "Chizuru Kagura — Sacred Mirror Guardian",
+        "gender": "female",
+        "fightingStyleReference": "mirror style / sacred treasure",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "athena_asamiya",
+        "name": "Athena Asamiya — Psycho Soldier Idol",
+        "gender": "female",
+        "fightingStyleReference": "psycho power / idol martial arts",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "leona_heidern",
+        "name": "Leona Heidern — Silent Ikari Assassin",
+        "gender": "female",
+        "fightingStyleReference": "military arts / Orochi-linked power",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "geese_howard",
+        "name": "Geese Howard — South Town Dark Overlord",
+        "gender": "male",
+        "fightingStyleReference": "ancient martial arts / criminal empire",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "omega_rugal",
+        "name": "Omega Rugal — Tournament Emperor Variant",
+        "gender": "male",
+        "fightingStyleReference": "boss power / collector of fighters",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "ash_crimson",
+        "name": "Ash Crimson — Green Flame Trickster",
+        "gender": "male",
+        "fightingStyleReference": "green flame / time-era scheme",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "elisabeth_blanctorche",
+        "name": "Elisabeth Blanctorche — Noble Light Whip Heiress",
+        "gender": "female",
+        "fightingStyleReference": "light whip / noble martial style",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "shunei",
+        "name": "Shun'ei — Spectral Hand Hero",
+        "gender": "male",
+        "fightingStyleReference": "spectral hands / young hero power",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "isla",
+        "name": "Isla — Phantom Hand Graffiti Rival",
+        "gender": "female",
+        "fightingStyleReference": "phantom hands / street spirit",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "benimaru_nikaido",
+        "name": "Benimaru Nikaido — Lightning Kick Noble",
+        "gender": "male",
+        "fightingStyleReference": "electricity / shooting style",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "angel",
+        "name": "Ángel — Unchain NESTS Grappler",
+        "gender": "female",
+        "fightingStyleReference": "unchain system / modified human",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "blue_mary",
+        "name": "Blue Mary — Commando Sambo Agent",
+        "gender": "female",
+        "fightingStyleReference": "sambo grappling / secret agent",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "whip",
+        "name": "Whip — Heidern Unit Lash Soldier",
+        "gender": "female",
+        "fightingStyleReference": "paranormal whip / military tactics",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "maxima",
+        "name": "Maxima — Armored NESTS Cyborg",
+        "gender": "male",
+        "fightingStyleReference": "cyborg martial arts / heavy weapons",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "mature",
+        "name": "Mature — Orochi Speed Assassin",
+        "gender": "female",
+        "fightingStyleReference": "Orochi speed arts",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "vice",
+        "name": "Vice — Orochi Brutal Grappler",
+        "gender": "female",
+        "fightingStyleReference": "Orochi power throws",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "shermie",
+        "name": "Shermie — Orochi Thunder Performer",
+        "gender": "female",
+        "fightingStyleReference": "Orochi thunder / grappling",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "chris",
+        "name": "Chris — Orochi Vessel Vocalist",
+        "gender": "male",
+        "fightingStyleReference": "Orochi vessel / speed",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "rock_howard",
+        "name": "Rock Howard — Twin Legacy Prodigy",
+        "gender": "male",
+        "fightingStyleReference": "Geese/Terry style inheritance",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "b_jenet",
+        "name": "B. Jenet — Lillien Knights Pirate Captain",
+        "gender": "female",
+        "fightingStyleReference": "pirate martial arts / wind flair",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "ryo_sakazaki",
+        "name": "Ryo Sakazaki — Kyokugen Karate Dragon",
+        "gender": "male",
+        "fightingStyleReference": "Kyokugen karate",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "king",
+        "name": "King — Muay Thai Rose Fighter",
+        "gender": "female",
+        "fightingStyleReference": "Muay Thai",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      },
+      {
+        "id": "kim_kaphwan",
+        "name": "Kim Kaphwan — Justice Taekwondo Master",
+        "gender": "male",
+        "fightingStyleReference": "taekwondo / justice kicks",
+        "anchorUse": "Unique KOF-inspired reference anchor only; generated entities use separate unique names."
+      }
+    ],
+    "rankSystem": {
+      "lowToMid": [
+        "F-",
+        "F",
+        "E+",
+        "B-"
+      ],
+      "high": [
+        "A-",
+        "A",
+        "A+",
+        "A",
+        "A+"
+      ],
+      "legendary": [
+        "S-",
+        "SS",
+        "SSS+"
+      ],
+      "supreme": [
+        "X-",
+        "X+"
+      ],
+      "hidden": "X-Transcendent",
+      "monsterHumanFormRule": "Beasts at S- rank and above unlock adult human-like boss forms."
+    },
+    "validation": {
+      "totalUniqueNames": 195889,
+      "duplicateDisplayNames": 0,
+      "totalContinents": 18,
+      "surfaceContinents": 10,
+      "underwaterContinents": 5,
+      "undergroundContinents": 3,
+      "totalRegions": 90,
+      "totalCountries": 450,
+      "totalArmies": 3150,
+      "totalGenerals": 22050,
+      "totalSettlements": 9000,
+      "totalKeyLocations": 13500,
+      "continentRankedBeasts": 270,
+      "countrySpecialBeasts": 450,
+      "beastRankCounts": {
+        "F-": 18,
+        "F": 18,
+        "E+": 18,
+        "B-": 18,
+        "A-": 18,
+        "A": 36,
+        "A+": 36,
+        "S-": 18,
+        "SS": 18,
+        "SSS+": 18,
+        "X-": 18,
+        "X+": 18,
+        "X-Transcendent": 18
+      },
+      "allSMinusAndAboveBeastsHaveHumanForms": true
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "continents": 18,
+    "hiddenWorldTranscendentBeast": 1
+  }
+}

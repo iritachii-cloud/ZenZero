@@ -1,0 +1,1615 @@
+{
+  "splitPackage": "World of Transformers Grand Cybertronian Atlas — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_transformers_grand_cybertronian_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_transformer_anchors",
+  "topLevelData": {
+    "id": "world-of-transformers-grand-cybertronian-atlas",
+    "name": "World of Transformers",
+    "subtitle": "Grand Cybertronian Multiverse Atlas with Life-History Profiles",
+    "canonStatus": "Unofficial fan-made world database inspired by Transformers characters, factions, planets, species, eras, and continuities; not official Hasbro canon.",
+    "referenceGrounding": {
+      "officialHasbroOptimusPrime": "Hasbro's Transformers Legacy profile describes Optimus Prime as fighting bravely and selflessly for the freedom of all life forms.",
+      "officialHasbroCyberverseOptimus": "Hasbro's Cyberverse toy description frames Optimus Prime as the heroic Autobot leader from the Transformers Cyberverse cartoon and identifies the classic red and blue truck-form design.",
+      "transformersOneContext": "Transformers One provides a modern Cybertron-set origin framing for Orion Pax/Optimus Prime and D-16/Megatron before their rivalry.",
+      "franchiseFrame": "The atlas uses a blended multiverse approach because Transformers has many continuities across toys, animation, comics, and films."
+    },
+    "corePillars": [
+      "Autobots and Decepticons",
+      "Optimus Prime / Orion Pax and Megatron / D-16 origin conflict",
+      "Cybertron, Primus, Vector Sigma, and the AllSpark",
+      "Earth alliance and human characters",
+      "Beast Wars Maximals and Predacons",
+      "Dinobots, Combiners, Titans, Seekers, Wreckers, Rescue Bots, and Mercenaries",
+      "Quintessons, Unicron, Terrorcons, and cosmic threats"
+    ],
+    "species": [
+      {
+        "id": "cybertronian",
+        "name": "Cybertronian",
+        "description": "Cybertronian appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/cybertronian/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/cybertronian/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/cybertronian/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/cybertronian/comic.png",
+          "animated": "assets/images/transformersWorld/species/cybertronian/animated.png",
+          "nineties": "assets/images/transformersWorld/species/cybertronian/90s.png",
+          "pixel": "assets/images/transformersWorld/species/cybertronian/pixel.png",
+          "icon": "assets/images/transformersWorld/species/cybertronian/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/cybertronian/gallery/01.png",
+            "assets/images/transformersWorld/species/cybertronian/gallery/02.png",
+            "assets/images/transformersWorld/species/cybertronian/gallery/03.png",
+            "assets/images/transformersWorld/species/cybertronian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "autobot",
+        "name": "Autobot",
+        "description": "Autobot appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/autobot/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/autobot/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/autobot/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/autobot/comic.png",
+          "animated": "assets/images/transformersWorld/species/autobot/animated.png",
+          "nineties": "assets/images/transformersWorld/species/autobot/90s.png",
+          "pixel": "assets/images/transformersWorld/species/autobot/pixel.png",
+          "icon": "assets/images/transformersWorld/species/autobot/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/autobot/gallery/01.png",
+            "assets/images/transformersWorld/species/autobot/gallery/02.png",
+            "assets/images/transformersWorld/species/autobot/gallery/03.png",
+            "assets/images/transformersWorld/species/autobot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "decepticon",
+        "name": "Decepticon",
+        "description": "Decepticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/decepticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/decepticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/decepticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/decepticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/decepticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/decepticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/decepticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/decepticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/decepticon/gallery/01.png",
+            "assets/images/transformersWorld/species/decepticon/gallery/02.png",
+            "assets/images/transformersWorld/species/decepticon/gallery/03.png",
+            "assets/images/transformersWorld/species/decepticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "maximal",
+        "name": "Maximal",
+        "description": "Maximal appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/maximal/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/maximal/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/maximal/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/maximal/comic.png",
+          "animated": "assets/images/transformersWorld/species/maximal/animated.png",
+          "nineties": "assets/images/transformersWorld/species/maximal/90s.png",
+          "pixel": "assets/images/transformersWorld/species/maximal/pixel.png",
+          "icon": "assets/images/transformersWorld/species/maximal/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/maximal/gallery/01.png",
+            "assets/images/transformersWorld/species/maximal/gallery/02.png",
+            "assets/images/transformersWorld/species/maximal/gallery/03.png",
+            "assets/images/transformersWorld/species/maximal/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "predacon",
+        "name": "Predacon",
+        "description": "Predacon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/predacon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/predacon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/predacon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/predacon/comic.png",
+          "animated": "assets/images/transformersWorld/species/predacon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/predacon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/predacon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/predacon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/predacon/gallery/01.png",
+            "assets/images/transformersWorld/species/predacon/gallery/02.png",
+            "assets/images/transformersWorld/species/predacon/gallery/03.png",
+            "assets/images/transformersWorld/species/predacon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "terrorcon",
+        "name": "Terrorcon",
+        "description": "Terrorcon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/terrorcon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/terrorcon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/terrorcon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/terrorcon/comic.png",
+          "animated": "assets/images/transformersWorld/species/terrorcon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/terrorcon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/terrorcon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/terrorcon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/terrorcon/gallery/01.png",
+            "assets/images/transformersWorld/species/terrorcon/gallery/02.png",
+            "assets/images/transformersWorld/species/terrorcon/gallery/03.png",
+            "assets/images/transformersWorld/species/terrorcon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "minicon",
+        "name": "Minicon",
+        "description": "Minicon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/minicon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/minicon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/minicon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/minicon/comic.png",
+          "animated": "assets/images/transformersWorld/species/minicon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/minicon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/minicon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/minicon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/minicon/gallery/01.png",
+            "assets/images/transformersWorld/species/minicon/gallery/02.png",
+            "assets/images/transformersWorld/species/minicon/gallery/03.png",
+            "assets/images/transformersWorld/species/minicon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "titan",
+        "name": "Titan",
+        "description": "Titan appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/titan/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/titan/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/titan/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/titan/comic.png",
+          "animated": "assets/images/transformersWorld/species/titan/animated.png",
+          "nineties": "assets/images/transformersWorld/species/titan/90s.png",
+          "pixel": "assets/images/transformersWorld/species/titan/pixel.png",
+          "icon": "assets/images/transformersWorld/species/titan/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/titan/gallery/01.png",
+            "assets/images/transformersWorld/species/titan/gallery/02.png",
+            "assets/images/transformersWorld/species/titan/gallery/03.png",
+            "assets/images/transformersWorld/species/titan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "combiner",
+        "name": "Combiner",
+        "description": "Combiner appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/combiner/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/combiner/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/combiner/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/combiner/comic.png",
+          "animated": "assets/images/transformersWorld/species/combiner/animated.png",
+          "nineties": "assets/images/transformersWorld/species/combiner/90s.png",
+          "pixel": "assets/images/transformersWorld/species/combiner/pixel.png",
+          "icon": "assets/images/transformersWorld/species/combiner/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/combiner/gallery/01.png",
+            "assets/images/transformersWorld/species/combiner/gallery/02.png",
+            "assets/images/transformersWorld/species/combiner/gallery/03.png",
+            "assets/images/transformersWorld/species/combiner/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "headmaster",
+        "name": "Headmaster",
+        "description": "Headmaster appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/headmaster/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/headmaster/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/headmaster/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/headmaster/comic.png",
+          "animated": "assets/images/transformersWorld/species/headmaster/animated.png",
+          "nineties": "assets/images/transformersWorld/species/headmaster/90s.png",
+          "pixel": "assets/images/transformersWorld/species/headmaster/pixel.png",
+          "icon": "assets/images/transformersWorld/species/headmaster/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/headmaster/gallery/01.png",
+            "assets/images/transformersWorld/species/headmaster/gallery/02.png",
+            "assets/images/transformersWorld/species/headmaster/gallery/03.png",
+            "assets/images/transformersWorld/species/headmaster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "targetmaster",
+        "name": "Targetmaster",
+        "description": "Targetmaster appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/targetmaster/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/targetmaster/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/targetmaster/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/targetmaster/comic.png",
+          "animated": "assets/images/transformersWorld/species/targetmaster/animated.png",
+          "nineties": "assets/images/transformersWorld/species/targetmaster/90s.png",
+          "pixel": "assets/images/transformersWorld/species/targetmaster/pixel.png",
+          "icon": "assets/images/transformersWorld/species/targetmaster/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/targetmaster/gallery/01.png",
+            "assets/images/transformersWorld/species/targetmaster/gallery/02.png",
+            "assets/images/transformersWorld/species/targetmaster/gallery/03.png",
+            "assets/images/transformersWorld/species/targetmaster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "powermaster",
+        "name": "Powermaster",
+        "description": "Powermaster appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/powermaster/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/powermaster/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/powermaster/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/powermaster/comic.png",
+          "animated": "assets/images/transformersWorld/species/powermaster/animated.png",
+          "nineties": "assets/images/transformersWorld/species/powermaster/90s.png",
+          "pixel": "assets/images/transformersWorld/species/powermaster/pixel.png",
+          "icon": "assets/images/transformersWorld/species/powermaster/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/powermaster/gallery/01.png",
+            "assets/images/transformersWorld/species/powermaster/gallery/02.png",
+            "assets/images/transformersWorld/species/powermaster/gallery/03.png",
+            "assets/images/transformersWorld/species/powermaster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pretender",
+        "name": "Pretender",
+        "description": "Pretender appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/pretender/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/pretender/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/pretender/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/pretender/comic.png",
+          "animated": "assets/images/transformersWorld/species/pretender/animated.png",
+          "nineties": "assets/images/transformersWorld/species/pretender/90s.png",
+          "pixel": "assets/images/transformersWorld/species/pretender/pixel.png",
+          "icon": "assets/images/transformersWorld/species/pretender/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/pretender/gallery/01.png",
+            "assets/images/transformersWorld/species/pretender/gallery/02.png",
+            "assets/images/transformersWorld/species/pretender/gallery/03.png",
+            "assets/images/transformersWorld/species/pretender/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "prime",
+        "name": "Prime",
+        "description": "Prime appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/prime/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/prime/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/prime/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/prime/comic.png",
+          "animated": "assets/images/transformersWorld/species/prime/animated.png",
+          "nineties": "assets/images/transformersWorld/species/prime/90s.png",
+          "pixel": "assets/images/transformersWorld/species/prime/pixel.png",
+          "icon": "assets/images/transformersWorld/species/prime/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/prime/gallery/01.png",
+            "assets/images/transformersWorld/species/prime/gallery/02.png",
+            "assets/images/transformersWorld/species/prime/gallery/03.png",
+            "assets/images/transformersWorld/species/prime/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "thirteen-prime",
+        "name": "Thirteen Prime",
+        "description": "Thirteen Prime appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/thirteen-prime/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/thirteen-prime/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/thirteen-prime/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/thirteen-prime/comic.png",
+          "animated": "assets/images/transformersWorld/species/thirteen-prime/animated.png",
+          "nineties": "assets/images/transformersWorld/species/thirteen-prime/90s.png",
+          "pixel": "assets/images/transformersWorld/species/thirteen-prime/pixel.png",
+          "icon": "assets/images/transformersWorld/species/thirteen-prime/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/thirteen-prime/gallery/01.png",
+            "assets/images/transformersWorld/species/thirteen-prime/gallery/02.png",
+            "assets/images/transformersWorld/species/thirteen-prime/gallery/03.png",
+            "assets/images/transformersWorld/species/thirteen-prime/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cityspeaker",
+        "name": "Cityspeaker",
+        "description": "Cityspeaker appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/cityspeaker/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/cityspeaker/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/cityspeaker/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/cityspeaker/comic.png",
+          "animated": "assets/images/transformersWorld/species/cityspeaker/animated.png",
+          "nineties": "assets/images/transformersWorld/species/cityspeaker/90s.png",
+          "pixel": "assets/images/transformersWorld/species/cityspeaker/pixel.png",
+          "icon": "assets/images/transformersWorld/species/cityspeaker/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/cityspeaker/gallery/01.png",
+            "assets/images/transformersWorld/species/cityspeaker/gallery/02.png",
+            "assets/images/transformersWorld/species/cityspeaker/gallery/03.png",
+            "assets/images/transformersWorld/species/cityspeaker/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "wrecker",
+        "name": "Wrecker",
+        "description": "Wrecker appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/wrecker/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/wrecker/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/wrecker/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/wrecker/comic.png",
+          "animated": "assets/images/transformersWorld/species/wrecker/animated.png",
+          "nineties": "assets/images/transformersWorld/species/wrecker/90s.png",
+          "pixel": "assets/images/transformersWorld/species/wrecker/pixel.png",
+          "icon": "assets/images/transformersWorld/species/wrecker/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/wrecker/gallery/01.png",
+            "assets/images/transformersWorld/species/wrecker/gallery/02.png",
+            "assets/images/transformersWorld/species/wrecker/gallery/03.png",
+            "assets/images/transformersWorld/species/wrecker/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "seeker",
+        "name": "Seeker",
+        "description": "Seeker appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/seeker/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/seeker/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/seeker/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/seeker/comic.png",
+          "animated": "assets/images/transformersWorld/species/seeker/animated.png",
+          "nineties": "assets/images/transformersWorld/species/seeker/90s.png",
+          "pixel": "assets/images/transformersWorld/species/seeker/pixel.png",
+          "icon": "assets/images/transformersWorld/species/seeker/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/seeker/gallery/01.png",
+            "assets/images/transformersWorld/species/seeker/gallery/02.png",
+            "assets/images/transformersWorld/species/seeker/gallery/03.png",
+            "assets/images/transformersWorld/species/seeker/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "constructicon",
+        "name": "Constructicon",
+        "description": "Constructicon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/constructicon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/constructicon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/constructicon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/constructicon/comic.png",
+          "animated": "assets/images/transformersWorld/species/constructicon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/constructicon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/constructicon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/constructicon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/constructicon/gallery/01.png",
+            "assets/images/transformersWorld/species/constructicon/gallery/02.png",
+            "assets/images/transformersWorld/species/constructicon/gallery/03.png",
+            "assets/images/transformersWorld/species/constructicon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dinobot",
+        "name": "Dinobot",
+        "description": "Dinobot appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/dinobot/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/dinobot/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/dinobot/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/dinobot/comic.png",
+          "animated": "assets/images/transformersWorld/species/dinobot/animated.png",
+          "nineties": "assets/images/transformersWorld/species/dinobot/90s.png",
+          "pixel": "assets/images/transformersWorld/species/dinobot/pixel.png",
+          "icon": "assets/images/transformersWorld/species/dinobot/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/dinobot/gallery/01.png",
+            "assets/images/transformersWorld/species/dinobot/gallery/02.png",
+            "assets/images/transformersWorld/species/dinobot/gallery/03.png",
+            "assets/images/transformersWorld/species/dinobot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "aerialbot",
+        "name": "Aerialbot",
+        "description": "Aerialbot appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/aerialbot/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/aerialbot/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/aerialbot/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/aerialbot/comic.png",
+          "animated": "assets/images/transformersWorld/species/aerialbot/animated.png",
+          "nineties": "assets/images/transformersWorld/species/aerialbot/90s.png",
+          "pixel": "assets/images/transformersWorld/species/aerialbot/pixel.png",
+          "icon": "assets/images/transformersWorld/species/aerialbot/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/aerialbot/gallery/01.png",
+            "assets/images/transformersWorld/species/aerialbot/gallery/02.png",
+            "assets/images/transformersWorld/species/aerialbot/gallery/03.png",
+            "assets/images/transformersWorld/species/aerialbot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "combaticon",
+        "name": "Combaticon",
+        "description": "Combaticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/combaticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/combaticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/combaticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/combaticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/combaticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/combaticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/combaticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/combaticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/combaticon/gallery/01.png",
+            "assets/images/transformersWorld/species/combaticon/gallery/02.png",
+            "assets/images/transformersWorld/species/combaticon/gallery/03.png",
+            "assets/images/transformersWorld/species/combaticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "stunticon",
+        "name": "Stunticon",
+        "description": "Stunticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/stunticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/stunticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/stunticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/stunticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/stunticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/stunticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/stunticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/stunticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/stunticon/gallery/01.png",
+            "assets/images/transformersWorld/species/stunticon/gallery/02.png",
+            "assets/images/transformersWorld/species/stunticon/gallery/03.png",
+            "assets/images/transformersWorld/species/stunticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rescue-bot",
+        "name": "Rescue Bot",
+        "description": "Rescue Bot appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/rescue-bot/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/rescue-bot/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/rescue-bot/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/rescue-bot/comic.png",
+          "animated": "assets/images/transformersWorld/species/rescue-bot/animated.png",
+          "nineties": "assets/images/transformersWorld/species/rescue-bot/90s.png",
+          "pixel": "assets/images/transformersWorld/species/rescue-bot/pixel.png",
+          "icon": "assets/images/transformersWorld/species/rescue-bot/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/rescue-bot/gallery/01.png",
+            "assets/images/transformersWorld/species/rescue-bot/gallery/02.png",
+            "assets/images/transformersWorld/species/rescue-bot/gallery/03.png",
+            "assets/images/transformersWorld/species/rescue-bot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "insecticon",
+        "name": "Insecticon",
+        "description": "Insecticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/insecticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/insecticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/insecticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/insecticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/insecticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/insecticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/insecticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/insecticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/insecticon/gallery/01.png",
+            "assets/images/transformersWorld/species/insecticon/gallery/02.png",
+            "assets/images/transformersWorld/species/insecticon/gallery/03.png",
+            "assets/images/transformersWorld/species/insecticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "junkion",
+        "name": "Junkion",
+        "description": "Junkion appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/junkion/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/junkion/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/junkion/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/junkion/comic.png",
+          "animated": "assets/images/transformersWorld/species/junkion/animated.png",
+          "nineties": "assets/images/transformersWorld/species/junkion/90s.png",
+          "pixel": "assets/images/transformersWorld/species/junkion/pixel.png",
+          "icon": "assets/images/transformersWorld/species/junkion/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/junkion/gallery/01.png",
+            "assets/images/transformersWorld/species/junkion/gallery/02.png",
+            "assets/images/transformersWorld/species/junkion/gallery/03.png",
+            "assets/images/transformersWorld/species/junkion/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "quintesson",
+        "name": "Quintesson",
+        "description": "Quintesson appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/quintesson/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/quintesson/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/quintesson/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/quintesson/comic.png",
+          "animated": "assets/images/transformersWorld/species/quintesson/animated.png",
+          "nineties": "assets/images/transformersWorld/species/quintesson/90s.png",
+          "pixel": "assets/images/transformersWorld/species/quintesson/pixel.png",
+          "icon": "assets/images/transformersWorld/species/quintesson/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/quintesson/gallery/01.png",
+            "assets/images/transformersWorld/species/quintesson/gallery/02.png",
+            "assets/images/transformersWorld/species/quintesson/gallery/03.png",
+            "assets/images/transformersWorld/species/quintesson/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sharkticon",
+        "name": "Sharkticon",
+        "description": "Sharkticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/sharkticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/sharkticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/sharkticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/sharkticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/sharkticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/sharkticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/sharkticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/sharkticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/sharkticon/gallery/01.png",
+            "assets/images/transformersWorld/species/sharkticon/gallery/02.png",
+            "assets/images/transformersWorld/species/sharkticon/gallery/03.png",
+            "assets/images/transformersWorld/species/sharkticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "allicon",
+        "name": "Allicon",
+        "description": "Allicon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/allicon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/allicon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/allicon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/allicon/comic.png",
+          "animated": "assets/images/transformersWorld/species/allicon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/allicon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/allicon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/allicon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/allicon/gallery/01.png",
+            "assets/images/transformersWorld/species/allicon/gallery/02.png",
+            "assets/images/transformersWorld/species/allicon/gallery/03.png",
+            "assets/images/transformersWorld/species/allicon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vehicon",
+        "name": "Vehicon",
+        "description": "Vehicon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/vehicon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/vehicon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/vehicon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/vehicon/comic.png",
+          "animated": "assets/images/transformersWorld/species/vehicon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/vehicon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/vehicon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/vehicon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/vehicon/gallery/01.png",
+            "assets/images/transformersWorld/species/vehicon/gallery/02.png",
+            "assets/images/transformersWorld/species/vehicon/gallery/03.png",
+            "assets/images/transformersWorld/species/vehicon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sweeps",
+        "name": "Sweeps",
+        "description": "Sweeps appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/sweeps/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/sweeps/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/sweeps/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/sweeps/comic.png",
+          "animated": "assets/images/transformersWorld/species/sweeps/animated.png",
+          "nineties": "assets/images/transformersWorld/species/sweeps/90s.png",
+          "pixel": "assets/images/transformersWorld/species/sweeps/pixel.png",
+          "icon": "assets/images/transformersWorld/species/sweeps/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/sweeps/gallery/01.png",
+            "assets/images/transformersWorld/species/sweeps/gallery/02.png",
+            "assets/images/transformersWorld/species/sweeps/gallery/03.png",
+            "assets/images/transformersWorld/species/sweeps/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "casseticon",
+        "name": "Casseticon",
+        "description": "Casseticon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/casseticon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/casseticon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/casseticon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/casseticon/comic.png",
+          "animated": "assets/images/transformersWorld/species/casseticon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/casseticon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/casseticon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/casseticon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/casseticon/gallery/01.png",
+            "assets/images/transformersWorld/species/casseticon/gallery/02.png",
+            "assets/images/transformersWorld/species/casseticon/gallery/03.png",
+            "assets/images/transformersWorld/species/casseticon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/human/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/human/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/human/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/human/comic.png",
+          "animated": "assets/images/transformersWorld/species/human/animated.png",
+          "nineties": "assets/images/transformersWorld/species/human/90s.png",
+          "pixel": "assets/images/transformersWorld/species/human/pixel.png",
+          "icon": "assets/images/transformersWorld/species/human/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/human/gallery/01.png",
+            "assets/images/transformersWorld/species/human/gallery/02.png",
+            "assets/images/transformersWorld/species/human/gallery/03.png",
+            "assets/images/transformersWorld/species/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "nebulan",
+        "name": "Nebulan",
+        "description": "Nebulan appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/nebulan/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/nebulan/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/nebulan/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/nebulan/comic.png",
+          "animated": "assets/images/transformersWorld/species/nebulan/animated.png",
+          "nineties": "assets/images/transformersWorld/species/nebulan/90s.png",
+          "pixel": "assets/images/transformersWorld/species/nebulan/pixel.png",
+          "icon": "assets/images/transformersWorld/species/nebulan/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/nebulan/gallery/01.png",
+            "assets/images/transformersWorld/species/nebulan/gallery/02.png",
+            "assets/images/transformersWorld/species/nebulan/gallery/03.png",
+            "assets/images/transformersWorld/species/nebulan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "organic-ally",
+        "name": "Organic Ally",
+        "description": "Organic Ally appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/organic-ally/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/organic-ally/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/organic-ally/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/organic-ally/comic.png",
+          "animated": "assets/images/transformersWorld/species/organic-ally/animated.png",
+          "nineties": "assets/images/transformersWorld/species/organic-ally/90s.png",
+          "pixel": "assets/images/transformersWorld/species/organic-ally/pixel.png",
+          "icon": "assets/images/transformersWorld/species/organic-ally/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/organic-ally/gallery/01.png",
+            "assets/images/transformersWorld/species/organic-ally/gallery/02.png",
+            "assets/images/transformersWorld/species/organic-ally/gallery/03.png",
+            "assets/images/transformersWorld/species/organic-ally/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "unicron-spawn",
+        "name": "Unicron Spawn",
+        "description": "Unicron Spawn appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/unicron-spawn/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/unicron-spawn/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/unicron-spawn/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/unicron-spawn/comic.png",
+          "animated": "assets/images/transformersWorld/species/unicron-spawn/animated.png",
+          "nineties": "assets/images/transformersWorld/species/unicron-spawn/90s.png",
+          "pixel": "assets/images/transformersWorld/species/unicron-spawn/pixel.png",
+          "icon": "assets/images/transformersWorld/species/unicron-spawn/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/unicron-spawn/gallery/01.png",
+            "assets/images/transformersWorld/species/unicron-spawn/gallery/02.png",
+            "assets/images/transformersWorld/species/unicron-spawn/gallery/03.png",
+            "assets/images/transformersWorld/species/unicron-spawn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "primus-sparkline",
+        "name": "Primus Sparkline",
+        "description": "Primus Sparkline appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/primus-sparkline/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/primus-sparkline/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/primus-sparkline/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/primus-sparkline/comic.png",
+          "animated": "assets/images/transformersWorld/species/primus-sparkline/animated.png",
+          "nineties": "assets/images/transformersWorld/species/primus-sparkline/90s.png",
+          "pixel": "assets/images/transformersWorld/species/primus-sparkline/pixel.png",
+          "icon": "assets/images/transformersWorld/species/primus-sparkline/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/primus-sparkline/gallery/01.png",
+            "assets/images/transformersWorld/species/primus-sparkline/gallery/02.png",
+            "assets/images/transformersWorld/species/primus-sparkline/gallery/03.png",
+            "assets/images/transformersWorld/species/primus-sparkline/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sparkless",
+        "name": "Sparkless",
+        "description": "Sparkless appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/sparkless/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/sparkless/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/sparkless/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/sparkless/comic.png",
+          "animated": "assets/images/transformersWorld/species/sparkless/animated.png",
+          "nineties": "assets/images/transformersWorld/species/sparkless/90s.png",
+          "pixel": "assets/images/transformersWorld/species/sparkless/pixel.png",
+          "icon": "assets/images/transformersWorld/species/sparkless/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/sparkless/gallery/01.png",
+            "assets/images/transformersWorld/species/sparkless/gallery/02.png",
+            "assets/images/transformersWorld/species/sparkless/gallery/03.png",
+            "assets/images/transformersWorld/species/sparkless/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "zombie-terrorcon",
+        "name": "Zombie Terrorcon",
+        "description": "Zombie Terrorcon appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/zombie-terrorcon/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/zombie-terrorcon/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/zombie-terrorcon/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/zombie-terrorcon/comic.png",
+          "animated": "assets/images/transformersWorld/species/zombie-terrorcon/animated.png",
+          "nineties": "assets/images/transformersWorld/species/zombie-terrorcon/90s.png",
+          "pixel": "assets/images/transformersWorld/species/zombie-terrorcon/pixel.png",
+          "icon": "assets/images/transformersWorld/species/zombie-terrorcon/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/zombie-terrorcon/gallery/01.png",
+            "assets/images/transformersWorld/species/zombie-terrorcon/gallery/02.png",
+            "assets/images/transformersWorld/species/zombie-terrorcon/gallery/03.png",
+            "assets/images/transformersWorld/species/zombie-terrorcon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fossilizer",
+        "name": "Fossilizer",
+        "description": "Fossilizer appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/fossilizer/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/fossilizer/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/fossilizer/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/fossilizer/comic.png",
+          "animated": "assets/images/transformersWorld/species/fossilizer/animated.png",
+          "nineties": "assets/images/transformersWorld/species/fossilizer/90s.png",
+          "pixel": "assets/images/transformersWorld/species/fossilizer/pixel.png",
+          "icon": "assets/images/transformersWorld/species/fossilizer/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/fossilizer/gallery/01.png",
+            "assets/images/transformersWorld/species/fossilizer/gallery/02.png",
+            "assets/images/transformersWorld/species/fossilizer/gallery/03.png",
+            "assets/images/transformersWorld/species/fossilizer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "weaponizer",
+        "name": "Weaponizer",
+        "description": "Weaponizer appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/weaponizer/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/weaponizer/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/weaponizer/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/weaponizer/comic.png",
+          "animated": "assets/images/transformersWorld/species/weaponizer/animated.png",
+          "nineties": "assets/images/transformersWorld/species/weaponizer/90s.png",
+          "pixel": "assets/images/transformersWorld/species/weaponizer/pixel.png",
+          "icon": "assets/images/transformersWorld/species/weaponizer/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/weaponizer/gallery/01.png",
+            "assets/images/transformersWorld/species/weaponizer/gallery/02.png",
+            "assets/images/transformersWorld/species/weaponizer/gallery/03.png",
+            "assets/images/transformersWorld/species/weaponizer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "modulator",
+        "name": "Modulator",
+        "description": "Modulator appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/modulator/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/modulator/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/modulator/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/modulator/comic.png",
+          "animated": "assets/images/transformersWorld/species/modulator/animated.png",
+          "nineties": "assets/images/transformersWorld/species/modulator/90s.png",
+          "pixel": "assets/images/transformersWorld/species/modulator/pixel.png",
+          "icon": "assets/images/transformersWorld/species/modulator/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/modulator/gallery/01.png",
+            "assets/images/transformersWorld/species/modulator/gallery/02.png",
+            "assets/images/transformersWorld/species/modulator/gallery/03.png",
+            "assets/images/transformersWorld/species/modulator/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "triple-changer",
+        "name": "Triple-Changer",
+        "description": "Triple-Changer appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/triple-changer/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/triple-changer/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/triple-changer/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/triple-changer/comic.png",
+          "animated": "assets/images/transformersWorld/species/triple-changer/animated.png",
+          "nineties": "assets/images/transformersWorld/species/triple-changer/90s.png",
+          "pixel": "assets/images/transformersWorld/species/triple-changer/pixel.png",
+          "icon": "assets/images/transformersWorld/species/triple-changer/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/triple-changer/gallery/01.png",
+            "assets/images/transformersWorld/species/triple-changer/gallery/02.png",
+            "assets/images/transformersWorld/species/triple-changer/gallery/03.png",
+            "assets/images/transformersWorld/species/triple-changer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "six-changer",
+        "name": "Six-Changer",
+        "description": "Six-Changer appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/six-changer/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/six-changer/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/six-changer/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/six-changer/comic.png",
+          "animated": "assets/images/transformersWorld/species/six-changer/animated.png",
+          "nineties": "assets/images/transformersWorld/species/six-changer/90s.png",
+          "pixel": "assets/images/transformersWorld/species/six-changer/pixel.png",
+          "icon": "assets/images/transformersWorld/species/six-changer/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/six-changer/gallery/01.png",
+            "assets/images/transformersWorld/species/six-changer/gallery/02.png",
+            "assets/images/transformersWorld/species/six-changer/gallery/03.png",
+            "assets/images/transformersWorld/species/six-changer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fuzor",
+        "name": "Fuzor",
+        "description": "Fuzor appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/fuzor/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/fuzor/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/fuzor/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/fuzor/comic.png",
+          "animated": "assets/images/transformersWorld/species/fuzor/animated.png",
+          "nineties": "assets/images/transformersWorld/species/fuzor/90s.png",
+          "pixel": "assets/images/transformersWorld/species/fuzor/pixel.png",
+          "icon": "assets/images/transformersWorld/species/fuzor/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/fuzor/gallery/01.png",
+            "assets/images/transformersWorld/species/fuzor/gallery/02.png",
+            "assets/images/transformersWorld/species/fuzor/gallery/03.png",
+            "assets/images/transformersWorld/species/fuzor/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "transmetal",
+        "name": "Transmetal",
+        "description": "Transmetal appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/transmetal/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/transmetal/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/transmetal/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/transmetal/comic.png",
+          "animated": "assets/images/transformersWorld/species/transmetal/animated.png",
+          "nineties": "assets/images/transformersWorld/species/transmetal/90s.png",
+          "pixel": "assets/images/transformersWorld/species/transmetal/pixel.png",
+          "icon": "assets/images/transformersWorld/species/transmetal/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/transmetal/gallery/01.png",
+            "assets/images/transformersWorld/species/transmetal/gallery/02.png",
+            "assets/images/transformersWorld/species/transmetal/gallery/03.png",
+            "assets/images/transformersWorld/species/transmetal/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "beastformer",
+        "name": "Beastformer",
+        "description": "Beastformer appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/beastformer/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/beastformer/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/beastformer/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/beastformer/comic.png",
+          "animated": "assets/images/transformersWorld/species/beastformer/animated.png",
+          "nineties": "assets/images/transformersWorld/species/beastformer/90s.png",
+          "pixel": "assets/images/transformersWorld/species/beastformer/pixel.png",
+          "icon": "assets/images/transformersWorld/species/beastformer/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/beastformer/gallery/01.png",
+            "assets/images/transformersWorld/species/beastformer/gallery/02.png",
+            "assets/images/transformersWorld/species/beastformer/gallery/03.png",
+            "assets/images/transformersWorld/species/beastformer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "micromaster",
+        "name": "Micromaster",
+        "description": "Micromaster appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/micromaster/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/micromaster/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/micromaster/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/micromaster/comic.png",
+          "animated": "assets/images/transformersWorld/species/micromaster/animated.png",
+          "nineties": "assets/images/transformersWorld/species/micromaster/90s.png",
+          "pixel": "assets/images/transformersWorld/species/micromaster/pixel.png",
+          "icon": "assets/images/transformersWorld/species/micromaster/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/micromaster/gallery/01.png",
+            "assets/images/transformersWorld/species/micromaster/gallery/02.png",
+            "assets/images/transformersWorld/species/micromaster/gallery/03.png",
+            "assets/images/transformersWorld/species/micromaster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mercenary",
+        "name": "Mercenary",
+        "description": "Mercenary appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/mercenary/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/mercenary/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/mercenary/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/mercenary/comic.png",
+          "animated": "assets/images/transformersWorld/species/mercenary/animated.png",
+          "nineties": "assets/images/transformersWorld/species/mercenary/90s.png",
+          "pixel": "assets/images/transformersWorld/species/mercenary/pixel.png",
+          "icon": "assets/images/transformersWorld/species/mercenary/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/mercenary/gallery/01.png",
+            "assets/images/transformersWorld/species/mercenary/gallery/02.png",
+            "assets/images/transformersWorld/species/mercenary/gallery/03.png",
+            "assets/images/transformersWorld/species/mercenary/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "driller-beast",
+        "name": "Driller Beast",
+        "description": "Driller Beast appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/driller-beast/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/driller-beast/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/driller-beast/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/driller-beast/comic.png",
+          "animated": "assets/images/transformersWorld/species/driller-beast/animated.png",
+          "nineties": "assets/images/transformersWorld/species/driller-beast/90s.png",
+          "pixel": "assets/images/transformersWorld/species/driller-beast/pixel.png",
+          "icon": "assets/images/transformersWorld/species/driller-beast/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/driller-beast/gallery/01.png",
+            "assets/images/transformersWorld/species/driller-beast/gallery/02.png",
+            "assets/images/transformersWorld/species/driller-beast/gallery/03.png",
+            "assets/images/transformersWorld/species/driller-beast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "guardian-robot",
+        "name": "Guardian Robot",
+        "description": "Guardian Robot appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/guardian-robot/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/guardian-robot/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/guardian-robot/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/guardian-robot/comic.png",
+          "animated": "assets/images/transformersWorld/species/guardian-robot/animated.png",
+          "nineties": "assets/images/transformersWorld/species/guardian-robot/90s.png",
+          "pixel": "assets/images/transformersWorld/species/guardian-robot/pixel.png",
+          "icon": "assets/images/transformersWorld/species/guardian-robot/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/guardian-robot/gallery/01.png",
+            "assets/images/transformersWorld/species/guardian-robot/gallery/02.png",
+            "assets/images/transformersWorld/species/guardian-robot/gallery/03.png",
+            "assets/images/transformersWorld/species/guardian-robot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "energon-mutate",
+        "name": "Energon Mutate",
+        "description": "Energon Mutate appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/energon-mutate/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/energon-mutate/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/energon-mutate/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/energon-mutate/comic.png",
+          "animated": "assets/images/transformersWorld/species/energon-mutate/animated.png",
+          "nineties": "assets/images/transformersWorld/species/energon-mutate/90s.png",
+          "pixel": "assets/images/transformersWorld/species/energon-mutate/pixel.png",
+          "icon": "assets/images/transformersWorld/species/energon-mutate/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/energon-mutate/gallery/01.png",
+            "assets/images/transformersWorld/species/energon-mutate/gallery/02.png",
+            "assets/images/transformersWorld/species/energon-mutate/gallery/03.png",
+            "assets/images/transformersWorld/species/energon-mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-energon-corrupted",
+        "name": "Dark Energon Corrupted",
+        "description": "Dark Energon Corrupted appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/dark-energon-corrupted/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/dark-energon-corrupted/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/dark-energon-corrupted/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/dark-energon-corrupted/comic.png",
+          "animated": "assets/images/transformersWorld/species/dark-energon-corrupted/animated.png",
+          "nineties": "assets/images/transformersWorld/species/dark-energon-corrupted/90s.png",
+          "pixel": "assets/images/transformersWorld/species/dark-energon-corrupted/pixel.png",
+          "icon": "assets/images/transformersWorld/species/dark-energon-corrupted/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/dark-energon-corrupted/gallery/01.png",
+            "assets/images/transformersWorld/species/dark-energon-corrupted/gallery/02.png",
+            "assets/images/transformersWorld/species/dark-energon-corrupted/gallery/03.png",
+            "assets/images/transformersWorld/species/dark-energon-corrupted/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "protoform",
+        "name": "Protoform",
+        "description": "Protoform appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/protoform/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/protoform/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/protoform/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/protoform/comic.png",
+          "animated": "assets/images/transformersWorld/species/protoform/animated.png",
+          "nineties": "assets/images/transformersWorld/species/protoform/90s.png",
+          "pixel": "assets/images/transformersWorld/species/protoform/pixel.png",
+          "icon": "assets/images/transformersWorld/species/protoform/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/protoform/gallery/01.png",
+            "assets/images/transformersWorld/species/protoform/gallery/02.png",
+            "assets/images/transformersWorld/species/protoform/gallery/03.png",
+            "assets/images/transformersWorld/species/protoform/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cold-constructed-cybertronian",
+        "name": "Cold-Constructed Cybertronian",
+        "description": "Cold-Constructed Cybertronian appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/cold-constructed-cybertronian/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/cold-constructed-cybertronian/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/cold-constructed-cybertronian/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/cold-constructed-cybertronian/comic.png",
+          "animated": "assets/images/transformersWorld/species/cold-constructed-cybertronian/animated.png",
+          "nineties": "assets/images/transformersWorld/species/cold-constructed-cybertronian/90s.png",
+          "pixel": "assets/images/transformersWorld/species/cold-constructed-cybertronian/pixel.png",
+          "icon": "assets/images/transformersWorld/species/cold-constructed-cybertronian/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/cold-constructed-cybertronian/gallery/01.png",
+            "assets/images/transformersWorld/species/cold-constructed-cybertronian/gallery/02.png",
+            "assets/images/transformersWorld/species/cold-constructed-cybertronian/gallery/03.png",
+            "assets/images/transformersWorld/species/cold-constructed-cybertronian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hot-spot-forged-cybertronian",
+        "name": "Hot-Spot Forged Cybertronian",
+        "description": "Hot-Spot Forged Cybertronian appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/comic.png",
+          "animated": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/animated.png",
+          "nineties": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/90s.png",
+          "pixel": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/pixel.png",
+          "icon": "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/gallery/01.png",
+            "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/gallery/02.png",
+            "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/gallery/03.png",
+            "assets/images/transformersWorld/species/hot-spot-forged-cybertronian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "allspark-touched",
+        "name": "AllSpark-Touched",
+        "description": "AllSpark-Touched appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/allspark-touched/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/allspark-touched/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/allspark-touched/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/allspark-touched/comic.png",
+          "animated": "assets/images/transformersWorld/species/allspark-touched/animated.png",
+          "nineties": "assets/images/transformersWorld/species/allspark-touched/90s.png",
+          "pixel": "assets/images/transformersWorld/species/allspark-touched/pixel.png",
+          "icon": "assets/images/transformersWorld/species/allspark-touched/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/allspark-touched/gallery/01.png",
+            "assets/images/transformersWorld/species/allspark-touched/gallery/02.png",
+            "assets/images/transformersWorld/species/allspark-touched/gallery/03.png",
+            "assets/images/transformersWorld/species/allspark-touched/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "matrix-blessed",
+        "name": "Matrix-Blessed",
+        "description": "Matrix-Blessed appears in this fan-made Transformers atlas as a species, faction, frame class, transformation type, or mythic spark category.",
+        "images": {
+          "realistic": "assets/images/transformersWorld/species/matrix-blessed/realistic.png",
+          "robotMode": "assets/images/transformersWorld/species/matrix-blessed/robot-mode.png",
+          "altMode": "assets/images/transformersWorld/species/matrix-blessed/alt-mode.png",
+          "comic": "assets/images/transformersWorld/species/matrix-blessed/comic.png",
+          "animated": "assets/images/transformersWorld/species/matrix-blessed/animated.png",
+          "nineties": "assets/images/transformersWorld/species/matrix-blessed/90s.png",
+          "pixel": "assets/images/transformersWorld/species/matrix-blessed/pixel.png",
+          "icon": "assets/images/transformersWorld/species/matrix-blessed/icon.png",
+          "gallery": [
+            "assets/images/transformersWorld/species/matrix-blessed/gallery/01.png",
+            "assets/images/transformersWorld/species/matrix-blessed/gallery/02.png",
+            "assets/images/transformersWorld/species/matrix-blessed/gallery/03.png",
+            "assets/images/transformersWorld/species/matrix-blessed/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "autobot-commander",
+        "name": "Autobot Commander",
+        "description": "Autobot Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "decepticon-warlord",
+        "name": "Decepticon Warlord",
+        "description": "Decepticon Warlord is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "scout",
+        "name": "Scout",
+        "description": "Scout is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "medic",
+        "name": "Medic",
+        "description": "Medic is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "engineer",
+        "name": "Engineer",
+        "description": "Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "scientist",
+        "name": "Scientist",
+        "description": "Scientist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "wrecker",
+        "name": "Wrecker",
+        "description": "Wrecker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "seeker-pilot",
+        "name": "Seeker Pilot",
+        "description": "Seeker Pilot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "communications-officer",
+        "name": "Communications Officer",
+        "description": "Communications Officer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "spy",
+        "name": "Spy",
+        "description": "Spy is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "infiltrator",
+        "name": "Infiltrator",
+        "description": "Infiltrator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "titan-guardian",
+        "name": "Titan Guardian",
+        "description": "Titan Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "combiner-core",
+        "name": "Combiner Core",
+        "description": "Combiner Core is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "dinobot-warrior",
+        "name": "Dinobot Warrior",
+        "description": "Dinobot Warrior is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "cityspeaker",
+        "name": "Cityspeaker",
+        "description": "Cityspeaker is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "archivist",
+        "name": "Archivist",
+        "description": "Archivist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "prime",
+        "name": "Prime",
+        "description": "Prime is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "gladiator",
+        "name": "Gladiator",
+        "description": "Gladiator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "miner",
+        "name": "Miner",
+        "description": "Miner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "senator",
+        "name": "Senator",
+        "description": "Senator is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "resistance-fighter",
+        "name": "Resistance Fighter",
+        "description": "Resistance Fighter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "mercenary",
+        "name": "Mercenary",
+        "description": "Mercenary is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "bounty-hunter",
+        "name": "Bounty Hunter",
+        "description": "Bounty Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "rescue-bot",
+        "name": "Rescue Bot",
+        "description": "Rescue Bot is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "police-liaison",
+        "name": "Police Liaison",
+        "description": "Police Liaison is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "human-ally",
+        "name": "Human Ally",
+        "description": "Human Ally is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "nest-soldier",
+        "name": "NEST Soldier",
+        "description": "NEST Soldier is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "quintesson-judge",
+        "name": "Quintesson Judge",
+        "description": "Quintesson Judge is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "space-bridge-technician",
+        "name": "Space Bridge Technician",
+        "description": "Space Bridge Technician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "energon-harvester",
+        "name": "Energon Harvester",
+        "description": "Energon Harvester is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "weapons-specialist",
+        "name": "Weapons Specialist",
+        "description": "Weapons Specialist is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "tactician",
+        "name": "Tactician",
+        "description": "Tactician is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "beast-commander",
+        "name": "Beast Commander",
+        "description": "Beast Commander is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "maximal-explorer",
+        "name": "Maximal Explorer",
+        "description": "Maximal Explorer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "predacon-schemer",
+        "name": "Predacon Schemer",
+        "description": "Predacon Schemer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "herald-of-unicron",
+        "name": "Herald of Unicron",
+        "description": "Herald of Unicron is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "matrix-keeper",
+        "name": "Matrix Keeper",
+        "description": "Matrix Keeper is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "allspark-researcher",
+        "name": "AllSpark Researcher",
+        "description": "AllSpark Researcher is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "cybertronian-smith",
+        "name": "Cybertronian Smith",
+        "description": "Cybertronian Smith is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "spark-doctor",
+        "name": "Spark Doctor",
+        "description": "Spark Doctor is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "alt-mode-designer",
+        "name": "Alt-Mode Designer",
+        "description": "Alt-Mode Designer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "cyber-ninja",
+        "name": "Cyber-Ninja",
+        "description": "Cyber-Ninja is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "chronal-guardian",
+        "name": "Chronal Guardian",
+        "description": "Chronal Guardian is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "minicon-partner",
+        "name": "Minicon Partner",
+        "description": "Minicon Partner is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "combiner-engineer",
+        "name": "Combiner Engineer",
+        "description": "Combiner Engineer is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      },
+      {
+        "id": "terrorcon-hunter",
+        "name": "Terrorcon Hunter",
+        "description": "Terrorcon Hunter is a playable/worldbuilding profession tied to Cybertronian society, war, engineering, medicine, scouting, command, or transformation identity."
+      }
+    ],
+    "hiddenTranscendentCyberBeast": {
+      "id": "x-transcendent-hidden-beast-the-anti-spark-devourer",
+      "name": "X Transcendent Hidden Beast The Anti Spark Devourer",
+      "rank": "X-Transcendent",
+      "level": 1500,
+      "classification": "Predacon Beast",
+      "elementalAffinity": "anti-spark void beyond Primus and Unicron",
+      "temperament": "territorial and armored",
+      "fuelDiet": "titan coolant",
+      "habitat": "Found in Beyond The Allspark where anti-spark void beyond Primus and Unicron destabilizes mechanical ecology.",
+      "physicalDescription": {
+        "overview": "A Transformers-style mechanical creature shaped by anti-spark void beyond Primus and Unicron, suitable for titan-scale encounters, beast wars, dungeons, or Unicron horror.",
+        "head": {
+          "shape": "mechanical beast skull, visor-mandible head, driller maw, insect mask, dragon crest, or Quintesson-built horror face",
+          "optics": "glowing optics with energon leakage",
+          "mouth": "grinder jaws, fangs, plasma vents, or intake turbines",
+          "specialFeatures": "exposed cables, transformation hinges, energon crystals, dark smoke, fossilized plates, or Unicron glyphs"
+        },
+        "body": {
+          "height": "rank-scaled from scraplet-sized to city-block beast",
+          "build": "armored, draconic, insectoid, dinosaur-like, tank-beast, or titan parasite",
+          "skinOrArmor": "metal plating, chitin panels, living alloy, rusted scrap, dark energon crystal, or techno-organic hide",
+          "limbs": "claws, treads, wings, drill limbs, beast legs, or modular weapon arms",
+          "tail": "spiked cable tail, plasma tail, scorpion sting, dinosaur tail, or none"
+        },
+        "movement": "Charges, transforms, burrows, flies, swarms, docks into larger machines, or tears through city metal."
+      },
+      "abilities": {
+        "passive": {
+          "name": "Anti-Spark Void Beyond Primus And Unicron Spark Resonance",
+          "description": "X Transcendent Hidden Beast The Anti Spark Devourer's spark resonates with anti-spark void beyond Primus and Unicron, improving morale, intimidation, scanning, or transformation stability."
+        },
+        "basicMoves": [
+          {
+            "name": "Energon Strike",
+            "description": "A close-range strike enhanced by energon flow and servo acceleration."
+          },
+          {
+            "name": "Alt-Mode Blitz",
+            "description": "Transforms or partially transforms to ram, fly, roll, claw, or reposition with vehicle/beast momentum."
+          }
+        ],
+        "rareAbility": {
+          "name": "T-Cog Overdrive",
+          "description": "Pushes transformation beyond safe limits for a sudden burst of speed, armor, or weapon conversion."
+        },
+        "specialMove": {
+          "name": "Spark-Line Breaker",
+          "description": "A dramatic attack targeting armor seams, morale, or tactical formation."
+        },
+        "ultimate": {
+          "name": "Anti-Spark Void Beyond Primus And Unicron Matrix Event",
+          "description": "A battlefield-shaping ultimate that channels anti-spark void beyond Primus and Unicron into a cinematic Cybertronian crisis moment."
+        }
+      },
+      "stats": {
+        "HP": 16101,
+        "ENERGON": 13100,
+        "STR": 1112,
+        "INT": 700,
+        "AGI": 849,
+        "END": 1172,
+        "SPARK": 1252,
+        "TCOG": 1137
+      },
+      "drops": [
+        {
+          "name": "energon core",
+          "rarity": "Common",
+          "use": "Fuel, weaponsmithing, spark medicine, shield cores, or Titan repairs."
+        },
+        {
+          "name": "living alloy plate",
+          "rarity": "Mythic",
+          "use": "Armor, transformation cog research, beast-mode upgrades, and combiner reinforcement."
+        }
+      ],
+      "humanFormAfterSRank": {
+        "overall": "Avatar of X Transcendent Hidden Beast The Anti Spark Devourer is visualized as a detailed Cybertronian S-rank Cyber-beast human-avatar projection, shaped by anti-spark void beyond Primus and Unicron, with a readable robot silhouette, exposed mechanical anatomy, faction identity, and a clearly defined alternate mode: holographic humanoid projection / beast mode.",
+        "head": {
+          "helmetShape": "beast-crested head",
+          "opticColor": "green",
+          "facialStructure": "Layered cheek plates, jaw pistons, vocalizer grille, brow armor, and faction-specific face geometry.",
+          "specialFeatures": "Micro-scratches, glowing seams, battle scoring, insignia marks, and anti-spark void beyond Primus and Unicron-coded light lines."
+        },
+        "upperBody": {
+          "frameBuild": "tank-plated bulk",
+          "armor": "Interlocking shoulder stacks, chest windows or armor plates, transformation hinges, energy conduits, and faction insignia.",
+          "mechanicalDetail": "Visible pistons, layered cables, energon glow under armor seams, servo collars, and panel breaks showing transformation engineering.",
+          "aura": "Aura manifests as anti-spark void beyond Primus and Unicron: Matrix glow, dark energon smoke, transwarp shimmer, seeker contrails, beast spark heat, or titan-scale city light."
+        },
+        "lowerBody": {
+          "hipAndLegDesign": "Heavy hip joints, thigh armor, knee pistons, shin vents, wheel housings, tank treads, jet stabilizers, beast haunch plates, or city-titan pylons.",
+          "mobility": "Designed for transformation mass-shifting, running, flight bracing, stomping, beast lunges, or combiner stabilization.",
+          "accessories": "Energon tanks, holsters, tool racks, wing panels, wheel guards, stabilizer fins, or relic sockets."
+        },
+        "feet_or_treads": {
+          "footwearEquivalent": "hover thrusters",
+          "movementDetail": "Steps create metal impact, energon sparks, tire skid lines, servo whines, dust shockwaves, or transwarp ripples."
+        },
+        "weapon": {
+          "primaryWeapon": "sonic cannon",
+          "secondarySystems": "Integrated comms, scanning suite, transformation locks, shield nodes, alt-mode weapons, and emergency energon reserves.",
+          "combatIdentity": "Combat style fuses holographic humanoid projection / beast mode engineering with anti-spark void beyond Primus and Unicron identity, allowing the character to read instantly as Cybertronian rather than human armor.",
+          "altMode": "holographic humanoid projection / beast mode"
+        },
+        "transformationEngineering": {
+          "tCog": "Functional transformation cog or equivalent metamorphic system.",
+          "panelFlow": "Armor panels fold through chest, shoulders, hips, and spine with visible mechanical logic.",
+          "massLogic": "Uses Cybertronian compression, subspace storage, combiner ports, beast-organic overlays, or titan-scale transformation logic depending on body type."
+        }
+      },
+      "images": {
+        "realistic": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/realistic.png",
+        "robotMode": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/robot-mode.png",
+        "altMode": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/alt-mode.png",
+        "comic": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/comic.png",
+        "animated": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/animated.png",
+        "nineties": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/90s.png",
+        "pixel": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/pixel.png",
+        "icon": "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/icon.png",
+        "gallery": [
+          "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/gallery/01.png",
+          "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/gallery/02.png",
+          "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/gallery/03.png",
+          "assets/images/transformersWorld/beyond-the-allspark/beasts/x-transcendent-hidden-beast-the-anti-spark-devourer/gallery/04.png"
+        ]
+      },
+      "backstory": "A fan-made hidden Cyber-beast sealed beyond the AllSpark because it devours sparks, names, memories, T-cogs, alt-modes, and the difference between Primus creation and Unicron hunger."
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "characterAnchors": 167,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

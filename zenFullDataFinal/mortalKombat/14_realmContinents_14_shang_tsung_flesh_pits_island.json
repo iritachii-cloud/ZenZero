@@ -1,0 +1,2697 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 14,
+  "partName": "realmContinents_14_Shang Tsung Flesh Pits Island",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 14,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "shang_tsung_flesh_pits_island",
+    "name": "Shang Tsung Flesh Pits Island",
+    "realm": "Outworld / Sorcerer Island",
+    "order": 14,
+    "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+    "summary": "Shang Tsung Flesh Pits Island is a realm-continent built around flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "shang_new",
+        "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+        "baseName": "Shang Tsung",
+        "version": "New Era",
+        "realm": "Outworld / Flesh Pits",
+        "role": "Soul sorcerer"
+      },
+      {
+        "id": "shang_titan",
+        "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+        "baseName": "Shang Tsung",
+        "version": "Titan / Aftermath variant",
+        "realm": "Hourglass / Outworld",
+        "role": "Timeline sorcerer"
+      },
+      {
+        "id": "mileena_clone",
+        "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+        "baseName": "Mileena",
+        "version": "Original timeline clone",
+        "realm": "Outworld / Flesh Pits",
+        "role": "Clone assassin"
+      },
+      {
+        "id": "ermac",
+        "name": "Ermac — Royal Soul Collective (New Era)",
+        "baseName": "Ermac",
+        "version": "New Era soul collective",
+        "realm": "Outworld",
+        "role": "Soul collective"
+      },
+      {
+        "id": "skarlet",
+        "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+        "baseName": "Skarlet",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Blood mage assassin"
+      }
+    ],
+    "regions": [
+      {
+        "id": "shang_tsung_flesh_pits_island_region_1",
+        "name": "Shang Tsung Flesh Pits Island — Tournament Gate",
+        "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+        "countries": [
+          {
+            "id": "shang_tsung_flesh_pits_island_country_1_1",
+            "name": "Shang Tsung Flesh Pits Island Citadel",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_1_1",
+                "name": "Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Citadel Arena",
+              "Shang Tsung Flesh Pits Island Citadel Portal Gate",
+              "Shang Tsung Flesh Pits Island Citadel Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_1_2",
+            "name": "Shang Tsung Flesh Pits Island Province",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Province",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_1_2",
+                "name": "Shang Tsung Flesh Pits Island Province Kombat Guard",
+                "leader": {
+                  "id": "ermac",
+                  "name": "Ermac — Royal Soul Collective (New Era)",
+                  "baseName": "Ermac",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Province Kombat Guard",
+                  "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                  "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ermac New Era soul collective Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ermac",
+                    "displayName": "Ermac — Royal Soul Collective (New Era)",
+                    "version": "New Era soul collective",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Province Arena",
+              "Shang Tsung Flesh Pits Island Province Portal Gate",
+              "Shang Tsung Flesh Pits Island Province Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_1_3",
+            "name": "Shang Tsung Flesh Pits Island Arena-State",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_1_3",
+                "name": "Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                "leader": {
+                  "id": "shang_new",
+                  "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "baseName": "Shang Tsung",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                  "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Arena-State Arena",
+              "Shang Tsung Flesh Pits Island Arena-State Portal Gate",
+              "Shang Tsung Flesh Pits Island Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_1_1",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_1_2",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_1_3",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shang_tsung_flesh_pits_island_region_2",
+        "name": "Shang Tsung Flesh Pits Island — Royal Arena",
+        "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+        "countries": [
+          {
+            "id": "shang_tsung_flesh_pits_island_country_2_1",
+            "name": "Shang Tsung Flesh Pits Island Citadel",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_2_1",
+                "name": "Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                "leader": {
+                  "id": "ermac",
+                  "name": "Ermac — Royal Soul Collective (New Era)",
+                  "baseName": "Ermac",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                  "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                  "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ermac New Era soul collective Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ermac",
+                    "displayName": "Ermac — Royal Soul Collective (New Era)",
+                    "version": "New Era soul collective",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Citadel Arena",
+              "Shang Tsung Flesh Pits Island Citadel Portal Gate",
+              "Shang Tsung Flesh Pits Island Citadel Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_2_2",
+            "name": "Shang Tsung Flesh Pits Island Province",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Province",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_2_2",
+                "name": "Shang Tsung Flesh Pits Island Province Kombat Guard",
+                "leader": {
+                  "id": "skarlet",
+                  "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "baseName": "Skarlet",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Province Kombat Guard",
+                  "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                  "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hourglass gauntlet"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Skarlet Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Skarlet",
+                    "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Province Arena",
+              "Shang Tsung Flesh Pits Island Province Portal Gate",
+              "Shang Tsung Flesh Pits Island Province Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_2_3",
+            "name": "Shang Tsung Flesh Pits Island Arena-State",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_2_3",
+                "name": "Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Arena-State Arena",
+              "Shang Tsung Flesh Pits Island Arena-State Portal Gate",
+              "Shang Tsung Flesh Pits Island Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_2_1",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_2_2",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_2_3",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shang_tsung_flesh_pits_island_region_3",
+        "name": "Shang Tsung Flesh Pits Island — Forbidden Shrine",
+        "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+        "countries": [
+          {
+            "id": "shang_tsung_flesh_pits_island_country_3_1",
+            "name": "Shang Tsung Flesh Pits Island Citadel",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_3_1",
+                "name": "Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                "leader": {
+                  "id": "skarlet",
+                  "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "baseName": "Skarlet",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                  "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                  "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hourglass gauntlet"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Skarlet Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Skarlet",
+                    "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Citadel Arena",
+              "Shang Tsung Flesh Pits Island Citadel Portal Gate",
+              "Shang Tsung Flesh Pits Island Citadel Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_3_2",
+            "name": "Shang Tsung Flesh Pits Island Province",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Province",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Province",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_3_2",
+                "name": "Shang Tsung Flesh Pits Island Province Kombat Guard",
+                "leader": {
+                  "id": "shang_new",
+                  "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "baseName": "Shang Tsung",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Province Kombat Guard",
+                  "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Province Arena",
+              "Shang Tsung Flesh Pits Island Province Portal Gate",
+              "Shang Tsung Flesh Pits Island Province Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_3_3",
+            "name": "Shang Tsung Flesh Pits Island Arena-State",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_3_3",
+                "name": "Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Arena-State Arena",
+              "Shang Tsung Flesh Pits Island Arena-State Portal Gate",
+              "Shang Tsung Flesh Pits Island Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_3_1",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_3_2",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_3_3",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shang_tsung_flesh_pits_island_region_4",
+        "name": "Shang Tsung Flesh Pits Island — War Camp",
+        "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+        "countries": [
+          {
+            "id": "shang_tsung_flesh_pits_island_country_4_1",
+            "name": "Shang Tsung Flesh Pits Island Citadel",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "ermac",
+                "name": "Ermac — Royal Soul Collective (New Era)",
+                "baseName": "Ermac",
+                "version": "New Era soul collective",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "soul staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Ermac New Era soul collective Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Ermac",
+                  "displayName": "Ermac — Royal Soul Collective (New Era)",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_4_1",
+                "name": "Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                "leader": {
+                  "id": "shang_new",
+                  "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "baseName": "Shang Tsung",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                  "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "war fan"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Citadel Arena",
+              "Shang Tsung Flesh Pits Island Citadel Portal Gate",
+              "Shang Tsung Flesh Pits Island Citadel Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_4_2",
+            "name": "Shang Tsung Flesh Pits Island Province",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Province",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Province",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_4_2",
+                "name": "Shang Tsung Flesh Pits Island Province Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Province Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Province Arena",
+              "Shang Tsung Flesh Pits Island Province Portal Gate",
+              "Shang Tsung Flesh Pits Island Province Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_4_3",
+            "name": "Shang Tsung Flesh Pits Island Arena-State",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_4_3",
+                "name": "Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                "leader": {
+                  "id": "ermac",
+                  "name": "Ermac — Royal Soul Collective (New Era)",
+                  "baseName": "Ermac",
+                  "version": "New Era soul collective",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                  "personality": "Ermac — Royal Soul Collective (New Era) is treated as a unique identity, not a duplicate of another Ermac version.",
+                  "background": "Version-specific record for Ermac inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Ermac — Royal Soul Collective (New Era), head marked by New Era soul collective identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as soul staff, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "soul staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Ermac New Era soul collective Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Ermac",
+                    "displayName": "Ermac — Royal Soul Collective (New Era)",
+                    "version": "New Era soul collective",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Arena-State Arena",
+              "Shang Tsung Flesh Pits Island Arena-State Portal Gate",
+              "Shang Tsung Flesh Pits Island Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_4_1",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_4_2",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_4_3",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "shang_tsung_flesh_pits_island_region_5",
+        "name": "Shang Tsung Flesh Pits Island — Portal Market",
+        "theme": "flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers",
+        "countries": [
+          {
+            "id": "shang_tsung_flesh_pits_island_country_5_1",
+            "name": "Shang Tsung Flesh Pits Island Citadel",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "skarlet",
+                "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                "baseName": "Skarlet",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hourglass gauntlet"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Skarlet Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Skarlet",
+                  "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Citadel",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_5_1",
+                "name": "Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                "leader": {
+                  "id": "shang_titan",
+                  "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "baseName": "Shang Tsung",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Citadel Kombat Guard",
+                  "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                  "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hook swords"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Shang Tsung Titan / Aftermath variant Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Shang Tsung",
+                    "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                    "version": "Titan / Aftermath variant",
+                    "realm": "Hourglass / Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Citadel Arena",
+              "Shang Tsung Flesh Pits Island Citadel Portal Gate",
+              "Shang Tsung Flesh Pits Island Citadel Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_5_2",
+            "name": "Shang Tsung Flesh Pits Island Province",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_new",
+                "name": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                "baseName": "Shang Tsung",
+                "version": "New Era",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Province",
+                "personality": "Shang Tsung — Snake-Oil Sorcerer (New Era) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Snake-Oil Sorcerer (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as war fan, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "war fan"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Snake-Oil Sorcerer (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Champion of Shang Tsung Flesh Pits Island Province",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_5_2",
+                "name": "Shang Tsung Flesh Pits Island Province Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Province Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Province Arena",
+              "Shang Tsung Flesh Pits Island Province Portal Gate",
+              "Shang Tsung Flesh Pits Island Province Armory"
+            ]
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_country_5_3",
+            "name": "Shang Tsung Flesh Pits Island Arena-State",
+            "government": "Outworld / Sorcerer Island kombat hierarchy",
+            "rulers": [
+              {
+                "id": "shang_titan",
+                "name": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                "baseName": "Shang Tsung",
+                "version": "Titan / Aftermath variant",
+                "realm": "Hourglass / Outworld",
+                "role": "Ruler of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Shang Tsung — Titan Sorcerer (Aftermath Variant) is treated as a unique identity, not a duplicate of another Shang Tsung version.",
+                "background": "Version-specific record for Shang Tsung inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Shang Tsung — Titan Sorcerer (Aftermath Variant), head marked by Titan / Aftermath variant identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hook swords, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "hook swords"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Shang Tsung Titan / Aftermath variant Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Shang Tsung",
+                  "displayName": "Shang Tsung — Titan Sorcerer (Aftermath Variant)",
+                  "version": "Titan / Aftermath variant",
+                  "realm": "Hourglass / Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Shang Tsung Flesh Pits Island Arena-State",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "shang_tsung_flesh_pits_island_army_5_3",
+                "name": "Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                "leader": {
+                  "id": "skarlet",
+                  "name": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                  "baseName": "Skarlet",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Shang Tsung Flesh Pits Island Arena-State Kombat Guard",
+                  "personality": "Skarlet — Blood Magik Assassin (Original Timeline) is treated as a unique identity, not a duplicate of another Skarlet version.",
+                  "background": "Version-specific record for Skarlet inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Skarlet — Blood Magik Assassin (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as hourglass gauntlet, aura drawn from flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "hourglass gauntlet"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Skarlet Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Skarlet",
+                    "displayName": "Skarlet — Blood Magik Assassin (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Shang Tsung Flesh Pits Island Arena-State Arena",
+              "Shang Tsung Flesh Pits Island Arena-State Portal Gate",
+              "Shang Tsung Flesh Pits Island Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_5_1",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_5_2",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "shang_tsung_flesh_pits_island_monster_5_3",
+            "name": "Shang Tsung Flesh Pits Island Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by flesh pits, soul furnaces, laboratory catacombs, green alchemical chambers.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Shang Tsung Flesh Pits Island Grand Arena",
+      "Shang Tsung Flesh Pits Island Portal Bridge",
+      "Shang Tsung Flesh Pits Island Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

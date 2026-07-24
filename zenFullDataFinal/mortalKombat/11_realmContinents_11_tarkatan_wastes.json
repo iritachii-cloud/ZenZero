@@ -1,0 +1,2681 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 11,
+  "partName": "realmContinents_11_Tarkatan Wastes",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 11,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "tarkatan_wastes",
+    "name": "Tarkatan Wastes",
+    "realm": "Outworld / Tarkatan Colonies",
+    "order": 11,
+    "theme": "red deserts, blade camps, plague tents, bone fences",
+    "summary": "Tarkatan Wastes is a realm-continent built around red deserts, blade camps, plague tents, bone fences. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "baraka",
+        "name": "Baraka — Tarkat Colony Defender (New Era)",
+        "baseName": "Baraka",
+        "version": "New Era",
+        "realm": "Outworld / Tarkatan Wastes",
+        "role": "Tarkat warrior"
+      },
+      {
+        "id": "mileena_empress",
+        "name": "Mileena — Outworld Empress (New Era)",
+        "baseName": "Mileena",
+        "version": "New Era",
+        "realm": "Outworld",
+        "role": "Empress"
+      },
+      {
+        "id": "mileena_clone",
+        "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+        "baseName": "Mileena",
+        "version": "Original timeline clone",
+        "realm": "Outworld / Flesh Pits",
+        "role": "Clone assassin"
+      }
+    ],
+    "regions": [
+      {
+        "id": "tarkatan_wastes_region_1",
+        "name": "Tarkatan Wastes — Tournament Gate",
+        "theme": "red deserts, blade camps, plague tents, bone fences",
+        "countries": [
+          {
+            "id": "tarkatan_wastes_country_1_1",
+            "name": "Tarkatan Wastes Citadel",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Ruler of Tarkatan Wastes Citadel",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_1_1",
+                "name": "Tarkatan Wastes Citadel Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Tarkatan Wastes Citadel Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Citadel Arena",
+              "Tarkatan Wastes Citadel Portal Gate",
+              "Tarkatan Wastes Citadel Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_1_2",
+            "name": "Tarkatan Wastes Province",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Tarkatan Wastes Province",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Tarkatan Wastes Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_1_2",
+                "name": "Tarkatan Wastes Province Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Tarkatan Wastes Province Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Province Arena",
+              "Tarkatan Wastes Province Portal Gate",
+              "Tarkatan Wastes Province Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_1_3",
+            "name": "Tarkatan Wastes Arena-State",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Tarkatan Wastes Arena-State",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_1_3",
+                "name": "Tarkatan Wastes Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Tarkatan Wastes Arena-State Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Arena-State Arena",
+              "Tarkatan Wastes Arena-State Portal Gate",
+              "Tarkatan Wastes Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "tarkatan_wastes_monster_1_1",
+            "name": "Tarkatan Wastes Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "tarkatan_wastes_monster_1_2",
+            "name": "Tarkatan Wastes Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "tarkatan_wastes_monster_1_3",
+            "name": "Tarkatan Wastes Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "tarkatan_wastes_region_2",
+        "name": "Tarkatan Wastes — Royal Arena",
+        "theme": "red deserts, blade camps, plague tents, bone fences",
+        "countries": [
+          {
+            "id": "tarkatan_wastes_country_2_1",
+            "name": "Tarkatan Wastes Citadel",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_2_1",
+                "name": "Tarkatan Wastes Citadel Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Tarkatan Wastes Citadel Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Citadel Arena",
+              "Tarkatan Wastes Citadel Portal Gate",
+              "Tarkatan Wastes Citadel Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_2_2",
+            "name": "Tarkatan Wastes Province",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Tarkatan Wastes Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Tarkatan Wastes Province",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_2_2",
+                "name": "Tarkatan Wastes Province Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Tarkatan Wastes Province Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Province Arena",
+              "Tarkatan Wastes Province Portal Gate",
+              "Tarkatan Wastes Province Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_2_3",
+            "name": "Tarkatan Wastes Arena-State",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Ruler of Tarkatan Wastes Arena-State",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_2_3",
+                "name": "Tarkatan Wastes Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Tarkatan Wastes Arena-State Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Arena-State Arena",
+              "Tarkatan Wastes Arena-State Portal Gate",
+              "Tarkatan Wastes Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "tarkatan_wastes_monster_2_1",
+            "name": "Tarkatan Wastes Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "tarkatan_wastes_monster_2_2",
+            "name": "Tarkatan Wastes Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "tarkatan_wastes_monster_2_3",
+            "name": "Tarkatan Wastes Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "tarkatan_wastes_region_3",
+        "name": "Tarkatan Wastes — Forbidden Shrine",
+        "theme": "red deserts, blade camps, plague tents, bone fences",
+        "countries": [
+          {
+            "id": "tarkatan_wastes_country_3_1",
+            "name": "Tarkatan Wastes Citadel",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Tarkatan Wastes Citadel",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_3_1",
+                "name": "Tarkatan Wastes Citadel Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Tarkatan Wastes Citadel Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Citadel Arena",
+              "Tarkatan Wastes Citadel Portal Gate",
+              "Tarkatan Wastes Citadel Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_3_2",
+            "name": "Tarkatan Wastes Province",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Ruler of Tarkatan Wastes Province",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Tarkatan Wastes Province",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_3_2",
+                "name": "Tarkatan Wastes Province Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Tarkatan Wastes Province Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Province Arena",
+              "Tarkatan Wastes Province Portal Gate",
+              "Tarkatan Wastes Province Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_3_3",
+            "name": "Tarkatan Wastes Arena-State",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_3_3",
+                "name": "Tarkatan Wastes Arena-State Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Tarkatan Wastes Arena-State Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Arena-State Arena",
+              "Tarkatan Wastes Arena-State Portal Gate",
+              "Tarkatan Wastes Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "tarkatan_wastes_monster_3_1",
+            "name": "Tarkatan Wastes Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "tarkatan_wastes_monster_3_2",
+            "name": "Tarkatan Wastes Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "tarkatan_wastes_monster_3_3",
+            "name": "Tarkatan Wastes Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "tarkatan_wastes_region_4",
+        "name": "Tarkatan Wastes — War Camp",
+        "theme": "red deserts, blade camps, plague tents, bone fences",
+        "countries": [
+          {
+            "id": "tarkatan_wastes_country_4_1",
+            "name": "Tarkatan Wastes Citadel",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Ruler of Tarkatan Wastes Citadel",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_4_1",
+                "name": "Tarkatan Wastes Citadel Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Tarkatan Wastes Citadel Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Citadel Arena",
+              "Tarkatan Wastes Citadel Portal Gate",
+              "Tarkatan Wastes Citadel Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_4_2",
+            "name": "Tarkatan Wastes Province",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Tarkatan Wastes Province",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Tarkatan Wastes Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_4_2",
+                "name": "Tarkatan Wastes Province Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Tarkatan Wastes Province Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Province Arena",
+              "Tarkatan Wastes Province Portal Gate",
+              "Tarkatan Wastes Province Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_4_3",
+            "name": "Tarkatan Wastes Arena-State",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Tarkatan Wastes Arena-State",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_4_3",
+                "name": "Tarkatan Wastes Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Tarkatan Wastes Arena-State Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Arena-State Arena",
+              "Tarkatan Wastes Arena-State Portal Gate",
+              "Tarkatan Wastes Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "tarkatan_wastes_monster_4_1",
+            "name": "Tarkatan Wastes Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "tarkatan_wastes_monster_4_2",
+            "name": "Tarkatan Wastes Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "tarkatan_wastes_monster_4_3",
+            "name": "Tarkatan Wastes Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "tarkatan_wastes_region_5",
+        "name": "Tarkatan Wastes — Portal Market",
+        "theme": "red deserts, blade camps, plague tents, bone fences",
+        "countries": [
+          {
+            "id": "tarkatan_wastes_country_5_1",
+            "name": "Tarkatan Wastes Citadel",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Ruler of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Champion of Tarkatan Wastes Citadel",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_5_1",
+                "name": "Tarkatan Wastes Citadel Kombat Guard",
+                "leader": {
+                  "id": "baraka",
+                  "name": "Baraka — Tarkat Colony Defender (New Era)",
+                  "baseName": "Baraka",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes",
+                  "role": "Army Leader of Tarkatan Wastes Citadel Kombat Guard",
+                  "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                  "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bo staff"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Baraka New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Baraka",
+                    "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld / Tarkatan Wastes"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Citadel Arena",
+              "Tarkatan Wastes Citadel Portal Gate",
+              "Tarkatan Wastes Citadel Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_5_2",
+            "name": "Tarkatan Wastes Province",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "mileena_clone",
+                "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                "baseName": "Mileena",
+                "version": "Original timeline clone",
+                "realm": "Outworld / Flesh Pits",
+                "role": "Ruler of Tarkatan Wastes Province",
+                "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena Original timeline clone Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Champion of Tarkatan Wastes Province",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_5_2",
+                "name": "Tarkatan Wastes Province Kombat Guard",
+                "leader": {
+                  "id": "mileena_empress",
+                  "name": "Mileena — Outworld Empress (New Era)",
+                  "baseName": "Mileena",
+                  "version": "New Era",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Tarkatan Wastes Province Kombat Guard",
+                  "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "combat knife"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena New Era Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Outworld Empress (New Era)",
+                    "version": "New Era",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Province Arena",
+              "Tarkatan Wastes Province Portal Gate",
+              "Tarkatan Wastes Province Armory"
+            ]
+          },
+          {
+            "id": "tarkatan_wastes_country_5_3",
+            "name": "Tarkatan Wastes Arena-State",
+            "government": "Outworld / Tarkatan Colonies kombat hierarchy",
+            "rulers": [
+              {
+                "id": "baraka",
+                "name": "Baraka — Tarkat Colony Defender (New Era)",
+                "baseName": "Baraka",
+                "version": "New Era",
+                "realm": "Outworld / Tarkatan Wastes",
+                "role": "Ruler of Tarkatan Wastes Arena-State",
+                "personality": "Baraka — Tarkat Colony Defender (New Era) is treated as a unique identity, not a duplicate of another Baraka version.",
+                "background": "Version-specific record for Baraka inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Baraka — Tarkat Colony Defender (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bo staff, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bo staff"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Baraka New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Baraka",
+                  "displayName": "Baraka — Tarkat Colony Defender (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld / Tarkatan Wastes"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "mileena_empress",
+                "name": "Mileena — Outworld Empress (New Era)",
+                "baseName": "Mileena",
+                "version": "New Era",
+                "realm": "Outworld",
+                "role": "Champion of Tarkatan Wastes Arena-State",
+                "personality": "Mileena — Outworld Empress (New Era) is treated as a unique identity, not a duplicate of another Mileena version.",
+                "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Mileena — Outworld Empress (New Era), head marked by New Era identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as combat knife, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "combat knife"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Mileena New Era Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Mileena",
+                  "displayName": "Mileena — Outworld Empress (New Era)",
+                  "version": "New Era",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "tarkatan_wastes_army_5_3",
+                "name": "Tarkatan Wastes Arena-State Kombat Guard",
+                "leader": {
+                  "id": "mileena_clone",
+                  "name": "Mileena — Flesh Pits Clone (Original Timeline)",
+                  "baseName": "Mileena",
+                  "version": "Original timeline clone",
+                  "realm": "Outworld / Flesh Pits",
+                  "role": "Army Leader of Tarkatan Wastes Arena-State Kombat Guard",
+                  "personality": "Mileena — Flesh Pits Clone (Original Timeline) is treated as a unique identity, not a duplicate of another Mileena version.",
+                  "background": "Version-specific record for Mileena inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Mileena — Flesh Pits Clone (Original Timeline), head marked by Original timeline clone identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from red deserts, blade camps, plague tents, bone fences, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Mileena Original timeline clone Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Mileena",
+                    "displayName": "Mileena — Flesh Pits Clone (Original Timeline)",
+                    "version": "Original timeline clone",
+                    "realm": "Outworld / Flesh Pits"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Tarkatan Wastes Arena-State Arena",
+              "Tarkatan Wastes Arena-State Portal Gate",
+              "Tarkatan Wastes Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "tarkatan_wastes_monster_5_1",
+            "name": "Tarkatan Wastes Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "tarkatan_wastes_monster_5_2",
+            "name": "Tarkatan Wastes Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "tarkatan_wastes_monster_5_3",
+            "name": "Tarkatan Wastes Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by red deserts, blade camps, plague tents, bone fences.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Tarkatan Wastes Grand Arena",
+      "Tarkatan Wastes Portal Bridge",
+      "Tarkatan Wastes Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

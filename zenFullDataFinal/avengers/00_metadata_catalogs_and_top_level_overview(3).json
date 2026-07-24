@@ -1,0 +1,1144 @@
+{
+  "splitPackage": "World of Avengers / Doctor Strange / Spider-Man — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_avengers_strange_spiderman_grand_crossover_atlas.json",
+  "note": "The original pretty JSON is too large to reliably download/open as one file, so it is split into smaller valid JSON files. Each part is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_top_level_overview",
+  "topLevelData": {
+    "id": "world-of-avengers-strange-spider-man",
+    "name": "World of Avengers, Doctor Strange, and Spider-Man",
+    "subtitle": "Fan-Made Grand Crossover Atlas",
+    "canonStatus": "Unofficial fan-made database inspired by Marvel characters, teams, mystic realms, and Spider-Verse concepts; not official Marvel canon.",
+    "referenceGrounding": {
+      "officialMarvelCharactersPage": "Marvel's official character page lists Marvel heroes and villains.",
+      "doctorStrangeOfficialSummary": "Marvel describes Stephen Strange as a former renowned surgeon who serves as Sorcerer Supreme and protects Earth from magical and mystical threats.",
+      "spiderManOfficialSummary": "Marvel describes Peter Parker as gaining spider-like powers after a radioactive spider bite and using those abilities to help others.",
+      "avengersOfficialSummary": "Marvel's Avengers team page grounds Avengers membership and team history."
+    },
+    "pillars": [
+      "Avengers",
+      "Doctor Strange Mystic Realms",
+      "Spider-Man and Spider-Verse"
+    ],
+    "characterAnchors": [
+      {
+        "id": "iron-man-tony-stark",
+        "name": "Tony Stark / Iron Man",
+        "pillar": "Avengers",
+        "role": "Armored Avenger and technologist",
+        "home": "Stark Tower and Avengers operations"
+      },
+      {
+        "id": "captain-america-steve-rogers",
+        "name": "Steve Rogers / Captain America",
+        "pillar": "Avengers",
+        "role": "Super-soldier strategist",
+        "home": "Avengers command routes"
+      },
+      {
+        "id": "thor-odinson",
+        "name": "Thor Odinson",
+        "pillar": "Avengers",
+        "role": "Asgardian thunder champion",
+        "home": "Asgardian storm realms"
+      },
+      {
+        "id": "hulk-bruce-banner",
+        "name": "Bruce Banner / Hulk",
+        "pillar": "Avengers",
+        "role": "Gamma titan and scientist",
+        "home": "Gamma frontier labs"
+      },
+      {
+        "id": "black-widow-natasha-romanoff",
+        "name": "Natasha Romanoff / Black Widow",
+        "pillar": "Avengers",
+        "role": "Master spy and tactical infiltrator",
+        "home": "Widow intelligence routes"
+      },
+      {
+        "id": "hawkeye-clint-barton",
+        "name": "Clint Barton / Hawkeye",
+        "pillar": "Avengers",
+        "role": "Trick archer and field scout",
+        "home": "Avengers field ranges"
+      },
+      {
+        "id": "scarlet-witch-wanda-maximoff",
+        "name": "Wanda Maximoff / Scarlet Witch",
+        "pillar": "Avengers-Mystic",
+        "role": "Chaos magic nexus wielder",
+        "home": "Wundagore scarlet paths"
+      },
+      {
+        "id": "vision",
+        "name": "Vision",
+        "pillar": "Avengers",
+        "role": "Synthezoid philosopher",
+        "home": "synthezoid sanctums"
+      },
+      {
+        "id": "black-panther-tchalla",
+        "name": "T'Challa / Black Panther",
+        "pillar": "Avengers",
+        "role": "Wakandan king and panther champion",
+        "home": "Wakanda"
+      },
+      {
+        "id": "captain-marvel-carol-danvers",
+        "name": "Carol Danvers / Captain Marvel",
+        "pillar": "Avengers-Cosmic",
+        "role": "Cosmic energy guardian",
+        "home": "orbital defense routes"
+      },
+      {
+        "id": "ant-man-scott-lang",
+        "name": "Scott Lang / Ant-Man",
+        "pillar": "Avengers",
+        "role": "size-shifting infiltration hero",
+        "home": "Pym quantum routes"
+      },
+      {
+        "id": "wasp-janet-van-dyne",
+        "name": "Janet van Dyne / Wasp",
+        "pillar": "Avengers",
+        "role": "aerial micro-strike heroine",
+        "home": "Pym wings"
+      },
+      {
+        "id": "doctor-strange-stephen-strange",
+        "name": "Stephen Strange / Doctor Strange",
+        "pillar": "Mystic",
+        "role": "Sorcerer Supreme and mystic protector",
+        "home": "Sanctum Sanctorum"
+      },
+      {
+        "id": "wong",
+        "name": "Wong",
+        "pillar": "Mystic",
+        "role": "Master of the Mystic Arts and guardian archivist",
+        "home": "Kamar-Taj"
+      },
+      {
+        "id": "clea",
+        "name": "Clea",
+        "pillar": "Mystic",
+        "role": "sorceress of dimensional courts",
+        "home": "Dark Dimension courts"
+      },
+      {
+        "id": "ancient-one",
+        "name": "The Ancient One",
+        "pillar": "Mystic",
+        "role": "elder teacher of the mystic path",
+        "home": "Kamar-Taj memory halls"
+      },
+      {
+        "id": "america-chavez",
+        "name": "America Chavez",
+        "pillar": "Mystic-Cosmic",
+        "role": "star-portal traveler",
+        "home": "multiversal crossings"
+      },
+      {
+        "id": "dormammu",
+        "name": "Dormammu",
+        "pillar": "Mystic",
+        "role": "dark dimensional conqueror",
+        "home": "Dark Dimension"
+      },
+      {
+        "id": "nightmare",
+        "name": "Nightmare",
+        "pillar": "Mystic",
+        "role": "dream realm tyrant",
+        "home": "nightmare domains"
+      },
+      {
+        "id": "baron-mordo",
+        "name": "Karl Mordo / Baron Mordo",
+        "pillar": "Mystic",
+        "role": "fallen sorcerer and magical judge",
+        "home": "wandering anti-sorcery routes"
+      },
+      {
+        "id": "spider-man-peter-parker",
+        "name": "Peter Parker / Spider-Man",
+        "pillar": "Spider",
+        "role": "friendly neighborhood web-slinger",
+        "home": "New York rooftop web-routes"
+      },
+      {
+        "id": "miles-morales-spider-man",
+        "name": "Miles Morales / Spider-Man",
+        "pillar": "Spider",
+        "role": "venom-blast spider hero",
+        "home": "Brooklyn web sectors"
+      },
+      {
+        "id": "gwen-stacy-spider-gwen",
+        "name": "Gwen Stacy / Spider-Woman",
+        "pillar": "Spider-Verse",
+        "role": "dimension-crossing spider heroine",
+        "home": "alternate rhythm-earth"
+      },
+      {
+        "id": "spider-woman-jessica-drew",
+        "name": "Jessica Drew / Spider-Woman",
+        "pillar": "Spider",
+        "role": "bio-electric espionage hero",
+        "home": "SWORD and spider routes"
+      },
+      {
+        "id": "silk-cindy-moon",
+        "name": "Cindy Moon / Silk",
+        "pillar": "Spider",
+        "role": "silk-fast spider heroine",
+        "home": "web of destiny traces"
+      },
+      {
+        "id": "spider-man-2099-miguel-ohara",
+        "name": "Miguel O'Hara / Spider-Man 2099",
+        "pillar": "Spider-Verse",
+        "role": "future spider guardian",
+        "home": "Nueva York future line"
+      },
+      {
+        "id": "venom-eddie-brock",
+        "name": "Eddie Brock / Venom",
+        "pillar": "Spider-Symbiote",
+        "role": "symbiote anti-hero",
+        "home": "symbiote shadow districts"
+      },
+      {
+        "id": "carnage-cletus-kasady",
+        "name": "Cletus Kasady / Carnage",
+        "pillar": "Spider-Symbiote",
+        "role": "symbiote calamity villain",
+        "home": "red symbiote rupture zones"
+      },
+      {
+        "id": "green-goblin-norman-osborn",
+        "name": "Norman Osborn / Green Goblin",
+        "pillar": "Spider",
+        "role": "goblin-tech mastermind",
+        "home": "Osborn tower shadows"
+      },
+      {
+        "id": "doctor-octopus-otto-octavius",
+        "name": "Otto Octavius / Doctor Octopus",
+        "pillar": "Spider",
+        "role": "mechanical-arm genius villain",
+        "home": "octavius laboratories"
+      },
+      {
+        "id": "kingpin-wilson-fisk",
+        "name": "Wilson Fisk / Kingpin",
+        "pillar": "Spider-Street",
+        "role": "crime-lord ruler of underworld routes",
+        "home": "Fisk tower"
+      },
+      {
+        "id": "mary-jane-watson",
+        "name": "Mary Jane Watson",
+        "pillar": "Spider",
+        "role": "actor, witness, and heart of street-level stakes",
+        "home": "New York culture routes"
+      },
+      {
+        "id": "may-parker",
+        "name": "May Parker",
+        "pillar": "Spider",
+        "role": "civilian moral anchor",
+        "home": "Queens"
+      },
+      {
+        "id": "j-jonah-jameson",
+        "name": "J. Jonah Jameson",
+        "pillar": "Spider-Street",
+        "role": "media thunder voice",
+        "home": "Daily Bugle"
+      },
+      {
+        "id": "loki",
+        "name": "Loki",
+        "pillar": "Avengers-Mystic",
+        "role": "trickster sorcerer",
+        "home": "Asgardian shadow courts"
+      },
+      {
+        "id": "thanos",
+        "name": "Thanos",
+        "pillar": "Avengers-Cosmic",
+        "role": "cosmic conqueror",
+        "home": "Titan war memory"
+      },
+      {
+        "id": "ultron",
+        "name": "Ultron",
+        "pillar": "Avengers",
+        "role": "machine apocalypse intelligence",
+        "home": "rogue machine networks"
+      },
+      {
+        "id": "kang",
+        "name": "Kang",
+        "pillar": "Avengers-Cosmic",
+        "role": "time-conquering strategist",
+        "home": "chronal empire"
+      },
+      {
+        "id": "doctor-doom",
+        "name": "Victor von Doom / Doctor Doom",
+        "pillar": "Avengers-Mystic-Tech",
+        "role": "armored monarch sorcerer-scientist",
+        "home": "Latverian doom courts"
+      },
+      {
+        "id": "shang-chi",
+        "name": "Shang-Chi",
+        "pillar": "Avengers",
+        "role": "martial arts master",
+        "home": "Ten Rings shadow routes"
+      },
+      {
+        "id": "daredevil-matt-murdock",
+        "name": "Matt Murdock / Daredevil",
+        "pillar": "Spider-Street",
+        "role": "street guardian and lawyer",
+        "home": "Hell's Kitchen"
+      },
+      {
+        "id": "punisher-frank-castle",
+        "name": "Frank Castle / Punisher",
+        "pillar": "Street",
+        "role": "vigilante war survivor",
+        "home": "urban war zones"
+      },
+      {
+        "id": "moon-knight-marc-spector",
+        "name": "Marc Spector / Moon Knight",
+        "pillar": "Mystic-Street",
+        "role": "moon avatar and night warrior",
+        "home": "lunar shrine routes"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/human/real.png",
+          "comic": "assets/images/marvelFocused/races/human/comic.png",
+          "animated": "assets/images/marvelFocused/races/human/animated.png",
+          "nineties": "assets/images/marvelFocused/races/human/90s.png",
+          "pixel": "assets/images/marvelFocused/races/human/pixel.png",
+          "icon": "assets/images/marvelFocused/races/human/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/human/gallery/01.png",
+            "assets/images/marvelFocused/races/human/gallery/02.png",
+            "assets/images/marvelFocused/races/human/gallery/03.png",
+            "assets/images/marvelFocused/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "enhanced-human",
+        "name": "Enhanced Human",
+        "description": "Enhanced Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/enhanced-human/real.png",
+          "comic": "assets/images/marvelFocused/races/enhanced-human/comic.png",
+          "animated": "assets/images/marvelFocused/races/enhanced-human/animated.png",
+          "nineties": "assets/images/marvelFocused/races/enhanced-human/90s.png",
+          "pixel": "assets/images/marvelFocused/races/enhanced-human/pixel.png",
+          "icon": "assets/images/marvelFocused/races/enhanced-human/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/enhanced-human/gallery/01.png",
+            "assets/images/marvelFocused/races/enhanced-human/gallery/02.png",
+            "assets/images/marvelFocused/races/enhanced-human/gallery/03.png",
+            "assets/images/marvelFocused/races/enhanced-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "super-soldier",
+        "name": "Super-Soldier",
+        "description": "Super-Soldier appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/super-soldier/real.png",
+          "comic": "assets/images/marvelFocused/races/super-soldier/comic.png",
+          "animated": "assets/images/marvelFocused/races/super-soldier/animated.png",
+          "nineties": "assets/images/marvelFocused/races/super-soldier/90s.png",
+          "pixel": "assets/images/marvelFocused/races/super-soldier/pixel.png",
+          "icon": "assets/images/marvelFocused/races/super-soldier/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/super-soldier/gallery/01.png",
+            "assets/images/marvelFocused/races/super-soldier/gallery/02.png",
+            "assets/images/marvelFocused/races/super-soldier/gallery/03.png",
+            "assets/images/marvelFocused/races/super-soldier/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mutate",
+        "name": "Mutate",
+        "description": "Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/mutate/real.png",
+          "comic": "assets/images/marvelFocused/races/mutate/comic.png",
+          "animated": "assets/images/marvelFocused/races/mutate/animated.png",
+          "nineties": "assets/images/marvelFocused/races/mutate/90s.png",
+          "pixel": "assets/images/marvelFocused/races/mutate/pixel.png",
+          "icon": "assets/images/marvelFocused/races/mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/mutate/gallery/01.png",
+            "assets/images/marvelFocused/races/mutate/gallery/02.png",
+            "assets/images/marvelFocused/races/mutate/gallery/03.png",
+            "assets/images/marvelFocused/races/mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sorcerer",
+        "name": "Sorcerer",
+        "description": "Sorcerer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/sorcerer/real.png",
+          "comic": "assets/images/marvelFocused/races/sorcerer/comic.png",
+          "animated": "assets/images/marvelFocused/races/sorcerer/animated.png",
+          "nineties": "assets/images/marvelFocused/races/sorcerer/90s.png",
+          "pixel": "assets/images/marvelFocused/races/sorcerer/pixel.png",
+          "icon": "assets/images/marvelFocused/races/sorcerer/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/sorcerer/gallery/01.png",
+            "assets/images/marvelFocused/races/sorcerer/gallery/02.png",
+            "assets/images/marvelFocused/races/sorcerer/gallery/03.png",
+            "assets/images/marvelFocused/races/sorcerer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mystic-adept",
+        "name": "Mystic Adept",
+        "description": "Mystic Adept appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/mystic-adept/real.png",
+          "comic": "assets/images/marvelFocused/races/mystic-adept/comic.png",
+          "animated": "assets/images/marvelFocused/races/mystic-adept/animated.png",
+          "nineties": "assets/images/marvelFocused/races/mystic-adept/90s.png",
+          "pixel": "assets/images/marvelFocused/races/mystic-adept/pixel.png",
+          "icon": "assets/images/marvelFocused/races/mystic-adept/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/mystic-adept/gallery/01.png",
+            "assets/images/marvelFocused/races/mystic-adept/gallery/02.png",
+            "assets/images/marvelFocused/races/mystic-adept/gallery/03.png",
+            "assets/images/marvelFocused/races/mystic-adept/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "spider-totem-bearer",
+        "name": "Spider-Totem Bearer",
+        "description": "Spider-Totem Bearer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/spider-totem-bearer/real.png",
+          "comic": "assets/images/marvelFocused/races/spider-totem-bearer/comic.png",
+          "animated": "assets/images/marvelFocused/races/spider-totem-bearer/animated.png",
+          "nineties": "assets/images/marvelFocused/races/spider-totem-bearer/90s.png",
+          "pixel": "assets/images/marvelFocused/races/spider-totem-bearer/pixel.png",
+          "icon": "assets/images/marvelFocused/races/spider-totem-bearer/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/spider-totem-bearer/gallery/01.png",
+            "assets/images/marvelFocused/races/spider-totem-bearer/gallery/02.png",
+            "assets/images/marvelFocused/races/spider-totem-bearer/gallery/03.png",
+            "assets/images/marvelFocused/races/spider-totem-bearer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "symbiote-host",
+        "name": "Symbiote Host",
+        "description": "Symbiote Host appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/symbiote-host/real.png",
+          "comic": "assets/images/marvelFocused/races/symbiote-host/comic.png",
+          "animated": "assets/images/marvelFocused/races/symbiote-host/animated.png",
+          "nineties": "assets/images/marvelFocused/races/symbiote-host/90s.png",
+          "pixel": "assets/images/marvelFocused/races/symbiote-host/pixel.png",
+          "icon": "assets/images/marvelFocused/races/symbiote-host/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/symbiote-host/gallery/01.png",
+            "assets/images/marvelFocused/races/symbiote-host/gallery/02.png",
+            "assets/images/marvelFocused/races/symbiote-host/gallery/03.png",
+            "assets/images/marvelFocused/races/symbiote-host/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "asgardian",
+        "name": "Asgardian",
+        "description": "Asgardian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/asgardian/real.png",
+          "comic": "assets/images/marvelFocused/races/asgardian/comic.png",
+          "animated": "assets/images/marvelFocused/races/asgardian/animated.png",
+          "nineties": "assets/images/marvelFocused/races/asgardian/90s.png",
+          "pixel": "assets/images/marvelFocused/races/asgardian/pixel.png",
+          "icon": "assets/images/marvelFocused/races/asgardian/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/asgardian/gallery/01.png",
+            "assets/images/marvelFocused/races/asgardian/gallery/02.png",
+            "assets/images/marvelFocused/races/asgardian/gallery/03.png",
+            "assets/images/marvelFocused/races/asgardian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "frost-giant",
+        "name": "Frost Giant",
+        "description": "Frost Giant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/frost-giant/real.png",
+          "comic": "assets/images/marvelFocused/races/frost-giant/comic.png",
+          "animated": "assets/images/marvelFocused/races/frost-giant/animated.png",
+          "nineties": "assets/images/marvelFocused/races/frost-giant/90s.png",
+          "pixel": "assets/images/marvelFocused/races/frost-giant/pixel.png",
+          "icon": "assets/images/marvelFocused/races/frost-giant/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/frost-giant/gallery/01.png",
+            "assets/images/marvelFocused/races/frost-giant/gallery/02.png",
+            "assets/images/marvelFocused/races/frost-giant/gallery/03.png",
+            "assets/images/marvelFocused/races/frost-giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-elf",
+        "name": "Dark Elf",
+        "description": "Dark Elf appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/dark-elf/real.png",
+          "comic": "assets/images/marvelFocused/races/dark-elf/comic.png",
+          "animated": "assets/images/marvelFocused/races/dark-elf/animated.png",
+          "nineties": "assets/images/marvelFocused/races/dark-elf/90s.png",
+          "pixel": "assets/images/marvelFocused/races/dark-elf/pixel.png",
+          "icon": "assets/images/marvelFocused/races/dark-elf/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/dark-elf/gallery/01.png",
+            "assets/images/marvelFocused/races/dark-elf/gallery/02.png",
+            "assets/images/marvelFocused/races/dark-elf/gallery/03.png",
+            "assets/images/marvelFocused/races/dark-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "olympian",
+        "name": "Olympian",
+        "description": "Olympian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/olympian/real.png",
+          "comic": "assets/images/marvelFocused/races/olympian/comic.png",
+          "animated": "assets/images/marvelFocused/races/olympian/animated.png",
+          "nineties": "assets/images/marvelFocused/races/olympian/90s.png",
+          "pixel": "assets/images/marvelFocused/races/olympian/pixel.png",
+          "icon": "assets/images/marvelFocused/races/olympian/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/olympian/gallery/01.png",
+            "assets/images/marvelFocused/races/olympian/gallery/02.png",
+            "assets/images/marvelFocused/races/olympian/gallery/03.png",
+            "assets/images/marvelFocused/races/olympian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "wakandan",
+        "name": "Wakandan",
+        "description": "Wakandan appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/wakandan/real.png",
+          "comic": "assets/images/marvelFocused/races/wakandan/comic.png",
+          "animated": "assets/images/marvelFocused/races/wakandan/animated.png",
+          "nineties": "assets/images/marvelFocused/races/wakandan/90s.png",
+          "pixel": "assets/images/marvelFocused/races/wakandan/pixel.png",
+          "icon": "assets/images/marvelFocused/races/wakandan/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/wakandan/gallery/01.png",
+            "assets/images/marvelFocused/races/wakandan/gallery/02.png",
+            "assets/images/marvelFocused/races/wakandan/gallery/03.png",
+            "assets/images/marvelFocused/races/wakandan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "atlantean",
+        "name": "Atlantean",
+        "description": "Atlantean appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/atlantean/real.png",
+          "comic": "assets/images/marvelFocused/races/atlantean/comic.png",
+          "animated": "assets/images/marvelFocused/races/atlantean/animated.png",
+          "nineties": "assets/images/marvelFocused/races/atlantean/90s.png",
+          "pixel": "assets/images/marvelFocused/races/atlantean/pixel.png",
+          "icon": "assets/images/marvelFocused/races/atlantean/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/atlantean/gallery/01.png",
+            "assets/images/marvelFocused/races/atlantean/gallery/02.png",
+            "assets/images/marvelFocused/races/atlantean/gallery/03.png",
+            "assets/images/marvelFocused/races/atlantean/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kree",
+        "name": "Kree",
+        "description": "Kree appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/kree/real.png",
+          "comic": "assets/images/marvelFocused/races/kree/comic.png",
+          "animated": "assets/images/marvelFocused/races/kree/animated.png",
+          "nineties": "assets/images/marvelFocused/races/kree/90s.png",
+          "pixel": "assets/images/marvelFocused/races/kree/pixel.png",
+          "icon": "assets/images/marvelFocused/races/kree/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/kree/gallery/01.png",
+            "assets/images/marvelFocused/races/kree/gallery/02.png",
+            "assets/images/marvelFocused/races/kree/gallery/03.png",
+            "assets/images/marvelFocused/races/kree/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "skrull",
+        "name": "Skrull",
+        "description": "Skrull appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/skrull/real.png",
+          "comic": "assets/images/marvelFocused/races/skrull/comic.png",
+          "animated": "assets/images/marvelFocused/races/skrull/animated.png",
+          "nineties": "assets/images/marvelFocused/races/skrull/90s.png",
+          "pixel": "assets/images/marvelFocused/races/skrull/pixel.png",
+          "icon": "assets/images/marvelFocused/races/skrull/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/skrull/gallery/01.png",
+            "assets/images/marvelFocused/races/skrull/gallery/02.png",
+            "assets/images/marvelFocused/races/skrull/gallery/03.png",
+            "assets/images/marvelFocused/races/skrull/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "eternal",
+        "name": "Eternal",
+        "description": "Eternal appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/eternal/real.png",
+          "comic": "assets/images/marvelFocused/races/eternal/comic.png",
+          "animated": "assets/images/marvelFocused/races/eternal/animated.png",
+          "nineties": "assets/images/marvelFocused/races/eternal/90s.png",
+          "pixel": "assets/images/marvelFocused/races/eternal/pixel.png",
+          "icon": "assets/images/marvelFocused/races/eternal/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/eternal/gallery/01.png",
+            "assets/images/marvelFocused/races/eternal/gallery/02.png",
+            "assets/images/marvelFocused/races/eternal/gallery/03.png",
+            "assets/images/marvelFocused/races/eternal/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "deviant",
+        "name": "Deviant",
+        "description": "Deviant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/deviant/real.png",
+          "comic": "assets/images/marvelFocused/races/deviant/comic.png",
+          "animated": "assets/images/marvelFocused/races/deviant/animated.png",
+          "nineties": "assets/images/marvelFocused/races/deviant/90s.png",
+          "pixel": "assets/images/marvelFocused/races/deviant/pixel.png",
+          "icon": "assets/images/marvelFocused/races/deviant/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/deviant/gallery/01.png",
+            "assets/images/marvelFocused/races/deviant/gallery/02.png",
+            "assets/images/marvelFocused/races/deviant/gallery/03.png",
+            "assets/images/marvelFocused/races/deviant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "synthezoid",
+        "name": "Synthezoid",
+        "description": "Synthezoid appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/synthezoid/real.png",
+          "comic": "assets/images/marvelFocused/races/synthezoid/comic.png",
+          "animated": "assets/images/marvelFocused/races/synthezoid/animated.png",
+          "nineties": "assets/images/marvelFocused/races/synthezoid/90s.png",
+          "pixel": "assets/images/marvelFocused/races/synthezoid/pixel.png",
+          "icon": "assets/images/marvelFocused/races/synthezoid/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/synthezoid/gallery/01.png",
+            "assets/images/marvelFocused/races/synthezoid/gallery/02.png",
+            "assets/images/marvelFocused/races/synthezoid/gallery/03.png",
+            "assets/images/marvelFocused/races/synthezoid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ai-construct",
+        "name": "AI Construct",
+        "description": "AI Construct appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/ai-construct/real.png",
+          "comic": "assets/images/marvelFocused/races/ai-construct/comic.png",
+          "animated": "assets/images/marvelFocused/races/ai-construct/animated.png",
+          "nineties": "assets/images/marvelFocused/races/ai-construct/90s.png",
+          "pixel": "assets/images/marvelFocused/races/ai-construct/pixel.png",
+          "icon": "assets/images/marvelFocused/races/ai-construct/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/ai-construct/gallery/01.png",
+            "assets/images/marvelFocused/races/ai-construct/gallery/02.png",
+            "assets/images/marvelFocused/races/ai-construct/gallery/03.png",
+            "assets/images/marvelFocused/races/ai-construct/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gamma-mutate",
+        "name": "Gamma Mutate",
+        "description": "Gamma Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/gamma-mutate/real.png",
+          "comic": "assets/images/marvelFocused/races/gamma-mutate/comic.png",
+          "animated": "assets/images/marvelFocused/races/gamma-mutate/animated.png",
+          "nineties": "assets/images/marvelFocused/races/gamma-mutate/90s.png",
+          "pixel": "assets/images/marvelFocused/races/gamma-mutate/pixel.png",
+          "icon": "assets/images/marvelFocused/races/gamma-mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/gamma-mutate/gallery/01.png",
+            "assets/images/marvelFocused/races/gamma-mutate/gallery/02.png",
+            "assets/images/marvelFocused/races/gamma-mutate/gallery/03.png",
+            "assets/images/marvelFocused/races/gamma-mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "quantum-touched",
+        "name": "Quantum-Touched",
+        "description": "Quantum-Touched appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/quantum-touched/real.png",
+          "comic": "assets/images/marvelFocused/races/quantum-touched/comic.png",
+          "animated": "assets/images/marvelFocused/races/quantum-touched/animated.png",
+          "nineties": "assets/images/marvelFocused/races/quantum-touched/90s.png",
+          "pixel": "assets/images/marvelFocused/races/quantum-touched/pixel.png",
+          "icon": "assets/images/marvelFocused/races/quantum-touched/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/quantum-touched/gallery/01.png",
+            "assets/images/marvelFocused/races/quantum-touched/gallery/02.png",
+            "assets/images/marvelFocused/races/quantum-touched/gallery/03.png",
+            "assets/images/marvelFocused/races/quantum-touched/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vampire",
+        "name": "Vampire",
+        "description": "Vampire appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/vampire/real.png",
+          "comic": "assets/images/marvelFocused/races/vampire/comic.png",
+          "animated": "assets/images/marvelFocused/races/vampire/animated.png",
+          "nineties": "assets/images/marvelFocused/races/vampire/90s.png",
+          "pixel": "assets/images/marvelFocused/races/vampire/pixel.png",
+          "icon": "assets/images/marvelFocused/races/vampire/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/vampire/gallery/01.png",
+            "assets/images/marvelFocused/races/vampire/gallery/02.png",
+            "assets/images/marvelFocused/races/vampire/gallery/03.png",
+            "assets/images/marvelFocused/races/vampire/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-bound",
+        "name": "Demon-Bound",
+        "description": "Demon-Bound appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/demon-bound/real.png",
+          "comic": "assets/images/marvelFocused/races/demon-bound/comic.png",
+          "animated": "assets/images/marvelFocused/races/demon-bound/animated.png",
+          "nineties": "assets/images/marvelFocused/races/demon-bound/90s.png",
+          "pixel": "assets/images/marvelFocused/races/demon-bound/pixel.png",
+          "icon": "assets/images/marvelFocused/races/demon-bound/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/demon-bound/gallery/01.png",
+            "assets/images/marvelFocused/races/demon-bound/gallery/02.png",
+            "assets/images/marvelFocused/races/demon-bound/gallery/03.png",
+            "assets/images/marvelFocused/races/demon-bound/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "astral-spirit",
+        "name": "Astral Spirit",
+        "description": "Astral Spirit appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/astral-spirit/real.png",
+          "comic": "assets/images/marvelFocused/races/astral-spirit/comic.png",
+          "animated": "assets/images/marvelFocused/races/astral-spirit/animated.png",
+          "nineties": "assets/images/marvelFocused/races/astral-spirit/90s.png",
+          "pixel": "assets/images/marvelFocused/races/astral-spirit/pixel.png",
+          "icon": "assets/images/marvelFocused/races/astral-spirit/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/astral-spirit/gallery/01.png",
+            "assets/images/marvelFocused/races/astral-spirit/gallery/02.png",
+            "assets/images/marvelFocused/races/astral-spirit/gallery/03.png",
+            "assets/images/marvelFocused/races/astral-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "celestial-shard",
+        "name": "Celestial Shard",
+        "description": "Celestial Shard appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/celestial-shard/real.png",
+          "comic": "assets/images/marvelFocused/races/celestial-shard/comic.png",
+          "animated": "assets/images/marvelFocused/races/celestial-shard/animated.png",
+          "nineties": "assets/images/marvelFocused/races/celestial-shard/90s.png",
+          "pixel": "assets/images/marvelFocused/races/celestial-shard/pixel.png",
+          "icon": "assets/images/marvelFocused/races/celestial-shard/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/celestial-shard/gallery/01.png",
+            "assets/images/marvelFocused/races/celestial-shard/gallery/02.png",
+            "assets/images/marvelFocused/races/celestial-shard/gallery/03.png",
+            "assets/images/marvelFocused/races/celestial-shard/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "street-level-human",
+        "name": "Street-Level Human",
+        "description": "Street-Level Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/street-level-human/real.png",
+          "comic": "assets/images/marvelFocused/races/street-level-human/comic.png",
+          "animated": "assets/images/marvelFocused/races/street-level-human/animated.png",
+          "nineties": "assets/images/marvelFocused/races/street-level-human/90s.png",
+          "pixel": "assets/images/marvelFocused/races/street-level-human/pixel.png",
+          "icon": "assets/images/marvelFocused/races/street-level-human/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/street-level-human/gallery/01.png",
+            "assets/images/marvelFocused/races/street-level-human/gallery/02.png",
+            "assets/images/marvelFocused/races/street-level-human/gallery/03.png",
+            "assets/images/marvelFocused/races/street-level-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "web-warrior-variant",
+        "name": "Web-Warrior Variant",
+        "description": "Web-Warrior Variant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/web-warrior-variant/real.png",
+          "comic": "assets/images/marvelFocused/races/web-warrior-variant/comic.png",
+          "animated": "assets/images/marvelFocused/races/web-warrior-variant/animated.png",
+          "nineties": "assets/images/marvelFocused/races/web-warrior-variant/90s.png",
+          "pixel": "assets/images/marvelFocused/races/web-warrior-variant/pixel.png",
+          "icon": "assets/images/marvelFocused/races/web-warrior-variant/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/web-warrior-variant/gallery/01.png",
+            "assets/images/marvelFocused/races/web-warrior-variant/gallery/02.png",
+            "assets/images/marvelFocused/races/web-warrior-variant/gallery/03.png",
+            "assets/images/marvelFocused/races/web-warrior-variant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-dimension-noble",
+        "name": "Dark Dimension Noble",
+        "description": "Dark Dimension Noble appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/dark-dimension-noble/real.png",
+          "comic": "assets/images/marvelFocused/races/dark-dimension-noble/comic.png",
+          "animated": "assets/images/marvelFocused/races/dark-dimension-noble/animated.png",
+          "nineties": "assets/images/marvelFocused/races/dark-dimension-noble/90s.png",
+          "pixel": "assets/images/marvelFocused/races/dark-dimension-noble/pixel.png",
+          "icon": "assets/images/marvelFocused/races/dark-dimension-noble/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/dark-dimension-noble/gallery/01.png",
+            "assets/images/marvelFocused/races/dark-dimension-noble/gallery/02.png",
+            "assets/images/marvelFocused/races/dark-dimension-noble/gallery/03.png",
+            "assets/images/marvelFocused/races/dark-dimension-noble/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dream-realm-entity",
+        "name": "Dream-Realm Entity",
+        "description": "Dream-Realm Entity appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/dream-realm-entity/real.png",
+          "comic": "assets/images/marvelFocused/races/dream-realm-entity/comic.png",
+          "animated": "assets/images/marvelFocused/races/dream-realm-entity/animated.png",
+          "nineties": "assets/images/marvelFocused/races/dream-realm-entity/90s.png",
+          "pixel": "assets/images/marvelFocused/races/dream-realm-entity/pixel.png",
+          "icon": "assets/images/marvelFocused/races/dream-realm-entity/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/dream-realm-entity/gallery/01.png",
+            "assets/images/marvelFocused/races/dream-realm-entity/gallery/02.png",
+            "assets/images/marvelFocused/races/dream-realm-entity/gallery/03.png",
+            "assets/images/marvelFocused/races/dream-realm-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "multiversal-traveler",
+        "name": "Multiversal Traveler",
+        "description": "Multiversal Traveler appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/multiversal-traveler/real.png",
+          "comic": "assets/images/marvelFocused/races/multiversal-traveler/comic.png",
+          "animated": "assets/images/marvelFocused/races/multiversal-traveler/animated.png",
+          "nineties": "assets/images/marvelFocused/races/multiversal-traveler/90s.png",
+          "pixel": "assets/images/marvelFocused/races/multiversal-traveler/pixel.png",
+          "icon": "assets/images/marvelFocused/races/multiversal-traveler/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/multiversal-traveler/gallery/01.png",
+            "assets/images/marvelFocused/races/multiversal-traveler/gallery/02.png",
+            "assets/images/marvelFocused/races/multiversal-traveler/gallery/03.png",
+            "assets/images/marvelFocused/races/multiversal-traveler/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "goblin-tech-mutate",
+        "name": "Goblin-Tech Mutate",
+        "description": "Goblin-Tech Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling.",
+        "images": {
+          "real": "assets/images/marvelFocused/races/goblin-tech-mutate/real.png",
+          "comic": "assets/images/marvelFocused/races/goblin-tech-mutate/comic.png",
+          "animated": "assets/images/marvelFocused/races/goblin-tech-mutate/animated.png",
+          "nineties": "assets/images/marvelFocused/races/goblin-tech-mutate/90s.png",
+          "pixel": "assets/images/marvelFocused/races/goblin-tech-mutate/pixel.png",
+          "icon": "assets/images/marvelFocused/races/goblin-tech-mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelFocused/races/goblin-tech-mutate/gallery/01.png",
+            "assets/images/marvelFocused/races/goblin-tech-mutate/gallery/02.png",
+            "assets/images/marvelFocused/races/goblin-tech-mutate/gallery/03.png",
+            "assets/images/marvelFocused/races/goblin-tech-mutate/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "avenger",
+        "name": "Avenger",
+        "description": "Avenger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "sorcerer-supreme",
+        "name": "Sorcerer Supreme",
+        "description": "Sorcerer Supreme is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "master-of-the-mystic-arts",
+        "name": "Master of the Mystic Arts",
+        "description": "Master of the Mystic Arts is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "web-slinger",
+        "name": "Web-Slinger",
+        "description": "Web-Slinger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "symbiote-guardian",
+        "name": "Symbiote Guardian",
+        "description": "Symbiote Guardian is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "armored-inventor",
+        "name": "Armored Inventor",
+        "description": "Armored Inventor is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "super-soldier-commander",
+        "name": "Super-Soldier Commander",
+        "description": "Super-Soldier Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "gamma-scientist",
+        "name": "Gamma Scientist",
+        "description": "Gamma Scientist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "quantum-operative",
+        "name": "Quantum Operative",
+        "description": "Quantum Operative is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "street-level-vigilante",
+        "name": "Street-Level Vigilante",
+        "description": "Street-Level Vigilante is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "panther-champion",
+        "name": "Panther Champion",
+        "description": "Panther Champion is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "cosmic-defender",
+        "name": "Cosmic Defender",
+        "description": "Cosmic Defender is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "asgardian-warrior",
+        "name": "Asgardian Warrior",
+        "description": "Asgardian Warrior is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "spy-assassin",
+        "name": "Spy Assassin",
+        "description": "Spy Assassin is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "archer-specialist",
+        "name": "Archer Specialist",
+        "description": "Archer Specialist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "chaos-mage",
+        "name": "Chaos Mage",
+        "description": "Chaos Mage is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "synthezoid-philosopher",
+        "name": "Synthezoid Philosopher",
+        "description": "Synthezoid Philosopher is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "portal-cartographer",
+        "name": "Portal Cartographer",
+        "description": "Portal Cartographer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "sanctum-archivist",
+        "name": "Sanctum Archivist",
+        "description": "Sanctum Archivist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "reality-warder",
+        "name": "Reality Warder",
+        "description": "Reality Warder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "spider-detective",
+        "name": "Spider-Detective",
+        "description": "Spider-Detective is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "goblin-engineer",
+        "name": "Goblin Engineer",
+        "description": "Goblin Engineer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "crime-lord-strategist",
+        "name": "Crime-Lord Strategist",
+        "description": "Crime-Lord Strategist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "machine-cultist",
+        "name": "Machine Cultist",
+        "description": "Machine Cultist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "demonologist",
+        "name": "Demonologist",
+        "description": "Demonologist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "dream-hunter",
+        "name": "Dream Hunter",
+        "description": "Dream Hunter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "dimensional-diplomat",
+        "name": "Dimensional Diplomat",
+        "description": "Dimensional Diplomat is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "shield-agent",
+        "name": "Shield Agent",
+        "description": "Shield Agent is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "wakandan-dora-commander",
+        "name": "Wakandan Dora Commander",
+        "description": "Wakandan Dora Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "kree-star-captain",
+        "name": "Kree Star Captain",
+        "description": "Kree Star Captain is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "skrull-shapeshifter",
+        "name": "Skrull Shapeshifter",
+        "description": "Skrull Shapeshifter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "chronal-warden",
+        "name": "Chronal Warden",
+        "description": "Chronal Warden is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "latverian-doom-knight",
+        "name": "Latverian Doom-Knight",
+        "description": "Latverian Doom-Knight is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "spider-verse-courier",
+        "name": "Spider-Verse Courier",
+        "description": "Spider-Verse Courier is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "mystic-beast-tamer",
+        "name": "Mystic Beast Tamer",
+        "description": "Mystic Beast Tamer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "astral-surgeon",
+        "name": "Astral Surgeon",
+        "description": "Astral Surgeon is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "mirror-dimension-duelist",
+        "name": "Mirror-Dimension Duelist",
+        "description": "Mirror-Dimension Duelist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "relic-binder",
+        "name": "Relic Binder",
+        "description": "Relic Binder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "daily-bugle-reporter",
+        "name": "Daily Bugle Reporter",
+        "description": "Daily Bugle Reporter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      },
+      {
+        "id": "civilian-ally",
+        "name": "Civilian Ally",
+        "description": "Civilian Ally is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "globalBestiary": 106,
+    "realmContinents": 18,
+    "hiddenTranscendentBeast": 16
+  }
+}

@@ -1,0 +1,2113 @@
+{
+  "splitPackage": "World of Super Smash Bros Grand Crossover — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_super_smash_bros_grand_crossover_atlas.json",
+  "note": "Split into smaller valid JSON files so each part opens more safely. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_fighter_anchors",
+  "topLevelData": {
+    "id": "world-of-super-smash-bros-grand-crossover-atlas",
+    "name": "World of Super Smash Bros",
+    "subtitle": "Grand Crossover Fighter Atlas",
+    "canonStatus": "Unofficial fan-made world database inspired by Super Smash Bros. fighters, stages, items, spirits, bosses, and crossover game history; not official Nintendo canon.",
+    "referenceGrounding": {
+      "officialFighterPage": "The official Super Smash Bros. Ultimate fighters page displays fighters by number and by series, including core entries such as Mario, Donkey Kong, Link, Samus, Dark Samus, Yoshi, Kirby, Fox, and DLC fighters.",
+      "rosterCountNote": "Public roster references commonly describe Ultimate as having 86 fighters, or 89 when counting certain forms/characters separately; this atlas additionally separates important displayed forms and boss/support anchors for database usefulness."
+    },
+    "corePillars": [
+      "Nintendo hero kingdoms",
+      "Pokemon and creature leagues",
+      "Zelda and Fire Emblem fantasy realms",
+      "Kirby and Mario cartoon worlds",
+      "Metroid and Star Fox science-fiction realms",
+      "Third-party legend gates",
+      "World of Light and Subspace boss realms",
+      "Spirits, trophies, stages, items, and Final Smash mythology"
+    ],
+    "fighterAndBossAnchors": [
+      {
+        "id": "mario",
+        "name": "Mario",
+        "series": "Super Mario",
+        "role": "heroic plumber, Mushroom Kingdom champion, all-rounder brawler",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "donkey-kong",
+        "name": "Donkey Kong",
+        "series": "Donkey Kong",
+        "role": "jungle powerhouse and banana-hoard guardian",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "link",
+        "name": "Link",
+        "series": "The Legend of Zelda",
+        "role": "Hylian sword hero and wielder of courage",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "samus",
+        "name": "Samus",
+        "series": "Metroid",
+        "role": "power-suit bounty hunter and galactic survivor",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "dark-samus",
+        "name": "Dark Samus",
+        "series": "Metroid",
+        "role": "Phazon-born dark echo of Samus",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "yoshi",
+        "name": "Yoshi",
+        "series": "Yoshi",
+        "role": "cheerful dinosaur guardian and egg-throwing fighter",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "kirby",
+        "name": "Kirby",
+        "series": "Kirby",
+        "role": "star warrior with copy ability and pure-hearted appetite",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "fox",
+        "name": "Fox",
+        "series": "Star Fox",
+        "role": "Arwing pilot and leader of Star Fox",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "pikachu",
+        "name": "Pikachu",
+        "series": "Pokemon",
+        "role": "electric mouse Pokemon and quick shock fighter",
+        "gender": "other",
+        "rank": "A+"
+      },
+      {
+        "id": "luigi",
+        "name": "Luigi",
+        "series": "Super Mario",
+        "role": "timid but brave brother and ghost-hunting hero",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "ness",
+        "name": "Ness",
+        "series": "EarthBound",
+        "role": "psychic child hero from Onett",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "captain-falcon",
+        "name": "Captain Falcon",
+        "series": "F-Zero",
+        "role": "legendary racer and Falcon Punch brawler",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "jigglypuff",
+        "name": "Jigglypuff",
+        "series": "Pokemon",
+        "role": "balloon Pokemon singer and aerial trickster",
+        "gender": "other",
+        "rank": "B+"
+      },
+      {
+        "id": "peach",
+        "name": "Peach",
+        "series": "Super Mario",
+        "role": "Mushroom Kingdom princess and graceful battle heroine",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "daisy",
+        "name": "Daisy",
+        "series": "Super Mario",
+        "role": "Sarasaland princess and energetic fighter",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "bowser",
+        "name": "Bowser",
+        "series": "Super Mario",
+        "role": "Koopa king, fire-breathing heavyweight, and Mario rival",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ice-climbers",
+        "name": "Ice Climbers",
+        "series": "Ice Climber",
+        "role": "paired mountain-climbing hammer fighters",
+        "gender": "mixed",
+        "rank": "A"
+      },
+      {
+        "id": "sheik",
+        "name": "Sheik",
+        "series": "The Legend of Zelda",
+        "role": "stealthy ninja-like persona and agile fighter",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "zelda",
+        "name": "Zelda",
+        "series": "The Legend of Zelda",
+        "role": "wise Hylian princess and magic wielder",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "dr-mario",
+        "name": "Dr. Mario",
+        "series": "Super Mario",
+        "role": "doctor variant of Mario using capsules and close combat",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "pichu",
+        "name": "Pichu",
+        "series": "Pokemon",
+        "role": "tiny pre-evolved electric Pokemon with risky sparks",
+        "gender": "other",
+        "rank": "B"
+      },
+      {
+        "id": "falco",
+        "name": "Falco",
+        "series": "Star Fox",
+        "role": "ace pilot with sharp kicks and blaster pressure",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "marth",
+        "name": "Marth",
+        "series": "Fire Emblem",
+        "role": "noble sword prince and precise blade hero",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "lucina",
+        "name": "Lucina",
+        "series": "Fire Emblem",
+        "role": "future-born sword heroine and echo of Marth style",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "young-link",
+        "name": "Young Link",
+        "series": "The Legend of Zelda",
+        "role": "young time-traveling Hylian hero",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "ganondorf",
+        "name": "Ganondorf",
+        "series": "The Legend of Zelda",
+        "role": "Gerudo king and dark power warlord",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "mewtwo",
+        "name": "Mewtwo",
+        "series": "Pokemon",
+        "role": "genetically engineered psychic legendary Pokemon",
+        "gender": "other",
+        "rank": "SS"
+      },
+      {
+        "id": "roy",
+        "name": "Roy",
+        "series": "Fire Emblem",
+        "role": "flame-sword young noble warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "chrom",
+        "name": "Chrom",
+        "series": "Fire Emblem",
+        "role": "Ylissean prince and heroic sword leader",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "mr-game-and-watch",
+        "name": "Mr. Game & Watch",
+        "series": "Game & Watch",
+        "role": "flat monochrome legacy fighter",
+        "gender": "other",
+        "rank": "A+"
+      },
+      {
+        "id": "meta-knight",
+        "name": "Meta Knight",
+        "series": "Kirby",
+        "role": "masked swordsman and winged rival-knight",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "pit",
+        "name": "Pit",
+        "series": "Kid Icarus",
+        "role": "angelic archer hero serving Palutena",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "dark-pit",
+        "name": "Dark Pit",
+        "series": "Kid Icarus",
+        "role": "dark mirror angel fighter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "zero-suit-samus",
+        "name": "Zero Suit Samus",
+        "series": "Metroid",
+        "role": "agile Samus outside Power Suit with plasma whip",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "wario",
+        "name": "Wario",
+        "series": "Wario",
+        "role": "greedy biker antihero with chaotic strength",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "snake",
+        "name": "Snake",
+        "series": "Metal Gear",
+        "role": "legendary stealth soldier and tactical infiltrator",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ike",
+        "name": "Ike",
+        "series": "Fire Emblem",
+        "role": "mercenary sword hero wielding massive blade",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "pokemon-trainer",
+        "name": "Pokemon Trainer",
+        "series": "Pokemon",
+        "role": "trainer commanding Squirtle, Ivysaur, and Charizard",
+        "gender": "mixed",
+        "rank": "A+"
+      },
+      {
+        "id": "squirtle",
+        "name": "Squirtle",
+        "series": "Pokemon",
+        "role": "small water turtle Pokemon fighter",
+        "gender": "other",
+        "rank": "B+"
+      },
+      {
+        "id": "ivysaur",
+        "name": "Ivysaur",
+        "series": "Pokemon",
+        "role": "seed-backed grass Pokemon and vine fighter",
+        "gender": "other",
+        "rank": "A-"
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "series": "Pokemon",
+        "role": "fire dragon-like Pokemon heavyweight",
+        "gender": "other",
+        "rank": "S-"
+      },
+      {
+        "id": "diddy-kong",
+        "name": "Diddy Kong",
+        "series": "Donkey Kong",
+        "role": "agile monkey sidekick with peanut popguns",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "lucas",
+        "name": "Lucas",
+        "series": "Mother 3",
+        "role": "gentle psychic child hero",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "sonic",
+        "name": "Sonic",
+        "series": "Sonic the Hedgehog",
+        "role": "supersonic hedgehog hero and speed icon",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "king-dedede",
+        "name": "King Dedede",
+        "series": "Kirby",
+        "role": "hammer-wielding penguin-like king and Kirby rival",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "olimar",
+        "name": "Olimar",
+        "series": "Pikmin",
+        "role": "tiny astronaut commander of Pikmin",
+        "gender": "male",
+        "rank": "A"
+      },
+      {
+        "id": "lucario",
+        "name": "Lucario",
+        "series": "Pokemon",
+        "role": "aura-reading jackal Pokemon fighter",
+        "gender": "other",
+        "rank": "S"
+      },
+      {
+        "id": "rob",
+        "name": "R.O.B.",
+        "series": "R.O.B.",
+        "role": "robotic toy legacy fighter",
+        "gender": "other",
+        "rank": "A+"
+      },
+      {
+        "id": "toon-link",
+        "name": "Toon Link",
+        "series": "The Legend of Zelda",
+        "role": "toon-styled young Hylian sword hero",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "wolf",
+        "name": "Wolf",
+        "series": "Star Fox",
+        "role": "leader of Star Wolf and rival pilot",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "villager",
+        "name": "Villager",
+        "series": "Animal Crossing",
+        "role": "resourceful village resident and tool fighter",
+        "gender": "mixed",
+        "rank": "A"
+      },
+      {
+        "id": "mega-man",
+        "name": "Mega Man",
+        "series": "Mega Man",
+        "role": "blue robot master hunter with copy weapons",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "wii-fit-trainer",
+        "name": "Wii Fit Trainer",
+        "series": "Wii Fit",
+        "role": "fitness instructor fighter using balance and breath",
+        "gender": "mixed",
+        "rank": "A+"
+      },
+      {
+        "id": "rosalina-and-luma",
+        "name": "Rosalina & Luma",
+        "series": "Super Mario",
+        "role": "cosmic guardian with star child partner",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "little-mac",
+        "name": "Little Mac",
+        "series": "Punch-Out!!",
+        "role": "small but fierce boxing champion",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "greninja",
+        "name": "Greninja",
+        "series": "Pokemon",
+        "role": "ninja frog Pokemon with water shuriken speed",
+        "gender": "other",
+        "rank": "S"
+      },
+      {
+        "id": "palutena",
+        "name": "Palutena",
+        "series": "Kid Icarus",
+        "role": "goddess of light and divine staff wielder",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "pac-man",
+        "name": "Pac-Man",
+        "series": "Pac-Man",
+        "role": "maze icon with bonus fruit and retro tricks",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "robin",
+        "name": "Robin",
+        "series": "Fire Emblem",
+        "role": "tactician mage-swordsman with tomes",
+        "gender": "mixed",
+        "rank": "S"
+      },
+      {
+        "id": "shulk",
+        "name": "Shulk",
+        "series": "Xenoblade Chronicles",
+        "role": "Monado wielder who sees futures",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "bowser-jr",
+        "name": "Bowser Jr.",
+        "series": "Super Mario",
+        "role": "Koopa prince in Junior Clown Car",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "duck-hunt",
+        "name": "Duck Hunt",
+        "series": "Duck Hunt",
+        "role": "dog-and-duck duo using zapper-era tricks",
+        "gender": "other",
+        "rank": "A"
+      },
+      {
+        "id": "ryu",
+        "name": "Ryu",
+        "series": "Street Fighter",
+        "role": "wandering martial artist pursuing true strength",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "ken",
+        "name": "Ken",
+        "series": "Street Fighter",
+        "role": "flamboyant martial artist and Ryu rival",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "cloud",
+        "name": "Cloud",
+        "series": "Final Fantasy VII",
+        "role": "Buster Sword mercenary hero",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "corrin",
+        "name": "Corrin",
+        "series": "Fire Emblem",
+        "role": "dragon-blooded royal warrior",
+        "gender": "mixed",
+        "rank": "S+"
+      },
+      {
+        "id": "bayonetta",
+        "name": "Bayonetta",
+        "series": "Bayonetta",
+        "role": "Umbran witch with guns, hair magic, and style",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "inkling",
+        "name": "Inkling",
+        "series": "Splatoon",
+        "role": "ink-powered squid-kid turf fighter",
+        "gender": "mixed",
+        "rank": "A+"
+      },
+      {
+        "id": "ridley",
+        "name": "Ridley",
+        "series": "Metroid",
+        "role": "space pirate dragon monster and Samus nemesis",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "simon",
+        "name": "Simon",
+        "series": "Castlevania",
+        "role": "vampire hunter wielding holy whip",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "richter",
+        "name": "Richter",
+        "series": "Castlevania",
+        "role": "Belmont descendant and vampire hunter",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "king-k-rool",
+        "name": "King K. Rool",
+        "series": "Donkey Kong",
+        "role": "Kremling king and heavy villain brawler",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "isabelle",
+        "name": "Isabelle",
+        "series": "Animal Crossing",
+        "role": "cheerful civic assistant with trick tools",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "series": "Pokemon",
+        "role": "fire-dark wrestling Pokemon",
+        "gender": "other",
+        "rank": "S-"
+      },
+      {
+        "id": "piranha-plant",
+        "name": "Piranha Plant",
+        "series": "Super Mario",
+        "role": "pipe-rooted carnivorous plant fighter",
+        "gender": "other",
+        "rank": "A"
+      },
+      {
+        "id": "joker",
+        "name": "Joker",
+        "series": "Persona 5",
+        "role": "phantom thief with Persona Arsene",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "hero",
+        "name": "Hero",
+        "series": "Dragon Quest",
+        "role": "legendary RPG sword hero archetype",
+        "gender": "mixed",
+        "rank": "S+"
+      },
+      {
+        "id": "banjo-and-kazooie",
+        "name": "Banjo & Kazooie",
+        "series": "Banjo-Kazooie",
+        "role": "bear-and-bird adventure duo",
+        "gender": "mixed",
+        "rank": "A+"
+      },
+      {
+        "id": "terry",
+        "name": "Terry",
+        "series": "Fatal Fury",
+        "role": "hungry wolf martial artist",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "byleth",
+        "name": "Byleth",
+        "series": "Fire Emblem",
+        "role": "professor mercenary wielding relic weapons",
+        "gender": "mixed",
+        "rank": "S+"
+      },
+      {
+        "id": "min-min",
+        "name": "Min Min",
+        "series": "ARMS",
+        "role": "noodle-armed ARMS champion",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "steve",
+        "name": "Steve",
+        "series": "Minecraft",
+        "role": "block-builder survivor fighter",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "alex",
+        "name": "Alex",
+        "series": "Minecraft",
+        "role": "block-builder survivor fighter",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "zombie",
+        "name": "Zombie",
+        "series": "Minecraft",
+        "role": "undead block-world fighter variant",
+        "gender": "other",
+        "rank": "B+"
+      },
+      {
+        "id": "enderman",
+        "name": "Enderman",
+        "series": "Minecraft",
+        "role": "teleporting block-world fighter variant",
+        "gender": "other",
+        "rank": "A+"
+      },
+      {
+        "id": "sephiroth",
+        "name": "Sephiroth",
+        "series": "Final Fantasy VII",
+        "role": "one-winged swordsman and calamity villain",
+        "gender": "male",
+        "rank": "SSS-"
+      },
+      {
+        "id": "pyra",
+        "name": "Pyra",
+        "series": "Xenoblade Chronicles 2",
+        "role": "fire Blade heroine and Aegis form",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "mythra",
+        "name": "Mythra",
+        "series": "Xenoblade Chronicles 2",
+        "role": "light Blade heroine and Aegis form",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "kazuya",
+        "name": "Kazuya",
+        "series": "Tekken",
+        "role": "Mishima fighter with Devil Gene power",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "sora",
+        "name": "Sora",
+        "series": "Kingdom Hearts",
+        "role": "Keyblade wielder and heart-connected hero",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "mii-brawler",
+        "name": "Mii Brawler",
+        "series": "Super Smash Bros.",
+        "role": "custom close-combat Mii fighter archetype",
+        "gender": "mixed",
+        "rank": "A"
+      },
+      {
+        "id": "mii-swordfighter",
+        "name": "Mii Swordfighter",
+        "series": "Super Smash Bros.",
+        "role": "custom blade-using Mii fighter archetype",
+        "gender": "mixed",
+        "rank": "A"
+      },
+      {
+        "id": "mii-gunner",
+        "name": "Mii Gunner",
+        "series": "Super Smash Bros.",
+        "role": "custom arm-cannon Mii fighter archetype",
+        "gender": "mixed",
+        "rank": "A"
+      },
+      {
+        "id": "master-hand",
+        "name": "Master Hand",
+        "series": "Super Smash Bros.",
+        "role": "creator hand boss and symbol of play",
+        "gender": "other",
+        "rank": "SSS"
+      },
+      {
+        "id": "crazy-hand",
+        "name": "Crazy Hand",
+        "series": "Super Smash Bros.",
+        "role": "chaotic hand boss and symbol of destruction",
+        "gender": "other",
+        "rank": "SSS"
+      },
+      {
+        "id": "galeem",
+        "name": "Galeem",
+        "series": "Super Smash Bros.",
+        "role": "lord of light in World of Light",
+        "gender": "other",
+        "rank": "X-"
+      },
+      {
+        "id": "dharkon",
+        "name": "Dharkon",
+        "series": "Super Smash Bros.",
+        "role": "lord of darkness in World of Light",
+        "gender": "other",
+        "rank": "X-"
+      },
+      {
+        "id": "tabuu",
+        "name": "Tabuu",
+        "series": "Super Smash Bros. Brawl",
+        "role": "Subspace emissary final boss",
+        "gender": "other",
+        "rank": "SSS+"
+      },
+      {
+        "id": "sandbag",
+        "name": "Sandbag",
+        "series": "Super Smash Bros.",
+        "role": "training target and test dummy icon",
+        "gender": "other",
+        "rank": "B"
+      },
+      {
+        "id": "master-core",
+        "name": "Master Core",
+        "series": "Super Smash Bros.",
+        "role": "shapeshifting final boss entity",
+        "gender": "other",
+        "rank": "SSS"
+      },
+      {
+        "id": "giga-bowser",
+        "name": "Giga Bowser",
+        "series": "Super Smash Bros.",
+        "role": "monstrous Bowser final form",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "metal-mario",
+        "name": "Metal Mario",
+        "series": "Super Smash Bros.",
+        "role": "metallic Mario boss form",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "fighting-mii-team",
+        "name": "Fighting Mii Team",
+        "series": "Super Smash Bros.",
+        "role": "mass-produced custom fighter force",
+        "gender": "mixed",
+        "rank": "A"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/human/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/human/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/human/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/human/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/human/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/human/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/human/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/human/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/human/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cartoon-human",
+        "name": "Cartoon Human",
+        "description": "Cartoon Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/cartoon-human/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/cartoon-human/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/cartoon-human/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/cartoon-human/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/cartoon-human/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/cartoon-human/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/cartoon-human/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/cartoon-human/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/cartoon-human/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/cartoon-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "plumber-hero",
+        "name": "Plumber Hero",
+        "description": "Plumber Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/plumber-hero/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/plumber-hero/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/plumber-hero/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/plumber-hero/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/plumber-hero/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/plumber-hero/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/plumber-hero/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/plumber-hero/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/plumber-hero/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/plumber-hero/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "princess",
+        "name": "Princess",
+        "description": "Princess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/princess/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/princess/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/princess/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/princess/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/princess/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/princess/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/princess/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/princess/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/princess/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/princess/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "koopa",
+        "name": "Koopa",
+        "description": "Koopa appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/koopa/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/koopa/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/koopa/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/koopa/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/koopa/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/koopa/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/koopa/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/koopa/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/koopa/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/koopa/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "toadfolk",
+        "name": "Toadfolk",
+        "description": "Toadfolk appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/toadfolk/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/toadfolk/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/toadfolk/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/toadfolk/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/toadfolk/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/toadfolk/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/toadfolk/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/toadfolk/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/toadfolk/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/toadfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kong",
+        "name": "Kong",
+        "description": "Kong appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/kong/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/kong/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/kong/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/kong/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/kong/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/kong/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/kong/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/kong/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/kong/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/kong/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "yoshi",
+        "name": "Yoshi",
+        "description": "Yoshi appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/yoshi/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/yoshi/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/yoshi/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/yoshi/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/yoshi/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/yoshi/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/yoshi/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/yoshi/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/yoshi/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/yoshi/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dreamland-star-warrior",
+        "name": "Dreamland Star Warrior",
+        "description": "Dreamland Star Warrior appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/dreamland-star-warrior/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pokemon",
+        "name": "Pokemon",
+        "description": "Pokemon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/pokemon/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/pokemon/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/pokemon/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/pokemon/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/pokemon/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/pokemon/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/pokemon/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/pokemon/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/pokemon/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/pokemon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hylian",
+        "name": "Hylian",
+        "description": "Hylian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/hylian/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/hylian/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/hylian/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/hylian/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/hylian/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/hylian/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/hylian/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/hylian/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/hylian/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/hylian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gerudo",
+        "name": "Gerudo",
+        "description": "Gerudo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/gerudo/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/gerudo/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/gerudo/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/gerudo/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/gerudo/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/gerudo/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/gerudo/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/gerudo/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/gerudo/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/gerudo/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sheikah",
+        "name": "Sheikah",
+        "description": "Sheikah appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/sheikah/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/sheikah/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/sheikah/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/sheikah/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/sheikah/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/sheikah/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/sheikah/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/sheikah/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/sheikah/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/sheikah/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "chozo-armored-human",
+        "name": "Chozo-Armored Human",
+        "description": "Chozo-Armored Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/chozo-armored-human/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/chozo-armored-human/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/chozo-armored-human/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/chozo-armored-human/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/chozo-armored-human/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/chozo-armored-human/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/chozo-armored-human/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/chozo-armored-human/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/chozo-armored-human/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/chozo-armored-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "phazon-entity",
+        "name": "Phazon Entity",
+        "description": "Phazon Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/phazon-entity/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/phazon-entity/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/phazon-entity/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/phazon-entity/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/phazon-entity/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/phazon-entity/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/phazon-entity/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/phazon-entity/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/phazon-entity/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/phazon-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "lylatian",
+        "name": "Lylatian",
+        "description": "Lylatian appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/lylatian/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/lylatian/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/lylatian/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/lylatian/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/lylatian/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/lylatian/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/lylatian/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/lylatian/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/lylatian/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/lylatian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "psychic-child",
+        "name": "Psychic Child",
+        "description": "Psychic Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/psychic-child/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/psychic-child/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/psychic-child/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/psychic-child/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/psychic-child/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/psychic-child/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/psychic-child/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/psychic-child/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/psychic-child/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/psychic-child/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "f-zero-racer",
+        "name": "F-Zero Racer",
+        "description": "F-Zero Racer appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/f-zero-racer/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/f-zero-racer/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/f-zero-racer/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/f-zero-racer/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/f-zero-racer/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/f-zero-racer/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/f-zero-racer/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/f-zero-racer/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/f-zero-racer/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/f-zero-racer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fire-emblem-noble",
+        "name": "Fire Emblem Noble",
+        "description": "Fire Emblem Noble appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/fire-emblem-noble/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/fire-emblem-noble/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/fire-emblem-noble/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/fire-emblem-noble/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/fire-emblem-noble/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "flat-legacy-being",
+        "name": "Flat Legacy Being",
+        "description": "Flat Legacy Being appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/flat-legacy-being/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/flat-legacy-being/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/flat-legacy-being/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/flat-legacy-being/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/flat-legacy-being/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/flat-legacy-being/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/flat-legacy-being/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/flat-legacy-being/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/flat-legacy-being/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/flat-legacy-being/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "angel",
+        "name": "Angel",
+        "description": "Angel appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/angel/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/angel/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/angel/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/angel/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/angel/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/angel/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/angel/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/angel/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/angel/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/angel/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "goddess",
+        "name": "Goddess",
+        "description": "Goddess appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/goddess/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/goddess/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/goddess/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/goddess/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/goddess/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/goddess/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/goddess/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/goddess/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/goddess/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/goddess/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "witch",
+        "name": "Witch",
+        "description": "Witch appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/witch/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/witch/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/witch/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/witch/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/witch/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/witch/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/witch/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/witch/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/witch/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/witch/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vampire-hunter",
+        "name": "Vampire Hunter",
+        "description": "Vampire Hunter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/vampire-hunter/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/vampire-hunter/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/vampire-hunter/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/vampire-hunter/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/vampire-hunter/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/vampire-hunter/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/vampire-hunter/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/vampire-hunter/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/vampire-hunter/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/vampire-hunter/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "robot",
+        "name": "Robot",
+        "description": "Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/robot/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/robot/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/robot/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/robot/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/robot/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/robot/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/robot/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/robot/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/robot/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/robot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "toy-robot",
+        "name": "Toy Robot",
+        "description": "Toy Robot appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/toy-robot/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/toy-robot/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/toy-robot/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/toy-robot/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/toy-robot/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/toy-robot/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/toy-robot/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/toy-robot/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/toy-robot/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/toy-robot/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "animal-villager",
+        "name": "Animal Villager",
+        "description": "Animal Villager appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/animal-villager/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/animal-villager/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/animal-villager/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/animal-villager/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/animal-villager/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/animal-villager/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/animal-villager/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/animal-villager/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/animal-villager/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/animal-villager/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "inkling",
+        "name": "Inkling",
+        "description": "Inkling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/inkling/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/inkling/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/inkling/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/inkling/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/inkling/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/inkling/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/inkling/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/inkling/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/inkling/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/inkling/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "octoling",
+        "name": "Octoling",
+        "description": "Octoling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/octoling/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/octoling/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/octoling/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/octoling/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/octoling/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/octoling/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/octoling/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/octoling/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/octoling/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/octoling/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pikmin-commander",
+        "name": "Pikmin Commander",
+        "description": "Pikmin Commander appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/pikmin-commander/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/pikmin-commander/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/pikmin-commander/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/pikmin-commander/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/pikmin-commander/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/pikmin-commander/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/pikmin-commander/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/pikmin-commander/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/pikmin-commander/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/pikmin-commander/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "luma-star-child",
+        "name": "Luma Star Child",
+        "description": "Luma Star Child appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/luma-star-child/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/luma-star-child/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/luma-star-child/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/luma-star-child/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/luma-star-child/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/luma-star-child/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/luma-star-child/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/luma-star-child/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/luma-star-child/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/luma-star-child/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kremling",
+        "name": "Kremling",
+        "description": "Kremling appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/kremling/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/kremling/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/kremling/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/kremling/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/kremling/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/kremling/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/kremling/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/kremling/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/kremling/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/kremling/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "persona-user",
+        "name": "Persona User",
+        "description": "Persona User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/persona-user/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/persona-user/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/persona-user/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/persona-user/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/persona-user/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/persona-user/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/persona-user/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/persona-user/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/persona-user/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/persona-user/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dragon-quest-hero",
+        "name": "Dragon Quest Hero",
+        "description": "Dragon Quest Hero appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/dragon-quest-hero/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/dragon-quest-hero/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/dragon-quest-hero/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/dragon-quest-hero/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/dragon-quest-hero/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "block-world-human",
+        "name": "Block World Human",
+        "description": "Block World Human appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/block-world-human/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/block-world-human/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/block-world-human/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/block-world-human/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/block-world-human/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/block-world-human/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/block-world-human/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/block-world-human/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/block-world-human/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/block-world-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "block-world-monster",
+        "name": "Block World Monster",
+        "description": "Block World Monster appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/block-world-monster/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/block-world-monster/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/block-world-monster/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/block-world-monster/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/block-world-monster/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/block-world-monster/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/block-world-monster/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/block-world-monster/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/block-world-monster/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/block-world-monster/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "aegis-blade",
+        "name": "Aegis Blade",
+        "description": "Aegis Blade appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/aegis-blade/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/aegis-blade/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/aegis-blade/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/aegis-blade/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/aegis-blade/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/aegis-blade/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/aegis-blade/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/aegis-blade/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/aegis-blade/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/aegis-blade/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mishima-fighter",
+        "name": "Mishima Fighter",
+        "description": "Mishima Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/mishima-fighter/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/mishima-fighter/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/mishima-fighter/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/mishima-fighter/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/mishima-fighter/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/mishima-fighter/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/mishima-fighter/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/mishima-fighter/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/mishima-fighter/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/mishima-fighter/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "keyblade-wielder",
+        "name": "Keyblade Wielder",
+        "description": "Keyblade Wielder appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/keyblade-wielder/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/keyblade-wielder/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/keyblade-wielder/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/keyblade-wielder/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/keyblade-wielder/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/keyblade-wielder/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/keyblade-wielder/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/keyblade-wielder/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/keyblade-wielder/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/keyblade-wielder/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mii-fighter",
+        "name": "Mii Fighter",
+        "description": "Mii Fighter appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/mii-fighter/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/mii-fighter/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/mii-fighter/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/mii-fighter/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/mii-fighter/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/mii-fighter/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/mii-fighter/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/mii-fighter/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/mii-fighter/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/mii-fighter/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "arcade-icon",
+        "name": "Arcade Icon",
+        "description": "Arcade Icon appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/arcade-icon/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/arcade-icon/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/arcade-icon/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/arcade-icon/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/arcade-icon/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/arcade-icon/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/arcade-icon/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/arcade-icon/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/arcade-icon/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/arcade-icon/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "bear-bird-duo",
+        "name": "Bear-Bird Duo",
+        "description": "Bear-Bird Duo appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/bear-bird-duo/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/bear-bird-duo/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/bear-bird-duo/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/bear-bird-duo/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/bear-bird-duo/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/bear-bird-duo/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/bear-bird-duo/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/bear-bird-duo/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/bear-bird-duo/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/bear-bird-duo/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hedgehog",
+        "name": "Hedgehog",
+        "description": "Hedgehog appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/hedgehog/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/hedgehog/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/hedgehog/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/hedgehog/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/hedgehog/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/hedgehog/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/hedgehog/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/hedgehog/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/hedgehog/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/hedgehog/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "belmont",
+        "name": "Belmont",
+        "description": "Belmont appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/belmont/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/belmont/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/belmont/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/belmont/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/belmont/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/belmont/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/belmont/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/belmont/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/belmont/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/belmont/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "final-fantasy-soldier",
+        "name": "Final Fantasy Soldier",
+        "description": "Final Fantasy Soldier appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/final-fantasy-soldier/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "tekken-demon-gene-user",
+        "name": "Tekken Demon Gene User",
+        "description": "Tekken Demon Gene User appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/tekken-demon-gene-user/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "subspace-entity",
+        "name": "Subspace Entity",
+        "description": "Subspace Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/subspace-entity/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/subspace-entity/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/subspace-entity/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/subspace-entity/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/subspace-entity/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/subspace-entity/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/subspace-entity/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/subspace-entity/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/subspace-entity/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/subspace-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "light-entity",
+        "name": "Light Entity",
+        "description": "Light Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/light-entity/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/light-entity/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/light-entity/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/light-entity/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/light-entity/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/light-entity/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/light-entity/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/light-entity/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/light-entity/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/light-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-entity",
+        "name": "Dark Entity",
+        "description": "Dark Entity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/dark-entity/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/dark-entity/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/dark-entity/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/dark-entity/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/dark-entity/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/dark-entity/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/dark-entity/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/dark-entity/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/dark-entity/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/dark-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hand-deity",
+        "name": "Hand Deity",
+        "description": "Hand Deity appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/hand-deity/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/hand-deity/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/hand-deity/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/hand-deity/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/hand-deity/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/hand-deity/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/hand-deity/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/hand-deity/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/hand-deity/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/hand-deity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "assist-trophy-spirit",
+        "name": "Assist Trophy Spirit",
+        "description": "Assist Trophy Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/assist-trophy-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "smash-spirit",
+        "name": "Smash Spirit",
+        "description": "Smash Spirit appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/smash-spirit/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/smash-spirit/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/smash-spirit/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/smash-spirit/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/smash-spirit/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/smash-spirit/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/smash-spirit/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/smash-spirit/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/smash-spirit/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/smash-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "stage-hazard-beast",
+        "name": "Stage Hazard Beast",
+        "description": "Stage Hazard Beast appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/stage-hazard-beast/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/stage-hazard-beast/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/stage-hazard-beast/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/stage-hazard-beast/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/stage-hazard-beast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "trophy-construct",
+        "name": "Trophy Construct",
+        "description": "Trophy Construct appears in this fan-made Smash atlas as a species, fighter category, spirit type, stage-hazard class, or crossover identity.",
+        "images": {
+          "realistic": "assets/images/superSmashBrosWorld/races/trophy-construct/realistic.png",
+          "gameRender": "assets/images/superSmashBrosWorld/races/trophy-construct/game-render.png",
+          "smashPose": "assets/images/superSmashBrosWorld/races/trophy-construct/smash-pose.png",
+          "anime": "assets/images/superSmashBrosWorld/races/trophy-construct/anime.png",
+          "pixel": "assets/images/superSmashBrosWorld/races/trophy-construct/pixel.png",
+          "icon": "assets/images/superSmashBrosWorld/races/trophy-construct/icon.png",
+          "gallery": [
+            "assets/images/superSmashBrosWorld/races/trophy-construct/gallery/01.png",
+            "assets/images/superSmashBrosWorld/races/trophy-construct/gallery/02.png",
+            "assets/images/superSmashBrosWorld/races/trophy-construct/gallery/03.png",
+            "assets/images/superSmashBrosWorld/races/trophy-construct/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "smash-fighter",
+        "name": "Smash Fighter",
+        "description": "Smash Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "all-rounder-brawler",
+        "name": "All-Rounder Brawler",
+        "description": "All-Rounder Brawler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "sword-hero",
+        "name": "Sword Hero",
+        "description": "Sword Hero is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "princess-heroine",
+        "name": "Princess Heroine",
+        "description": "Princess Heroine is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "heavyweight-villain",
+        "name": "Heavyweight Villain",
+        "description": "Heavyweight Villain is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "speed-fighter",
+        "name": "Speed Fighter",
+        "description": "Speed Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "projectile-specialist",
+        "name": "Projectile Specialist",
+        "description": "Projectile Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "mage-tactician",
+        "name": "Mage Tactician",
+        "description": "Mage Tactician is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "pokemon-trainer",
+        "name": "Pokemon Trainer",
+        "description": "Pokemon Trainer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "pokemon-battler",
+        "name": "Pokemon Battler",
+        "description": "Pokemon Battler is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "pilot",
+        "name": "Pilot",
+        "description": "Pilot is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "bounty-hunter",
+        "name": "Bounty Hunter",
+        "description": "Bounty Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "star-warrior",
+        "name": "Star Warrior",
+        "description": "Star Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "boxer",
+        "name": "Boxer",
+        "description": "Boxer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "martial-artist",
+        "name": "Martial Artist",
+        "description": "Martial Artist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "street-fighter",
+        "name": "Street Fighter",
+        "description": "Street Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "treasure-hunter",
+        "name": "Treasure Hunter",
+        "description": "Treasure Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "arcade-legend",
+        "name": "Arcade Legend",
+        "description": "Arcade Legend is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "turf-warrior",
+        "name": "Turf Warrior",
+        "description": "Turf Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "goddess-guardian",
+        "name": "Goddess Guardian",
+        "description": "Goddess Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "witch",
+        "name": "Witch",
+        "description": "Witch is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "vampire-hunter",
+        "name": "Vampire Hunter",
+        "description": "Vampire Hunter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "robot-warrior",
+        "name": "Robot Warrior",
+        "description": "Robot Warrior is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "villager-toolfighter",
+        "name": "Villager Toolfighter",
+        "description": "Villager Toolfighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "fitness-fighter",
+        "name": "Fitness Fighter",
+        "description": "Fitness Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "dragon-blooded-royal",
+        "name": "Dragon-Blooded Royal",
+        "description": "Dragon-Blooded Royal is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "mercenary-swordsman",
+        "name": "Mercenary Swordsman",
+        "description": "Mercenary Swordsman is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "phantom-thief",
+        "name": "Phantom Thief",
+        "description": "Phantom Thief is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "keyblade-wielder",
+        "name": "Keyblade Wielder",
+        "description": "Keyblade Wielder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "block-builder",
+        "name": "Block Builder",
+        "description": "Block Builder is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "mii-custom-fighter",
+        "name": "Mii Custom Fighter",
+        "description": "Mii Custom Fighter is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "boss-entity",
+        "name": "Boss Entity",
+        "description": "Boss Entity is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "assist-spirit",
+        "name": "Assist Spirit",
+        "description": "Assist Spirit is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "stage-guardian",
+        "name": "Stage Guardian",
+        "description": "Stage Guardian is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "crossover-referee",
+        "name": "Crossover Referee",
+        "description": "Crossover Referee is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "item-master",
+        "name": "Item Master",
+        "description": "Item Master is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "spirit-collector",
+        "name": "Spirit Collector",
+        "description": "Spirit Collector is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "arena-architect",
+        "name": "Arena Architect",
+        "description": "Arena Architect is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "tournament-announcer",
+        "name": "Tournament Announcer",
+        "description": "Tournament Announcer is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "trophy-archivist",
+        "name": "Trophy Archivist",
+        "description": "Trophy Archivist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "subspace-commander",
+        "name": "Subspace Commander",
+        "description": "Subspace Commander is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "light-realm-soldier",
+        "name": "Light Realm Soldier",
+        "description": "Light Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "dark-realm-soldier",
+        "name": "Dark Realm Soldier",
+        "description": "Dark Realm Soldier is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "world-of-light-survivor",
+        "name": "World of Light Survivor",
+        "description": "World of Light Survivor is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      },
+      {
+        "id": "final-smash-specialist",
+        "name": "Final Smash Specialist",
+        "description": "Final Smash Specialist is a playable/worldbuilding profession tied to platform fighting, spirit battles, stage design, tournament lore, or crossover adventure."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "hiddenTranscendentBeast": 16,
+    "realmContinents": 18,
+    "globalBestiary": 106
+  }
+}

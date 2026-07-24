@@ -1,0 +1,362 @@
+# World of Dragon Ball — Grand Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Earthling
+Earthling, category: Race / Species / Class, visual identity: Adaptable human peoples of martial arts schools, capsule-tech cities, psychic disciplines, and dragon-seeking adventure culture., landscape/body/structure: Adaptable human peoples of martial arts schools, capsule-tech cities, psychic disciplines, and dragon-seeking adventure culture., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Earthling Relic Technique
+Earthling Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Saiyan
+Saiyan, category: Race / Species / Class, visual identity: Battle-born tailed warriors whose bodies respond to conflict, gravity, moonlight, pride, family, and transformation through explosive ki evolution., landscape/body/structure: Battle-born tailed warriors whose bodies respond to conflict, gravity, moonlight, pride, family, and transformation through explosive ki evolution., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Saiyan Relic Technique
+Saiyan Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Half-Saiyan
+Half-Saiyan, category: Race / Species / Class, visual identity: Hybrid descendants of Saiyan and Earthling or other lineages, balancing fierce battle instinct with empathy, scholarship, or earthly identity., landscape/body/structure: Hybrid descendants of Saiyan and Earthling or other lineages, balancing fierce battle instinct with empathy, scholarship, or earthly identity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Half-Saiyan Relic Technique
+Half-Saiyan Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Namekian
+Namekian, category: Race / Species / Class, visual identity: Green-skinned dragon-clan and warrior-clan mystics with antennae, regeneration, spiritual hearing, and deep ties to dragon creation and sacred water., landscape/body/structure: Green-skinned dragon-clan and warrior-clan mystics with antennae, regeneration, spiritual hearing, and deep ties to dragon creation and sacred water., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Namekian Relic Technique
+Namekian Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Majin
+Majin, category: Race / Species / Class, visual identity: Elastic magical beings of candy-colored flesh, strange innocence, chaotic hunger, absorption arts, and terrifying emotional transformation., landscape/body/structure: Elastic magical beings of candy-colored flesh, strange innocence, chaotic hunger, absorption arts, and terrifying emotional transformation., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Majin Relic Technique
+Majin Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Frieza Clan Frost Demon
+Frieza Clan Frost Demon, category: Race / Species / Class, visual identity: Bio-armored frost tyrant lineage with sleek carapaces, elegant cruelty, transformation shells, and immense survival capacity., landscape/body/structure: Bio-armored frost tyrant lineage with sleek carapaces, elegant cruelty, transformation shells, and immense survival capacity., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Frieza Clan Frost Demon Relic Technique
+Frieza Clan Frost Demon Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Android
+Android, category: Race / Species / Class, visual identity: Artificial or modified beings powered by infinite engines, bio-circuits, capsule science, and identity questions beyond ordinary mortality., landscape/body/structure: Artificial or modified beings powered by infinite engines, bio-circuits, capsule science, and identity questions beyond ordinary mortality., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Android Relic Technique
+Android Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kai
+Kai, category: Race / Species / Class, visual identity: Sacred world attendants and divine administrators with pointed ears, gentle robes, creation authority, and cosmic law duties., landscape/body/structure: Sacred world attendants and divine administrators with pointed ears, gentle robes, creation authority, and cosmic law duties., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kai Relic Technique
+Kai Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel
+Angel, category: Race / Species / Class, visual identity: Serene ultra-instinct attendants of destroyer gods, marked by halos, staffs, calm smiles, and power that feels like effortless cosmic grammar., landscape/body/structure: Serene ultra-instinct attendants of destroyer gods, marked by halos, staffs, calm smiles, and power that feels like effortless cosmic grammar., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angel Relic Technique
+Angel Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Destroyer God Lineage
+Destroyer God Lineage, category: Race / Species / Class, visual identity: Mortals or divine beings trained to erase imbalance, wearing destroyer regalia and carrying a terrifying calm around ruin., landscape/body/structure: Mortals or divine beings trained to erase imbalance, wearing destroyer regalia and carrying a terrifying calm around ruin., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Destroyer God Lineage Relic Technique
+Destroyer God Lineage Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yardratian
+Yardratian, category: Race / Species / Class, visual identity: Small spirit-tech mystics famous for instant movement, body control, illusion clothing, and gentle but uncanny discipline., landscape/body/structure: Small spirit-tech mystics famous for instant movement, body control, illusion clothing, and gentle but uncanny discipline., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yardratian Relic Technique
+Yardratian Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cerealian
+Cerealian, category: Race / Species / Class, visual identity: Sharp-eyed snipers and stargazers whose right eyes perceive weak points, history, and distance with frightening accuracy., landscape/body/structure: Sharp-eyed snipers and stargazers whose right eyes perceive weak points, history, and distance with frightening accuracy., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cerealian Relic Technique
+Cerealian Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tuffle
+Tuffle, category: Race / Species / Class, visual identity: Techno-scientific survivors and machine-culture heirs associated with advanced engineering, revenge memories, and bio-mechanical weaponry., landscape/body/structure: Techno-scientific survivors and machine-culture heirs associated with advanced engineering, revenge memories, and bio-mechanical weaponry., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tuffle Relic Technique
+Tuffle Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Realm Majin
+Demon Realm Majin, category: Race / Species / Class, visual identity: Horned or spell-shaped underworld citizens from layered demon worlds, practicing curses, contracts, alchemy, and abyssal ki., landscape/body/structure: Horned or spell-shaped underworld citizens from layered demon worlds, practicing curses, contracts, alchemy, and abyssal ki., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon Realm Majin Relic Technique
+Demon Realm Majin Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Demon
+Shadow Demon, category: Race / Species / Class, visual identity: Demonic soldiers and nobles shaped by Makai darkness, black horns, red auras, blade tails, and oath-bound cruelty., landscape/body/structure: Demonic soldiers and nobles shaped by Makai darkness, black horns, red auras, blade tails, and oath-bound cruelty., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shadow Demon Relic Technique
+Shadow Demon Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Galactic Patrol Race
+Galactic Patrol Race, category: Race / Species / Class, visual identity: Mixed star-police lineages trained in law, pursuit pods, stun weapons, translators, and interstellar crisis work., landscape/body/structure: Mixed star-police lineages trained in law, pursuit pods, stun weapons, translators, and interstellar crisis work., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Galactic Patrol Race Relic Technique
+Galactic Patrol Race Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon Clan
+Dragon Clan, category: Race / Species / Class, visual identity: Sacred makers of wish-dragons and dragon-stone rituals, often Namekian-adjacent but spiritually distinct in this expansion., landscape/body/structure: Sacred makers of wish-dragons and dragon-stone rituals, often Namekian-adjacent but spiritually distinct in this expansion., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dragon Clan Relic Technique
+Dragon Clan Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shenron-Kin
+Shenron-Kin, category: Race / Species / Class, visual identity: Serpentine celestial dragonfolk with scaled brows, long whisker-like aura trails, and ancient responsibility over wishes., landscape/body/structure: Serpentine celestial dragonfolk with scaled brows, long whisker-like aura trails, and ancient responsibility over wishes., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shenron-Kin Relic Technique
+Shenron-Kin Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ogre-Oni
+Ogre-Oni, category: Race / Species / Class, visual identity: Afterlife workers and martial wardens with horns, colorful skin, ledger tablets, and absurdly strong bodies., landscape/body/structure: Afterlife workers and martial wardens with horns, colorful skin, ledger tablets, and absurdly strong bodies., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ogre-Oni Relic Technique
+Ogre-Oni Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bio-Android
+Bio-Android, category: Race / Species / Class, visual identity: Cellularly engineered beings built from many warriors, carrying insectoid armor, adaptive instincts, and inherited combat memories., landscape/body/structure: Cellularly engineered beings built from many warriors, carrying insectoid armor, adaptive instincts, and inherited combat memories., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bio-Android Relic Technique
+Bio-Android Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Metamoran
+Metamoran, category: Race / Species / Class, visual identity: Fusion-dance mystics wearing short vests, white pants, and balance-focused movement training., landscape/body/structure: Fusion-dance mystics wearing short vests, white pants, and balance-focused movement training., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Metamoran Relic Technique
+Metamoran Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Heeter Race
+Heeter Race, category: Race / Species / Class, visual identity: Elegant criminal strategist species with polished horns, negotiation cruelty, and sharp business-war culture., landscape/body/structure: Elegant criminal strategist species with polished horns, negotiation cruelty, and sharp business-war culture., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Heeter Race Relic Technique
+Heeter Race Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Space Warrior
+Space Warrior, category: Race / Species / Class, visual identity: Umbrella race category for alien mercenaries, rebels, hunters, and tournament fighters from the wider galaxies., landscape/body/structure: Umbrella race category for alien mercenaries, rebels, hunters, and tournament fighters from the wider galaxies., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Space Warrior Relic Technique
+Space Warrior Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chrono Guardian
+Chrono Guardian, category: Race / Species / Class, visual identity: Time Patrol aligned beings tied to scroll law, age distortions, and history-defense techniques., landscape/body/structure: Time Patrol aligned beings tied to scroll law, age distortions, and history-defense techniques., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chrono Guardian Relic Technique
+Chrono Guardian Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Beastman
+Beastman, category: Race / Species / Class, visual identity: Animal-featured people of Earth and alien colonies, including wolf, cat, dog, bear, and bird clans with martial professions., landscape/body/structure: Animal-featured people of Earth and alien colonies, including wolf, cat, dog, bear, and bird clans with martial professions., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Beastman Relic Technique
+Beastman Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant Lineage
+Giant Lineage, category: Race / Species / Class, visual identity: Huge humanoids from high-gravity worlds, slow to anger but catastrophic when trained in ki., landscape/body/structure: Huge humanoids from high-gravity worlds, slow to anger but catastrophic when trained in ki., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Giant Lineage Relic Technique
+Giant Lineage Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fairy Spirit
+Fairy Spirit, category: Race / Species / Class, visual identity: Tiny luminous wish-garden beings who tend dragon flowers, spirit beans, and memory-pollen., landscape/body/structure: Tiny luminous wish-garden beings who tend dragon flowers, spirit beans, and memory-pollen., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fairy Spirit Relic Technique
+Fairy Spirit Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wizard Lineage
+Wizard Lineage, category: Race / Species / Class, visual identity: Spellcasters descended from demon realm, Earth occult schools, or Kai archives, using seals, staffs, and spoken ki formulae., landscape/body/structure: Spellcasters descended from demon realm, Earth occult schools, or Kai archives, using seals, staffs, and spoken ki formulae., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wizard Lineage Relic Technique
+Wizard Lineage Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Summoner Lineage
+Summoner Lineage, category: Race / Species / Class, visual identity: Ritualists who call dragon shades, capsule beasts, afterlife guardians, and elemental ki avatars., landscape/body/structure: Ritualists who call dragon shades, capsule beasts, afterlife guardians, and elemental ki avatars., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Summoner Lineage Relic Technique
+Summoner Lineage Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamer Clan
+Tamer Clan, category: Race / Species / Class, visual identity: Beast-bond warriors who train dinosaurs, cloud rays, dragon foals, space wolves, and S-rank human-form monsters., landscape/body/structure: Beast-bond warriors who train dinosaurs, cloud rays, dragon foals, space wolves, and S-rank human-form monsters., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tamer Clan Relic Technique
+Tamer Clan Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Swordsman Lineage
+Magic Swordsman Lineage, category: Race / Species / Class, visual identity: Blade users combining swordsmanship, ki edges, seals, and heroic relic weapons., landscape/body/structure: Blade users combining swordsmanship, ki edges, seals, and heroic relic weapons., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Magic Swordsman Lineage Relic Technique
+Magic Swordsman Lineage Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil Contractborn
+Devil Contractborn, category: Race / Species / Class, visual identity: Mortals or aliens altered by demon contracts, carrying sigils, horns, ember eyes, and debt-bound powers., landscape/body/structure: Mortals or aliens altered by demon contracts, carrying sigils, horns, ember eyes, and debt-bound powers., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Devil Contractborn Relic Technique
+Devil Contractborn Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angelic Apprentice
+Angelic Apprentice, category: Race / Species / Class, visual identity: Students of calm cosmic motion, halo-rings, staff etiquette, and nonviolent overwhelming speed., landscape/body/structure: Students of calm cosmic motion, halo-rings, staff etiquette, and nonviolent overwhelming speed., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Angelic Apprentice Relic Technique
+Angelic Apprentice Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Destroyer Apprentice
+Destroyer Apprentice, category: Race / Species / Class, visual identity: Warriors learning Hakai discipline, purple aura control, and moral restraint around erasure power., landscape/body/structure: Warriors learning Hakai discipline, purple aura control, and moral restraint around erasure power., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Destroyer Apprentice Relic Technique
+Destroyer Apprentice Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wishing Priest
+Wishing Priest, category: Race / Species / Class, visual identity: Dragon-ball shrine keepers who understand the danger of desire and the price of poorly worded miracles., landscape/body/structure: Dragon-ball shrine keepers who understand the danger of desire and the price of poorly worded miracles., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wishing Priest Relic Technique
+Wishing Priest Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ki-Beast Hybrid
+Ki-Beast Hybrid, category: Race / Species / Class, visual identity: Humanoids carrying monster traits after S-rank beast pacts, such as horns, tails, scales, or aura claws., landscape/body/structure: Humanoids carrying monster traits after S-rank beast pacts, such as horns, tails, scales, or aura claws., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ki-Beast Hybrid Relic Technique
+Ki-Beast Hybrid Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Star Nomad
+Star Nomad, category: Race / Species / Class, visual identity: Traveling capsule-ship families, market pilots, couriers, and salvage sages crossing universes., landscape/body/structure: Traveling capsule-ship families, market pilots, couriers, and salvage sages crossing universes., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Star Nomad Relic Technique
+Star Nomad Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tournament-Born
+Tournament-Born, category: Race / Species / Class, visual identity: Cultures raised around martial tournaments, arena honor, public techniques, and ranked duels., landscape/body/structure: Cultures raised around martial tournaments, arena honor, public techniques, and ranked duels., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tournament-Born Relic Technique
+Tournament-Born Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Afterlife Saint
+Afterlife Saint, category: Race / Species / Class, visual identity: Dead-but-active champions serving heavens, snake roads, judgment halls, and reincarnation courts., landscape/body/structure: Dead-but-active champions serving heavens, snake roads, judgment halls, and reincarnation courts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Afterlife Saint Relic Technique
+Afterlife Saint Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Void Eater
+Void Eater, category: Race / Species / Class, visual identity: Rare anti-ki beings that survive between universes, swallowing sound, light, and energy residue., landscape/body/structure: Rare anti-ki beings that survive between universes, swallowing sound, light, and energy residue., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Void Eater Relic Technique
+Void Eater Relic Technique, category: Race / Species / Class, visual identity: Ki relic, landscape/body/structure: Ki relic, layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Martial Artist
+Martial Artist, category: Profession, visual identity: Martial Artist is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Martial Artist is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ki Swordsman
+Ki Swordsman, category: Profession, visual identity: Ki Swordsman is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Ki Swordsman is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Bomber
+Spirit Bomber, category: Profession, visual identity: Spirit Bomber is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Spirit Bomber is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Capsule Engineer
+Capsule Engineer, category: Profession, visual identity: Capsule Engineer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Capsule Engineer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Summoner
+Dragon Summoner, category: Profession, visual identity: Dragon Summoner is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Dragon Summoner is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wish Priest
+Wish Priest, category: Profession, visual identity: Wish Priest is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Wish Priest is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Namekian Healer
+Namekian Healer, category: Profession, visual identity: Namekian Healer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Namekian Healer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Saiyan Vanguard
+Saiyan Vanguard, category: Profession, visual identity: Saiyan Vanguard is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Saiyan Vanguard is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gravity Trainer
+Gravity Trainer, category: Profession, visual identity: Gravity Trainer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Gravity Trainer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Instant-Movement Monk
+Instant-Movement Monk, category: Profession, visual identity: Instant-Movement Monk is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Instant-Movement Monk is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fusion Dancer
+Fusion Dancer, category: Profession, visual identity: Fusion Dancer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Fusion Dancer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Time Patroller
+Time Patroller, category: Profession, visual identity: Time Patroller is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Time Patroller is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Galactic Patrol Agent
+Galactic Patrol Agent, category: Profession, visual identity: Galactic Patrol Agent is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Galactic Patrol Agent is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Android Ranger
+Android Ranger, category: Profession, visual identity: Android Ranger is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Android Ranger is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bio-Engineer
+Bio-Engineer, category: Profession, visual identity: Bio-Engineer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Bio-Engineer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demon Realm Sorcerer
+Demon Realm Sorcerer, category: Profession, visual identity: Demon Realm Sorcerer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Demon Realm Sorcerer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Majin Alchemist
+Majin Alchemist, category: Profession, visual identity: Majin Alchemist is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Majin Alchemist is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: Beast Tamer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Beast Tamer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dinosaur Rider
+Dinosaur Rider, category: Profession, visual identity: Dinosaur Rider is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Dinosaur Rider is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Turtle-School Disciple
+Turtle-School Disciple, category: Profession, visual identity: Turtle-School Disciple is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Turtle-School Disciple is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crane-School Assassin
+Crane-School Assassin, category: Profession, visual identity: Crane-School Assassin is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Crane-School Assassin is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ultra Instinct Adept
+Ultra Instinct Adept, category: Profession, visual identity: Ultra Instinct Adept is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Ultra Instinct Adept is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hakai Initiate
+Hakai Initiate, category: Profession, visual identity: Hakai Initiate is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Hakai Initiate is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Angel Attendant
+Angel Attendant, category: Profession, visual identity: Angel Attendant is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Angel Attendant is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Destroyer Candidate
+Destroyer Candidate, category: Profession, visual identity: Destroyer Candidate is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Destroyer Candidate is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tournament Champion
+Tournament Champion, category: Profession, visual identity: Tournament Champion is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Tournament Champion is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Scouter Sniper
+Scouter Sniper, category: Profession, visual identity: Scouter Sniper is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Scouter Sniper is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Capsule Pilot
+Capsule Pilot, category: Profession, visual identity: Capsule Pilot is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Capsule Pilot is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ki Doctor
+Ki Doctor, category: Profession, visual identity: Ki Doctor is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Ki Doctor is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Farmer
+Spirit Farmer, category: Profession, visual identity: Spirit Farmer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Spirit Farmer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon-Ball Cartographer
+Dragon-Ball Cartographer, category: Profession, visual identity: Dragon-Ball Cartographer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Dragon-Ball Cartographer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Senzu Cultivator
+Senzu Cultivator, category: Profession, visual identity: Senzu Cultivator is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Senzu Cultivator is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kamehameha Sage
+Kamehameha Sage, category: Profession, visual identity: Kamehameha Sage is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Kamehameha Sage is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Final Flash Lancer
+Final Flash Lancer, category: Profession, visual identity: Final Flash Lancer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Final Flash Lancer is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Masenko Guardian
+Masenko Guardian, category: Profession, visual identity: Masenko Guardian is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Masenko Guardian is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hellzone Tactician
+Hellzone Tactician, category: Profession, visual identity: Hellzone Tactician is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Hellzone Tactician is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Aura Blacksmith
+Aura Blacksmith, category: Profession, visual identity: Aura Blacksmith is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Aura Blacksmith is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Afterlife Judge
+Afterlife Judge, category: Profession, visual identity: Afterlife Judge is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Afterlife Judge is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oni Warden
+Oni Warden, category: Profession, visual identity: Oni Warden is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Oni Warden is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cosmic Chef
+Cosmic Chef, category: Profession, visual identity: Cosmic Chef is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., landscape/body/structure: Cosmic Chef is a Dragon Ball-style profession built around ki discipline, training arcs, signature techniques, tournament pressure, and a clear role in planetary or cosmic conflict., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

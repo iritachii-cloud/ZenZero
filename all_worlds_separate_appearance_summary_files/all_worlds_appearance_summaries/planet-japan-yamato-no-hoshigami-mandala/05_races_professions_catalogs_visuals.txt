@@ -1,0 +1,1620 @@
+# Planet Japan — Yamato no Hoshigami Mandala
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+## Master Catalog — smallSpiritsLocalSpiritsHouseholdSpirits
+Zashiki-warashi
+Kura-bokko
+Yanari
+Momen
+Mokumokuren
+Tsukumogami
+Karakasa-obake
+Chochin-obake
+Bakezori
+Biwa-bokuboku
+Ittan-momen
+Boroboroton
+Kameosa
+Morinji-no-okama
+Seto-taisho
+Ungaikyo
+Shirouneri
+Furu-utsubo
+Kosode-no-te
+Menreiki
+Kyourinrin
+Abumi-guchi
+Amefuri-kozo
+Akaname
+Akashita
+Tenjo-sagari
+Nurikabe
+Sunakake-baba
+Konaki-jiji
+Ashiarai-yashiki
+Makuragaeshi
+Satori
+Yamabiko
+Kodama
+Kijimuna
+Koropokkuru
+Hoko
+Nozuchi
+Tsuchinoko
+Kawauso
+Mujina
+Tanuki
+Kitsune
+Kuda-gitsune
+Osaki
+Izuna
+Nogitsune
+Zenko
+Yako
+Myobu
+Ninko
+Inugami
+Shikigami
+Hitodama
+Onibi
+Kitsunebi
+Aoandon
+Aosagibi
+Furaribi
+Kosenjobi
+Sogenbi
+Wanyudo
+Jatai
+Noppera-bo
+Rokurokubi
+Nukekubi
+Futakuchi-onna
+Kuchisake-onna
+Teke Teke
+Hanako-san
+Aka Manto
+Kashima Reiko
+Kunekune
+Hasshaku-sama
+Jinmenken
+Kokkuri-san
+
+## Master Catalog — yokaiMonstersDemonsBeasts
+Oni
+Akuma
+Amanojaku
+Kijo
+Hannya
+Shuten-doji
+Ibaraki-doji
+Kidomaru
+Otakemaru
+Tamamo-no-Mae
+Sessho-seki
+Kasha
+Nue
+Tengu
+Dai-tengu
+Karasu-tengu
+Konoha-tengu
+Kurama-tengu
+Sojobo
+Daitengu Tarobo
+Kappa
+Suiko
+Hyosube
+Gataro
+Umibozu
+Funayurei
+Umi-nyobo
+Umi-zato
+Iso-onna
+Nure-onna
+Nure-onago
+Jorogumo
+Tsuchigumo
+Ushi-oni
+Gyuki
+Kamaitachi
+Kamikiri
+Amikiri
+Kudan
+Baku
+Hakutaku
+Kirin
+Ryu
+Tatsu
+Mizuchi
+Wani
+Kiyohime
+Yamatano Orochi
+Kuzuryu
+Ryujin
+Watatsumi
+Toyotama-hime
+Tamayori-hime
+Ikuchi
+Uwabami
+Daidarabotchi
+Onyudo
+Mikoshi-nyudo
+Uwan
+Gashadokuro
+Odokuro
+Hone-onna
+Yamauba
+Yamanba
+Yamawaro
+Yamajijii
+Yamachichi
+Jikininki
+Gaki
+Yasha
+Rasetsu
+Datsueba
+Enma
+Raiju
+Tesso
+Nekomata
+Bakeneko
+Kasha-neko
+Nekomusume
+Okuri-inu
+Yokai Hound
+Yamainu
+Okami
+Hakuzosu
+Kuzunoha
+Kyubi-no-kitsune
+Bake-danuki
+Shojo
+Sazae-oni
+Akkorokamui
+Koromodako
+Bake-kujira
+Isonade
+Samebito
+Ningyo
+Amabie
+Jinja-hime
+Honengyo
+Shachihoko
+Namahage
+Hososhi
+Mikaribaba
+Namazu
+Onamazu
+Borei
+Yurei
+Onryo
+Goryo
+Ubume
+Oiwa
+Okiku
+Otsuyu
+Taira no Masakado's Spirit
+Sugawara no Michizane's Spirit
+Sutoku Tenno's Spirit
+Yuki-onna
+
+## Master Catalog — primordialKami
+Amenominakanushi
+Takamimusubi
+Kamimusubi
+Umashiashikabihikoji
+Amenotokotachi
+Kunitokotachi
+Toyokumono
+Uhijini
+Suhijini
+Tsunuguhi
+Ikuguhi
+Otonoji
+Otonobe
+Omodaru
+Ayakashikone
+Izanagi
+Izanami
+
+## Master Catalog — majorShintoKami
+Amaterasu Omikami
+Tsukuyomi-no-Mikoto
+Susanoo-no-Mikoto
+Ame-no-Uzume
+Ame-no-Tajikarao
+Ame-no-Koyane
+Futodama
+Ishikoridome
+Tamanooya
+Ninigi-no-Mikoto
+Hoori
+Hoderi
+Ugayafukiaezu
+Jimmu Tenno
+Okuninushi
+Sukunabikona
+Kotoshironushi
+Takemikazuchi
+Futsunushi
+Sarutahiko Okami
+Ame-no-Oshihomimi
+Amenohohi
+Ikutsuhikone
+Kumano Kusubi
+Tagitsuhime
+Ichikishimahime
+Tagorihime
+Konohanasakuya-hime
+Iwanaga-hime
+Toyotama-hime
+Tamayori-hime
+Watatsumi
+Oyamatsumi
+Kagutsuchi
+Kanayamahiko
+Kanayamahime
+Haniyasu
+Mizuhanome
+Wakahirume
+Ukanomitama
+Inari Okami
+Toyouke Omikami
+Hachiman
+Ebisu
+Daikokuten
+Benzaiten
+Bishamonten
+Fukurokuju
+Jurojin
+Hotei
+Kojin
+Tenjin
+Gozu Tenno
+Konpira
+Sumiyoshi Sanjin
+Munakata Sanjojin
+Kasuga Daimyojin
+Kumano Gongen
+Zao Gongen
+Hakusan Gongen
+Sanno Gongen
+Atago Gongen
+Akiha Gongen
+Suwa Daimyojin
+Katori Daimyojin
+Kashima Daimyojin
+
+## Master Catalog — natureKami
+Fujin
+Raijin
+Suijin
+Ryujin
+Watatsumi
+Oyamatsumi
+Konohanasakuya-hime
+Kagutsuchi
+Kanayamahiko
+Kanayamahime
+Mizuhanome
+Haniyasu-hiko
+Haniyasu-hime
+Shinatsuhiko
+Shinatsuhime
+Kuraokami
+Takaokami
+Ukanomitama
+Toyouke
+Wakumusubi
+Kukunochi
+Kaya-no-hime
+Ameno-Mikumari
+Kuni-no-Mikumari
+Owatatsumi
+Sokotsu-watatsumi
+Nakatsu-watatsumi
+Uwatsu-watatsumi
+Sokotsutsu-no-o
+Nakatsutsu-no-o
+Uwatsutsu-no-o
+
+## Master Catalog — buddhistBuddhasBodhisattvasWisdomKingsProtectorsJapan
+Shaka Nyorai
+Dainichi Nyorai
+Amida Nyorai
+Yakushi Nyorai
+Miroku Nyorai
+Ashuku Nyorai
+Hosho Nyorai
+Fukujoju Nyorai
+Taho Nyorai
+Birushana Nyorai
+Vairocana
+Amitabha
+Akshobhya
+Ratnasambhava
+Amoghasiddhi
+Bhaishajyaguru
+Kannon Bosatsu
+Senju Kannon
+Juichimen Kannon
+Bato Kannon
+Nyoirin Kannon
+Sho Kannon
+Fukukenjaku Kannon
+Jizo Bosatsu
+Miroku Bosatsu
+Monju Bosatsu
+Fugen Bosatsu
+Kokuzo Bosatsu
+Seishi Bosatsu
+Nikko Bosatsu
+Gakko Bosatsu
+Myoen Bosatsu
+Fudo Myoo
+Gozanze Myoo
+Gundari Myoo
+Daiitoku Myoo
+Kongo Yaksha Myoo
+Aizen Myoo
+Ususama Myoo
+Kujaku Myoo
+Enma
+Taishakuten
+Bonten
+Bishamonten
+Tamonten
+Jikokuten
+Zochoten
+Komokuten
+Kichijoten
+Benzaiten
+Daikokuten
+Kangiten
+Idaten
+Karura
+Rasetsuten
+Nitten
+Gatten
+Futen
+Suiten
+Katen
+Jiten
+Nio
+Agyo
+Ungyo
+
+## Master Catalog — religiousFoundersSaintsMonksShrineFigures
+Shotoku Taishi
+Gyoki
+Kukai
+Saicho
+Ennin
+Enchin
+Honen
+Shinran
+Nichiren
+Dogen
+Eisai
+Ippen
+Rennyo
+Genshin
+Myoe
+Muso Soseki
+Ikkyu
+Takuan Soho
+Bankei Yotaku
+Hakuin Ekaku
+Ryokan
+En no Gyoja
+Abe no Seimei
+Ashiya Doman
+Kamo no Yasunori
+Izumo no Okuni
+Motoori Norinaga
+Hirata Atsutane
+Yoshida Kanetomo
+
+## Master Catalog — legendaryHeroesAndFolkHeroes
+Yamato Takeru
+Momotaro
+Kintaro
+Urashima Taro
+Issun-boshi
+Hanasaka Jiisan
+Taketori no Okina
+Princess Kaguya
+Minamoto no Yorimitsu
+Watanabe no Tsuna
+Sakata no Kintoki
+Urabe no Suetake
+Usui Sadamitsu
+Fujiwara no Hidesato
+Tawara Toda
+Taira no Masakado
+Minamoto no Yoshitsune
+Benkei
+Tomoe Gozen
+Hangaku Gozen
+Nasu no Yoichi
+Kusunoki Masashige
+Nitta Yoshisada
+Miyamoto Musashi
+Sasaki Kojiro
+Yagyu Jubei
+Hattori Hanzo
+Fuma Kotaro
+Sarutobi Sasuke
+Kirigakure Saizo
+Ishikawa Goemon
+Jiraiya
+Tsunade
+Orochimaru
+Sanada Yukimura
+Date Masamune
+Uesugi Kenshin
+Takeda Shingen
+Oda Nobunaga
+Toyotomi Hideyoshi
+Tokugawa Ieyasu
+Sakamoto Ryoma
+Saigo Takamori
+Hijikata Toshizo
+Okita Soji
+Kondo Isami
+Katsu Kaishu
+Yoshida Shoin
+
+## Master Catalog — socialClassesAndStatusGroups
+Tenno
+Kogo
+Kotaishi
+Shinno
+Naishinno
+Kuge
+Sessho
+Kampaku
+Daijo-daijin
+Sadaijin
+Udaijin
+Dainagon
+Chunagon
+Shonagon
+Kugyo
+Kazoku
+Daimyo
+Shogun
+Tairo
+Roju
+Wakadoshiyori
+Bugyo
+Metsuke
+Hatamoto
+Gokenin
+Samurai
+Bushi
+Karo
+Kosho
+Yoriki
+Doshin
+Ashigaru
+Ronin
+Jizamurai
+Goshi
+Onna-bugeisha
+Onna-musha
+Shinobi
+Ninja
+Genin
+Chunin
+Jonin
+Hyakusho
+Peasants
+Farmers
+Artisans
+Shokunin
+Merchants
+Chonin
+Omi Merchants
+Osaka Merchants
+Edo Merchants
+Buddhist Monks
+Shinto Priests
+Yamabushi
+Miko
+Onmyoji
+Geisha
+Maiko
+Kabuki Actors
+Noh Actors
+Biwa Hoshi
+Oiran
+Tayu
+Eta
+Hinin
+Kawaramono
+Burakumin
+Shizoku
+Heimin
+Salaryman
+Office Lady
+Freeter
+NEET
+Idol
+Tarento
+Seiyu
+Mangaka
+Otaku
+Gamer
+Cosplayer
+Vtuber
+
+## Master Catalog — warriorArmyPoliceMilitaryGroups
+Samurai
+Bushi
+Ashigaru
+Ronin
+Hatamoto
+Gokenin
+Jizamurai
+Goshi
+Sohei
+Yamabushi Warriors
+Ikko-ikki
+Koga Ninja
+Iga Ninja
+Shinobi
+Onmitsu
+Oniwaban
+Metsuke
+Ometsuke
+Yoriki
+Doshin
+Shinsengumi
+Kyoto Mimawarigumi
+Sekiho-tai
+Kiheitai
+Shogitai
+Byakkotai
+Imperial Guard
+Imperial Japanese Army
+Imperial Japanese Navy
+Kempeitai
+Tokkeitai
+Special Higher Police
+Japanese Self-Defense Forces
+Japan Ground Self-Defense Force
+Japan Maritime Self-Defense Force
+Japan Air Self-Defense Force
+National Police Agency
+Tokyo Metropolitan Police Department
+Special Assault Team
+Special Security Team
+Special Boarding Unit
+
+## Master Catalog — historicalPeriodsAndEras
+Jomon
+Yayoi
+Kofun
+Asuka
+Hakuho
+Nara
+Heian
+Kamakura
+Kenmu Restoration
+Muromachi
+Nanboku-cho
+Sengoku
+Azuchi-Momoyama
+Edo
+Bakumatsu
+Meiji
+Taisho
+Showa
+Heisei
+Reiwa
+
+## Master Catalog — imperialDynastyRulersAndImperialFamily
+Emperor Jimmu
+Emperor Suizei
+Emperor Annei
+Emperor Itoku
+Emperor Kosho
+Emperor Koan
+Emperor Korei
+Emperor Kogen
+Emperor Kaika
+Emperor Sujin
+Emperor Suinin
+Emperor Keiko
+Emperor Seimu
+Emperor Chuai
+Empress Jingu
+Emperor Ojin
+Emperor Nintoku
+Emperor Kinmei
+Empress Suiko
+Emperor Tenji
+Emperor Tenmu
+Empress Jito
+Emperor Shomu
+Empress Koken
+Emperor Kanmu
+Emperor Saga
+Emperor Seiwa
+Emperor Daigo
+Emperor Go-Daigo
+Emperor Go-Komatsu
+Emperor Go-Hanazono
+Emperor Ogimachi
+Emperor Go-Mizunoo
+Empress Meisho
+Emperor Reigen
+Empress Go-Sakuramachi
+Emperor Kokaku
+Emperor Komei
+Emperor Meiji
+Emperor Taisho
+Emperor Showa
+Emperor Akihito
+Emperor Naruhito
+Empress Masako
+Emperor Emeritus Akihito
+Empress Emerita Michiko
+Crown Prince Fumihito
+Crown Princess Kiko
+Princess Aiko
+Princess Kako
+Prince Hisahito
+
+## Master Catalog — shogunatesShogunsClansHouses
+Kamakura Shogunate
+Minamoto no Yoritomo
+Minamoto no Yoriie
+Minamoto no Sanetomo
+Ashikaga Shogunate
+Ashikaga Takauji
+Ashikaga Yoshiakira
+Ashikaga Yoshimitsu
+Ashikaga Yoshimasa
+Ashikaga Yoshiaki
+Tokugawa Shogunate
+Tokugawa Ieyasu
+Tokugawa Hidetada
+Tokugawa Iemitsu
+Tokugawa Yoshimune
+Tokugawa Yoshinobu
+Yamato Clan
+Imperial House
+Mononobe Clan
+Soga Clan
+Nakatomi Clan
+Fujiwara Clan
+Minamoto Clan
+Taira Clan
+Tachibana Clan
+Abe Clan
+Kamo Clan
+Otomo Clan
+Hojō Clan
+Ashikaga Clan
+Nitta Clan
+Kusunoki Clan
+Hosokawa Clan
+Takeda Clan
+Uesugi Clan
+Date Clan
+Maeda Clan
+Oda Clan
+Toyotomi Clan
+Tokugawa Clan
+Matsudaira Clan
+Honda Clan
+Ii Clan
+Sakai Clan
+Shimazu Clan
+Mori Clan
+Sanada Clan
+Ryukyuan Sho Dynasty
+Ainu Clans
+
+## Master Catalog — historicalRulersDaimyoGeneralsSamurai
+Soga no Umako
+Prince Shotoku
+Fujiwara no Kamatari
+Fujiwara no Fuhito
+Fujiwara no Michinaga
+Taira no Kiyomori
+Minamoto no Yoritomo
+Minamoto no Yoshitsune
+Hojo Masako
+Hojo Tokimune
+Kusunoki Masashige
+Ashikaga Takauji
+Nitta Yoshisada
+Takeda Shingen
+Uesugi Kenshin
+Imagawa Yoshimoto
+Oda Nobunaga
+Akechi Mitsuhide
+Toyotomi Hideyoshi
+Nene
+Yodo-dono
+Tokugawa Ieyasu
+Date Masamune
+Sanada Yukimura
+Ishida Mitsunari
+Maeda Toshiie
+Kuroda Kanbei
+Takenaka Hanbei
+Honda Tadakatsu
+Ii Naomasa
+Hattori Hanzo
+Yasuke
+Miyamoto Musashi
+Sasaki Kojiro
+Tomoe Gozen
+Nakano Takeko
+Saigo Takamori
+Okubo Toshimichi
+Kido Takayoshi
+Sakamoto Ryoma
+Yoshida Shoin
+Ii Naosuke
+Kondo Isami
+Hijikata Toshizo
+Okita Soji
+Saito Hajime
+
+## Master Catalog — modernPoliticalAndPublicFigures
+Emperor Naruhito
+Empress Masako
+Sanae Takaichi
+Fumio Kishida
+Yoshihide Suga
+Shinzo Abe
+Junichiro Koizumi
+Yasuhiro Nakasone
+Kakuei Tanaka
+Shigeru Yoshida
+Nobusuke Kishi
+Ichiro Ozawa
+Yuriko Koike
+Taro Aso
+Shigeru Ishiba
+Kono Taro
+Renho
+Sadako Ogata
+Chiune Sugihara
+Hideki Tojo
+Isoroku Yamamoto
+Hiroo Onoda
+Akihito
+Michiko
+Princess Aiko
+Prince Hisahito
+
+## Master Catalog — writersArtistsThinkers
+Murasaki Shikibu
+Sei Shonagon
+Fujiwara no Teika
+Matsuo Basho
+Yosa Buson
+Kobayashi Issa
+Ihara Saikaku
+Chikamatsu Monzaemon
+Motoori Norinaga
+Hokusai
+Hiroshige
+Utamaro
+Ogata Korin
+Sesshu Toyo
+Zeami Motokiyo
+Yukio Mishima
+Yasunari Kawabata
+Kenzaburo Oe
+Haruki Murakami
+Natsume Soseki
+Ryunosuke Akutagawa
+Osamu Dazai
+Junichiro Tanizaki
+Kobo Abe
+Banana Yoshimoto
+Yoko Ogawa
+Sayaka Murata
+Mieko Kawakami
+Lafcadio Hearn
+Kazuo Ishiguro
+Yayoi Kusama
+Takashi Murakami
+Yoshitomo Nara
+Yoko Ono
+Hayao Miyazaki
+Satoshi Kon
+Mamoru Hosoda
+Makoto Shinkai
+Hideaki Anno
+Akira Kurosawa
+Yasujiro Ozu
+Kenji Mizoguchi
+Takeshi Kitano
+Hirokazu Kore-eda
+
+## Master Catalog — inventorsScientistsBusinessFigures
+Shibusawa Eiichi
+Soichiro Honda
+Kiichiro Toyoda
+Sakichi Toyoda
+Akio Toyoda
+Konosuke Matsushita
+Masaru Ibuka
+Akio Morita
+Fusajiro Yamauchi
+Hiroshi Yamauchi
+Shigeru Miyamoto
+Gunpei Yokoi
+Satoru Iwata
+Hideo Kojima
+Yuji Naka
+Hironobu Sakaguchi
+Ken Kutaragi
+Masayoshi Son
+Tadashi Yanai
+Kazuo Inamori
+Momofuku Ando
+Tadao Ando
+Kengo Kuma
+Hideki Yukawa
+Shinichiro Tomonaga
+Leo Esaki
+Susumu Tonegawa
+Shinya Yamanaka
+Yoshinori Ohsumi
+Akira Yoshino
+Tasuku Honjo
+Syukuro Manabe
+Shuji Nakamura
+
+## Master Catalog — martialArtistsAthletesWrestlersMusiciansActorsIdolsEntertainment
+Kano Jigoro
+Funakoshi Gichin
+Ueshiba Morihei
+Masutatsu Oyama
+Naoya Inoue
+Shohei Ohtani
+Ichiro Suzuki
+Hideki Matsui
+Yu Darvish
+Roki Sasaki
+Sadaharu Oh
+Yuzuru Hanyu
+Mao Asada
+Naomi Osaka
+Kei Nishikori
+Kazuyoshi Miura
+Hidetoshi Nakata
+Keisuke Honda
+Kaoru Mitoma
+Homare Sawa
+Hakuhō
+Terunofuji
+Antonio Inoki
+Kazuchika Okada
+Hiroshi Tanahashi
+Shinsuke Nakamura
+Hibari Misora
+Ryuichi Sakamoto
+Joe Hisaishi
+Yoko Kanno
+Kenshi Yonezu
+Hikaru Utada
+Ayumi Hamasaki
+LiSA
+Aimer
+YOASOBI
+Babymetal
+X Japan
+Yoshiki
+One Ok Rock
+Perfume
+Kyary Pamyu Pamyu
+Arashi
+SMAP
+Takuya Kimura
+Ken Watanabe
+Toshiro Mifune
+Hiroyuki Sanada
+Rinko Kikuchi
+Kento Yamazaki
+Suzu Hirose
+Takeru Satoh
+
+## Master Catalog — mangaAnimeGameCreators
+Osamu Tezuka
+Fujiko F. Fujio
+Shotaro Ishinomori
+Go Nagai
+Leiji Matsumoto
+Rumiko Takahashi
+Akira Toriyama
+Masashi Kishimoto
+Eiichiro Oda
+Tite Kubo
+Yoshihiro Togashi
+Naoko Takeuchi
+CLAMP
+Hirohiko Araki
+Kentaro Miura
+Takehiko Inoue
+Hajime Isayama
+Koyoharu Gotouge
+Gege Akutami
+Kohei Horikoshi
+Hiromu Arakawa
+Sui Ishida
+Naoki Urasawa
+Junji Ito
+Shigeru Mizuki
+Satoshi Tajiri
+Ken Sugimori
+Shigeru Miyamoto
+Masahiro Sakurai
+Hideo Kojima
+Hironobu Sakaguchi
+Tetsuya Nomura
+Yuji Horii
+Hideki Kamiya
+Shinji Mikami
+Fumito Ueda
+Yoko Taro
+Hidetaka Miyazaki
+
+## Master Catalog — globallyFamousJapaneseFictionalCharacters
+Son Goku
+Vegeta
+Naruto Uzumaki
+Sasuke Uchiha
+Sakura Haruno
+Kakashi Hatake
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Sanji
+Ichigo Kurosaki
+Rukia Kuchiki
+Light Yagami
+L
+Ryuk
+Eren Yeager
+Mikasa Ackerman
+Levi Ackerman
+Tanjiro Kamado
+Nezuko Kamado
+Zenitsu Agatsuma
+Inosuke Hashibira
+Giyu Tomioka
+Satoru Gojo
+Ryomen Sukuna
+Denji
+Power
+Makima
+Izuku Midoriya
+Katsuki Bakugo
+Saitama
+Edward Elric
+Spike Spiegel
+Vash the Stampede
+Kenshin Himura
+Guts
+Ash Ketchum
+Pikachu
+Charizard
+Hello Kitty
+My Melody
+Kuromi
+Doraemon
+Nobita Nobi
+Anpanman
+Totoro
+Kiki
+Chihiro Ogino
+Haku
+No-Face
+Howl
+Lupin III
+Sailor Moon
+Rei Ayanami
+Asuka Langley Soryu
+Astro Boy
+GeGeGe no Kitaro
+Inuyasha
+Kenshiro
+Jotaro Kujo
+Dio Brando
+Saber
+Hatsune Miku
+Mario
+Luigi
+Princess Peach
+Link
+Princess Zelda
+Samus Aran
+Kirby
+Sonic the Hedgehog
+Mega Man
+Ryu
+Chun-Li
+Cloud Strife
+Sephiroth
+Solid Snake
+2B
+Pac-Man
+Jin Kazama
+Kazuya Mishima
+Phoenix Wright
+
+## Master Catalog — horrorUrbanLegendFolkloreCharacters
+Sadako Yamamura
+Kayako Saeki
+Toshio Saeki
+Oiwa
+Okiku
+Kuchisake-onna
+Hanako-san
+Aka Manto
+Teke Teke
+Kashima Reiko
+Tomino
+Hachishakusama
+Kunekune
+Kokkuri-san
+Jinmenken
+Noppera-bo
+Rokurokubi
+Nukekubi
+Futakuchi-onna
+Yuki-onna
+Hone-onna
+Ubume
+Onryo
+Goryo
+Yurei
+Hitodama
+Jikininki
+Gashadokuro
+
+## Master Catalog — symbolsOrdersObjectsSacredItems
+Kusanagi-no-Tsurugi
+Yata no Kagami
+Yasakani no Magatama
+Magatama
+Shimenawa
+Torii
+Omamori
+Ofuda
+Ema
+Gohei
+Shide
+Kagura Suzu
+Haraegushi
+Tamagushi
+Inari Fox Statue
+Komainu
+Shisa
+Daruma
+Maneki-neko
+Tanuki Statue
+Jizo Statue
+Nio Statue
+Shichifukujin Boat
+Mikoshi
+Bonsho
+Katana
+Wakizashi
+Tanto
+Yari
+Naginata
+Yumi
+Odachi
+Nodachi
+Tachi
+Kunai
+Shuriken
+Kusarigama
+Tessen
+Kabuto
+Yoroi
+Menpo
+Hachimaki
+Kamon
+Imperial Chrysanthemum Seal
+Tokugawa Hollyhock Crest
+Hinomaru
+Sengoku Banners
+Nobori
+Sashimono
+
+### Race / Species / Class — Yamato Human
+Yamato Human, category: Race / Species / Class, visual identity: Yamato Human is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yamato Human is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ainu Snowborn
+Ainu Snowborn, category: Race / Species / Class, visual identity: Ainu Snowborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ainu Snowborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ryukyuan Coralborn
+Ryukyuan Coralborn, category: Race / Species / Class, visual identity: Ryukyuan Coralborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ryukyuan Coralborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kuge Celestial
+Kuge Celestial, category: Race / Species / Class, visual identity: Kuge Celestial is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kuge Celestial is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Samurai Bloodline Human
+Samurai Bloodline Human, category: Race / Species / Class, visual identity: Samurai Bloodline Human is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Samurai Bloodline Human is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Onna-Bugeisha Lineage
+Onna-Bugeisha Lineage, category: Race / Species / Class, visual identity: Onna-Bugeisha Lineage is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Onna-Bugeisha Lineage is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shinobi Clanborn
+Shinobi Clanborn, category: Race / Species / Class, visual identity: Shinobi Clanborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Shinobi Clanborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Miko Shrineblood
+Miko Shrineblood, category: Race / Species / Class, visual identity: Miko Shrineblood is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Miko Shrineblood is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Onmyoji Star-Seer
+Onmyoji Star-Seer, category: Race / Species / Class, visual identity: Onmyoji Star-Seer is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Onmyoji Star-Seer is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yamabushi Mountain Ascetic
+Yamabushi Mountain Ascetic, category: Race / Species / Class, visual identity: Yamabushi Mountain Ascetic is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yamabushi Mountain Ascetic is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sōhei Monk-Warrior
+Sōhei Monk-Warrior, category: Race / Species / Class, visual identity: Sōhei Monk-Warrior is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Sōhei Monk-Warrior is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kitsune Spirit
+Kitsune Spirit, category: Race / Species / Class, visual identity: Kitsune Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kitsune Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Zenko Fox Celestial
+Zenko Fox Celestial, category: Race / Species / Class, visual identity: Zenko Fox Celestial is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Zenko Fox Celestial is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yako Fox Trickster
+Yako Fox Trickster, category: Race / Species / Class, visual identity: Yako Fox Trickster is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yako Fox Trickster is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tanuki Shapeshifter
+Tanuki Shapeshifter, category: Race / Species / Class, visual identity: Tanuki Shapeshifter is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Tanuki Shapeshifter is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Inugami Vessel
+Inugami Vessel, category: Race / Species / Class, visual identity: Inugami Vessel is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Inugami Vessel is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tengu Skykin
+Tengu Skykin, category: Race / Species / Class, visual identity: Tengu Skykin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Tengu Skykin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dai-Tengu Noble
+Dai-Tengu Noble, category: Race / Species / Class, visual identity: Dai-Tengu Noble is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Dai-Tengu Noble is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Karasu-Tengu Scout
+Karasu-Tengu Scout, category: Race / Species / Class, visual identity: Karasu-Tengu Scout is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Karasu-Tengu Scout is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kappa Riverfolk
+Kappa Riverfolk, category: Race / Species / Class, visual identity: Kappa Riverfolk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kappa Riverfolk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Suiko Water Demon
+Suiko Water Demon, category: Race / Species / Class, visual identity: Suiko Water Demon is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Suiko Water Demon is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oni
+Oni, category: Race / Species / Class, visual identity: Oni is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Oni is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Akuma Devil
+Akuma Devil, category: Race / Species / Class, visual identity: Akuma Devil is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Akuma Devil is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kijo Demoness
+Kijo Demoness, category: Race / Species / Class, visual identity: Kijo Demoness is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kijo Demoness is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hannya Spirit
+Hannya Spirit, category: Race / Species / Class, visual identity: Hannya Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Hannya Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yurei Ghost
+Yurei Ghost, category: Race / Species / Class, visual identity: Yurei Ghost is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yurei Ghost is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Onryo Vengeful Spirit
+Onryo Vengeful Spirit, category: Race / Species / Class, visual identity: Onryo Vengeful Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Onryo Vengeful Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Goryo Noble Ghost
+Goryo Noble Ghost, category: Race / Species / Class, visual identity: Goryo Noble Ghost is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Goryo Noble Ghost is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jiangshi-Style Revenant
+Jiangshi-Style Revenant, category: Race / Species / Class, visual identity: Jiangshi-Style Revenant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Jiangshi-Style Revenant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Tsukumogami Living Object
+Tsukumogami Living Object, category: Race / Species / Class, visual identity: Tsukumogami Living Object is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Tsukumogami Living Object is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kodama Tree Spirit
+Kodama Tree Spirit, category: Race / Species / Class, visual identity: Kodama Tree Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kodama Tree Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kijimuna Forest Imp
+Kijimuna Forest Imp, category: Race / Species / Class, visual identity: Kijimuna Forest Imp is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kijimuna Forest Imp is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Koropokkuru Small Folk
+Koropokkuru Small Folk, category: Race / Species / Class, visual identity: Koropokkuru Small Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Koropokkuru Small Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ryū Dragonkin
+Ryū Dragonkin, category: Race / Species / Class, visual identity: Ryū Dragonkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ryū Dragonkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mizuchi Serpent
+Mizuchi Serpent, category: Race / Species / Class, visual identity: Mizuchi Serpent is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Mizuchi Serpent is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Orochi Serpent Lord
+Orochi Serpent Lord, category: Race / Species / Class, visual identity: Orochi Serpent Lord is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Orochi Serpent Lord is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Watatsumi Sea Folk
+Watatsumi Sea Folk, category: Race / Species / Class, visual identity: Watatsumi Sea Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Watatsumi Sea Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ningyo Mermaid
+Ningyo Mermaid, category: Race / Species / Class, visual identity: Ningyo Mermaid is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ningyo Mermaid is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Amabie Oracle
+Amabie Oracle, category: Race / Species / Class, visual identity: Amabie Oracle is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Amabie Oracle is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bake-Kujira Whale Spirit
+Bake-Kujira Whale Spirit, category: Race / Species / Class, visual identity: Bake-Kujira Whale Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Bake-Kujira Whale Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Akkorokamui Sea Giant
+Akkorokamui Sea Giant, category: Race / Species / Class, visual identity: Akkorokamui Sea Giant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Akkorokamui Sea Giant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Raiju Thunder Beastkin
+Raiju Thunder Beastkin, category: Race / Species / Class, visual identity: Raiju Thunder Beastkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Raiju Thunder Beastkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nekomata Cat Spirit
+Nekomata Cat Spirit, category: Race / Species / Class, visual identity: Nekomata Cat Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Nekomata Cat Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bakeneko Shifter
+Bakeneko Shifter, category: Race / Species / Class, visual identity: Bakeneko Shifter is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Bakeneko Shifter is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Okami Wolf Guardian
+Okami Wolf Guardian, category: Race / Species / Class, visual identity: Okami Wolf Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Okami Wolf Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yamainu Houndfolk
+Yamainu Houndfolk, category: Race / Species / Class, visual identity: Yamainu Houndfolk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yamainu Houndfolk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kirin Celestial Beast
+Kirin Celestial Beast, category: Race / Species / Class, visual identity: Kirin Celestial Beast is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kirin Celestial Beast is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hakutaku Sage Beast
+Hakutaku Sage Beast, category: Race / Species / Class, visual identity: Hakutaku Sage Beast is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Hakutaku Sage Beast is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Baku Dream-Eater
+Baku Dream-Eater, category: Race / Species / Class, visual identity: Baku Dream-Eater is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Baku Dream-Eater is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shachihoko Roof Guardian
+Shachihoko Roof Guardian, category: Race / Species / Class, visual identity: Shachihoko Roof Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Shachihoko Roof Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Hō-ō Phoenixkin
+Hō-ō Phoenixkin, category: Race / Species / Class, visual identity: Hō-ō Phoenixkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Hō-ō Phoenixkin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yatagarasu Sun-Crow
+Yatagarasu Sun-Crow, category: Race / Species / Class, visual identity: Yatagarasu Sun-Crow is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yatagarasu Sun-Crow is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Shisa Lion Guardian
+Shisa Lion Guardian, category: Race / Species / Class, visual identity: Shisa Lion Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Shisa Lion Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Komainu Shrine Guardian
+Komainu Shrine Guardian, category: Race / Species / Class, visual identity: Komainu Shrine Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Komainu Shrine Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nio Gate Guardian
+Nio Gate Guardian, category: Race / Species / Class, visual identity: Nio Gate Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Nio Gate Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Karura Firebird
+Karura Firebird, category: Race / Species / Class, visual identity: Karura Firebird is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Karura Firebird is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Rasetsu Demon
+Rasetsu Demon, category: Race / Species / Class, visual identity: Rasetsu Demon is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Rasetsu Demon is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yasha Guardian
+Yasha Guardian, category: Race / Species / Class, visual identity: Yasha Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yasha Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gaki Hungry Spirit
+Gaki Hungry Spirit, category: Race / Species / Class, visual identity: Gaki Hungry Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Gaki Hungry Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jizo Guardian Child-Spirit
+Jizo Guardian Child-Spirit, category: Race / Species / Class, visual identity: Jizo Guardian Child-Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Jizo Guardian Child-Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Fudō Flame Deva
+Fudō Flame Deva, category: Race / Species / Class, visual identity: Fudō Flame Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Fudō Flame Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kannon Lotus Deva
+Kannon Lotus Deva, category: Race / Species / Class, visual identity: Kannon Lotus Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kannon Lotus Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bishamonten War Deva
+Bishamonten War Deva, category: Race / Species / Class, visual identity: Bishamonten War Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Bishamonten War Deva is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ebisu Fortune Folk
+Ebisu Fortune Folk, category: Race / Species / Class, visual identity: Ebisu Fortune Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ebisu Fortune Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daikokuten Prosperity Folk
+Daikokuten Prosperity Folk, category: Race / Species / Class, visual identity: Daikokuten Prosperity Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Daikokuten Prosperity Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Benzaiten Music-Spirit
+Benzaiten Music-Spirit, category: Race / Species / Class, visual identity: Benzaiten Music-Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Benzaiten Music-Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Daruma Resolve Spirit
+Daruma Resolve Spirit, category: Race / Species / Class, visual identity: Daruma Resolve Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Daruma Resolve Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Maneki-neko Luck Spirit
+Maneki-neko Luck Spirit, category: Race / Species / Class, visual identity: Maneki-neko Luck Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Maneki-neko Luck Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ink-Painting Homunculus
+Ink-Painting Homunculus, category: Race / Species / Class, visual identity: Ink-Painting Homunculus is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ink-Painting Homunculus is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Lacquer Doll Automaton
+Lacquer Doll Automaton, category: Race / Species / Class, visual identity: Lacquer Doll Automaton is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Lacquer Doll Automaton is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jade-Magatama Construct
+Jade-Magatama Construct, category: Race / Species / Class, visual identity: Jade-Magatama Construct is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Jade-Magatama Construct is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Ukiyo-e Paper Spirit
+Ukiyo-e Paper Spirit, category: Race / Species / Class, visual identity: Ukiyo-e Paper Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Ukiyo-e Paper Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Noh Mask Avatar
+Noh Mask Avatar, category: Race / Species / Class, visual identity: Noh Mask Avatar is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Noh Mask Avatar is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kabuki Stage Spirit
+Kabuki Stage Spirit, category: Race / Species / Class, visual identity: Kabuki Stage Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Kabuki Stage Spirit is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sakura Fairy
+Sakura Fairy, category: Race / Species / Class, visual identity: Sakura Fairy is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Sakura Fairy is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wisteria Fairy
+Wisteria Fairy, category: Race / Species / Class, visual identity: Wisteria Fairy is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Wisteria Fairy is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bamboo Elf
+Bamboo Elf, category: Race / Species / Class, visual identity: Bamboo Elf is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Bamboo Elf is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cedar Dwarf
+Cedar Dwarf, category: Race / Species / Class, visual identity: Cedar Dwarf is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Cedar Dwarf is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mountain Giant
+Mountain Giant, category: Race / Species / Class, visual identity: Mountain Giant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Mountain Giant is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sea Palace Naga
+Sea Palace Naga, category: Race / Species / Class, visual identity: Sea Palace Naga is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Sea Palace Naga is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Underworld Judgekin
+Underworld Judgekin, category: Race / Species / Class, visual identity: Underworld Judgekin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Underworld Judgekin is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Yomi Shadowborn
+Yomi Shadowborn, category: Race / Species / Class, visual identity: Yomi Shadowborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Yomi Shadowborn is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Jomon Clay Golem
+Jomon Clay Golem, category: Race / Species / Class, visual identity: Jomon Clay Golem is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Jomon Clay Golem is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Haniwa Guardian
+Haniwa Guardian, category: Race / Species / Class, visual identity: Haniwa Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Haniwa Guardian is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Terracotta-Haniwa Knight
+Terracotta-Haniwa Knight, category: Race / Species / Class, visual identity: Terracotta-Haniwa Knight is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Terracotta-Haniwa Knight is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Star Kami Vessel
+Star Kami Vessel, category: Race / Species / Class, visual identity: Star Kami Vessel is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Star Kami Vessel is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Moon Palace Rabbit Folk
+Moon Palace Rabbit Folk, category: Race / Species / Class, visual identity: Moon Palace Rabbit Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., landscape/body/structure: Moon Palace Rabbit Folk is a Japan-inspired fantasy race/species/class category in Planet Japan: Yamato no Hoshigami Mandala., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shrine Oracle
+Shrine Oracle, category: Profession, visual identity: Shrine Oracle is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Shrine Oracle is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Miko Priestess
+Miko Priestess, category: Profession, visual identity: Miko Priestess is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Miko Priestess is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shinto Kannushi
+Shinto Kannushi, category: Profession, visual identity: Shinto Kannushi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Shinto Kannushi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Onmyoji Diviner
+Onmyoji Diviner, category: Profession, visual identity: Onmyoji Diviner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Onmyoji Diviner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yamabushi Exorcist
+Yamabushi Exorcist, category: Profession, visual identity: Yamabushi Exorcist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Yamabushi Exorcist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sōhei War Monk
+Sōhei War Monk, category: Profession, visual identity: Sōhei War Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Sōhei War Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Samurai
+Samurai, category: Profession, visual identity: Samurai is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Samurai is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Onna-Bugeisha
+Onna-Bugeisha, category: Profession, visual identity: Onna-Bugeisha is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Onna-Bugeisha is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Onna-Musha
+Onna-Musha, category: Profession, visual identity: Onna-Musha is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Onna-Musha is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shinobi
+Shinobi, category: Profession, visual identity: Shinobi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Shinobi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kunoichi
+Kunoichi, category: Profession, visual identity: Kunoichi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kunoichi is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ninja Jōnin
+Ninja Jōnin, category: Profession, visual identity: Ninja Jōnin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ninja Jōnin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ninja Chūnin
+Ninja Chūnin, category: Profession, visual identity: Ninja Chūnin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ninja Chūnin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ninja Genin
+Ninja Genin, category: Profession, visual identity: Ninja Genin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ninja Genin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ronin
+Ronin, category: Profession, visual identity: Ronin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ronin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Daimyō
+Daimyō, category: Profession, visual identity: Daimyō is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Daimyō is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shōgun
+Shōgun, category: Profession, visual identity: Shōgun is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Shōgun is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hatamoto
+Hatamoto, category: Profession, visual identity: Hatamoto is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Hatamoto is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ashigaru Captain
+Ashigaru Captain, category: Profession, visual identity: Ashigaru Captain is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ashigaru Captain is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Imperial Court Mage
+Imperial Court Mage, category: Profession, visual identity: Imperial Court Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Imperial Court Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kuge Diplomat
+Kuge Diplomat, category: Profession, visual identity: Kuge Diplomat is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kuge Diplomat is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kagura Dancer
+Kagura Dancer, category: Profession, visual identity: Kagura Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kagura Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Noh Mask Medium
+Noh Mask Medium, category: Profession, visual identity: Noh Mask Medium is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Noh Mask Medium is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kabuki Blade Dancer
+Kabuki Blade Dancer, category: Profession, visual identity: Kabuki Blade Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kabuki Blade Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tea Ceremony Alchemist
+Tea Ceremony Alchemist, category: Profession, visual identity: Tea Ceremony Alchemist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Tea Ceremony Alchemist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ink Sorcerer
+Ink Sorcerer, category: Profession, visual identity: Ink Sorcerer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ink Sorcerer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ukiyo-e Summoner
+Ukiyo-e Summoner, category: Profession, visual identity: Ukiyo-e Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ukiyo-e Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Talisman Wizard
+Talisman Wizard, category: Profession, visual identity: Talisman Wizard is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Talisman Wizard is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ofuda Binder
+Ofuda Binder, category: Profession, visual identity: Ofuda Binder is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ofuda Binder is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Omamori Guardian
+Omamori Guardian, category: Profession, visual identity: Omamori Guardian is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Omamori Guardian is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yōkai Tamer
+Yōkai Tamer, category: Profession, visual identity: Yōkai Tamer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Yōkai Tamer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kitsune Contract Binder
+Kitsune Contract Binder, category: Profession, visual identity: Kitsune Contract Binder is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kitsune Contract Binder is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tengu Archer
+Tengu Archer, category: Profession, visual identity: Tengu Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Tengu Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Oni Slayer
+Oni Slayer, category: Profession, visual identity: Oni Slayer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Oni Slayer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Priestess
+Dragon Priestess, category: Profession, visual identity: Dragon Priestess is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Dragon Priestess is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sea Palace Envoy
+Sea Palace Envoy, category: Profession, visual identity: Sea Palace Envoy is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Sea Palace Envoy is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kappa Fisher-Mage
+Kappa Fisher-Mage, category: Profession, visual identity: Kappa Fisher-Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kappa Fisher-Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Thunder Drum Shaman
+Thunder Drum Shaman, category: Profession, visual identity: Thunder Drum Shaman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Thunder Drum Shaman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Moon Bow Archer
+Moon Bow Archer, category: Profession, visual identity: Moon Bow Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Moon Bow Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sakura Sword Dancer
+Sakura Sword Dancer, category: Profession, visual identity: Sakura Sword Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Sakura Sword Dancer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wisteria Poison Mage
+Wisteria Poison Mage, category: Profession, visual identity: Wisteria Poison Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Wisteria Poison Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bamboo Spear Sage
+Bamboo Spear Sage, category: Profession, visual identity: Bamboo Spear Sage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Bamboo Spear Sage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Katana Duelist
+Katana Duelist, category: Profession, visual identity: Katana Duelist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Katana Duelist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Naginata Guardian
+Naginata Guardian, category: Profession, visual identity: Naginata Guardian is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Naginata Guardian is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yumi Sniper
+Yumi Sniper, category: Profession, visual identity: Yumi Sniper is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Yumi Sniper is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kusarigama Assassin
+Kusarigama Assassin, category: Profession, visual identity: Kusarigama Assassin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kusarigama Assassin is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Tessen Fan Strategist
+Tessen Fan Strategist, category: Profession, visual identity: Tessen Fan Strategist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Tessen Fan Strategist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yari Cavalry Marshal
+Yari Cavalry Marshal, category: Profession, visual identity: Yari Cavalry Marshal is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Yari Cavalry Marshal is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Haniwa Golem Engineer
+Haniwa Golem Engineer, category: Profession, visual identity: Haniwa Golem Engineer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Haniwa Golem Engineer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Lacquer Armor Smith
+Lacquer Armor Smith, category: Profession, visual identity: Lacquer Armor Smith is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Lacquer Armor Smith is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Swordsmith
+Swordsmith, category: Profession, visual identity: Swordsmith is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Swordsmith is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mask Carver
+Mask Carver, category: Profession, visual identity: Mask Carver is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Mask Carver is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kimono Enchanter
+Kimono Enchanter, category: Profession, visual identity: Kimono Enchanter is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kimono Enchanter is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Festival Marshal
+Festival Marshal, category: Profession, visual identity: Festival Marshal is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Festival Marshal is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Matsuri Spirit Caller
+Matsuri Spirit Caller, category: Profession, visual identity: Matsuri Spirit Caller is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Matsuri Spirit Caller is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mikoshi Bearer-Knight
+Mikoshi Bearer-Knight, category: Profession, visual identity: Mikoshi Bearer-Knight is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Mikoshi Bearer-Knight is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Yomi Ferryman
+Yomi Ferryman, category: Profession, visual identity: Yomi Ferryman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Yomi Ferryman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Underworld Judge
+Underworld Judge, category: Profession, visual identity: Underworld Judge is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Underworld Judge is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ghost Exorcist
+Ghost Exorcist, category: Profession, visual identity: Ghost Exorcist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ghost Exorcist is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Buddhist Deva Monk
+Buddhist Deva Monk, category: Profession, visual identity: Buddhist Deva Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Buddhist Deva Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fudō Flame Adept
+Fudō Flame Adept, category: Profession, visual identity: Fudō Flame Adept is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Fudō Flame Adept is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kannon Lotus Healer
+Kannon Lotus Healer, category: Profession, visual identity: Kannon Lotus Healer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Kannon Lotus Healer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bishamonten War Captain
+Bishamonten War Captain, category: Profession, visual identity: Bishamonten War Captain is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Bishamonten War Captain is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ebisu Fortune Merchant
+Ebisu Fortune Merchant, category: Profession, visual identity: Ebisu Fortune Merchant is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Ebisu Fortune Merchant is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Benzaiten Music Mage
+Benzaiten Music Mage, category: Profession, visual identity: Benzaiten Music Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Benzaiten Music Mage is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Daikokuten Hammer Saint
+Daikokuten Hammer Saint, category: Profession, visual identity: Daikokuten Hammer Saint is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Daikokuten Hammer Saint is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Daruma Resolve Monk
+Daruma Resolve Monk, category: Profession, visual identity: Daruma Resolve Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Daruma Resolve Monk is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dragon Rider
+Dragon Rider, category: Profession, visual identity: Dragon Rider is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Dragon Rider is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Phoenix Summoner
+Phoenix Summoner, category: Profession, visual identity: Phoenix Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Phoenix Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Magic Swordsman
+Magic Swordsman, category: Profession, visual identity: Magic Swordsman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Magic Swordsman is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spirit Archer
+Spirit Archer, category: Profession, visual identity: Spirit Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Spirit Archer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Beast Tamer
+Beast Tamer, category: Profession, visual identity: Beast Tamer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Beast Tamer is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Summoner
+Summoner, category: Profession, visual identity: Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Summoner is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Fairy Queen
+Fairy Queen, category: Profession, visual identity: Fairy Queen is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Fairy Queen is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Devil General
+Devil General, category: Profession, visual identity: Devil General is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., landscape/body/structure: Devil General is a fantasy profession tied to Japanese-inspired mythology, shrines, yōkai, samurai, court culture, Buddhist protectors, festivals, or spirit contracts., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

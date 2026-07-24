@@ -1,0 +1,20 @@
+# World of Guilty Gear — Grand Backyard
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Guilty Gear — Grand Backyard
+Source: world_of_guilty_gear_grand_backyard_atlas_deep_appearance.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 7880
+- armies: 3150
+- beasts: 559
+- continents: 18
+- countries: 450
+- fauna: 4500
+- flora: 4500
+- keyLocations: 13500
+- professions: 40
+- races: 100
+- regions: 90
+- settlements: 9000

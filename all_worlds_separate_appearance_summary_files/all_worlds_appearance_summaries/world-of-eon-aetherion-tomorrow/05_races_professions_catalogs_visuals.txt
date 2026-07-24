@@ -1,0 +1,293 @@
+# World of EON — Aetherion Tomorrow
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Baseline Human
+Baseline Human, category: Race / Species / Class, visual identity: Baseline Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Baseline Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Augmented Human
+Augmented Human, category: Race / Species / Class, visual identity: Augmented Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Augmented Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Neonblood Human
+Neonblood Human, category: Race / Species / Class, visual identity: Neonblood Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Neonblood Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Voidborn Human
+Voidborn Human, category: Race / Species / Class, visual identity: Voidborn Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Voidborn Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Post-Human
+Post-Human, category: Race / Species / Class, visual identity: Post-Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Post-Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Synthetic Human
+Synthetic Human, category: Race / Species / Class, visual identity: Synthetic Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Synthetic Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Android
+Android, category: Race / Species / Class, visual identity: Android is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Android is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bio-Android
+Bio-Android, category: Race / Species / Class, visual identity: Bio-Android is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Bio-Android is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Quantum Clone
+Quantum Clone, category: Race / Species / Class, visual identity: Quantum Clone is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Quantum Clone is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Memory Ghost
+Memory Ghost, category: Race / Species / Class, visual identity: Memory Ghost is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Memory Ghost is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Holographic Citizen
+Holographic Citizen, category: Race / Species / Class, visual identity: Holographic Citizen is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Holographic Citizen is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — AI Sovereign
+AI Sovereign, category: Race / Species / Class, visual identity: AI Sovereign is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: AI Sovereign is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sentient Starship
+Sentient Starship, category: Race / Species / Class, visual identity: Sentient Starship is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Sentient Starship is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nano-Swarm Being
+Nano-Swarm Being, category: Race / Species / Class, visual identity: Nano-Swarm Being is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Nano-Swarm Being is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cybernetic Beastkin
+Cybernetic Beastkin, category: Race / Species / Class, visual identity: Cybernetic Beastkin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Cybernetic Beastkin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Marsborn
+Marsborn, category: Race / Species / Class, visual identity: Marsborn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Marsborn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Venus Cloudborn
+Venus Cloudborn, category: Race / Species / Class, visual identity: Venus Cloudborn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Venus Cloudborn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Europa Aquatic
+Europa Aquatic, category: Race / Species / Class, visual identity: Europa Aquatic is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Europa Aquatic is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Titan Cryoform
+Titan Cryoform, category: Race / Species / Class, visual identity: Titan Cryoform is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Titan Cryoform is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Luna Low-Gravity Human
+Luna Low-Gravity Human, category: Race / Species / Class, visual identity: Luna Low-Gravity Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Luna Low-Gravity Human is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Orbital Nomad
+Orbital Nomad, category: Race / Species / Class, visual identity: Orbital Nomad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Orbital Nomad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Asteroid Miner Clan
+Asteroid Miner Clan, category: Race / Species / Class, visual identity: Asteroid Miner Clan is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Asteroid Miner Clan is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Solar Monk
+Solar Monk, category: Race / Species / Class, visual identity: Solar Monk is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Solar Monk is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark-Matter Mutant
+Dark-Matter Mutant, category: Race / Species / Class, visual identity: Dark-Matter Mutant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Dark-Matter Mutant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gravity-Woven Giant
+Gravity-Woven Giant, category: Race / Species / Class, visual identity: Gravity-Woven Giant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Gravity-Woven Giant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Plasma Seraph
+Plasma Seraph, category: Race / Species / Class, visual identity: Plasma Seraph is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Plasma Seraph is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Chrono-Walker
+Chrono-Walker, category: Race / Species / Class, visual identity: Chrono-Walker is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Chrono-Walker is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dimensional Refugee
+Dimensional Refugee, category: Race / Species / Class, visual identity: Dimensional Refugee is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Dimensional Refugee is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Terraformer Spirit
+Terraformer Spirit, category: Race / Species / Class, visual identity: Terraformer Spirit is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Terraformer Spirit is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Bioengineered Dragon
+Bioengineered Dragon, category: Race / Species / Class, visual identity: Bioengineered Dragon is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Bioengineered Dragon is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mecha Angel
+Mecha Angel, category: Race / Species / Class, visual identity: Mecha Angel is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Mecha Angel is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Void Leviathan Kin
+Void Leviathan Kin, category: Race / Species / Class, visual identity: Void Leviathan Kin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Void Leviathan Kin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Starlight Elf
+Starlight Elf, category: Race / Species / Class, visual identity: Starlight Elf is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Starlight Elf is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nebula Djinn
+Nebula Djinn, category: Race / Species / Class, visual identity: Nebula Djinn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Nebula Djinn is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Crystal Machine
+Crystal Machine, category: Race / Species / Class, visual identity: Crystal Machine is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Crystal Machine is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gene-Forged Titan
+Gene-Forged Titan, category: Race / Species / Class, visual identity: Gene-Forged Titan is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Gene-Forged Titan is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Neural Hive
+Neural Hive, category: Race / Species / Class, visual identity: Neural Hive is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Neural Hive is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dream-Server Avatar
+Dream-Server Avatar, category: Race / Species / Class, visual identity: Dream-Server Avatar is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Dream-Server Avatar is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oxygen Garden Dryad
+Oxygen Garden Dryad, category: Race / Species / Class, visual identity: Oxygen Garden Dryad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Oxygen Garden Dryad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Machine Fae
+Machine Fae, category: Race / Species / Class, visual identity: Machine Fae is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Machine Fae is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Warframe Knight
+Warframe Knight, category: Race / Species / Class, visual identity: Warframe Knight is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Warframe Knight is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Synth Oni
+Synth Oni, category: Race / Species / Class, visual identity: Synth Oni is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Synth Oni is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Solar Phoenix Kin
+Solar Phoenix Kin, category: Race / Species / Class, visual identity: Solar Phoenix Kin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Solar Phoenix Kin is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Nanite Revenant
+Nanite Revenant, category: Race / Species / Class, visual identity: Nanite Revenant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Nanite Revenant is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Oceanic Cyborg
+Oceanic Cyborg, category: Race / Species / Class, visual identity: Oceanic Cyborg is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Oceanic Cyborg is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sky-Rail Nomad
+Sky-Rail Nomad, category: Race / Species / Class, visual identity: Sky-Rail Nomad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Sky-Rail Nomad is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Starborn Oracle
+Starborn Oracle, category: Race / Species / Class, visual identity: Starborn Oracle is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Starborn Oracle is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Black-Hole Warden
+Black-Hole Warden, category: Race / Species / Class, visual identity: Black-Hole Warden is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Black-Hole Warden is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Cyber Deity Vessel
+Cyber Deity Vessel, category: Race / Species / Class, visual identity: Cyber Deity Vessel is an original future species/frame/class category in World of EON: Aetherion Tomorrow., landscape/body/structure: Cyber Deity Vessel is an original future species/frame/class category in World of EON: Aetherion Tomorrow., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Star Marshal
+Star Marshal, category: Profession, visual identity: Star Marshal is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Star Marshal is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chrono Knight
+Chrono Knight, category: Profession, visual identity: Chrono Knight is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Chrono Knight is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Quantum Hacker
+Quantum Hacker, category: Profession, visual identity: Quantum Hacker is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Quantum Hacker is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Void Navigator
+Void Navigator, category: Profession, visual identity: Void Navigator is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Void Navigator is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mecha Pilot
+Mecha Pilot, category: Profession, visual identity: Mecha Pilot is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Mecha Pilot is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Android Diplomat
+Android Diplomat, category: Profession, visual identity: Android Diplomat is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Android Diplomat is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — AI Oracle
+AI Oracle, category: Profession, visual identity: AI Oracle is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: AI Oracle is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Terraformer
+Terraformer, category: Profession, visual identity: Terraformer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Terraformer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Memory Surgeon
+Memory Surgeon, category: Profession, visual identity: Memory Surgeon is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Memory Surgeon is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cyber Monk
+Cyber Monk, category: Profession, visual identity: Cyber Monk is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Cyber Monk is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Solar Priestess
+Solar Priestess, category: Profession, visual identity: Solar Priestess is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Solar Priestess is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Orbital Engineer
+Orbital Engineer, category: Profession, visual identity: Orbital Engineer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Orbital Engineer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nanite Doctor
+Nanite Doctor, category: Profession, visual identity: Nanite Doctor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Nanite Doctor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Neural Detective
+Neural Detective, category: Profession, visual identity: Neural Detective is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Neural Detective is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Hologram Idol
+Hologram Idol, category: Profession, visual identity: Hologram Idol is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Hologram Idol is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Battle Architect
+Battle Architect, category: Profession, visual identity: Battle Architect is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Battle Architect is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gravity Duelist
+Gravity Duelist, category: Profession, visual identity: Gravity Duelist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Gravity Duelist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Bioforge Alchemist
+Bioforge Alchemist, category: Profession, visual identity: Bioforge Alchemist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Bioforge Alchemist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Asteroid Miner
+Asteroid Miner, category: Profession, visual identity: Asteroid Miner is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Asteroid Miner is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Space Pirate
+Space Pirate, category: Profession, visual identity: Space Pirate is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Space Pirate is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Server Warden
+Dream Server Warden, category: Profession, visual identity: Dream Server Warden is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Dream Server Warden is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — City Keeper
+City Keeper, category: Profession, visual identity: City Keeper is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: City Keeper is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Plasma Swordsman
+Plasma Swordsman, category: Profession, visual identity: Plasma Swordsman is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Plasma Swordsman is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Railgun Sniper
+Railgun Sniper, category: Profession, visual identity: Railgun Sniper is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Railgun Sniper is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Exosuit Vanguard
+Exosuit Vanguard, category: Profession, visual identity: Exosuit Vanguard is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Exosuit Vanguard is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Drone Swarm Commander
+Drone Swarm Commander, category: Profession, visual identity: Drone Swarm Commander is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Drone Swarm Commander is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Starship Captain
+Starship Captain, category: Profession, visual identity: Starship Captain is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Starship Captain is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dimension Cartographer
+Dimension Cartographer, category: Profession, visual identity: Dimension Cartographer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Dimension Cartographer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Time Archivist
+Time Archivist, category: Profession, visual identity: Time Archivist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Time Archivist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gene-Splicer
+Gene-Splicer, category: Profession, visual identity: Gene-Splicer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Gene-Splicer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cyber Beast Tamer
+Cyber Beast Tamer, category: Profession, visual identity: Cyber Beast Tamer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Cyber Beast Tamer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Void Exorcist
+Void Exorcist, category: Profession, visual identity: Void Exorcist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Void Exorcist is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Neon Ronin
+Neon Ronin, category: Profession, visual identity: Neon Ronin is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Neon Ronin is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Corporate Prince
+Corporate Prince, category: Profession, visual identity: Corporate Prince is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Corporate Prince is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Rebel Princess
+Rebel Princess, category: Profession, visual identity: Rebel Princess is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Rebel Princess is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Terraform Saint
+Terraform Saint, category: Profession, visual identity: Terraform Saint is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Terraform Saint is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Singularity Researcher
+Singularity Researcher, category: Profession, visual identity: Singularity Researcher is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Singularity Researcher is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Reality Programmer
+Reality Programmer, category: Profession, visual identity: Reality Programmer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Reality Programmer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Moon Dancer
+Moon Dancer, category: Profession, visual identity: Moon Dancer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Moon Dancer is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Skybridge Courier
+Skybridge Courier, category: Profession, visual identity: Skybridge Courier is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Skybridge Courier is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Solar Sailor
+Solar Sailor, category: Profession, visual identity: Solar Sailor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Solar Sailor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Planetary Judge
+Planetary Judge, category: Profession, visual identity: Planetary Judge is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Planetary Judge is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mecha Beast Rider
+Mecha Beast Rider, category: Profession, visual identity: Mecha Beast Rider is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Mecha Beast Rider is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Black-Hole Scholar
+Black-Hole Scholar, category: Profession, visual identity: Black-Hole Scholar is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Black-Hole Scholar is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Galactic Bard
+Galactic Bard, category: Profession, visual identity: Galactic Bard is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Galactic Bard is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Nano-Spirit Summoner
+Nano-Spirit Summoner, category: Profession, visual identity: Nano-Spirit Summoner is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Nano-Spirit Summoner is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Ancient Earth Relic Hunter
+Ancient Earth Relic Hunter, category: Profession, visual identity: Ancient Earth Relic Hunter is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Ancient Earth Relic Hunter is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Stellar Emperor
+Stellar Emperor, category: Profession, visual identity: Stellar Emperor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., landscape/body/structure: Stellar Emperor is a future profession tied to cyber-mythic society, space warfare, AI culture, mecha combat, memory science, or cosmic destiny., layer/status: not separately specified, dominant visual culture or beings: not separately specified.

@@ -1,0 +1,10 @@
+ALL WORLDS DEEP APPEARANCE 800 WORD PACKAGE INDEX
+
+Files:
+- VOLUME_01_ALL_WORLDS_REPRESENTATIVE_800_WORD_ENTRIES.doc
+- VOLUME_02_PLANET_NEPAL_CORE_800_WORD_ENTRIES.doc
+- VOLUME_03_CATEGORY_EXAMPLES_800_WORD_ENTRIES.doc
+- README_DEEP_APPEARANCE_800_WORD_PACKAGE.txt
+
+All .doc files are Word-compatible HTML documents with headings and paragraphs.
+They are intentionally appearance-only and remove gameplay/ability/stat data.

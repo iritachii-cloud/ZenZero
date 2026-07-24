@@ -1,0 +1,1818 @@
+{
+  "splitPackage": "World of Marvel Grand Multiverse V2 — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_marvel_grand_multiverse_atlas_v2.json",
+  "note": "The original pretty JSON is too large for reliable upload/download as one file, so it is split into smaller valid JSON files. Each part is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_races_professions_character_anchors",
+  "topLevelData": {
+    "id": "world-of-marvel-grand-multiverse-atlas-v2",
+    "name": "World of Marvel",
+    "subtitle": "Grand Multiverse Atlas with Original Marvel Character Anchors",
+    "canonStatus": "Unofficial fan-made world database inspired by Marvel characters, teams, places, powers, and cosmic/mystic concepts; not official Marvel canon.",
+    "referenceGrounding": {
+      "officialMarvelSite": "Marvel.com is Marvel Entertainment official site for movies, characters, comics, TV shows, videos, and more.",
+      "officialAvengersPage": "Marvel Avengers page lists members including Iron Man, Captain America, Thor, Spider-Man, Hulk, War Machine, Black Widow, Vision, Hawkeye, Wanda Maximoff, Black Panther, Ant-Man, Wasp, and Captain Marvel.",
+      "officialTeamsPage": "Marvel official teams page highlights Avengers, X-Men, Fantastic Four, S.H.I.E.L.D., Guardians of the Galaxy, Defenders, Hydra, and others.",
+      "officialCharacterIndex": "Marvel official character index provides a broad A-Z list of characters."
+    },
+    "corePillars": [
+      "Avengers and Earth heroes",
+      "X-Men and mutant nations",
+      "Fantastic Four science adventure",
+      "Doctor Strange and mystic realms",
+      "Spider-Man and Spider-Verse",
+      "Wakanda and Atlantis",
+      "Asgard and cosmic gods",
+      "Guardians of the Galaxy and space empires",
+      "Villains, Hydra, Doom, symbiotes, and machine threats"
+    ],
+    "characterAnchors": [
+      {
+        "id": "iron-man-tony-stark",
+        "name": "Tony Stark / Iron Man",
+        "team": "Avengers",
+        "role": "Armored genius Avenger",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "hulk-bruce-banner",
+        "name": "Bruce Banner / Hulk",
+        "team": "Avengers",
+        "role": "Gamma scientist and rage titan",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "thor-odinson",
+        "name": "Thor Odinson",
+        "team": "Avengers / Asgard",
+        "role": "God of Thunder and cosmic warrior",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "captain-america-steve-rogers",
+        "name": "Steve Rogers / Captain America",
+        "team": "Avengers",
+        "role": "Super-soldier commander and symbol of courage",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "black-widow-natasha-romanoff",
+        "name": "Natasha Romanoff / Black Widow",
+        "team": "Avengers",
+        "role": "Elite spy, assassin, and tactical Avenger",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "hawkeye-clint-barton",
+        "name": "Clint Barton / Hawkeye",
+        "team": "Avengers",
+        "role": "Master archer and precision field operative",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "spider-man-peter-parker",
+        "name": "Peter Parker / Spider-Man",
+        "team": "Spider-Verse / Avengers",
+        "role": "Web-slinging neighborhood hero",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "black-panther-tchalla",
+        "name": "T'Challa / Black Panther",
+        "team": "Avengers / Wakanda",
+        "role": "Wakandan king and panther champion",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "captain-marvel-carol-danvers",
+        "name": "Carol Danvers / Captain Marvel",
+        "team": "Avengers / Cosmic",
+        "role": "Cosmic energy Avenger",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "scarlet-witch-wanda-maximoff",
+        "name": "Wanda Maximoff / Scarlet Witch",
+        "team": "Avengers / Mystic",
+        "role": "Chaos magic nexus wielder",
+        "gender": "female",
+        "rank": "SSS-"
+      },
+      {
+        "id": "vision",
+        "name": "Vision",
+        "team": "Avengers",
+        "role": "Synthezoid philosopher and energy guardian",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "war-machine-james-rhodes",
+        "name": "James Rhodes / War Machine",
+        "team": "Avengers",
+        "role": "Armored military Avenger",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "falcon-sam-wilson",
+        "name": "Sam Wilson / Falcon",
+        "team": "Avengers",
+        "role": "Aerial tactician and shield bearer",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "ant-man-scott-lang",
+        "name": "Scott Lang / Ant-Man",
+        "team": "Avengers",
+        "role": "Quantum size-shifting hero",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "wasp-hope-van-dyne",
+        "name": "Hope van Dyne / Wasp",
+        "team": "Avengers",
+        "role": "Quantum aerial strike heroine",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "doctor-strange-stephen-strange",
+        "name": "Stephen Strange / Doctor Strange",
+        "team": "Mystic Arts",
+        "role": "Sorcerer Supreme and protector against mystical threats",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "wong",
+        "name": "Wong",
+        "team": "Mystic Arts",
+        "role": "Mystic guardian and archive master",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "clea",
+        "name": "Clea",
+        "team": "Mystic Arts",
+        "role": "Dimensional sorceress and dark-realm noble",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "ancient-one",
+        "name": "The Ancient One",
+        "team": "Mystic Arts",
+        "role": "Elder mystic teacher and astral pathkeeper",
+        "gender": "female",
+        "rank": "SS"
+      },
+      {
+        "id": "america-chavez",
+        "name": "America Chavez",
+        "team": "Mystic / Multiverse",
+        "role": "Star-portal traveler",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "baron-mordo",
+        "name": "Karl Mordo / Baron Mordo",
+        "team": "Mystic Villains",
+        "role": "Fallen sorcerer and magical judge",
+        "gender": "male",
+        "rank": "S+"
+      },
+      {
+        "id": "dormammu",
+        "name": "Dormammu",
+        "team": "Mystic Villains",
+        "role": "Dark dimensional conqueror",
+        "gender": "male",
+        "rank": "SSS"
+      },
+      {
+        "id": "nightmare",
+        "name": "Nightmare",
+        "team": "Mystic Villains",
+        "role": "Dream realm tyrant",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "miles-morales-spider-man",
+        "name": "Miles Morales / Spider-Man",
+        "team": "Spider-Verse",
+        "role": "Venom-blast web hero",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "gwen-stacy-spider-woman",
+        "name": "Gwen Stacy / Spider-Woman",
+        "team": "Spider-Verse",
+        "role": "Rhythm-world spider heroine",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "jessica-drew-spider-woman",
+        "name": "Jessica Drew / Spider-Woman",
+        "team": "Spider-Verse",
+        "role": "Bio-electric spider heroine and operative",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "cindy-moon-silk",
+        "name": "Cindy Moon / Silk",
+        "team": "Spider-Verse",
+        "role": "Silk-fast spider heroine",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "miguel-ohara-spider-man-2099",
+        "name": "Miguel O'Hara / Spider-Man 2099",
+        "team": "Spider-Verse",
+        "role": "Future spider guardian",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "venom-eddie-brock",
+        "name": "Eddie Brock / Venom",
+        "team": "Symbiotes",
+        "role": "Symbiote anti-hero",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "carnage-cletus-kasady",
+        "name": "Cletus Kasady / Carnage",
+        "team": "Symbiotes",
+        "role": "Red symbiote calamity",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "green-goblin-norman-osborn",
+        "name": "Norman Osborn / Green Goblin",
+        "team": "Spider-Man Villains",
+        "role": "Goblin-tech mastermind",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "doctor-octopus-otto-octavius",
+        "name": "Otto Octavius / Doctor Octopus",
+        "team": "Spider-Man Villains",
+        "role": "Mechanical-arm genius",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "kingpin-wilson-fisk",
+        "name": "Wilson Fisk / Kingpin",
+        "team": "Street Villains",
+        "role": "Criminal empire lord",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "reed-richards-mister-fantastic",
+        "name": "Reed Richards / Mister Fantastic",
+        "team": "Fantastic Four",
+        "role": "Elastic scientist and explorer",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "sue-storm-invisible-woman",
+        "name": "Sue Storm / Invisible Woman",
+        "team": "Fantastic Four",
+        "role": "Invisible force-field commander",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "johnny-storm-human-torch",
+        "name": "Johnny Storm / Human Torch",
+        "team": "Fantastic Four",
+        "role": "Flame-powered aerial hero",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "ben-grimm-the-thing",
+        "name": "Ben Grimm / The Thing",
+        "team": "Fantastic Four",
+        "role": "Rock-skinned powerhouse and pilot",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "doctor-doom-victor-von-doom",
+        "name": "Victor von Doom / Doctor Doom",
+        "team": "Latveria / Villains",
+        "role": "Armored monarch, scientist, and sorcerer",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "wolverine-logan",
+        "name": "Logan / Wolverine",
+        "team": "X-Men",
+        "role": "Regenerating clawed mutant warrior",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "storm-ororo-munroe",
+        "name": "Ororo Munroe / Storm",
+        "team": "X-Men",
+        "role": "Weather-commanding mutant queen",
+        "gender": "female",
+        "rank": "SS-"
+      },
+      {
+        "id": "cyclops-scott-summers",
+        "name": "Scott Summers / Cyclops",
+        "team": "X-Men",
+        "role": "Optic-blast field commander",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "jean-grey",
+        "name": "Jean Grey",
+        "team": "X-Men",
+        "role": "Telepath, telekinetic, and phoenix-touched mutant",
+        "gender": "female",
+        "rank": "SSS-"
+      },
+      {
+        "id": "professor-x-charles-xavier",
+        "name": "Charles Xavier / Professor X",
+        "team": "X-Men",
+        "role": "Telepathic mentor and mutant statesman",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "magneto-erik-lehnsherr",
+        "name": "Erik Lehnsherr / Magneto",
+        "team": "Mutant Brotherhood",
+        "role": "Master of magnetism and mutant revolutionary",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "rogue",
+        "name": "Rogue",
+        "team": "X-Men",
+        "role": "Power-absorbing mutant heroine",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "gambit-remy-lebeau",
+        "name": "Remy LeBeau / Gambit",
+        "team": "X-Men",
+        "role": "Kinetic card rogue and duelist",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "mystique-raven-darkholme",
+        "name": "Raven Darkholme / Mystique",
+        "team": "Mutants",
+        "role": "Shapeshifting infiltrator",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "emma-frost",
+        "name": "Emma Frost",
+        "team": "X-Men / Hellfire",
+        "role": "Telepathic diamond-form strategist",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "deadpool-wade-wilson",
+        "name": "Wade Wilson / Deadpool",
+        "team": "Mercenary",
+        "role": "Regenerating mercenary trickster",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "star-lord-peter-quill",
+        "name": "Peter Quill / Star-Lord",
+        "team": "Guardians of the Galaxy",
+        "role": "Cosmic outlaw leader",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "gamora",
+        "name": "Gamora",
+        "team": "Guardians of the Galaxy",
+        "role": "Galactic assassin and warrior",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "drax",
+        "name": "Drax",
+        "team": "Guardians of the Galaxy",
+        "role": "Cosmic bruiser and vengeance fighter",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "rocket-raccoon",
+        "name": "Rocket Raccoon",
+        "team": "Guardians of the Galaxy",
+        "role": "Genius weapons specialist",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "groot",
+        "name": "Groot",
+        "team": "Guardians of the Galaxy",
+        "role": "Flora colossus guardian",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "mantis",
+        "name": "Mantis",
+        "team": "Guardians of the Galaxy",
+        "role": "Empathic cosmic mystic",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "nova-richard-rider",
+        "name": "Richard Rider / Nova",
+        "team": "Nova Corps",
+        "role": "Cosmic corpsman",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "silver-surfer-norrin-radd",
+        "name": "Norrin Radd / Silver Surfer",
+        "team": "Cosmic",
+        "role": "Cosmic herald and seeker",
+        "gender": "male",
+        "rank": "SSS-"
+      },
+      {
+        "id": "nick-fury",
+        "name": "Nick Fury",
+        "team": "S.H.I.E.L.D.",
+        "role": "Superspy director and world strategist",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "maria-hill",
+        "name": "Maria Hill",
+        "team": "S.H.I.E.L.D.",
+        "role": "Elite intelligence commander",
+        "gender": "female",
+        "rank": "A"
+      },
+      {
+        "id": "daredevil-matt-murdock",
+        "name": "Matt Murdock / Daredevil",
+        "team": "Defenders",
+        "role": "Blind martial artist and street guardian",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "jessica-jones",
+        "name": "Jessica Jones",
+        "team": "Defenders",
+        "role": "Super-strong investigator",
+        "gender": "female",
+        "rank": "A+"
+      },
+      {
+        "id": "luke-cage",
+        "name": "Luke Cage",
+        "team": "Defenders",
+        "role": "Bulletproof street protector",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "iron-fist-danny-rand",
+        "name": "Danny Rand / Iron Fist",
+        "team": "Defenders",
+        "role": "Chi-powered martial artist",
+        "gender": "male",
+        "rank": "A+"
+      },
+      {
+        "id": "shang-chi",
+        "name": "Shang-Chi",
+        "team": "Heroes for Hire / Avengers",
+        "role": "Martial arts master",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "moon-knight-marc-spector",
+        "name": "Marc Spector / Moon Knight",
+        "team": "Midnight Sons",
+        "role": "Moon avatar and night vigilante",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "blade",
+        "name": "Blade",
+        "team": "Midnight Sons",
+        "role": "Vampire hunter",
+        "gender": "male",
+        "rank": "S-"
+      },
+      {
+        "id": "ghost-rider-johnny-blaze",
+        "name": "Johnny Blaze / Ghost Rider",
+        "team": "Midnight Sons",
+        "role": "Spirit of vengeance rider",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "she-hulk-jennifer-walters",
+        "name": "Jennifer Walters / She-Hulk",
+        "team": "Avengers",
+        "role": "Gamma lawyer and powerhouse heroine",
+        "gender": "female",
+        "rank": "S"
+      },
+      {
+        "id": "squirrel-girl-doreen-green",
+        "name": "Doreen Green / Squirrel Girl",
+        "team": "Great Lakes / Avengers",
+        "role": "Unpredictable hero with animal affinity",
+        "gender": "female",
+        "rank": "S-"
+      },
+      {
+        "id": "thanos",
+        "name": "Thanos",
+        "team": "Cosmic Villains",
+        "role": "Titan warlord and cosmic conqueror",
+        "gender": "male",
+        "rank": "SSS-"
+      },
+      {
+        "id": "loki",
+        "name": "Loki",
+        "team": "Asgard / Villains",
+        "role": "Trickster sorcerer",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "ultron",
+        "name": "Ultron",
+        "team": "Machine Villains",
+        "role": "AI extinction intelligence",
+        "gender": "male",
+        "rank": "SS"
+      },
+      {
+        "id": "kang",
+        "name": "Kang the Conqueror",
+        "team": "Time Villains",
+        "role": "Chronal conqueror",
+        "gender": "male",
+        "rank": "SS+"
+      },
+      {
+        "id": "red-skull",
+        "name": "Red Skull",
+        "team": "Hydra",
+        "role": "Hydra tyrant and occult villain",
+        "gender": "male",
+        "rank": "S"
+      },
+      {
+        "id": "namor",
+        "name": "Namor",
+        "team": "Atlantis",
+        "role": "Atlantean monarch and sea warlord",
+        "gender": "male",
+        "rank": "SS-"
+      },
+      {
+        "id": "valkyrie",
+        "name": "Valkyrie",
+        "team": "Asgard",
+        "role": "Asgardian warrior and chooser of the slain",
+        "gender": "female",
+        "rank": "S+"
+      },
+      {
+        "id": "hela",
+        "name": "Hela",
+        "team": "Asgardian Villains",
+        "role": "Death-aspected Asgardian conqueror",
+        "gender": "female",
+        "rank": "SS+"
+      }
+    ],
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/human/real.png",
+          "comic": "assets/images/marvelGrand/races/human/comic.png",
+          "animated": "assets/images/marvelGrand/races/human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/human/gallery/01.png",
+            "assets/images/marvelGrand/races/human/gallery/02.png",
+            "assets/images/marvelGrand/races/human/gallery/03.png",
+            "assets/images/marvelGrand/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "enhanced-human",
+        "name": "Enhanced Human",
+        "description": "Enhanced Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/enhanced-human/real.png",
+          "comic": "assets/images/marvelGrand/races/enhanced-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/enhanced-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/enhanced-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/enhanced-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/enhanced-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/enhanced-human/gallery/01.png",
+            "assets/images/marvelGrand/races/enhanced-human/gallery/02.png",
+            "assets/images/marvelGrand/races/enhanced-human/gallery/03.png",
+            "assets/images/marvelGrand/races/enhanced-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "super-soldier",
+        "name": "Super-Soldier",
+        "description": "Super-Soldier appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/super-soldier/real.png",
+          "comic": "assets/images/marvelGrand/races/super-soldier/comic.png",
+          "animated": "assets/images/marvelGrand/races/super-soldier/animated.png",
+          "nineties": "assets/images/marvelGrand/races/super-soldier/90s.png",
+          "pixel": "assets/images/marvelGrand/races/super-soldier/pixel.png",
+          "icon": "assets/images/marvelGrand/races/super-soldier/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/super-soldier/gallery/01.png",
+            "assets/images/marvelGrand/races/super-soldier/gallery/02.png",
+            "assets/images/marvelGrand/races/super-soldier/gallery/03.png",
+            "assets/images/marvelGrand/races/super-soldier/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mutant",
+        "name": "Mutant",
+        "description": "Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/mutant/real.png",
+          "comic": "assets/images/marvelGrand/races/mutant/comic.png",
+          "animated": "assets/images/marvelGrand/races/mutant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/mutant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/mutant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/mutant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/mutant/gallery/01.png",
+            "assets/images/marvelGrand/races/mutant/gallery/02.png",
+            "assets/images/marvelGrand/races/mutant/gallery/03.png",
+            "assets/images/marvelGrand/races/mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mutate",
+        "name": "Mutate",
+        "description": "Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/mutate/real.png",
+          "comic": "assets/images/marvelGrand/races/mutate/comic.png",
+          "animated": "assets/images/marvelGrand/races/mutate/animated.png",
+          "nineties": "assets/images/marvelGrand/races/mutate/90s.png",
+          "pixel": "assets/images/marvelGrand/races/mutate/pixel.png",
+          "icon": "assets/images/marvelGrand/races/mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/mutate/gallery/01.png",
+            "assets/images/marvelGrand/races/mutate/gallery/02.png",
+            "assets/images/marvelGrand/races/mutate/gallery/03.png",
+            "assets/images/marvelGrand/races/mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "inhuman",
+        "name": "Inhuman",
+        "description": "Inhuman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/inhuman/real.png",
+          "comic": "assets/images/marvelGrand/races/inhuman/comic.png",
+          "animated": "assets/images/marvelGrand/races/inhuman/animated.png",
+          "nineties": "assets/images/marvelGrand/races/inhuman/90s.png",
+          "pixel": "assets/images/marvelGrand/races/inhuman/pixel.png",
+          "icon": "assets/images/marvelGrand/races/inhuman/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/inhuman/gallery/01.png",
+            "assets/images/marvelGrand/races/inhuman/gallery/02.png",
+            "assets/images/marvelGrand/races/inhuman/gallery/03.png",
+            "assets/images/marvelGrand/races/inhuman/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "eternal",
+        "name": "Eternal",
+        "description": "Eternal appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/eternal/real.png",
+          "comic": "assets/images/marvelGrand/races/eternal/comic.png",
+          "animated": "assets/images/marvelGrand/races/eternal/animated.png",
+          "nineties": "assets/images/marvelGrand/races/eternal/90s.png",
+          "pixel": "assets/images/marvelGrand/races/eternal/pixel.png",
+          "icon": "assets/images/marvelGrand/races/eternal/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/eternal/gallery/01.png",
+            "assets/images/marvelGrand/races/eternal/gallery/02.png",
+            "assets/images/marvelGrand/races/eternal/gallery/03.png",
+            "assets/images/marvelGrand/races/eternal/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "deviant",
+        "name": "Deviant",
+        "description": "Deviant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/deviant/real.png",
+          "comic": "assets/images/marvelGrand/races/deviant/comic.png",
+          "animated": "assets/images/marvelGrand/races/deviant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/deviant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/deviant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/deviant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/deviant/gallery/01.png",
+            "assets/images/marvelGrand/races/deviant/gallery/02.png",
+            "assets/images/marvelGrand/races/deviant/gallery/03.png",
+            "assets/images/marvelGrand/races/deviant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "asgardian",
+        "name": "Asgardian",
+        "description": "Asgardian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/asgardian/real.png",
+          "comic": "assets/images/marvelGrand/races/asgardian/comic.png",
+          "animated": "assets/images/marvelGrand/races/asgardian/animated.png",
+          "nineties": "assets/images/marvelGrand/races/asgardian/90s.png",
+          "pixel": "assets/images/marvelGrand/races/asgardian/pixel.png",
+          "icon": "assets/images/marvelGrand/races/asgardian/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/asgardian/gallery/01.png",
+            "assets/images/marvelGrand/races/asgardian/gallery/02.png",
+            "assets/images/marvelGrand/races/asgardian/gallery/03.png",
+            "assets/images/marvelGrand/races/asgardian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "frost-giant",
+        "name": "Frost Giant",
+        "description": "Frost Giant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/frost-giant/real.png",
+          "comic": "assets/images/marvelGrand/races/frost-giant/comic.png",
+          "animated": "assets/images/marvelGrand/races/frost-giant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/frost-giant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/frost-giant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/frost-giant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/frost-giant/gallery/01.png",
+            "assets/images/marvelGrand/races/frost-giant/gallery/02.png",
+            "assets/images/marvelGrand/races/frost-giant/gallery/03.png",
+            "assets/images/marvelGrand/races/frost-giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "olympian",
+        "name": "Olympian",
+        "description": "Olympian appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/olympian/real.png",
+          "comic": "assets/images/marvelGrand/races/olympian/comic.png",
+          "animated": "assets/images/marvelGrand/races/olympian/animated.png",
+          "nineties": "assets/images/marvelGrand/races/olympian/90s.png",
+          "pixel": "assets/images/marvelGrand/races/olympian/pixel.png",
+          "icon": "assets/images/marvelGrand/races/olympian/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/olympian/gallery/01.png",
+            "assets/images/marvelGrand/races/olympian/gallery/02.png",
+            "assets/images/marvelGrand/races/olympian/gallery/03.png",
+            "assets/images/marvelGrand/races/olympian/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "atlantean",
+        "name": "Atlantean",
+        "description": "Atlantean appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/atlantean/real.png",
+          "comic": "assets/images/marvelGrand/races/atlantean/comic.png",
+          "animated": "assets/images/marvelGrand/races/atlantean/animated.png",
+          "nineties": "assets/images/marvelGrand/races/atlantean/90s.png",
+          "pixel": "assets/images/marvelGrand/races/atlantean/pixel.png",
+          "icon": "assets/images/marvelGrand/races/atlantean/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/atlantean/gallery/01.png",
+            "assets/images/marvelGrand/races/atlantean/gallery/02.png",
+            "assets/images/marvelGrand/races/atlantean/gallery/03.png",
+            "assets/images/marvelGrand/races/atlantean/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "wakandan-human",
+        "name": "Wakandan Human",
+        "description": "Wakandan Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/wakandan-human/real.png",
+          "comic": "assets/images/marvelGrand/races/wakandan-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/wakandan-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/wakandan-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/wakandan-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/wakandan-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/wakandan-human/gallery/01.png",
+            "assets/images/marvelGrand/races/wakandan-human/gallery/02.png",
+            "assets/images/marvelGrand/races/wakandan-human/gallery/03.png",
+            "assets/images/marvelGrand/races/wakandan-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kree",
+        "name": "Kree",
+        "description": "Kree appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/kree/real.png",
+          "comic": "assets/images/marvelGrand/races/kree/comic.png",
+          "animated": "assets/images/marvelGrand/races/kree/animated.png",
+          "nineties": "assets/images/marvelGrand/races/kree/90s.png",
+          "pixel": "assets/images/marvelGrand/races/kree/pixel.png",
+          "icon": "assets/images/marvelGrand/races/kree/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/kree/gallery/01.png",
+            "assets/images/marvelGrand/races/kree/gallery/02.png",
+            "assets/images/marvelGrand/races/kree/gallery/03.png",
+            "assets/images/marvelGrand/races/kree/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "skrull",
+        "name": "Skrull",
+        "description": "Skrull appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/skrull/real.png",
+          "comic": "assets/images/marvelGrand/races/skrull/comic.png",
+          "animated": "assets/images/marvelGrand/races/skrull/animated.png",
+          "nineties": "assets/images/marvelGrand/races/skrull/90s.png",
+          "pixel": "assets/images/marvelGrand/races/skrull/pixel.png",
+          "icon": "assets/images/marvelGrand/races/skrull/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/skrull/gallery/01.png",
+            "assets/images/marvelGrand/races/skrull/gallery/02.png",
+            "assets/images/marvelGrand/races/skrull/gallery/03.png",
+            "assets/images/marvelGrand/races/skrull/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shi-ar",
+        "name": "Shi'ar",
+        "description": "Shi'ar appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/shi-ar/real.png",
+          "comic": "assets/images/marvelGrand/races/shi-ar/comic.png",
+          "animated": "assets/images/marvelGrand/races/shi-ar/animated.png",
+          "nineties": "assets/images/marvelGrand/races/shi-ar/90s.png",
+          "pixel": "assets/images/marvelGrand/races/shi-ar/pixel.png",
+          "icon": "assets/images/marvelGrand/races/shi-ar/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/shi-ar/gallery/01.png",
+            "assets/images/marvelGrand/races/shi-ar/gallery/02.png",
+            "assets/images/marvelGrand/races/shi-ar/gallery/03.png",
+            "assets/images/marvelGrand/races/shi-ar/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "synthezoid",
+        "name": "Synthezoid",
+        "description": "Synthezoid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/synthezoid/real.png",
+          "comic": "assets/images/marvelGrand/races/synthezoid/comic.png",
+          "animated": "assets/images/marvelGrand/races/synthezoid/animated.png",
+          "nineties": "assets/images/marvelGrand/races/synthezoid/90s.png",
+          "pixel": "assets/images/marvelGrand/races/synthezoid/pixel.png",
+          "icon": "assets/images/marvelGrand/races/synthezoid/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/synthezoid/gallery/01.png",
+            "assets/images/marvelGrand/races/synthezoid/gallery/02.png",
+            "assets/images/marvelGrand/races/synthezoid/gallery/03.png",
+            "assets/images/marvelGrand/races/synthezoid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ai-construct",
+        "name": "AI Construct",
+        "description": "AI Construct appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/ai-construct/real.png",
+          "comic": "assets/images/marvelGrand/races/ai-construct/comic.png",
+          "animated": "assets/images/marvelGrand/races/ai-construct/animated.png",
+          "nineties": "assets/images/marvelGrand/races/ai-construct/90s.png",
+          "pixel": "assets/images/marvelGrand/races/ai-construct/pixel.png",
+          "icon": "assets/images/marvelGrand/races/ai-construct/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/ai-construct/gallery/01.png",
+            "assets/images/marvelGrand/races/ai-construct/gallery/02.png",
+            "assets/images/marvelGrand/races/ai-construct/gallery/03.png",
+            "assets/images/marvelGrand/races/ai-construct/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "symbiote-host",
+        "name": "Symbiote Host",
+        "description": "Symbiote Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/symbiote-host/real.png",
+          "comic": "assets/images/marvelGrand/races/symbiote-host/comic.png",
+          "animated": "assets/images/marvelGrand/races/symbiote-host/animated.png",
+          "nineties": "assets/images/marvelGrand/races/symbiote-host/90s.png",
+          "pixel": "assets/images/marvelGrand/races/symbiote-host/pixel.png",
+          "icon": "assets/images/marvelGrand/races/symbiote-host/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/symbiote-host/gallery/01.png",
+            "assets/images/marvelGrand/races/symbiote-host/gallery/02.png",
+            "assets/images/marvelGrand/races/symbiote-host/gallery/03.png",
+            "assets/images/marvelGrand/races/symbiote-host/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "gamma-mutate",
+        "name": "Gamma Mutate",
+        "description": "Gamma Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/gamma-mutate/real.png",
+          "comic": "assets/images/marvelGrand/races/gamma-mutate/comic.png",
+          "animated": "assets/images/marvelGrand/races/gamma-mutate/animated.png",
+          "nineties": "assets/images/marvelGrand/races/gamma-mutate/90s.png",
+          "pixel": "assets/images/marvelGrand/races/gamma-mutate/pixel.png",
+          "icon": "assets/images/marvelGrand/races/gamma-mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/gamma-mutate/gallery/01.png",
+            "assets/images/marvelGrand/races/gamma-mutate/gallery/02.png",
+            "assets/images/marvelGrand/races/gamma-mutate/gallery/03.png",
+            "assets/images/marvelGrand/races/gamma-mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "spider-totem-bearer",
+        "name": "Spider-Totem Bearer",
+        "description": "Spider-Totem Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/spider-totem-bearer/real.png",
+          "comic": "assets/images/marvelGrand/races/spider-totem-bearer/comic.png",
+          "animated": "assets/images/marvelGrand/races/spider-totem-bearer/animated.png",
+          "nineties": "assets/images/marvelGrand/races/spider-totem-bearer/90s.png",
+          "pixel": "assets/images/marvelGrand/races/spider-totem-bearer/pixel.png",
+          "icon": "assets/images/marvelGrand/races/spider-totem-bearer/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/spider-totem-bearer/gallery/01.png",
+            "assets/images/marvelGrand/races/spider-totem-bearer/gallery/02.png",
+            "assets/images/marvelGrand/races/spider-totem-bearer/gallery/03.png",
+            "assets/images/marvelGrand/races/spider-totem-bearer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sorcerer",
+        "name": "Sorcerer",
+        "description": "Sorcerer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/sorcerer/real.png",
+          "comic": "assets/images/marvelGrand/races/sorcerer/comic.png",
+          "animated": "assets/images/marvelGrand/races/sorcerer/animated.png",
+          "nineties": "assets/images/marvelGrand/races/sorcerer/90s.png",
+          "pixel": "assets/images/marvelGrand/races/sorcerer/pixel.png",
+          "icon": "assets/images/marvelGrand/races/sorcerer/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/sorcerer/gallery/01.png",
+            "assets/images/marvelGrand/races/sorcerer/gallery/02.png",
+            "assets/images/marvelGrand/races/sorcerer/gallery/03.png",
+            "assets/images/marvelGrand/races/sorcerer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-dimension-noble",
+        "name": "Dark Dimension Noble",
+        "description": "Dark Dimension Noble appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/dark-dimension-noble/real.png",
+          "comic": "assets/images/marvelGrand/races/dark-dimension-noble/comic.png",
+          "animated": "assets/images/marvelGrand/races/dark-dimension-noble/animated.png",
+          "nineties": "assets/images/marvelGrand/races/dark-dimension-noble/90s.png",
+          "pixel": "assets/images/marvelGrand/races/dark-dimension-noble/pixel.png",
+          "icon": "assets/images/marvelGrand/races/dark-dimension-noble/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/dark-dimension-noble/gallery/01.png",
+            "assets/images/marvelGrand/races/dark-dimension-noble/gallery/02.png",
+            "assets/images/marvelGrand/races/dark-dimension-noble/gallery/03.png",
+            "assets/images/marvelGrand/races/dark-dimension-noble/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-bound-human",
+        "name": "Demon-Bound Human",
+        "description": "Demon-Bound Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/demon-bound-human/real.png",
+          "comic": "assets/images/marvelGrand/races/demon-bound-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/demon-bound-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/demon-bound-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/demon-bound-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/demon-bound-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/demon-bound-human/gallery/01.png",
+            "assets/images/marvelGrand/races/demon-bound-human/gallery/02.png",
+            "assets/images/marvelGrand/races/demon-bound-human/gallery/03.png",
+            "assets/images/marvelGrand/races/demon-bound-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vampire",
+        "name": "Vampire",
+        "description": "Vampire appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/vampire/real.png",
+          "comic": "assets/images/marvelGrand/races/vampire/comic.png",
+          "animated": "assets/images/marvelGrand/races/vampire/animated.png",
+          "nineties": "assets/images/marvelGrand/races/vampire/90s.png",
+          "pixel": "assets/images/marvelGrand/races/vampire/pixel.png",
+          "icon": "assets/images/marvelGrand/races/vampire/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/vampire/gallery/01.png",
+            "assets/images/marvelGrand/races/vampire/gallery/02.png",
+            "assets/images/marvelGrand/races/vampire/gallery/03.png",
+            "assets/images/marvelGrand/races/vampire/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "ghost-rider-host",
+        "name": "Ghost Rider Host",
+        "description": "Ghost Rider Host appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/ghost-rider-host/real.png",
+          "comic": "assets/images/marvelGrand/races/ghost-rider-host/comic.png",
+          "animated": "assets/images/marvelGrand/races/ghost-rider-host/animated.png",
+          "nineties": "assets/images/marvelGrand/races/ghost-rider-host/90s.png",
+          "pixel": "assets/images/marvelGrand/races/ghost-rider-host/pixel.png",
+          "icon": "assets/images/marvelGrand/races/ghost-rider-host/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/ghost-rider-host/gallery/01.png",
+            "assets/images/marvelGrand/races/ghost-rider-host/gallery/02.png",
+            "assets/images/marvelGrand/races/ghost-rider-host/gallery/03.png",
+            "assets/images/marvelGrand/races/ghost-rider-host/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "cosmic-herald",
+        "name": "Cosmic Herald",
+        "description": "Cosmic Herald appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/cosmic-herald/real.png",
+          "comic": "assets/images/marvelGrand/races/cosmic-herald/comic.png",
+          "animated": "assets/images/marvelGrand/races/cosmic-herald/animated.png",
+          "nineties": "assets/images/marvelGrand/races/cosmic-herald/90s.png",
+          "pixel": "assets/images/marvelGrand/races/cosmic-herald/pixel.png",
+          "icon": "assets/images/marvelGrand/races/cosmic-herald/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/cosmic-herald/gallery/01.png",
+            "assets/images/marvelGrand/races/cosmic-herald/gallery/02.png",
+            "assets/images/marvelGrand/races/cosmic-herald/gallery/03.png",
+            "assets/images/marvelGrand/races/cosmic-herald/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "celestial-shard",
+        "name": "Celestial Shard",
+        "description": "Celestial Shard appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/celestial-shard/real.png",
+          "comic": "assets/images/marvelGrand/races/celestial-shard/comic.png",
+          "animated": "assets/images/marvelGrand/races/celestial-shard/animated.png",
+          "nineties": "assets/images/marvelGrand/races/celestial-shard/90s.png",
+          "pixel": "assets/images/marvelGrand/races/celestial-shard/pixel.png",
+          "icon": "assets/images/marvelGrand/races/celestial-shard/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/celestial-shard/gallery/01.png",
+            "assets/images/marvelGrand/races/celestial-shard/gallery/02.png",
+            "assets/images/marvelGrand/races/celestial-shard/gallery/03.png",
+            "assets/images/marvelGrand/races/celestial-shard/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "quantum-touched-human",
+        "name": "Quantum-Touched Human",
+        "description": "Quantum-Touched Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/quantum-touched-human/real.png",
+          "comic": "assets/images/marvelGrand/races/quantum-touched-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/quantum-touched-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/quantum-touched-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/quantum-touched-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/quantum-touched-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/quantum-touched-human/gallery/01.png",
+            "assets/images/marvelGrand/races/quantum-touched-human/gallery/02.png",
+            "assets/images/marvelGrand/races/quantum-touched-human/gallery/03.png",
+            "assets/images/marvelGrand/races/quantum-touched-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "street-level-human",
+        "name": "Street-Level Human",
+        "description": "Street-Level Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/street-level-human/real.png",
+          "comic": "assets/images/marvelGrand/races/street-level-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/street-level-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/street-level-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/street-level-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/street-level-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/street-level-human/gallery/01.png",
+            "assets/images/marvelGrand/races/street-level-human/gallery/02.png",
+            "assets/images/marvelGrand/races/street-level-human/gallery/03.png",
+            "assets/images/marvelGrand/races/street-level-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "nova-corpsman",
+        "name": "Nova Corpsman",
+        "description": "Nova Corpsman appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/nova-corpsman/real.png",
+          "comic": "assets/images/marvelGrand/races/nova-corpsman/comic.png",
+          "animated": "assets/images/marvelGrand/races/nova-corpsman/animated.png",
+          "nineties": "assets/images/marvelGrand/races/nova-corpsman/90s.png",
+          "pixel": "assets/images/marvelGrand/races/nova-corpsman/pixel.png",
+          "icon": "assets/images/marvelGrand/races/nova-corpsman/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/nova-corpsman/gallery/01.png",
+            "assets/images/marvelGrand/races/nova-corpsman/gallery/02.png",
+            "assets/images/marvelGrand/races/nova-corpsman/gallery/03.png",
+            "assets/images/marvelGrand/races/nova-corpsman/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "flora-colossus",
+        "name": "Flora Colossus",
+        "description": "Flora Colossus appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/flora-colossus/real.png",
+          "comic": "assets/images/marvelGrand/races/flora-colossus/comic.png",
+          "animated": "assets/images/marvelGrand/races/flora-colossus/animated.png",
+          "nineties": "assets/images/marvelGrand/races/flora-colossus/90s.png",
+          "pixel": "assets/images/marvelGrand/races/flora-colossus/pixel.png",
+          "icon": "assets/images/marvelGrand/races/flora-colossus/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/flora-colossus/gallery/01.png",
+            "assets/images/marvelGrand/races/flora-colossus/gallery/02.png",
+            "assets/images/marvelGrand/races/flora-colossus/gallery/03.png",
+            "assets/images/marvelGrand/races/flora-colossus/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "animal-mutate",
+        "name": "Animal Mutate",
+        "description": "Animal Mutate appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/animal-mutate/real.png",
+          "comic": "assets/images/marvelGrand/races/animal-mutate/comic.png",
+          "animated": "assets/images/marvelGrand/races/animal-mutate/animated.png",
+          "nineties": "assets/images/marvelGrand/races/animal-mutate/90s.png",
+          "pixel": "assets/images/marvelGrand/races/animal-mutate/pixel.png",
+          "icon": "assets/images/marvelGrand/races/animal-mutate/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/animal-mutate/gallery/01.png",
+            "assets/images/marvelGrand/races/animal-mutate/gallery/02.png",
+            "assets/images/marvelGrand/races/animal-mutate/gallery/03.png",
+            "assets/images/marvelGrand/races/animal-mutate/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "time-variant",
+        "name": "Time Variant",
+        "description": "Time Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/time-variant/real.png",
+          "comic": "assets/images/marvelGrand/races/time-variant/comic.png",
+          "animated": "assets/images/marvelGrand/races/time-variant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/time-variant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/time-variant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/time-variant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/time-variant/gallery/01.png",
+            "assets/images/marvelGrand/races/time-variant/gallery/02.png",
+            "assets/images/marvelGrand/races/time-variant/gallery/03.png",
+            "assets/images/marvelGrand/races/time-variant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "hydra-augment",
+        "name": "Hydra Augment",
+        "description": "Hydra Augment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/hydra-augment/real.png",
+          "comic": "assets/images/marvelGrand/races/hydra-augment/comic.png",
+          "animated": "assets/images/marvelGrand/races/hydra-augment/animated.png",
+          "nineties": "assets/images/marvelGrand/races/hydra-augment/90s.png",
+          "pixel": "assets/images/marvelGrand/races/hydra-augment/pixel.png",
+          "icon": "assets/images/marvelGrand/races/hydra-augment/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/hydra-augment/gallery/01.png",
+            "assets/images/marvelGrand/races/hydra-augment/gallery/02.png",
+            "assets/images/marvelGrand/races/hydra-augment/gallery/03.png",
+            "assets/images/marvelGrand/races/hydra-augment/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "doomforged-human",
+        "name": "Doomforged Human",
+        "description": "Doomforged Human appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/doomforged-human/real.png",
+          "comic": "assets/images/marvelGrand/races/doomforged-human/comic.png",
+          "animated": "assets/images/marvelGrand/races/doomforged-human/animated.png",
+          "nineties": "assets/images/marvelGrand/races/doomforged-human/90s.png",
+          "pixel": "assets/images/marvelGrand/races/doomforged-human/pixel.png",
+          "icon": "assets/images/marvelGrand/races/doomforged-human/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/doomforged-human/gallery/01.png",
+            "assets/images/marvelGrand/races/doomforged-human/gallery/02.png",
+            "assets/images/marvelGrand/races/doomforged-human/gallery/03.png",
+            "assets/images/marvelGrand/races/doomforged-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "mystic-spirit",
+        "name": "Mystic Spirit",
+        "description": "Mystic Spirit appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/mystic-spirit/real.png",
+          "comic": "assets/images/marvelGrand/races/mystic-spirit/comic.png",
+          "animated": "assets/images/marvelGrand/races/mystic-spirit/animated.png",
+          "nineties": "assets/images/marvelGrand/races/mystic-spirit/90s.png",
+          "pixel": "assets/images/marvelGrand/races/mystic-spirit/pixel.png",
+          "icon": "assets/images/marvelGrand/races/mystic-spirit/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/mystic-spirit/gallery/01.png",
+            "assets/images/marvelGrand/races/mystic-spirit/gallery/02.png",
+            "assets/images/marvelGrand/races/mystic-spirit/gallery/03.png",
+            "assets/images/marvelGrand/races/mystic-spirit/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "alien-hybrid",
+        "name": "Alien Hybrid",
+        "description": "Alien Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/alien-hybrid/real.png",
+          "comic": "assets/images/marvelGrand/races/alien-hybrid/comic.png",
+          "animated": "assets/images/marvelGrand/races/alien-hybrid/animated.png",
+          "nineties": "assets/images/marvelGrand/races/alien-hybrid/90s.png",
+          "pixel": "assets/images/marvelGrand/races/alien-hybrid/pixel.png",
+          "icon": "assets/images/marvelGrand/races/alien-hybrid/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/alien-hybrid/gallery/01.png",
+            "assets/images/marvelGrand/races/alien-hybrid/gallery/02.png",
+            "assets/images/marvelGrand/races/alien-hybrid/gallery/03.png",
+            "assets/images/marvelGrand/races/alien-hybrid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "panther-blessed",
+        "name": "Panther-Blessed",
+        "description": "Panther-Blessed appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/panther-blessed/real.png",
+          "comic": "assets/images/marvelGrand/races/panther-blessed/comic.png",
+          "animated": "assets/images/marvelGrand/races/panther-blessed/animated.png",
+          "nineties": "assets/images/marvelGrand/races/panther-blessed/90s.png",
+          "pixel": "assets/images/marvelGrand/races/panther-blessed/pixel.png",
+          "icon": "assets/images/marvelGrand/races/panther-blessed/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/panther-blessed/gallery/01.png",
+            "assets/images/marvelGrand/races/panther-blessed/gallery/02.png",
+            "assets/images/marvelGrand/races/panther-blessed/gallery/03.png",
+            "assets/images/marvelGrand/races/panther-blessed/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vibranium-touched",
+        "name": "Vibranium-Touched",
+        "description": "Vibranium-Touched appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/vibranium-touched/real.png",
+          "comic": "assets/images/marvelGrand/races/vibranium-touched/comic.png",
+          "animated": "assets/images/marvelGrand/races/vibranium-touched/animated.png",
+          "nineties": "assets/images/marvelGrand/races/vibranium-touched/90s.png",
+          "pixel": "assets/images/marvelGrand/races/vibranium-touched/pixel.png",
+          "icon": "assets/images/marvelGrand/races/vibranium-touched/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/vibranium-touched/gallery/01.png",
+            "assets/images/marvelGrand/races/vibranium-touched/gallery/02.png",
+            "assets/images/marvelGrand/races/vibranium-touched/gallery/03.png",
+            "assets/images/marvelGrand/races/vibranium-touched/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shadow-realm-entity",
+        "name": "Shadow Realm Entity",
+        "description": "Shadow Realm Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/shadow-realm-entity/real.png",
+          "comic": "assets/images/marvelGrand/races/shadow-realm-entity/comic.png",
+          "animated": "assets/images/marvelGrand/races/shadow-realm-entity/animated.png",
+          "nineties": "assets/images/marvelGrand/races/shadow-realm-entity/90s.png",
+          "pixel": "assets/images/marvelGrand/races/shadow-realm-entity/pixel.png",
+          "icon": "assets/images/marvelGrand/races/shadow-realm-entity/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/shadow-realm-entity/gallery/01.png",
+            "assets/images/marvelGrand/races/shadow-realm-entity/gallery/02.png",
+            "assets/images/marvelGrand/races/shadow-realm-entity/gallery/03.png",
+            "assets/images/marvelGrand/races/shadow-realm-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "astral-projection-being",
+        "name": "Astral Projection Being",
+        "description": "Astral Projection Being appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/astral-projection-being/real.png",
+          "comic": "assets/images/marvelGrand/races/astral-projection-being/comic.png",
+          "animated": "assets/images/marvelGrand/races/astral-projection-being/animated.png",
+          "nineties": "assets/images/marvelGrand/races/astral-projection-being/90s.png",
+          "pixel": "assets/images/marvelGrand/races/astral-projection-being/pixel.png",
+          "icon": "assets/images/marvelGrand/races/astral-projection-being/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/astral-projection-being/gallery/01.png",
+            "assets/images/marvelGrand/races/astral-projection-being/gallery/02.png",
+            "assets/images/marvelGrand/races/astral-projection-being/gallery/03.png",
+            "assets/images/marvelGrand/races/astral-projection-being/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dream-entity",
+        "name": "Dream Entity",
+        "description": "Dream Entity appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/dream-entity/real.png",
+          "comic": "assets/images/marvelGrand/races/dream-entity/comic.png",
+          "animated": "assets/images/marvelGrand/races/dream-entity/animated.png",
+          "nineties": "assets/images/marvelGrand/races/dream-entity/90s.png",
+          "pixel": "assets/images/marvelGrand/races/dream-entity/pixel.png",
+          "icon": "assets/images/marvelGrand/races/dream-entity/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/dream-entity/gallery/01.png",
+            "assets/images/marvelGrand/races/dream-entity/gallery/02.png",
+            "assets/images/marvelGrand/races/dream-entity/gallery/03.png",
+            "assets/images/marvelGrand/races/dream-entity/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "machine-hybrid",
+        "name": "Machine Hybrid",
+        "description": "Machine Hybrid appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/machine-hybrid/real.png",
+          "comic": "assets/images/marvelGrand/races/machine-hybrid/comic.png",
+          "animated": "assets/images/marvelGrand/races/machine-hybrid/animated.png",
+          "nineties": "assets/images/marvelGrand/races/machine-hybrid/90s.png",
+          "pixel": "assets/images/marvelGrand/races/machine-hybrid/pixel.png",
+          "icon": "assets/images/marvelGrand/races/machine-hybrid/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/machine-hybrid/gallery/01.png",
+            "assets/images/marvelGrand/races/machine-hybrid/gallery/02.png",
+            "assets/images/marvelGrand/races/machine-hybrid/gallery/03.png",
+            "assets/images/marvelGrand/races/machine-hybrid/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "phoenix-touched-mutant",
+        "name": "Phoenix-Touched Mutant",
+        "description": "Phoenix-Touched Mutant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/phoenix-touched-mutant/real.png",
+          "comic": "assets/images/marvelGrand/races/phoenix-touched-mutant/comic.png",
+          "animated": "assets/images/marvelGrand/races/phoenix-touched-mutant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/phoenix-touched-mutant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/phoenix-touched-mutant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/phoenix-touched-mutant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/phoenix-touched-mutant/gallery/01.png",
+            "assets/images/marvelGrand/races/phoenix-touched-mutant/gallery/02.png",
+            "assets/images/marvelGrand/races/phoenix-touched-mutant/gallery/03.png",
+            "assets/images/marvelGrand/races/phoenix-touched-mutant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "magic-armor-bearer",
+        "name": "Magic Armor Bearer",
+        "description": "Magic Armor Bearer appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/magic-armor-bearer/real.png",
+          "comic": "assets/images/marvelGrand/races/magic-armor-bearer/comic.png",
+          "animated": "assets/images/marvelGrand/races/magic-armor-bearer/animated.png",
+          "nineties": "assets/images/marvelGrand/races/magic-armor-bearer/90s.png",
+          "pixel": "assets/images/marvelGrand/races/magic-armor-bearer/pixel.png",
+          "icon": "assets/images/marvelGrand/races/magic-armor-bearer/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/magic-armor-bearer/gallery/01.png",
+            "assets/images/marvelGrand/races/magic-armor-bearer/gallery/02.png",
+            "assets/images/marvelGrand/races/magic-armor-bearer/gallery/03.png",
+            "assets/images/marvelGrand/races/magic-armor-bearer/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dimensional-refugee",
+        "name": "Dimensional Refugee",
+        "description": "Dimensional Refugee appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/dimensional-refugee/real.png",
+          "comic": "assets/images/marvelGrand/races/dimensional-refugee/comic.png",
+          "animated": "assets/images/marvelGrand/races/dimensional-refugee/animated.png",
+          "nineties": "assets/images/marvelGrand/races/dimensional-refugee/90s.png",
+          "pixel": "assets/images/marvelGrand/races/dimensional-refugee/pixel.png",
+          "icon": "assets/images/marvelGrand/races/dimensional-refugee/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/dimensional-refugee/gallery/01.png",
+            "assets/images/marvelGrand/races/dimensional-refugee/gallery/02.png",
+            "assets/images/marvelGrand/races/dimensional-refugee/gallery/03.png",
+            "assets/images/marvelGrand/races/dimensional-refugee/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "multiversal-variant",
+        "name": "Multiversal Variant",
+        "description": "Multiversal Variant appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/multiversal-variant/real.png",
+          "comic": "assets/images/marvelGrand/races/multiversal-variant/comic.png",
+          "animated": "assets/images/marvelGrand/races/multiversal-variant/animated.png",
+          "nineties": "assets/images/marvelGrand/races/multiversal-variant/90s.png",
+          "pixel": "assets/images/marvelGrand/races/multiversal-variant/pixel.png",
+          "icon": "assets/images/marvelGrand/races/multiversal-variant/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/multiversal-variant/gallery/01.png",
+            "assets/images/marvelGrand/races/multiversal-variant/gallery/02.png",
+            "assets/images/marvelGrand/races/multiversal-variant/gallery/03.png",
+            "assets/images/marvelGrand/races/multiversal-variant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "living-planet-fragment",
+        "name": "Living Planet Fragment",
+        "description": "Living Planet Fragment appears in this fan-made Marvel atlas as a race/species category for heroic, villainous, cosmic, mutant, mystic, street, or alien storytelling.",
+        "images": {
+          "real": "assets/images/marvelGrand/races/living-planet-fragment/real.png",
+          "comic": "assets/images/marvelGrand/races/living-planet-fragment/comic.png",
+          "animated": "assets/images/marvelGrand/races/living-planet-fragment/animated.png",
+          "nineties": "assets/images/marvelGrand/races/living-planet-fragment/90s.png",
+          "pixel": "assets/images/marvelGrand/races/living-planet-fragment/pixel.png",
+          "icon": "assets/images/marvelGrand/races/living-planet-fragment/icon.png",
+          "gallery": [
+            "assets/images/marvelGrand/races/living-planet-fragment/gallery/01.png",
+            "assets/images/marvelGrand/races/living-planet-fragment/gallery/02.png",
+            "assets/images/marvelGrand/races/living-planet-fragment/gallery/03.png",
+            "assets/images/marvelGrand/races/living-planet-fragment/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "avenger",
+        "name": "Avenger",
+        "description": "Avenger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "x-man",
+        "name": "X-Man",
+        "description": "X-Man is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "fantastic-explorer",
+        "name": "Fantastic Explorer",
+        "description": "Fantastic Explorer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "guardian-of-the-galaxy",
+        "name": "Guardian of the Galaxy",
+        "description": "Guardian of the Galaxy is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "s-h-i-e-l-d-agent",
+        "name": "S.H.I.E.L.D. Agent",
+        "description": "S.H.I.E.L.D. Agent is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "hydra-operative",
+        "name": "Hydra Operative",
+        "description": "Hydra Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "sorcerer-supreme",
+        "name": "Sorcerer Supreme",
+        "description": "Sorcerer Supreme is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "master-of-the-mystic-arts",
+        "name": "Master of the Mystic Arts",
+        "description": "Master of the Mystic Arts is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "web-slinger",
+        "name": "Web-Slinger",
+        "description": "Web-Slinger is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "symbiote-guardian",
+        "name": "Symbiote Guardian",
+        "description": "Symbiote Guardian is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "armored-inventor",
+        "name": "Armored Inventor",
+        "description": "Armored Inventor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "gamma-scientist",
+        "name": "Gamma Scientist",
+        "description": "Gamma Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "super-soldier-commander",
+        "name": "Super-Soldier Commander",
+        "description": "Super-Soldier Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "panther-champion",
+        "name": "Panther Champion",
+        "description": "Panther Champion is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "dora-milaje-commander",
+        "name": "Dora Milaje Commander",
+        "description": "Dora Milaje Commander is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "mutant-professor",
+        "name": "Mutant Professor",
+        "description": "Mutant Professor is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "mutant-revolutionary",
+        "name": "Mutant Revolutionary",
+        "description": "Mutant Revolutionary is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "cosmic-herald",
+        "name": "Cosmic Herald",
+        "description": "Cosmic Herald is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "nova-corpsman",
+        "name": "Nova Corpsman",
+        "description": "Nova Corpsman is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "atlantean-warlord",
+        "name": "Atlantean Warlord",
+        "description": "Atlantean Warlord is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "asgardian-valkyrie",
+        "name": "Asgardian Valkyrie",
+        "description": "Asgardian Valkyrie is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "street-vigilante",
+        "name": "Street Vigilante",
+        "description": "Street Vigilante is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "crime-lord-strategist",
+        "name": "Crime-Lord Strategist",
+        "description": "Crime-Lord Strategist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "machine-tyrant",
+        "name": "Machine Tyrant",
+        "description": "Machine Tyrant is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "chronal-conqueror",
+        "name": "Chronal Conqueror",
+        "description": "Chronal Conqueror is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "latverian-doom-knight",
+        "name": "Latverian Doom-Knight",
+        "description": "Latverian Doom-Knight is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "quantum-operative",
+        "name": "Quantum Operative",
+        "description": "Quantum Operative is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "vampire-hunter",
+        "name": "Vampire Hunter",
+        "description": "Vampire Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "spirit-of-vengeance",
+        "name": "Spirit of Vengeance",
+        "description": "Spirit of Vengeance is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "telepath",
+        "name": "Telepath",
+        "description": "Telepath is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "telekinetic",
+        "name": "Telekinetic",
+        "description": "Telekinetic is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "weather-sovereign",
+        "name": "Weather Sovereign",
+        "description": "Weather Sovereign is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "elastic-scientist",
+        "name": "Elastic Scientist",
+        "description": "Elastic Scientist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "invisible-shieldmaster",
+        "name": "Invisible Shieldmaster",
+        "description": "Invisible Shieldmaster is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "flame-flyer",
+        "name": "Flame Flyer",
+        "description": "Flame Flyer is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "rock-colossus",
+        "name": "Rock Colossus",
+        "description": "Rock Colossus is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "kinetic-duelist",
+        "name": "Kinetic Duelist",
+        "description": "Kinetic Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "stealth-assassin",
+        "name": "Stealth Assassin",
+        "description": "Stealth Assassin is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "trickster-god",
+        "name": "Trickster God",
+        "description": "Trickster God is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "cosmic-pirate",
+        "name": "Cosmic Pirate",
+        "description": "Cosmic Pirate is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "relic-binder",
+        "name": "Relic Binder",
+        "description": "Relic Binder is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "mirror-dimension-duelist",
+        "name": "Mirror-Dimension Duelist",
+        "description": "Mirror-Dimension Duelist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "dream-hunter",
+        "name": "Dream Hunter",
+        "description": "Dream Hunter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "demonologist",
+        "name": "Demonologist",
+        "description": "Demonologist is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "reporter",
+        "name": "Reporter",
+        "description": "Reporter is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      },
+      {
+        "id": "civilian-ally",
+        "name": "Civilian Ally",
+        "description": "Civilian Ally is a playable/worldbuilding profession tied to superhero action, faction duty, cosmic conflict, magic, mutation, science, espionage, or street defense."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "realmContinents": 18,
+    "globalBestiary": 106,
+    "hiddenTranscendentBeast": true
+  }
+}

@@ -1,0 +1,985 @@
+{
+  "splitPackage": "World of Velvet Eclipse Safe Mature Anime Dark Fantasy — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_velvet_eclipse_safe_mature_anime_atlas.json",
+  "note": "The original pretty JSON is too large to reliably download/open as one file, so it is split into smaller valid JSON files. Each part is formatted with indentation and line breaks.",
+  "safetyName": "Safe mature anime dark fantasy version, no explicit sexual content.",
+  "partNumber": 0,
+  "partName": "metadata_catalogs_and_top_level_overview",
+  "topLevelData": {
+    "id": "world-of-velvet-eclipse",
+    "name": "World of Velvet Eclipse",
+    "subtitle": "Safe Adult-Anime Dark Fantasy Atlas",
+    "contentPolicy": {
+      "scope": "Original fictional adult characters only; no real people; no explicit sexual acts; no sexualized minors or youth-coded characters.",
+      "replacementForRequest": "A safe alternative to a hentai database: mature romance politics, glamorous fantasy appearances, demons, gods, beasts, armies, and deep non-explicit visual descriptions.",
+      "allCharactersAgePolicy": "All rulers, heroes, generals, deities, demons, and humanoid beast avatars are explicitly adult unless a creature is non-humanoid and non-sexual."
+    },
+    "visualTone": "Epic mythic anime, dark fantasy romance, court intrigue, divine-demonic glamour, non-explicit mature aesthetics, beautiful but dangerous character design.",
+    "schemaVersion": "1.0.0-safe-mature-anime",
+    "races": [
+      {
+        "id": "human",
+        "name": "Human",
+        "description": "Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/human/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/human/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/human/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/human/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/human/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/human/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/human/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/human/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "high-elf",
+        "name": "High Elf",
+        "description": "High Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/high-elf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/high-elf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/high-elf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/high-elf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/high-elf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/high-elf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/high-elf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/high-elf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/high-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dark-elf",
+        "name": "Dark Elf",
+        "description": "Dark Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/dark-elf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/dark-elf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/dark-elf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/dark-elf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/dark-elf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/dark-elf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/dark-elf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/dark-elf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/dark-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "moon-elf",
+        "name": "Moon Elf",
+        "description": "Moon Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/moon-elf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/moon-elf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/moon-elf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/moon-elf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/moon-elf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/moon-elf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/moon-elf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/moon-elf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/moon-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "sun-elf",
+        "name": "Sun Elf",
+        "description": "Sun Elf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/sun-elf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/sun-elf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/sun-elf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/sun-elf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/sun-elf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/sun-elf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/sun-elf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/sun-elf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/sun-elf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dwarf",
+        "name": "Dwarf",
+        "description": "Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/dwarf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/dwarf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/dwarf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/dwarf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/dwarf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/dwarf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/dwarf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/dwarf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/dwarf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rune-dwarf",
+        "name": "Rune Dwarf",
+        "description": "Rune Dwarf communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/rune-dwarf/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/rune-dwarf/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/rune-dwarf/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/rune-dwarf/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/rune-dwarf/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/rune-dwarf/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/rune-dwarf/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/rune-dwarf/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/rune-dwarf/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "merfolk",
+        "name": "Merfolk",
+        "description": "Merfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/merfolk/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/merfolk/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/merfolk/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/merfolk/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/merfolk/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/merfolk/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/merfolk/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/merfolk/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/merfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "siren",
+        "name": "Siren",
+        "description": "Siren communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/siren/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/siren/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/siren/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/siren/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/siren/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/siren/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/siren/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/siren/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/siren/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "naga",
+        "name": "Naga",
+        "description": "Naga communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/naga/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/naga/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/naga/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/naga/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/naga/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/naga/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/naga/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/naga/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/naga/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "angelkin",
+        "name": "Angelkin",
+        "description": "Angelkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/angelkin/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/angelkin/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/angelkin/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/angelkin/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/angelkin/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/angelkin/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/angelkin/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/angelkin/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/angelkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "devilkin",
+        "name": "Devilkin",
+        "description": "Devilkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/devilkin/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/devilkin/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/devilkin/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/devilkin/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/devilkin/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/devilkin/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/devilkin/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/devilkin/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/devilkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "demon-blooded-human",
+        "name": "Demon-Blooded Human",
+        "description": "Demon-Blooded Human communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/demon-blooded-human/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/demon-blooded-human/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/demon-blooded-human/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/demon-blooded-human/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/demon-blooded-human/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/demon-blooded-human/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/demon-blooded-human/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/demon-blooded-human/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/demon-blooded-human/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "fae",
+        "name": "Fae",
+        "description": "Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/fae/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/fae/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/fae/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/fae/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/fae/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/fae/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/fae/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/fae/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/fae/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "giant",
+        "name": "Giant",
+        "description": "Giant communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/giant/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/giant/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/giant/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/giant/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/giant/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/giant/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/giant/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/giant/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/giant/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "oni",
+        "name": "Oni",
+        "description": "Oni communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/oni/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/oni/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/oni/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/oni/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/oni/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/oni/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/oni/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/oni/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/oni/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "kitsune",
+        "name": "Kitsune",
+        "description": "Kitsune communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/kitsune/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/kitsune/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/kitsune/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/kitsune/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/kitsune/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/kitsune/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/kitsune/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/kitsune/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/kitsune/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dragonkin",
+        "name": "Dragonkin",
+        "description": "Dragonkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/dragonkin/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/dragonkin/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/dragonkin/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/dragonkin/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/dragonkin/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/dragonkin/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/dragonkin/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/dragonkin/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/dragonkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "vampire",
+        "name": "Vampire",
+        "description": "Vampire communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/vampire/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/vampire/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/vampire/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/vampire/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/vampire/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/vampire/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/vampire/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/vampire/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/vampire/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "werebeast",
+        "name": "Werebeast",
+        "description": "Werebeast communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/werebeast/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/werebeast/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/werebeast/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/werebeast/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/werebeast/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/werebeast/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/werebeast/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/werebeast/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/werebeast/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "golem-born",
+        "name": "Golem-Born",
+        "description": "Golem-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/golem-born/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/golem-born/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/golem-born/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/golem-born/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/golem-born/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/golem-born/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/golem-born/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/golem-born/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/golem-born/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "spiritfolk",
+        "name": "Spiritfolk",
+        "description": "Spiritfolk communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/spiritfolk/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/spiritfolk/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/spiritfolk/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/spiritfolk/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/spiritfolk/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/spiritfolk/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/spiritfolk/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/spiritfolk/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/spiritfolk/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "celestial",
+        "name": "Celestial",
+        "description": "Celestial communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/celestial/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/celestial/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/celestial/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/celestial/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/celestial/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/celestial/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/celestial/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/celestial/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/celestial/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "abyssal",
+        "name": "Abyssal",
+        "description": "Abyssal communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/abyssal/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/abyssal/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/abyssal/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/abyssal/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/abyssal/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/abyssal/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/abyssal/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/abyssal/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/abyssal/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "dryad",
+        "name": "Dryad",
+        "description": "Dryad communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/dryad/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/dryad/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/dryad/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/dryad/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/dryad/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/dryad/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/dryad/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/dryad/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/dryad/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "harpy",
+        "name": "Harpy",
+        "description": "Harpy communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/harpy/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/harpy/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/harpy/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/harpy/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/harpy/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/harpy/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/harpy/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/harpy/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/harpy/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "centaur",
+        "name": "Centaur",
+        "description": "Centaur communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/centaur/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/centaur/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/centaur/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/centaur/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/centaur/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/centaur/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/centaur/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/centaur/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/centaur/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "lamia",
+        "name": "Lamia",
+        "description": "Lamia communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/lamia/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/lamia/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/lamia/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/lamia/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/lamia/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/lamia/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/lamia/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/lamia/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/lamia/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "phoenix-born",
+        "name": "Phoenix-Born",
+        "description": "Phoenix-Born communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/phoenix-born/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/phoenix-born/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/phoenix-born/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/phoenix-born/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/phoenix-born/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/phoenix-born/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/phoenix-born/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/phoenix-born/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/phoenix-born/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "shadowkin",
+        "name": "Shadowkin",
+        "description": "Shadowkin communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/shadowkin/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/shadowkin/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/shadowkin/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/shadowkin/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/shadowkin/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/shadowkin/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/shadowkin/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/shadowkin/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/shadowkin/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "crystalborn",
+        "name": "Crystalborn",
+        "description": "Crystalborn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/crystalborn/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/crystalborn/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/crystalborn/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/crystalborn/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/crystalborn/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/crystalborn/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/crystalborn/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/crystalborn/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/crystalborn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "orchid-witch",
+        "name": "Orchid Witch",
+        "description": "Orchid Witch communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/orchid-witch/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/orchid-witch/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/orchid-witch/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/orchid-witch/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/orchid-witch/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/orchid-witch/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/orchid-witch/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/orchid-witch/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/orchid-witch/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "rose-knight",
+        "name": "Rose Knight",
+        "description": "Rose Knight communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/rose-knight/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/rose-knight/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/rose-knight/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/rose-knight/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/rose-knight/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/rose-knight/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/rose-knight/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/rose-knight/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/rose-knight/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "silk-automaton",
+        "name": "Silk Automaton",
+        "description": "Silk Automaton communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/silk-automaton/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/silk-automaton/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/silk-automaton/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/silk-automaton/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/silk-automaton/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/silk-automaton/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/silk-automaton/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/silk-automaton/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/silk-automaton/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "star-djinn",
+        "name": "Star Djinn",
+        "description": "Star Djinn communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/star-djinn/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/star-djinn/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/star-djinn/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/star-djinn/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/star-djinn/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/star-djinn/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/star-djinn/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/star-djinn/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/star-djinn/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "nightmare-noble",
+        "name": "Nightmare Noble",
+        "description": "Nightmare Noble communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/nightmare-noble/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/nightmare-noble/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/nightmare-noble/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/nightmare-noble/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/nightmare-noble/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/nightmare-noble/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/nightmare-noble/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/nightmare-noble/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/nightmare-noble/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "leviathan-touched",
+        "name": "Leviathan-Touched",
+        "description": "Leviathan-Touched communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/leviathan-touched/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/leviathan-touched/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/leviathan-touched/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/leviathan-touched/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/leviathan-touched/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/leviathan-touched/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/leviathan-touched/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/leviathan-touched/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/leviathan-touched/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "pearl-oracle",
+        "name": "Pearl Oracle",
+        "description": "Pearl Oracle communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/pearl-oracle/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/pearl-oracle/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/pearl-oracle/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/pearl-oracle/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/pearl-oracle/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/pearl-oracle/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/pearl-oracle/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/pearl-oracle/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/pearl-oracle/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "moth-fae",
+        "name": "Moth Fae",
+        "description": "Moth Fae communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/moth-fae/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/moth-fae/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/moth-fae/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/moth-fae/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/moth-fae/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/moth-fae/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/moth-fae/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/moth-fae/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/moth-fae/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "thunder-nymph",
+        "name": "Thunder Nymph",
+        "description": "Thunder Nymph communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/thunder-nymph/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/thunder-nymph/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/thunder-nymph/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/thunder-nymph/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/thunder-nymph/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/thunder-nymph/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/thunder-nymph/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/thunder-nymph/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/thunder-nymph/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "marble-titan",
+        "name": "Marble Titan",
+        "description": "Marble Titan communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/marble-titan/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/marble-titan/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/marble-titan/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/marble-titan/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/marble-titan/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/marble-titan/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/marble-titan/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/marble-titan/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/marble-titan/gallery/04.png"
+          ]
+        }
+      },
+      {
+        "id": "glass-sprite",
+        "name": "Glass Sprite",
+        "description": "Glass Sprite communities appear across the atlas with local variants, unique fashion, professions, settlement roles, and spiritual relationships to glamour, vows, beasts, and court magic.",
+        "images": {
+          "real": "assets/images/adultAnimeFantasy/races/glass-sprite/real.png",
+          "anime": "assets/images/adultAnimeFantasy/races/glass-sprite/anime.png",
+          "nineties": "assets/images/adultAnimeFantasy/races/glass-sprite/90s.png",
+          "pixel": "assets/images/adultAnimeFantasy/races/glass-sprite/pixel.png",
+          "icon": "assets/images/adultAnimeFantasy/races/glass-sprite/icon.png",
+          "gallery": [
+            "assets/images/adultAnimeFantasy/races/glass-sprite/gallery/01.png",
+            "assets/images/adultAnimeFantasy/races/glass-sprite/gallery/02.png",
+            "assets/images/adultAnimeFantasy/races/glass-sprite/gallery/03.png",
+            "assets/images/adultAnimeFantasy/races/glass-sprite/gallery/04.png"
+          ]
+        }
+      }
+    ],
+    "professions": [
+      {
+        "id": "magic-swordsman",
+        "name": "Magic Swordsman",
+        "description": "Magic Swordsman is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "summoner",
+        "name": "Summoner",
+        "description": "Summoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "beast-tamer",
+        "name": "Beast Tamer",
+        "description": "Beast Tamer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "rune-knight",
+        "name": "Rune Knight",
+        "description": "Rune Knight is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "moon-priest",
+        "name": "Moon Priest",
+        "description": "Moon Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "demon-binder",
+        "name": "Demon Binder",
+        "description": "Demon Binder is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "fae-diplomat",
+        "name": "Fae Diplomat",
+        "description": "Fae Diplomat is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "arcane-duelist",
+        "name": "Arcane Duelist",
+        "description": "Arcane Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "glamour-weaver",
+        "name": "Glamour Weaver",
+        "description": "Glamour Weaver is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "spirit-doctor",
+        "name": "Spirit Doctor",
+        "description": "Spirit Doctor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "shadow-dancer",
+        "name": "Shadow Dancer",
+        "description": "Shadow Dancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "crystal-archer",
+        "name": "Crystal Archer",
+        "description": "Crystal Archer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "holy-pyromancer",
+        "name": "Holy Pyromancer",
+        "description": "Holy Pyromancer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "abyssal-warden",
+        "name": "Abyssal Warden",
+        "description": "Abyssal Warden is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "court-assassin",
+        "name": "Court Assassin",
+        "description": "Court Assassin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "dream-cartographer",
+        "name": "Dream Cartographer",
+        "description": "Dream Cartographer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "storm-rider",
+        "name": "Storm Rider",
+        "description": "Storm Rider is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "pearl-sorcerer",
+        "name": "Pearl Sorcerer",
+        "description": "Pearl Sorcerer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "bloodless-duelist",
+        "name": "Bloodless Duelist",
+        "description": "Bloodless Duelist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "oracle-general",
+        "name": "Oracle General",
+        "description": "Oracle General is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "illusion-bard",
+        "name": "Illusion Bard",
+        "description": "Illusion Bard is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "war-alchemist",
+        "name": "War Alchemist",
+        "description": "War Alchemist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "silk-monk",
+        "name": "Silk Monk",
+        "description": "Silk Monk is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "dragon-herald",
+        "name": "Dragon Herald",
+        "description": "Dragon Herald is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "rose-paladin",
+        "name": "Rose Paladin",
+        "description": "Rose Paladin is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "void-harpist",
+        "name": "Void Harpist",
+        "description": "Void Harpist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "leviathan-priest",
+        "name": "Leviathan Priest",
+        "description": "Leviathan Priest is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "lace-inquisitor",
+        "name": "Lace Inquisitor",
+        "description": "Lace Inquisitor is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "coven-scholar",
+        "name": "Coven Scholar",
+        "description": "Coven Scholar is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "mirror-fencer",
+        "name": "Mirror Fencer",
+        "description": "Mirror Fencer is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "oathbreaker-hunter",
+        "name": "Oathbreaker Hunter",
+        "description": "Oathbreaker Hunter is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "star-navigator",
+        "name": "Star Navigator",
+        "description": "Star Navigator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "cathedral-smith",
+        "name": "Cathedral Smith",
+        "description": "Cathedral Smith is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "garden-sentinel",
+        "name": "Garden Sentinel",
+        "description": "Garden Sentinel is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "rift-broker",
+        "name": "Rift Broker",
+        "description": "Rift Broker is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "chalice-witch",
+        "name": "Chalice Witch",
+        "description": "Chalice Witch is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "perfume-poisoner",
+        "name": "Perfume Poisoner",
+        "description": "Perfume Poisoner is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "bone-archivist",
+        "name": "Bone Archivist",
+        "description": "Bone Archivist is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "crown-mystic",
+        "name": "Crown Mystic",
+        "description": "Crown Mystic is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      },
+      {
+        "id": "velvet-gladiator",
+        "name": "Velvet Gladiator",
+        "description": "Velvet Gladiator is a mature fantasy profession combining social role, combat style, spiritual discipline, and visual identity."
+      }
+    ]
+  },
+  "largeSectionsSplitSeparately": {
+    "globalBestiary": 106,
+    "continents": 18,
+    "hiddenTranscendentBeast": 17
+  }
+}

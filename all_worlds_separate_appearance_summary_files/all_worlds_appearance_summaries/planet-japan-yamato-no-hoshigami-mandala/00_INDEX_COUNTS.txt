@@ -1,0 +1,22 @@
+# Planet Japan — Yamato no Hoshigami Mandala
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: Planet Japan — Yamato no Hoshigami Mandala
+Source: planet_japan_yamato_hoshigami_mandala_package.zip
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 29880
+- armies: 3150
+- beastHumanForms: 124
+- beasts: 557
+- continents: 18
+- countries: 450
+- fauna: 2250
+- flora: 2250
+- keyLocations: 13500
+- masterCatalogItems: 1088
+- professions: 75
+- races: 87
+- regions: 90
+- settlements: 9000

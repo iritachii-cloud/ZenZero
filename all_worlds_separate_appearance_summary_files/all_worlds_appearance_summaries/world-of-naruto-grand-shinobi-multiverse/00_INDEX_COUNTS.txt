@@ -1,0 +1,20 @@
+# World of Naruto — Grand Shinobi Multiverse
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+World label: World of Naruto — Grand Shinobi Multiverse
+Source: world_of_naruto_grand_shinobi_multiverse_deep_appearance.json
+Mode: fast full-appearance extraction with compact environment counts
+
+Counts:
+- appearanceEntities: 6348
+- armies: 3150
+- beasts: 559
+- continents: 18
+- countries: 451
+- fauna: 3600
+- flora: 3600
+- keyLocations: 13500
+- professions: 40
+- races: 96
+- regions: 90
+- settlements: 9000

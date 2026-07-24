@@ -1,0 +1,2689 @@
+{
+  "splitPackage": "World of Mortal Kombat Grand Realms — Pretty Formatted Split Parts",
+  "sourceFile": "world_of_mortal_kombat_grand_realms_atlas.json",
+  "note": "Created and split into smaller valid JSON files.",
+  "partNumber": 9,
+  "partName": "realmContinents_09_Black Dragon Crime Territories",
+  "sectionKey": "realmContinents",
+  "sectionIndex": 9,
+  "sectionTotal": 18,
+  "realmContinent": {
+    "id": "black_dragon_crime_territories",
+    "name": "Black Dragon Crime Territories",
+    "realm": "Earthrealm / Criminal Underworld",
+    "order": 9,
+    "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+    "summary": "Black Dragon Crime Territories is a realm-continent built around neon warehouses, desert arms markets, fight pits, smuggler docks. Character records use explicit timeline/version labels to avoid duplicate names.",
+    "primaryCharacterAnchors": [
+      {
+        "id": "kano",
+        "name": "Kano — Black Dragon Boss (Original Timeline)",
+        "baseName": "Kano",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Crime lord"
+      },
+      {
+        "id": "kabal",
+        "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+        "baseName": "Kabal",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Speedster mercenary"
+      },
+      {
+        "id": "tremor",
+        "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+        "baseName": "Tremor",
+        "version": "Original timeline",
+        "realm": "Earthrealm / Black Dragon",
+        "role": "Geomancer"
+      },
+      {
+        "id": "erron",
+        "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+        "baseName": "Erron Black",
+        "version": "Original timeline",
+        "realm": "Outworld",
+        "role": "Gunslinger"
+      }
+    ],
+    "regions": [
+      {
+        "id": "black_dragon_crime_territories_region_1",
+        "name": "Black Dragon Crime Territories — Tournament Gate",
+        "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+        "countries": [
+          {
+            "id": "black_dragon_crime_territories_country_1_1",
+            "name": "Black Dragon Crime Territories Citadel",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Citadel",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Citadel",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_1_1",
+                "name": "Black Dragon Crime Territories Citadel Kombat Guard",
+                "leader": {
+                  "id": "tremor",
+                  "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "baseName": "Tremor",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Citadel Kombat Guard",
+                  "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                  "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tremor Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tremor",
+                    "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Citadel Arena",
+              "Black Dragon Crime Territories Citadel Portal Gate",
+              "Black Dragon Crime Territories Citadel Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_1_2",
+            "name": "Black Dragon Crime Territories Province",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Province",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Province",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_1_2",
+                "name": "Black Dragon Crime Territories Province Kombat Guard",
+                "leader": {
+                  "id": "erron",
+                  "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "baseName": "Erron Black",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Black Dragon Crime Territories Province Kombat Guard",
+                  "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                  "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Erron Black Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Erron Black",
+                    "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Province Arena",
+              "Black Dragon Crime Territories Province Portal Gate",
+              "Black Dragon Crime Territories Province Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_1_3",
+            "name": "Black Dragon Crime Territories Arena-State",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Arena-State",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Black Dragon Crime Territories Arena-State",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_1_3",
+                "name": "Black Dragon Crime Territories Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kano",
+                  "name": "Kano — Black Dragon Boss (Original Timeline)",
+                  "baseName": "Kano",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Arena-State Kombat Guard",
+                  "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                  "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kano Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kano",
+                    "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Arena-State Arena",
+              "Black Dragon Crime Territories Arena-State Portal Gate",
+              "Black Dragon Crime Territories Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "black_dragon_crime_territories_monster_1_1",
+            "name": "Black Dragon Crime Territories Realm Beast 1-1",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_1_2",
+            "name": "Black Dragon Crime Territories Realm Beast 1-2",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_1_3",
+            "name": "Black Dragon Crime Territories Realm Beast 1-3",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "black_dragon_crime_territories_region_2",
+        "name": "Black Dragon Crime Territories — Royal Arena",
+        "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+        "countries": [
+          {
+            "id": "black_dragon_crime_territories_country_2_1",
+            "name": "Black Dragon Crime Territories Citadel",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Citadel",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Citadel",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_2_1",
+                "name": "Black Dragon Crime Territories Citadel Kombat Guard",
+                "leader": {
+                  "id": "erron",
+                  "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "baseName": "Erron Black",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Black Dragon Crime Territories Citadel Kombat Guard",
+                  "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                  "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Erron Black Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Erron Black",
+                    "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Citadel Arena",
+              "Black Dragon Crime Territories Citadel Portal Gate",
+              "Black Dragon Crime Territories Citadel Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_2_2",
+            "name": "Black Dragon Crime Territories Province",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Province",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Black Dragon Crime Territories Province",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_2_2",
+                "name": "Black Dragon Crime Territories Province Kombat Guard",
+                "leader": {
+                  "id": "kano",
+                  "name": "Kano — Black Dragon Boss (Original Timeline)",
+                  "baseName": "Kano",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Province Kombat Guard",
+                  "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                  "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kano Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kano",
+                    "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Province Arena",
+              "Black Dragon Crime Territories Province Portal Gate",
+              "Black Dragon Crime Territories Province Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_2_3",
+            "name": "Black Dragon Crime Territories Arena-State",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Black Dragon Crime Territories Arena-State",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Arena-State",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_2_3",
+                "name": "Black Dragon Crime Territories Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kabal",
+                  "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "baseName": "Kabal",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Arena-State Kombat Guard",
+                  "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                  "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kabal Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kabal",
+                    "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Arena-State Arena",
+              "Black Dragon Crime Territories Arena-State Portal Gate",
+              "Black Dragon Crime Territories Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "black_dragon_crime_territories_monster_2_1",
+            "name": "Black Dragon Crime Territories Realm Beast 2-1",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_2_2",
+            "name": "Black Dragon Crime Territories Realm Beast 2-2",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_2_3",
+            "name": "Black Dragon Crime Territories Realm Beast 2-3",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "black_dragon_crime_territories_region_3",
+        "name": "Black Dragon Crime Territories — Forbidden Shrine",
+        "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+        "countries": [
+          {
+            "id": "black_dragon_crime_territories_country_3_1",
+            "name": "Black Dragon Crime Territories Citadel",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Citadel",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Black Dragon Crime Territories Citadel",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_3_1",
+                "name": "Black Dragon Crime Territories Citadel Kombat Guard",
+                "leader": {
+                  "id": "kano",
+                  "name": "Kano — Black Dragon Boss (Original Timeline)",
+                  "baseName": "Kano",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Citadel Kombat Guard",
+                  "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                  "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kano Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kano",
+                    "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Citadel Arena",
+              "Black Dragon Crime Territories Citadel Portal Gate",
+              "Black Dragon Crime Territories Citadel Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_3_2",
+            "name": "Black Dragon Crime Territories Province",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Black Dragon Crime Territories Province",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Province",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_3_2",
+                "name": "Black Dragon Crime Territories Province Kombat Guard",
+                "leader": {
+                  "id": "kabal",
+                  "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "baseName": "Kabal",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Province Kombat Guard",
+                  "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                  "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kabal Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kabal",
+                    "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Province Arena",
+              "Black Dragon Crime Territories Province Portal Gate",
+              "Black Dragon Crime Territories Province Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_3_3",
+            "name": "Black Dragon Crime Territories Arena-State",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Arena-State",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Arena-State",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_3_3",
+                "name": "Black Dragon Crime Territories Arena-State Kombat Guard",
+                "leader": {
+                  "id": "tremor",
+                  "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "baseName": "Tremor",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Arena-State Kombat Guard",
+                  "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                  "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tremor Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tremor",
+                    "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Arena-State Arena",
+              "Black Dragon Crime Territories Arena-State Portal Gate",
+              "Black Dragon Crime Territories Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "black_dragon_crime_territories_monster_3_1",
+            "name": "Black Dragon Crime Territories Realm Beast 3-1",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_3_2",
+            "name": "Black Dragon Crime Territories Realm Beast 3-2",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_3_3",
+            "name": "Black Dragon Crime Territories Realm Beast 3-3",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "black_dragon_crime_territories_region_4",
+        "name": "Black Dragon Crime Territories — War Camp",
+        "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+        "countries": [
+          {
+            "id": "black_dragon_crime_territories_country_4_1",
+            "name": "Black Dragon Crime Territories Citadel",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Ruler of Black Dragon Crime Territories Citadel",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Citadel",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_4_1",
+                "name": "Black Dragon Crime Territories Citadel Kombat Guard",
+                "leader": {
+                  "id": "kabal",
+                  "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "baseName": "Kabal",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Citadel Kombat Guard",
+                  "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                  "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kabal Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kabal",
+                    "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Citadel Arena",
+              "Black Dragon Crime Territories Citadel Portal Gate",
+              "Black Dragon Crime Territories Citadel Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_4_2",
+            "name": "Black Dragon Crime Territories Province",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Province",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Province",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_4_2",
+                "name": "Black Dragon Crime Territories Province Kombat Guard",
+                "leader": {
+                  "id": "tremor",
+                  "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "baseName": "Tremor",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Province Kombat Guard",
+                  "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                  "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tremor Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tremor",
+                    "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Province Arena",
+              "Black Dragon Crime Territories Province Portal Gate",
+              "Black Dragon Crime Territories Province Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_4_3",
+            "name": "Black Dragon Crime Territories Arena-State",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Arena-State",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Arena-State",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_4_3",
+                "name": "Black Dragon Crime Territories Arena-State Kombat Guard",
+                "leader": {
+                  "id": "erron",
+                  "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "baseName": "Erron Black",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Black Dragon Crime Territories Arena-State Kombat Guard",
+                  "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                  "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Erron Black Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Erron Black",
+                    "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Arena-State Arena",
+              "Black Dragon Crime Territories Arena-State Portal Gate",
+              "Black Dragon Crime Territories Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "black_dragon_crime_territories_monster_4_1",
+            "name": "Black Dragon Crime Territories Realm Beast 4-1",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_4_2",
+            "name": "Black Dragon Crime Territories Realm Beast 4-2",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_4_3",
+            "name": "Black Dragon Crime Territories Realm Beast 4-3",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "boss"
+          }
+        ]
+      },
+      {
+        "id": "black_dragon_crime_territories_region_5",
+        "name": "Black Dragon Crime Territories — Portal Market",
+        "theme": "neon warehouses, desert arms markets, fight pits, smuggler docks",
+        "countries": [
+          {
+            "id": "black_dragon_crime_territories_country_5_1",
+            "name": "Black Dragon Crime Territories Citadel",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kano",
+                "name": "Kano — Black Dragon Boss (Original Timeline)",
+                "baseName": "Kano",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Citadel",
+                "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "dual sai"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kano Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kano",
+                  "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Citadel",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_5_1",
+                "name": "Black Dragon Crime Territories Citadel Kombat Guard",
+                "leader": {
+                  "id": "tremor",
+                  "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "baseName": "Tremor",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Citadel Kombat Guard",
+                  "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                  "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "fire chain"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Tremor Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Tremor",
+                    "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "kunai spear",
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Citadel Arena",
+              "Black Dragon Crime Territories Citadel Portal Gate",
+              "Black Dragon Crime Territories Citadel Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_5_2",
+            "name": "Black Dragon Crime Territories Province",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "kabal",
+                "name": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                "baseName": "Kabal",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Province",
+                "personality": "Kabal — Hook-Sword Speedster (Original Timeline) is treated as a unique identity, not a duplicate of another Kabal version.",
+                "background": "Version-specific record for Kabal inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Kabal — Hook-Sword Speedster (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Kabal Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Kabal",
+                  "displayName": "Kabal — Hook-Sword Speedster (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Champion of Black Dragon Crime Territories Province",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_5_2",
+                "name": "Black Dragon Crime Territories Province Kombat Guard",
+                "leader": {
+                  "id": "erron",
+                  "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "baseName": "Erron Black",
+                  "version": "Original timeline",
+                  "realm": "Outworld",
+                  "role": "Army Leader of Black Dragon Crime Territories Province Kombat Guard",
+                  "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                  "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "bone blade"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Erron Black Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Erron Black",
+                    "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Outworld"
+                  }
+                },
+                "weapons": [
+                  "razor hat",
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Province Arena",
+              "Black Dragon Crime Territories Province Portal Gate",
+              "Black Dragon Crime Territories Province Armory"
+            ]
+          },
+          {
+            "id": "black_dragon_crime_territories_country_5_3",
+            "name": "Black Dragon Crime Territories Arena-State",
+            "government": "Earthrealm / Criminal Underworld kombat hierarchy",
+            "rulers": [
+              {
+                "id": "tremor",
+                "name": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                "baseName": "Tremor",
+                "version": "Original timeline",
+                "realm": "Earthrealm / Black Dragon",
+                "role": "Ruler of Black Dragon Crime Territories Arena-State",
+                "personality": "Tremor — Black Dragon Geomancer (Original Timeline) is treated as a unique identity, not a duplicate of another Tremor version.",
+                "background": "Version-specific record for Tremor inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Tremor — Black Dragon Geomancer (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as fire chain, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "fire chain"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Tremor Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Tremor",
+                  "displayName": "Tremor — Black Dragon Geomancer (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon"
+                }
+              }
+            ],
+            "heroes": [
+              {
+                "id": "erron",
+                "name": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                "baseName": "Erron Black",
+                "version": "Original timeline",
+                "realm": "Outworld",
+                "role": "Champion of Black Dragon Crime Territories Arena-State",
+                "personality": "Erron Black — Outworld Gunslinger (Original Timeline) is treated as a unique identity, not a duplicate of another Erron Black version.",
+                "background": "Version-specific record for Erron Black inside the Mortal Kombat Grand Realms atlas.",
+                "deepAppearanceProfile": {
+                  "unifiedAppearanceParagraph": "Erron Black — Outworld Gunslinger (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as bone blade, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                  "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                  "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                  "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                  "feet": "boots, tabi, armored sandals, or greaves",
+                  "weapon": "bone blade"
+                },
+                "abilities": {
+                  "passive": {
+                    "name": "Erron Black Original timeline Presence"
+                  },
+                  "basicMoves": [
+                    {
+                      "name": "realm strike"
+                    },
+                    {
+                      "name": "guard breaker"
+                    }
+                  ],
+                  "specialMove": {
+                    "name": "signature kombat art"
+                  },
+                  "rareAbility": {
+                    "name": "realm aura release"
+                  },
+                  "ultimate": {
+                    "name": "dragon-mark finisher, non-graphic description"
+                  }
+                },
+                "uniqueVariantIdentity": {
+                  "baseName": "Erron Black",
+                  "displayName": "Erron Black — Outworld Gunslinger (Original Timeline)",
+                  "version": "Original timeline",
+                  "realm": "Outworld"
+                }
+              }
+            ],
+            "armies": [
+              {
+                "id": "black_dragon_crime_territories_army_5_3",
+                "name": "Black Dragon Crime Territories Arena-State Kombat Guard",
+                "leader": {
+                  "id": "kano",
+                  "name": "Kano — Black Dragon Boss (Original Timeline)",
+                  "baseName": "Kano",
+                  "version": "Original timeline",
+                  "realm": "Earthrealm / Black Dragon",
+                  "role": "Army Leader of Black Dragon Crime Territories Arena-State Kombat Guard",
+                  "personality": "Kano — Black Dragon Boss (Original Timeline) is treated as a unique identity, not a duplicate of another Kano version.",
+                  "background": "Version-specific record for Kano inside the Mortal Kombat Grand Realms atlas.",
+                  "deepAppearanceProfile": {
+                    "unifiedAppearanceParagraph": "Kano — Black Dragon Boss (Original Timeline), head marked by Original timeline identity, focused eyes, realm-shaped hairstyle or headwear, upper body athletic with layered martial armor, straps, bracers, clan or realm symbols, lower body reinforced with trousers, sashes, belts, shin guards, pouches, or ceremonial armor, feet in combat boots, ninja tabi, armored sandals, or heavy greaves, weapon as dual sai, aura drawn from neon warehouses, desert arms markets, fight pits, smuggler docks, cinematic dark martial fantasy style, non-graphic but intense tournament presence.",
+                    "head": "realm-styled hair or headwear, sharp eyes, battle-focused expression",
+                    "upperBody": "athletic armored martial layers, bracers, straps, symbolic chest gear",
+                    "lowerBody": "reinforced pants or battle skirt elements, belts, shin guards, utility pieces",
+                    "feet": "boots, tabi, armored sandals, or greaves",
+                    "weapon": "dual sai"
+                  },
+                  "abilities": {
+                    "passive": {
+                      "name": "Kano Original timeline Presence"
+                    },
+                    "basicMoves": [
+                      {
+                        "name": "realm strike"
+                      },
+                      {
+                        "name": "guard breaker"
+                      }
+                    ],
+                    "specialMove": {
+                      "name": "signature kombat art"
+                    },
+                    "rareAbility": {
+                      "name": "realm aura release"
+                    },
+                    "ultimate": {
+                      "name": "dragon-mark finisher, non-graphic description"
+                    }
+                  },
+                  "uniqueVariantIdentity": {
+                    "baseName": "Kano",
+                    "displayName": "Kano — Black Dragon Boss (Original Timeline)",
+                    "version": "Original timeline",
+                    "realm": "Earthrealm / Black Dragon"
+                  }
+                },
+                "weapons": [
+                  "war fan",
+                  "war hammer",
+                  "hook swords",
+                  "ice blade",
+                  "fire chain"
+                ],
+                "battleDoctrine": "Tournament duels, portal defense, realm warfare, and champion escort."
+              }
+            ],
+            "notableLocations": [
+              "Black Dragon Crime Territories Arena-State Arena",
+              "Black Dragon Crime Territories Arena-State Portal Gate",
+              "Black Dragon Crime Territories Arena-State Armory"
+            ]
+          }
+        ],
+        "monsters": [
+          {
+            "id": "black_dragon_crime_territories_monster_5_1",
+            "name": "Black Dragon Crime Territories Realm Beast 5-1",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "minor"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_5_2",
+            "name": "Black Dragon Crime Territories Realm Beast 5-2",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "elite"
+          },
+          {
+            "id": "black_dragon_crime_territories_monster_5_3",
+            "name": "Black Dragon Crime Territories Realm Beast 5-3",
+            "appearance": "Non-graphic arena beast shaped by neon warehouses, desert arms markets, fight pits, smuggler docks.",
+            "threatLevel": "boss"
+          }
+        ]
+      }
+    ],
+    "signatureArenas": [
+      "Black Dragon Crime Territories Grand Arena",
+      "Black Dragon Crime Territories Portal Bridge",
+      "Black Dragon Crime Territories Training Yard"
+    ],
+    "realmRules": [
+      "Every duplicate mantle needs a version label.",
+      "Safe non-graphic appearance descriptions.",
+      "Original, New Era, cyber, titan, and shadow variants remain separate."
+    ]
+  }
+}

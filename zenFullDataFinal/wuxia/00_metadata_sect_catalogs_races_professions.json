@@ -1,0 +1,259 @@
+{
+  "splitPackage": "Land of Dawn — Wuxia Panda Grand Heavenly Sects — Pretty Formatted Split Parts",
+  "sourceFile": "land_of_dawn_wuxia_panda_grand_heavenly_sects_atlas.json",
+  "note": "Split into smaller valid JSON files. Every file is formatted with indentation and line breaks.",
+  "partNumber": 0,
+  "partName": "metadata_sect_catalogs_races_professions",
+  "topLevelData": {
+    "id": "land_of_dawn_wuxia_panda_grand_heavenly_sects",
+    "name": "Land of Dawn — Wuxia Panda Grand Heavenly Sects",
+    "coolTitle": "Heavenly Panda Sects of Phoenix, Dragon, Tiger, Tortoise, and Qilin",
+    "subtitle": "A massive Land of Dawn wuxia/xianxia panda fantasy atlas with sects, gods, demons, kingdoms, armies, beasts, races, and cultivation ranks",
+    "canonStatus": "Transformative fan-world atlas for creative organization and appearance reference.",
+    "safetyAndStyleRule": "All humanoid designs are adult-coded, heroic, attractive, and fantasy-stylized without nudity or explicit sexual content. Dark demon/beast elements are mythic and non-graphic.",
+    "sourceGroundingNotes": [
+      "The Four Symbols/Four Mythological Creatures tradition supports Azure Dragon, Vermilion Bird/Phoenix, White Tiger, and Black Tortoise as directional celestial beasts.",
+      "The Yellow/Golden Dragon is commonly used as the central/earth counterpart in five-direction/five-phase symbolism.",
+      "Xianxia-style worldbuilding uses cultivation, qi, immortals, gods, demons, sects, alchemy, martial arts, and mythic beasts as genre motifs."
+    ],
+    "worldScale": {
+      "surfaceContinents": 10,
+      "underwaterContinents": 5,
+      "undergroundContinents": 3,
+      "regionsPerContinent": 5,
+      "countriesPerRegion": 5,
+      "rulersPerCountry": "2, one male and one female",
+      "heroesPerCountry": "5, one male and four female",
+      "armiesPerCountry": 7,
+      "generalsPerArmy": "7, two male and five female",
+      "settlementsPerCountry": 20,
+      "keyLocationsPerCountry": 30
+    },
+    "uniqueNamePolicy": {
+      "rule": "No repeated display names. Every generated person, god, demon, ruler, hero, general, beast, army, country, settlement, and key location has a unique display name.",
+      "sectRule": "Sect titles can repeat as affiliations, but display names of individual entities never repeat."
+    },
+    "greatSectCatalog": [
+      {
+        "symbol": "Vermilion Phoenix",
+        "element": "Fire / Rebirth",
+        "virtue": "righteous rebirth, sword grace, healing flame",
+        "style": "flame-feather swords, phoenix wings, scarlet robes, lotus crowns",
+        "sectName": "Divine Phoenix Sect"
+      },
+      {
+        "symbol": "Azure Dragon",
+        "element": "Wood / Spring Thunder",
+        "virtue": "growth, medicine, thunder roots, eastern guardianship",
+        "style": "dragon-scale sleeves, jade spears, vine talismans, cloud steps",
+        "sectName": "Azure Dragon Sect"
+      },
+      {
+        "symbol": "Black Dragon",
+        "element": "Shadow Water / Eclipse",
+        "virtue": "forbidden wisdom, abyss pressure, dark rain, oathbound secrecy",
+        "style": "black jade armor, eclipse masks, shadow sabers, ink-dragon cloaks",
+        "sectName": "Black Dragon Sect"
+      },
+      {
+        "symbol": "White Tiger",
+        "element": "Metal / Autumn War",
+        "virtue": "courage, killing intent discipline, justice, weapon purity",
+        "style": "white-gold armor, tiger-claw gauntlets, metal qi halos, battle sashes",
+        "sectName": "White Tiger Sect"
+      },
+      {
+        "symbol": "Black Tortoise",
+        "element": "Water / Winter Shield",
+        "virtue": "defense, endurance, formation arrays, ancient protection",
+        "style": "shell-shield robes, basalt armor, water seals, tortoise talismans",
+        "sectName": "Black Tortoise Sect"
+      },
+      {
+        "symbol": "Yellow/Golden Dragon",
+        "element": "Earth / Imperial Balance",
+        "virtue": "central harmony, emperor qi, mountain law, sovereign cultivation",
+        "style": "gold-dragon robes, mountain crowns, imperial staves, earth mandalas",
+        "sectName": "Golden Dragon Sect"
+      },
+      {
+        "symbol": "Jade Panda",
+        "element": "Chi / Bamboo Balance",
+        "virtue": "humility, food alchemy, soft power, inner peace",
+        "style": "jade beads, bamboo staffs, rounded armor, dumpling spirit charms",
+        "sectName": "Jade Panda Sect"
+      },
+      {
+        "symbol": "Scarlet Crane",
+        "element": "Air / Red Cloud",
+        "virtue": "speed, elegance, healing wind, aerial swordplay",
+        "style": "feather capes, red-white robes, sky swords, crane-wing fans",
+        "sectName": "Scarlet Crane Sect"
+      },
+      {
+        "symbol": "Nine-Tail Moon Fox",
+        "element": "Illusion / Lunar Spirit",
+        "virtue": "cleverness, illusions, diplomacy, dream cultivation",
+        "style": "moon veils, silver fox masks, illusion bells, lotus ribbons",
+        "sectName": "Moon Fox Sect"
+      },
+      {
+        "symbol": "Thunder Qilin",
+        "element": "Lightning / Sacred Beast Law",
+        "virtue": "judgment, beast taming, storm vows, noble ferocity",
+        "style": "qilin horn helms, thunder drums, storm spears, blue-gold armor",
+        "sectName": "Thunder Qilin Sect"
+      },
+      {
+        "symbol": "Pearl Naga",
+        "element": "Water / Serpent Wisdom",
+        "virtue": "undersea wisdom, poison medicine, pearl divination",
+        "style": "pearl crowns, wave robes, tridents, serpent armlets",
+        "sectName": "Pearl Naga Sect"
+      },
+      {
+        "symbol": "Iron Mantis",
+        "element": "Metal / Precision",
+        "virtue": "precision, underforge craft, tiny-force perfection",
+        "style": "mantis blades, gear beads, underforge belts, iron prayer rings",
+        "sectName": "Iron Mantis Sect"
+      }
+    ],
+    "raceCatalog": [
+      "Giant Panda",
+      "Red Panda",
+      "Spirit Panda",
+      "Celestial Panda",
+      "Bamboo Elf",
+      "Moon Elf",
+      "River Elf",
+      "Jade High Elf",
+      "Mountain Dwarf",
+      "Iron Dwarf",
+      "Terracotta Dwarf",
+      "Cloud Fairy",
+      "Giant Fairy",
+      "Lotus Dryad",
+      "Mushroom Sprite",
+      "Wizard Human",
+      "Mage Human",
+      "Summoner Human",
+      "Beast Tamer Human",
+      "Magic Swordsman Human",
+      "Spirit Monk Human",
+      "Deva",
+      "Yaksha",
+      "Asura",
+      "Rakshasa",
+      "Oni",
+      "Angel",
+      "Devil",
+      "Demon Fox",
+      "Nine-Tail Kitsune",
+      "Azure Dragonkin",
+      "Black Dragonkin",
+      "Golden Dragonkin",
+      "White Tiger Beastkin",
+      "Black Tortoise Beastkin",
+      "Divine Phoenix Harpy",
+      "Scarlet Crane Aerial",
+      "Thunder Qilin Kin",
+      "Pearl Naga",
+      "Jade Naga",
+      "Lotus Mermaid",
+      "Abyssal Carp Sage",
+      "Dragon Turtle Sage",
+      "Sea Serpent Noble",
+      "Coral Qilin",
+      "Crystal Goblin",
+      "Jade Automaton",
+      "Stone Golem",
+      "Spirit Rabbit",
+      "Moon Deer",
+      "Peacock Fae",
+      "Roc Harpy",
+      "Shadow Wraith",
+      "Soul Lantern Ghost",
+      "Demon Monk",
+      "Devil Cultivator",
+      "Immortal Alchemist",
+      "Dao Scholar",
+      "Chi Beast Hybrid",
+      "Celestial Kirin",
+      "Talisman Imp",
+      "Phoenix-Blood Human"
+    ],
+    "professionCatalog": [
+      "Sect Master",
+      "Young Master",
+      "Young Lady",
+      "Core Disciple",
+      "Inner Disciple",
+      "Outer Disciple",
+      "Elder",
+      "Grand Elder",
+      "Dao Lord",
+      "Sword Saint",
+      "Blade Tyrant",
+      "Spirit Monk",
+      "Rune Wizard",
+      "Talisman Mage",
+      "Formation Master",
+      "Pill Alchemist",
+      "Beast Tamer",
+      "Summoner",
+      "Magic Swordsman",
+      "Demon Hunter",
+      "Devil Binder",
+      "Angel Knight",
+      "Celestial Archer",
+      "Dragon Spear Master",
+      "Phoenix Fan Dancer",
+      "Tiger Claw Duelist",
+      "Tortoise Shieldmaster",
+      "Naga Trident Oracle",
+      "Underforge Smith",
+      "Fairy Healer",
+      "Illusionist",
+      "Poison Doctor",
+      "Chi Chef",
+      "Panda Guardian",
+      "Heavenly General",
+      "Demon General",
+      "Sect Assassin",
+      "Spirit Librarian",
+      "Wuxia Wanderer",
+      "Xianxia Cultivator"
+    ],
+    "rankSystem": {
+      "lowToMid": [
+        "F-",
+        "F",
+        "E+",
+        "B-"
+      ],
+      "high": [
+        "A-",
+        "A",
+        "A+",
+        "A",
+        "A+"
+      ],
+      "legendary": [
+        "S-",
+        "SS",
+        "SSS+"
+      ],
+      "supreme": [
+        "X-",
+        "X+"
+      ],
+      "hidden": "X-Transcendent",
+      "monsterHumanFormRule": "Beasts at S- rank and above can unlock adult human-like martial forms."
+    }
+  },
+  "largeSectionsSplitSeparately": {
+    "continents": 18,
+    "hiddenTranscendentBeast": 1
+  }
+}

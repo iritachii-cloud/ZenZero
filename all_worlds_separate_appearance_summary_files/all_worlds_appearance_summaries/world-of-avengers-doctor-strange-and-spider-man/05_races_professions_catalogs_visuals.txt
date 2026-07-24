@@ -1,0 +1,218 @@
+# World of Avengers, Doctor Strange, and Spider-Man
+Unified appearance summaries, each paragraph uses comma-separated details. Fast pass includes all appearance-bearing entities, all continents/regions/countries, all armies, and compact counts for settlements/key locations/flora/fauna.
+
+### Race / Species / Class — Human
+Human, category: Race / Species / Class, visual identity: Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Enhanced Human
+Enhanced Human, category: Race / Species / Class, visual identity: Enhanced Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Enhanced Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Super-Soldier
+Super-Soldier, category: Race / Species / Class, visual identity: Super-Soldier appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Super-Soldier appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mutate
+Mutate, category: Race / Species / Class, visual identity: Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Sorcerer
+Sorcerer, category: Race / Species / Class, visual identity: Sorcerer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Sorcerer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Mystic Adept
+Mystic Adept, category: Race / Species / Class, visual identity: Mystic Adept appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Mystic Adept appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Spider-Totem Bearer
+Spider-Totem Bearer, category: Race / Species / Class, visual identity: Spider-Totem Bearer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Spider-Totem Bearer appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Symbiote Host
+Symbiote Host, category: Race / Species / Class, visual identity: Symbiote Host appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Symbiote Host appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Asgardian
+Asgardian, category: Race / Species / Class, visual identity: Asgardian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Asgardian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Frost Giant
+Frost Giant, category: Race / Species / Class, visual identity: Frost Giant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Frost Giant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Elf
+Dark Elf, category: Race / Species / Class, visual identity: Dark Elf appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Dark Elf appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Olympian
+Olympian, category: Race / Species / Class, visual identity: Olympian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Olympian appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Wakandan
+Wakandan, category: Race / Species / Class, visual identity: Wakandan appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Wakandan appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Atlantean
+Atlantean, category: Race / Species / Class, visual identity: Atlantean appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Atlantean appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Kree
+Kree, category: Race / Species / Class, visual identity: Kree appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Kree appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Skrull
+Skrull, category: Race / Species / Class, visual identity: Skrull appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Skrull appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Eternal
+Eternal, category: Race / Species / Class, visual identity: Eternal appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Eternal appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Deviant
+Deviant, category: Race / Species / Class, visual identity: Deviant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Deviant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Synthezoid
+Synthezoid, category: Race / Species / Class, visual identity: Synthezoid appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Synthezoid appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — AI Construct
+AI Construct, category: Race / Species / Class, visual identity: AI Construct appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: AI Construct appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Gamma Mutate
+Gamma Mutate, category: Race / Species / Class, visual identity: Gamma Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Gamma Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Quantum-Touched
+Quantum-Touched, category: Race / Species / Class, visual identity: Quantum-Touched appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Quantum-Touched appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Vampire
+Vampire, category: Race / Species / Class, visual identity: Vampire appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Vampire appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Demon-Bound
+Demon-Bound, category: Race / Species / Class, visual identity: Demon-Bound appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Demon-Bound appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Astral Spirit
+Astral Spirit, category: Race / Species / Class, visual identity: Astral Spirit appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Astral Spirit appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Celestial Shard
+Celestial Shard, category: Race / Species / Class, visual identity: Celestial Shard appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Celestial Shard appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Street-Level Human
+Street-Level Human, category: Race / Species / Class, visual identity: Street-Level Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Street-Level Human appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Web-Warrior Variant
+Web-Warrior Variant, category: Race / Species / Class, visual identity: Web-Warrior Variant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Web-Warrior Variant appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dark Dimension Noble
+Dark Dimension Noble, category: Race / Species / Class, visual identity: Dark Dimension Noble appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Dark Dimension Noble appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Dream-Realm Entity
+Dream-Realm Entity, category: Race / Species / Class, visual identity: Dream-Realm Entity appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Dream-Realm Entity appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Multiversal Traveler
+Multiversal Traveler, category: Race / Species / Class, visual identity: Multiversal Traveler appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Multiversal Traveler appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Race / Species / Class — Goblin-Tech Mutate
+Goblin-Tech Mutate, category: Race / Species / Class, visual identity: Goblin-Tech Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., landscape/body/structure: Goblin-Tech Mutate appears in this focused atlas as a race/species category for Avengers, mystic, cosmic, or Spider-Verse storytelling., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Avenger
+Avenger, category: Profession, visual identity: Avenger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Avenger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sorcerer Supreme
+Sorcerer Supreme, category: Profession, visual identity: Sorcerer Supreme is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Sorcerer Supreme is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Master of the Mystic Arts
+Master of the Mystic Arts, category: Profession, visual identity: Master of the Mystic Arts is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Master of the Mystic Arts is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Web-Slinger
+Web-Slinger, category: Profession, visual identity: Web-Slinger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Web-Slinger is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Symbiote Guardian
+Symbiote Guardian, category: Profession, visual identity: Symbiote Guardian is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Symbiote Guardian is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Armored Inventor
+Armored Inventor, category: Profession, visual identity: Armored Inventor is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Armored Inventor is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Super-Soldier Commander
+Super-Soldier Commander, category: Profession, visual identity: Super-Soldier Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Super-Soldier Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Gamma Scientist
+Gamma Scientist, category: Profession, visual identity: Gamma Scientist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Gamma Scientist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Quantum Operative
+Quantum Operative, category: Profession, visual identity: Quantum Operative is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Quantum Operative is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Street-Level Vigilante
+Street-Level Vigilante, category: Profession, visual identity: Street-Level Vigilante is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Street-Level Vigilante is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Panther Champion
+Panther Champion, category: Profession, visual identity: Panther Champion is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Panther Champion is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Cosmic Defender
+Cosmic Defender, category: Profession, visual identity: Cosmic Defender is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Cosmic Defender is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Asgardian Warrior
+Asgardian Warrior, category: Profession, visual identity: Asgardian Warrior is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Asgardian Warrior is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spy Assassin
+Spy Assassin, category: Profession, visual identity: Spy Assassin is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Spy Assassin is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Archer Specialist
+Archer Specialist, category: Profession, visual identity: Archer Specialist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Archer Specialist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chaos Mage
+Chaos Mage, category: Profession, visual identity: Chaos Mage is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Chaos Mage is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Synthezoid Philosopher
+Synthezoid Philosopher, category: Profession, visual identity: Synthezoid Philosopher is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Synthezoid Philosopher is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Portal Cartographer
+Portal Cartographer, category: Profession, visual identity: Portal Cartographer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Portal Cartographer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Sanctum Archivist
+Sanctum Archivist, category: Profession, visual identity: Sanctum Archivist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Sanctum Archivist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Reality Warder
+Reality Warder, category: Profession, visual identity: Reality Warder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Reality Warder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spider-Detective
+Spider-Detective, category: Profession, visual identity: Spider-Detective is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Spider-Detective is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Goblin Engineer
+Goblin Engineer, category: Profession, visual identity: Goblin Engineer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Goblin Engineer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Crime-Lord Strategist
+Crime-Lord Strategist, category: Profession, visual identity: Crime-Lord Strategist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Crime-Lord Strategist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Machine Cultist
+Machine Cultist, category: Profession, visual identity: Machine Cultist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Machine Cultist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Demonologist
+Demonologist, category: Profession, visual identity: Demonologist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Demonologist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dream Hunter
+Dream Hunter, category: Profession, visual identity: Dream Hunter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Dream Hunter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Dimensional Diplomat
+Dimensional Diplomat, category: Profession, visual identity: Dimensional Diplomat is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Dimensional Diplomat is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Shield Agent
+Shield Agent, category: Profession, visual identity: Shield Agent is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Shield Agent is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Wakandan Dora Commander
+Wakandan Dora Commander, category: Profession, visual identity: Wakandan Dora Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Wakandan Dora Commander is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Kree Star Captain
+Kree Star Captain, category: Profession, visual identity: Kree Star Captain is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Kree Star Captain is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Skrull Shapeshifter
+Skrull Shapeshifter, category: Profession, visual identity: Skrull Shapeshifter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Skrull Shapeshifter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Chronal Warden
+Chronal Warden, category: Profession, visual identity: Chronal Warden is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Chronal Warden is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Latverian Doom-Knight
+Latverian Doom-Knight, category: Profession, visual identity: Latverian Doom-Knight is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Latverian Doom-Knight is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Spider-Verse Courier
+Spider-Verse Courier, category: Profession, visual identity: Spider-Verse Courier is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Spider-Verse Courier is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mystic Beast Tamer
+Mystic Beast Tamer, category: Profession, visual identity: Mystic Beast Tamer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Mystic Beast Tamer is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Astral Surgeon
+Astral Surgeon, category: Profession, visual identity: Astral Surgeon is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Astral Surgeon is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Mirror-Dimension Duelist
+Mirror-Dimension Duelist, category: Profession, visual identity: Mirror-Dimension Duelist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Mirror-Dimension Duelist is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Relic Binder
+Relic Binder, category: Profession, visual identity: Relic Binder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Relic Binder is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Daily Bugle Reporter
+Daily Bugle Reporter, category: Profession, visual identity: Daily Bugle Reporter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Daily Bugle Reporter is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
+
+### Profession — Civilian Ally
+Civilian Ally, category: Profession, visual identity: Civilian Ally is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., landscape/body/structure: Civilian Ally is a playable/worldbuilding profession connected to superhero, mystic, spider, street, or cosmic story arcs., layer/status: not separately specified, dominant visual culture or beings: not separately specified.
